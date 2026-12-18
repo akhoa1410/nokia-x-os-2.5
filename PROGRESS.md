@@ -5,6 +5,7 @@
 - **Pha 1 — Nhận diện Nokia X OS 2.5 và Changelog trong Cài đặt**: **Hoàn thành**
 - **Pha 2 — Phông chữ WP 8.1 và tối ưu độ mượt toàn hệ thống**: **Hoàn thành**
 - **Pha 3 — Thiết kế lại bộ icon Pin, 2 SIM và Sóng mạng (`SystemUI`)**: **Hoàn thành**
+- **Pha 4 — Nâng cấp Đa nhiệm & Nút Đa nhiệm ở đáy màn hình chính (`SystemUI` + `Launcher`)**: **Hoàn thành**
 - **Lưu ý quy trình**: Tệp `AGENTS.md` chưa tồn tại trong thư mục gốc repository tại thời điểm thực hiện Pha 0; toàn bộ thao tác chỉ xử lý cục bộ trên mã nguồn ROM đã giải nén (không chạm thiết bị).
 
 ---
@@ -130,3 +131,30 @@
 ### 3. Biên dịch & Lưu trữ nguồn
 - Biên dịch thử `decompiled/SystemUI` bằng `java -jar tools/apktool.jar b -c` và `zipalign -f -v 4` (`Verification successful`) ra `patch_out/ready/app/SystemUI.apk` (`2,7M`).
 - Đã chép `84` PNG sửa vào `src_mod/SystemUI/res/drawable-hdpi-v4/`, giữ nguyên script tại `scripts/gen_wp_icons.py` và SVG gốc tại `assets/icons_svg/`.
+
+---
+
+## Pha 4: Nâng cấp Đa nhiệm & Nút Đa nhiệm ở đáy màn hình chính
+
+### 1. Vuốt đóng nhẹ/nhạy trên từng thẻ đa nhiệm (`SystemUI`)
+- Tinh chỉnh `SwipeHelper.smali`: giảm `SWIPE_ESCAPE_VELOCITY` về `45.0f`, rút ngắn `DEFAULT_ESCAPE_ANIMATION_DURATION` (`140ms`), `MAX_ESCAPE_ANIMATION_DURATION` (`220ms`), `snapChild` (`150ms`) và hạ ngưỡng khoảng cách vuốt đóng thẻ xuống `25%` (`0.25`).
+- Rút ngắn hoạt ảnh mở/đóng trình đa nhiệm trong `decompiled/SystemUI/res/anim/` (`recent_app_delete.xml` `140ms`; `recents_launch_from_launcher_{enter,exit}.xml`, `recents_return_to_launcher_{enter,exit}.xml`, `wallpaper_recents_launch_from_launcher_{enter,exit}.xml` `150ms` với `@android:interpolator/decelerate_quint`).
+- Tích hợp `SwipeHelper$Callback` vào `NokiaRecentsHorizontalScrollView.smali` (hướng dọc `1`, `onInterceptTouchEvent`, `onTouchEvent`, `getChildAtPosition`, `canChildBeDismissed`, `onBeginDrag`, `onDragCancelled`, reset `translationY` trong `onChildDismissed`) để hỗ trợ vuốt lên/xuống đóng trực tiếp từng thẻ trên màn hình dọc của Nokia X2 bên cạnh nút `X`.
+
+### 2. Nút Xóa tất cả (Clear All) + RAM trống + Toast giải phóng RAM (`SystemUI`)
+- Bổ sung thanh đáy `recents_footer` (`48dp`) vào `res/layout/status_bar_recent_panel.xml` và `res/layout-land/status_bar_recent_panel.xml` gồm nhãn hiển thị RAM trống/tổng (`@id/recents_ram_info`) và nút phẳng WP cyan `@id/recents_clear_all` (`res/drawable/recents_clear_all_btn_bg.xml`).
+- Bổ sung ID (`recents_footer`, `recents_ram_info`, `recents_clear_all`) và chuỗi song ngữ Anh/Việt (`recents_clear_all`, `recents_ram_info_format`, `recents_ram_freed_toast`, `recents_ram_cleared_toast`) vào `values/ids.xml`, `values/strings.xml`, `values-vi/strings.xml` và `values/public.xml`.
+- Cập nhật `RecentsPanelView.smali` (cùng `RecentsPanelView$3.smali`, `RecentsPanelView$4.smali`, `RecentsPanelView$5.smali`):
+  - `updateRamInfo()` đọc `ActivityManager.MemoryInfo` (`availMem` / `totalMem` theo MB) cập nhật khi mở Recents, sau khi vuốt thẻ (`250ms` delay) và thay đổi danh sách tác vụ.
+  - `clearAllTasks()` đo `availMem` trước khi dọn, gọi `RecentTasksLoader.remove` + `ActivityManager.removeTask(..., 1)` cho toàn bộ tác vụ, đóng panel (`dismissAndGoBack()`) và hiển thị `Toast` sau `250ms` báo lượng RAM đã giải phóng (`Đã giải phóng %1$d MB RAM (Trống: %2$d MB)`).
+
+### 3. Nút Đa nhiệm gọn ở đáy màn hình chính (`Launcher`)
+- Tạo icon phẳng `res/drawable-hdpi-v4/ic_home_recents.png` (`24x24`) và nền selector `res/drawable/home_recents_btn_bg.xml`.
+- Thêm thanh đáy gọn chứa nút `@id/home_recents_btn` (`Đa nhiệm` / `Recents`) vào `res/layout/page_apps_menu.xml` (đặt `FolderView` với `layout_height="0.0dip"`, `layout_weight="1.0"`).
+- Cập nhật `AppsMenuPage.smali` triển khai `View$OnClickListener` mở thẳng `com.android.systemui` / `com.android.systemui.recent.RecentsActivity` với action `com.android.systemui.recent.action.TOGGLE_RECENTS` và flags `0x10800000`.
+
+### 4. Biên dịch, căn chỉnh & đồng bộ nguồn
+- Biên dịch và `zipalign -f -v 4` (`Verification successful`):
+  - `patch_out/ready/app/SystemUI.apk` (`2,7M`)
+  - `patch_out/ready/app/Launcher.apk` (`726K`)
+- Đồng bộ toàn bộ `20` tệp sửa của `SystemUI` sang `src_mod/SystemUI/` và `8` tệp sửa của `Launcher` sang `src_mod/Launcher/`.

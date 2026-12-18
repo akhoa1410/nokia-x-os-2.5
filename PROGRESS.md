@@ -2,6 +2,7 @@
 
 ## Trạng thái tổng quan
 - **Pha 0 — Khảo sát & bung mã nguồn nền Stock 2.1 đã Deodex**: **Hoàn thành**
+- **Pha 1 — Nhận diện Nokia X OS 2.5 và Changelog trong Cài đặt**: **Hoàn thành**
 - **Lưu ý quy trình**: Tệp `AGENTS.md` chưa tồn tại trong thư mục gốc repository tại thời điểm thực hiện Pha 0; toàn bộ thao tác chỉ xử lý cục bộ trên mã nguồn ROM đã giải nén (không chạm thiết bị).
 
 ---
@@ -48,3 +49,31 @@
 - **`Droid Sans`**: `DroidSans.ttf`, `DroidSans-Bold.ttf`.
 - **`monospace`**: `DroidSansMono.ttf`.
 - *(Ghi chú: Thư mục `rom_work/system/etc/fallback_fonts.xml` cũng tồn tại song song; `assets/fonts/` đã chứa bộ font `selawk*.ttf` sẵn sàng cho pha thay font.)*
+
+---
+
+## Pha 1: Nhận diện Nokia X OS 2.5 & Changelog trong Cài đặt
+
+### 1. Rebrand `build.prop` & `Settings` strings
+- Đã sao chép `rom_work/system/build.prop` sang `patch_out/ready/build.prop` và đổi `ro.product.platform=Nokia X software platform 2.1` → `ro.product.platform=Nokia X OS 2.5` (giữ bản sao nguồn tại `src_mod/system/build.prop`).
+- Đã cập nhật `process_kernel_label` trong `decompiled/Settings/res/values/strings.xml` và `decompiled/Settings/res/values-vi/strings.xml` từ `Nokia X software platform` → `Nokia X OS 2.5`.
+
+### 2. Thông tin phát triển & Changelog lồng trực tiếp (`device_info_settings.xml`)
+- Chỉnh sửa `decompiled/Settings/res/xml/device_info_settings.xml` (không chạm `AndroidManifest.xml`):
+  - Ngay dưới mục `platform_version` (`Nokia X OS 2.5`), bổ sung mục `rom_maintainer`:
+    - Tiêu đề: `Phát triển / Bản dựng` (`Maintainer / Build`)
+    - Nội dung: `akhoa1410 (Unofficial)`
+  - Bổ sung `<PreferenceScreen>` lồng trực tiếp `rom_changelog` mang tên `Nhật ký cập nhật (Changelog 2.5)` (`Changelog (v2.5)`), gồm thông tin bản dựng `akhoa1410` và 5 nhóm nâng cấp:
+    1. `Hiệu năng & Hoạt ảnh 1 GB RAM` (`Performance & 1 GB RAM Animations`)
+    2. `Nút Đa nhiệm + Xóa tất cả RAM` (`Recents Button & Clear All RAM`)
+    3. `Lưới Tiles 4/6 cột mượt chuẩn WP` (`Smooth 4/6-Column Tile Grid`)
+    4. `Phông chữ WP 8.1 tiếng Việt` (`WP 8.1 Vietnamese Typography`)
+    5. `Bộ icon Pin / 2 SIM / Sóng mới` (`New Battery / Dual SIM / Signal Icons`)
+
+### 3. Đóng gói & Lưu trữ nguồn chỉnh sửa
+- Biên dịch `decompiled/Settings` bằng `java -jar tools/apktool.jar b -c` và căn chỉnh bằng `zipalign -f -v 4` (`Verification successful`) ra `patch_out/ready/app/Settings.apk` (`16M`).
+- Đã đồng bộ các tệp đã sửa sang:
+  - `src_mod/Settings/res/values/strings.xml`
+  - `src_mod/Settings/res/values-vi/strings.xml`
+  - `src_mod/Settings/res/xml/device_info_settings.xml`
+  - `src_mod/system/build.prop`

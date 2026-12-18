@@ -4,6 +4,7 @@
 - **Pha 0 — Khảo sát & bung mã nguồn nền Stock 2.1 đã Deodex**: **Hoàn thành**
 - **Pha 1 — Nhận diện Nokia X OS 2.5 và Changelog trong Cài đặt**: **Hoàn thành**
 - **Pha 2 — Phông chữ WP 8.1 và tối ưu độ mượt toàn hệ thống**: **Hoàn thành**
+- **Pha 3 — Thiết kế lại bộ icon Pin, 2 SIM và Sóng mạng (`SystemUI`)**: **Hoàn thành**
 - **Lưu ý quy trình**: Tệp `AGENTS.md` chưa tồn tại trong thư mục gốc repository tại thời điểm thực hiện Pha 0; toàn bộ thao tác chỉ xử lý cục bộ trên mã nguồn ROM đã giải nén (không chạm thiết bị).
 
 ---
@@ -110,3 +111,22 @@
 - `dalvik.vm.heapstartsize=8m`, `dalvik.vm.heapgrowthlimit=96m`, `dalvik.vm.heapsize=256m` (cập nhật cả dòng `36m` cũ ở đầu tệp), `persist.sys.purgeable_assets=1`.
 - `debug.sf.hw=1`, `persist.sys.ui.hw=1`, `windowsmgr.max_events_per_sec=90`, `ro.max.fling_velocity=12000`, `ro.min.fling_velocity=8000`.
 - Đồng bộ toàn bộ tệp sửa sang `src_mod/framework-res/`, `src_mod/system/etc/system_fonts.xml`, `src_mod/system/build.prop`.
+
+---
+
+## Pha 3: Thiết kế lại bộ icon Pin, 2 SIM và Sóng mạng (`SystemUI`)
+
+### 1. Quét & định danh bộ icon thực tế của Nokia X2 (`drawable-hdpi-v4/`)
+- Kiểm tra `MSimNetworkController.smali`, `TelephonyIcons.smali`, `BatteryController.smali` và `msim_signal_cluster_view.xml`: xác định toàn bộ nhóm icon sử dụng trên thanh trạng thái Nokia X2 gồm cả nhóm chuẩn `stat_sys_*` và nhóm mở rộng của Nokia (`n_status_*`, `status_sim*`).
+- Giữ nguyên toàn bộ `28` tệp `.9.png` trong `decompiled/SystemUI/res/drawable-hdpi-v4/`.
+
+### 2. Sinh SVG & PNG phẳng chuẩn Windows Phone 8.1 (`scripts/gen_wp_icons.py`)
+- Viết `scripts/gen_wp_icons.py` (sử dụng `cairosvg` + `Pillow`), lưu `84` bản vẽ nguồn SVG vào `assets/icons_svg/{battery,signal,sim,data}/` và xuất `84` tệp PNG RGBA đúng kích thước `WxH` vào `decompiled/SystemUI/res/drawable-hdpi-v4/`:
+  - **Pin ngang (`32x26`)**: `stat_sys_battery_{0,15,28,43,57,71,85,100}.png`, `stat_sys_battery_charge_anim*.png` và `n_status_batterycharging_done.png` (viền mảnh sáng, chuyển đỏ `#E51400` ở mức `0%` và cam `#FA6800` ở mức `15%`, tia sét cyan `#00BCE4` viền tách nền khi sạc).
+  - **Sóng mạng (`29x26` / `36x26` / `28x26`)**: `stat_sys_signal_{0..4}(_fully).png` (4 vạch bậc thang vuông cân đối: vạch trống mờ 30%, vạch bắt sóng trắng `#FFFFFF`), `stat_sys_signal_null.png`, `stat_sys_signal_flightmode.png`.
+  - **SIM 1 / SIM 2 / Không SIM (`36x26`, `29x26`, `26x27`, `20x26`, `18x27`)**: `status_simone(_accent).png`, `status_simtwo(_accent).png`, `status_nosim.png`, `stat_sys_no_sim.png`, `stat_sys_no_sim{1,2}_new.png`, `status_sim_offline.png`, `n_status_locked_sim.png`.
+  - **Mạng & luồng dữ liệu**: `stat_sys_data_{connected,fully_connected}_{e,g,3g,h,1x,4g,lte,roam}.png` (`8x11`/`9x11`/`16x11`/`30x27`), `n_status_network_mode_h_plus(_accent).png` (`16x11`), `n_status_network_*.png` (`29x26`/`36x26`), và `n_status_data_{1..4}.png`, `n_status_data_sim{1,2}_{1..4}.png` (`26x26`).
+
+### 3. Biên dịch & Lưu trữ nguồn
+- Biên dịch thử `decompiled/SystemUI` bằng `java -jar tools/apktool.jar b -c` và `zipalign -f -v 4` (`Verification successful`) ra `patch_out/ready/app/SystemUI.apk` (`2,7M`).
+- Đã chép `84` PNG sửa vào `src_mod/SystemUI/res/drawable-hdpi-v4/`, giữ nguyên script tại `scripts/gen_wp_icons.py` và SVG gốc tại `assets/icons_svg/`.

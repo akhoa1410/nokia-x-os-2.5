@@ -67,7 +67,7 @@ debug.sf.fb_always_on=1
 debug.composition.type=dyn
 debug.gralloc.map_fb_memory=0
 debug.hwc.dynThreshold=1.5
-dalvik.vm.heapsize=36m
+dalvik.vm.heapsize=256m
 dev.pm.dyn_samplingrate=1
 
 ro.hdmi.enable=true
@@ -172,9 +172,9 @@ persist.fd.scron.timer=10000
 #
 # ADDITIONAL_BUILD_PROPERTIES
 #
-dalvik.vm.heapstartsize=5m
-dalvik.vm.heapgrowthlimit=48m
-dalvik.vm.heapsize=128m
+dalvik.vm.heapstartsize=8m
+dalvik.vm.heapgrowthlimit=96m
+dalvik.vm.heapsize=256m
 dalvik.vm.heaptargetutilization=0.25
 dalvik.vm.heapminfree=512k
 dalvik.vm.heapmaxfree=2m
@@ -195,3 +195,11 @@ ro.qc.sdk.izat.premium_enabled=0
 ro.qc.sdk.izat.service_mask=0x0
 persist.gps.qc_nlp_in_use=0
 ro.gps.agps_provider=1
+
+# Nokia X OS 2.5 — 1GB RAM & UI Smoothness Tuning (Snapdragon 200)
+persist.sys.purgeable_assets=1
+debug.sf.hw=1
+persist.sys.ui.hw=1
+windowsmgr.max_events_per_sec=90
+ro.max.fling_velocity=12000
+ro.min.fling_velocity=8000

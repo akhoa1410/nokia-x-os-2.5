@@ -3,6 +3,7 @@
 ## Trạng thái tổng quan
 - **Pha 0 — Khảo sát & bung mã nguồn nền Stock 2.1 đã Deodex**: **Hoàn thành**
 - **Pha 1 — Nhận diện Nokia X OS 2.5 và Changelog trong Cài đặt**: **Hoàn thành**
+- **Pha 2 — Phông chữ WP 8.1 và tối ưu độ mượt toàn hệ thống**: **Hoàn thành**
 - **Lưu ý quy trình**: Tệp `AGENTS.md` chưa tồn tại trong thư mục gốc repository tại thời điểm thực hiện Pha 0; toàn bộ thao tác chỉ xử lý cục bộ trên mã nguồn ROM đã giải nén (không chạm thiết bị).
 
 ---
@@ -77,3 +78,35 @@
   - `src_mod/Settings/res/values-vi/strings.xml`
   - `src_mod/Settings/res/xml/device_info_settings.xml`
   - `src_mod/system/build.prop`
+
+---
+
+## Pha 2: Phông chữ WP 8.1 & Tối ưu độ mượt toàn hệ thống
+
+### 1. Kiểm tra & bổ sung bộ font WP 8.1 chuẩn tiếng Việt (`100%`)
+- Đã viết `scripts/check_vn_font.py` (sử dụng `fontTools`) kiểm tra 186 ký tự Latin & tiếng Việt chuẩn.
+- Kết quả kiểm tra bộ `assets/fonts/selawk*.ttf` ban đầu: chỉ đạt `90/186` (`48.4%`), thiếu `96` ký tự tiếng Việt (`ĨĩŨũƠơƯư` và các nguyên âm mang dấu hỏi/ngã/nặng/mũ kép).
+- Đã bổ sung bộ font tĩnh `OpenSans-*.ttf` (Apache 2.0, phong cách Humanist WP 8.1) vào `assets/fonts/` với 12 tệp trọng số (`Light`, `LightItalic`, `Regular`, `Italic`, `SemiBold`, `SemiBoldItalic`, `Bold`, `BoldItalic`, `Condensed{Regular,Italic,Bold,BoldItalic}`): kiểm tra bằng `python3 scripts/check_vn_font.py assets/fonts/OpenSans-*.ttf` đạt **`186/186` (`100.0%`)** trên toàn bộ 12 tệp.
+
+### 2. Ánh xạ font & `system_fonts.xml` cho màn 480x800
+- Ánh xạ vào `patch_out/ready/fonts/` (giữ nguyên `AndroidEmoji.ttf` và `DroidSansFallback.ttf` gốc):
+  - `NokiaPureS40LATN_Lt.ttf`, `Roboto-Light.ttf`, `Roboto-Thin.ttf` ← `OpenSans-Light.ttf`
+  - `Roboto-LightItalic.ttf`, `Roboto-ThinItalic.ttf` ← `OpenSans-LightItalic.ttf`
+  - `NokiaPureS40LATN_Rg.ttf`, `Roboto-Regular.ttf` ← `OpenSans-Regular.ttf`
+  - `NokiaPureS40LATN_Bd.ttf` ← `OpenSans-SemiBold.ttf` (thanh mảnh chuẩn WP 8.1 trên 480x800)
+  - `Roboto-Italic.ttf` ← `OpenSans-Italic.ttf`
+  - `Roboto-Bold.ttf` ← `OpenSans-Bold.ttf`
+  - `Roboto-BoldItalic.ttf` ← `OpenSans-BoldItalic.ttf`
+  - `RobotoCondensed-{Regular,Italic,Bold,BoldItalic}.ttf` ← `OpenSans-Condensed{Regular,Italic,Bold,BoldItalic}.ttf`
+- Cập nhật `patch_out/ready/etc/system_fonts.xml` (đồng bộ về `src_mod/system/etc/system_fonts.xml`): bổ sung đủ 4 biến thể (`Rg`, `Bd`, `Italic`, `BoldItalic`) cho family mặc định `sans-serif` / `nokia pure` và tách `sans-serif-condensed` dùng bộ `RobotoCondensed-*.ttf`.
+
+### 3. Tinh chỉnh animation & `integers.xml` trong `decompiled/framework-res/`
+- Chỉnh 8 tệp trong `decompiled/framework-res/res/anim/` về thời lượng `150`–`180ms` với `@interpolator/decelerate_quint`:
+  - `activity_open_enter.xml` (`160ms`/`180ms`), `activity_open_exit.xml` (`180ms`), `activity_close_enter.xml`, `activity_close_exit.xml` (`150ms` + `20ms` offset / `170ms`), `task_open_enter.xml` (`180ms` / `150ms` + `30ms` offset), `task_open_exit.xml` (`170ms`), `task_close_enter.xml` (`170ms`), `task_close_exit.xml` (`160ms`).
+- Chỉnh `decompiled/framework-res/res/values/integers.xml`: `config_shortAnimTime=150`, `config_mediumAnimTime=220`.
+- Build bằng `java -jar tools/apktool.jar b -c --use-aapt1 decompiled/framework-res` và căn chỉnh bằng `zipalign -f -v 4` (`Verification successful`) ra `patch_out/ready/framework/framework-res.apk` (`17M`).
+
+### 4. Tinh chỉnh `patch_out/ready/build.prop` (Snapdragon 200 + 1 GB RAM)
+- `dalvik.vm.heapstartsize=8m`, `dalvik.vm.heapgrowthlimit=96m`, `dalvik.vm.heapsize=256m` (cập nhật cả dòng `36m` cũ ở đầu tệp), `persist.sys.purgeable_assets=1`.
+- `debug.sf.hw=1`, `persist.sys.ui.hw=1`, `windowsmgr.max_events_per_sec=90`, `ro.max.fling_velocity=12000`, `ro.min.fling_velocity=8000`.
+- Đồng bộ toàn bộ tệp sửa sang `src_mod/framework-res/`, `src_mod/system/etc/system_fonts.xml`, `src_mod/system/build.prop`.

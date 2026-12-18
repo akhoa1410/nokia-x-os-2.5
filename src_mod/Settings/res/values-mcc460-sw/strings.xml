@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Unganisha kwa WLAN ili kupata maonyesho pasiwaya</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Mipangilio ya WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Inawasha WLAN</string>
+    <string name="wifi_stopping">Inazima WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Usitumie mtandao wa WLAN ila tu ikawa na muunganisho mzuri wa intaneti</string>
+    <string name="wifi_scan_always_available_summary">Ruhusu programu zitafute mitandao, hata wakati WLAN imezimwa</string>
+    <string name="wifi_scan_notify_text_location_on">Ili kuboresha usahihi wa eneo na kwa madhumuni mengine, baadhi ya programu zinaweza kuchanganua mitandao iliyo karibu, hata wakati WLAN imezimwa. Ikiwa hutaki hii itokee, nenda kwenye mipangilio Mahiri > Uchanganuzi unapatikana kila wakati.</string>
+    <string name="wifi_scan_notify_text_location_off">Programu zinaweza kutafuta mitandao ya karibu, hata wakati WLAN imezimwa. Ikiwa hutaki hii itokee, nenda kwa Ya Juu.</string>
+    <string name="wifi_setting_sleep_policy_title">Wacha WLAN ikiwa imewashwa</string>
+    <string name="wifi_suspend_optimizations_summary">Hifadhi betri wakati umeunganishwa kwa WLAN</string>
+    <string name="wifi_access_points">Mitandao wa WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Moja kwa moja</string>
+    <string name="wifi_menu_connect">Unganisha kwenye WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Washa WLAN ili uone mitandao inayopatikana</string>
+    <string name="wifi_empty_list_wifi_on">Inatafuta mitandao ya WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">Huna kibali cha kuhariri mtandao wa WLAN.</string>
+    <string name="wifi_wps_onstart_pbc">Bonyeza kitufe cha WLAN Protected Setup kwenye kipanga njia chako. Inaweza kuitwa WPS au ina ishara hii:</string>
+    <string name="wifi_wps_onstart_pin">Ingiza PIN %1$s kwenye kipanga njia chako cha WLAN. Usanidi unaweza kuchukua dakika mbili kukamilisha.</string>
+    <string name="wifi_wps_connected">Imeunganishwa kwenye mtandao wa WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"Kwa usahihi sawa, %1$s inataka kutafuta eneo lako, hata wakati ujaunganishwa kwa WLAN.
+
+Hii ni SAWA?"</string>
+    <string name="wifi_skipped_message">Kusanidi simu yako bila muunganisho wa WLAN kunaweza leta ada muhimu ya data</string>
+    <string name="wifi_setting_frequency_band_title">Bendi ya masafa ya WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Moja kwa moja</string>
+    <string name="wifi_p2p_cancel_connect_message">Usiunganishe na %1$s kwa kutumia WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Eneo bebesheka la mtandao wa WLAN</string>
+    <string name="wifi_tether_configure_ap_text">Sanidi eneo la WLAN</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s Eneo bebesheka la mtandao wa WLAN</string>
+    <string name="wifi_tether_configure_ssid_default">"Eneo la mta'o wa WLAN"</string>
+    <string name="status_wifi_mac_address">Anwani ya WLAN MAC</string>
+    <string name="location_network_based">WLAN na mtandao wa simu ya mkononi</string>
+    <string name="location_neighborhood_level">Wacha programu zitumie huduma ya WLAN na mkao wa huduma iliyotolewa na HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN inaendeshwa</string>
+    <string name="battery_desc_wifi">Betri inatumiwa na WLAN</string>
+    <string name="battery_sugg_wifi">Zima WLAN wakati huitumii au wakati mtandao hupatikani</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Cheleza data ya programu, manenosiri ya WLAN, na mipangilio mingine kwa seva za nje</string>
+    <string name="backup_erase_dialog_message">Wacha kucheleza manenosiri yako ya WLAN, vialamisho, mipangilio mingine, na data ya programu, pia futa nakala zote kwenye seva za nje?</string>
+    <string name="wifi_setup_title">Usanidi WLAN</string>
+    <string name="wifi_setup_eap_not_supported">Huwezi kusanidi muunganisho wa EAP WLAN wakati wa usanidi. Baada ya kusanidi, unaweza kufanya hivyo katika Mipangilio > Pasiwaya &amp; mitandao.</string>
+    <string name="wifi_setup_description_connected">Gusa Inayofuata ili kuendelea, au Rudi ili uunganishe kwenye mtandao tofauti wa WLAN</string>
+    <string name="data_usage_menu_show_wifi">Onyesha matumizi ya data ya WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Ikiwa utazuia data ya rununu ya chinichini, baadhi ya programu na huduma hazitafanya kazi ila kama umeunganishwa kwa mtandao wa WLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"Ikiwa utazuia data ya rununu ya chinichini, baadhi ya programu na huduma hazitafanya kazi ila kama umeunganishwa kwenye mtandao wa WLAN.
+
+Mpangilio huu huathiri watumiaji wote kwenye simu hii."</string>
+    <string name="data_usage_metered_body">Chagua mitandao ya WLAN ambayo ina mtandao wa simu ya mkononi. Programu zinaweza kuzuiwa kutumia mitandao hii wakati zinaendeshwa kichinichini, na unaweza kupata arifa kabla programu zitumie miunganisho hii ili kupakua faili kubwa.</string>
+    <string name="data_usage_metered_wifi">Mitandao ya WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Ili kuchagua eneo lililo na mtandao wa simu ya mkononi, washa WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN na simu ya mkononi</string>
+    <string name="restriction_wifi_config_summary">Ruhusu mabadiliko kwenye mipangilio ya WLAN na simu ya mkononi</string>
+    <string name="data_usage_menu_show_wifi_hide">Ficha utumizi wa WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">Onyesha matumizi ya data ya WLAN</string>
+    <string name="mobile_data_switch_summary">Nenda kwa mtandao kwa kutumia moja ya SIM yako wakati hakuna WLAN inapatikana</string>
+</resources>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Yhdistä WLAN-verkkoon langattomien näyttöjen etsimistä varten</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN-asetukset</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Otetaan WLAN käyttöön</string>
+    <string name="wifi_stopping">Poistetaan WLAN käytöstä</string>
+    <string name="wifi_poor_network_detection_summary">Älä käytä WLAN-verkkoa, ellei siinä ole hyvä internet-yhteys</string>
+    <string name="wifi_scan_always_available_summary">Anna sovellusten etsiä verkkoja, vaikka WLAN ei ole käytössä</string>
+    <string name="wifi_scan_notify_text_location_on">Sovellukset voivat sijaintitarkkuuden parantamiseksi ja muiden syiden vuoksi etsiä lähialueen verkkoja, vaikka WLAN on poissa käytöstä. Jos et halua tätä, avaa Lisäasetukset > Haku aina käytettävissä.</string>
+    <string name="wifi_scan_notify_text_location_off">Sovellukset voivat etsiä lähialueen verkkoja vaikka WLAN on poissa käytöstä. Jos et halua tätä, avaa lisäasetukset.</string>
+    <string name="wifi_setting_sleep_policy_title">Säilytä WLAN-yhteys unitilassa</string>
+    <string name="wifi_suspend_optimizations_summary">Säästä akkua WLAN-yhteydessä</string>
+    <string name="wifi_access_points">WLAN-verkot</string>
+    <string name="wifi_menu_p2p">WLAN-hakemisto</string>
+    <string name="wifi_menu_connect">Yhdistä WLAN-verkkoon</string>
+    <string name="wifi_empty_list_wifi_off">Ota WLAN käyttöön, niin näet saatavilla olevat verkot</string>
+    <string name="wifi_empty_list_wifi_on">Etsitään WLAN-verkkoja…</string>
+    <string name="wifi_empty_list_user_restricted">Ei lupaa muokata WLAN-verkkoa.</string>
+    <string name="wifi_wps_onstart_pbc">Paina reitittimen WLAN Protected Setup -painiketta. Siitä voidaan käyttää myös nimitystä WPS tai siinä voi olla seuraava symboli:</string>
+    <string name="wifi_wps_onstart_pin">Anna WLAN-reitittimeen PIN %1$s. Asetuksen pitäisi olla valmis kahdessa minuutissa.</string>
+    <string name="wifi_wps_connected">Yhdistetty WLAN-verkkoon %s</string>
+    <string name="wifi_scan_always_turnon_message">"Paremman tarkkuuden saavuttamiseksi %1$s haluaa selvittää sijaintisi myös silloin, kun WLAN-yhteys ei ole käytössä.
+
+Onko tämä OK?"</string>
+    <string name="wifi_skipped_message">Puhelimen määritys ilman WLAN-yhteyttä voi aiheuttaa merkittäviä datamaksuja</string>
+    <string name="wifi_setting_frequency_band_title">WLAN-taajuusalue</string>
+    <string name="wifi_p2p_settings_title">WLAN-hakemisto</string>
+    <string name="wifi_p2p_cancel_connect_message">Eikö laitteeseen %1$s muodosteta WLAN Direct -yhteyttä?</string>
+    <string name="wifi_tether_checkbox_text">Siirrettävä WLAN-tukiasema</string>
+    <string name="wifi_tether_configure_ap_text">Määritä WLAN-tukiasema</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s siirrettävä WLAN-tukiasema</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN-tukiasema</string>
+    <string name="status_wifi_mac_address">WLAN MAC-osoite</string>
+    <string name="location_network_based">WLAN ja matkapuhelinverkko</string>
+    <string name="location_neighborhood_level">Sovellukset saavat käyttää HEREn WLAN- ja verkkopaikannuspalveluja.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN käynnissä</string>
+    <string name="battery_desc_wifi">WLANin käyttämä akkuvirta</string>
+    <string name="battery_sugg_wifi">Poista WLAN käytöstä, kun et käytä sitä tai kun verkkoa ei ole käytettävissä</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Varmuuskopioi sovellustiedot, WLAN-salasanat ja muut asetukset ulkoisiin palvelimiin</string>
+    <string name="backup_erase_dialog_message">Lopetetaanko WLAN-salasanojen, kirjanmerkkien, muiden asetusten ja sovellustietojen varmuuskopiointi ja poistetaanko kaikki kopiot ulkoisista palvelimista?</string>
+    <string name="wifi_setup_title">WLAN-määritys</string>
+    <string name="wifi_setup_eap_not_supported">Et voi määrittää EAP WLAN -yhteyttä asetuksen aikana. Kun asetus on tehty, voit tehdä määrityksen valitsemalla Asetukset > Langaton &amp; verkot.</string>
+    <string name="wifi_setup_description_connected">Jatka napauttamalla Seuraava tai yhdistä toiseen WLAN-verkkoon napauttamalla Takaisin</string>
+    <string name="data_usage_menu_show_wifi">Näytä WLAN-datakäyttö</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Jos rajoitat taustan mobiilidataa, osa sovelluksista ja palveluista ei toimi ilman yhteyttä WLAN-verkkoon.</string>
+    <string name="data_usage_restrict_background_multiuser">"Jos rajoitat taustan mobiilidataa, osa sovelluksista ja palveluista ei toimi ilman yhteyttä WLAN-verkkoon.
+
+Tämä asetus vaikuttaa puhelimen kaikkiin käyttäjiin."</string>
+    <string name="data_usage_metered_body">Valitse WLAN-verkot, jotka ovat matkapuhelinten muodostamia. Näiden verkkojen käyttöä voidaan rajoittaa taustalla toimivilta sovelluksilta, ja käyttäjä voi saada ilmoituksen, ennen kuin sovellukset lataavat suuria tiedostoja.</string>
+    <string name="data_usage_metered_wifi">WLAN-verkot</string>
+    <string name="data_usage_metered_wifi_disabled">Matkapuhelinta voi käyttää tukiasemana, jos WLAN on käytössä.</string>
+    <string name="restriction_wifi_config_title">WLAN ja mobiili</string>
+    <string name="restriction_wifi_config_summary">Salli muutokset WLAN- ja matkapuhelinverkon asetuksiin</string>
+    <string name="data_usage_menu_show_wifi_hide">Piilota WLAN-käyttö</string>
+    <string name="data_usage_menu_show_wifi_show">Näytä WLAN-datakäyttö</string>
+    <string name="mobile_data_switch_summary">Siirry online-tilaan käyttäen SIM-korttia, jos WLAN-yhteyttä ei ole</string>
+</resources>

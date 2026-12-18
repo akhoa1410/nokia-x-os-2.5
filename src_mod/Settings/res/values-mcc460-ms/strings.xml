@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Sambungan ke WLAN untuk mencari paparan wayarles</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Tetapan WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Menghidupkan WLAN</string>
+    <string name="wifi_stopping">Mematikan WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Jangan guna rangkaian WLAN melainkan ia sambungan internet yang baik</string>
+    <string name="wifi_scan_always_available_summary">Biarkan apl mencari rangkaian, walaupun apabila WLAN dinyahaktifkan</string>
+    <string name="wifi_scan_notify_text_location_on">Untuk meningkatkan ketepatan lokasi dan tujuan lain, beberapa aplikasi mungkin mengimbas rangkaian berdekatan, walaupun apabila WLAN dimatikan. Jika anda tidak mahu ini berlaku, pergi ke Imbasan > Lanjutan sentiasa tersedia.</string>
+    <string name="wifi_scan_notify_text_location_off">Apl mungkin mencari rangkaian berdekatan, walaupun apabila WLAN dimatikan. Jika anda tidak mahu ini berlaku, pergi ke Lanjutan.</string>
+    <string name="wifi_setting_sleep_policy_title">Kekalkan WLAN semasa tidur</string>
+    <string name="wifi_suspend_optimizations_summary">Jimatkan bateri apabila anda disambungkan ke WLAN</string>
+    <string name="wifi_access_points">Rangkaian WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Sambung ke WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Hidupkan WLAN untuk melihat rangkaian tersedia</string>
+    <string name="wifi_empty_list_wifi_on">Mencari rangkaian WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">Anda tiada kebenaran untuk mengedit rangkaian WLAN.</string>
+    <string name="wifi_wps_onstart_pbc">Tekan butang Persediaan Dilindungi WLAN pada penghala anda. Ia mungkin dipanggil WPS atau mengandungi simbol ini:</string>
+    <string name="wifi_wps_onstart_pin">Masukkan PIN %1$s pada penghala WLAN anda. Persediaan boleh mengambil masa sehingga dua minit untuk dilengkapkan.</string>
+    <string name="wifi_wps_connected">Disambungkan ke rangkaian WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"Untuk ketepatan lebih baik, %1$s ingin mencari lokasi anda, walaupun apabila anda tidak disambungkan ke WLAN.
+
+Benarkan?"</string>
+    <string name="wifi_skipped_message">Menyediakan telefon anda tanpa sambungan WLAN mungkin membawa caj data yang tinggi</string>
+    <string name="wifi_setting_frequency_band_title">Jalur frekuensi WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Jangan bersambung dengan %1$s menggunakan WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Hotspot mudah alih WLAN</string>
+    <string name="wifi_tether_configure_ap_text">Sediakan hotspot WLAN</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s hotspot mudah alih WLAN</string>
+    <string name="wifi_tether_configure_ssid_default">Hotspot WLAN</string>
+    <string name="status_wifi_mac_address">Alamat MAC WLAN</string>
+    <string name="location_network_based">WLAN dan rangkaian mudah alih</string>
+    <string name="location_neighborhood_level">Biarkan apl menggunakan WLAN dan perkhidmatan penentududukan rangkaian yang disediakan oleh HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN sedang berjalan</string>
+    <string name="battery_desc_wifi">Bateri digunakan oleh WLAN</string>
+    <string name="battery_sugg_wifi">Matikan WLAN apabila tidak menggunanya atau apabila rangkaian tidak tersedia</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Sandarkan data apl, kata laluan WLAN dan tetapan lain ke pelayan luaran</string>
+    <string name="backup_erase_dialog_message">Hentikan daripada menyandarkan kata laluan WLAN, penanda buku, tetapan lain dan data apl anda, dan padamkan semua salinan pada pelayan luaran?</string>
+    <string name="wifi_setup_title">Persediaan WLAN</string>
+    <string name="wifi_setup_eap_not_supported">Anda tidak dapat mengkonfigurasikan sambungan EAP WLAN semasa persediaan. Selepas persediaan, anda boleh melakukannya dalam Tetapan > Rangkaian Wayarles.</string>
+    <string name="wifi_setup_description_connected">Ketik Seterusnya untuk meneruskan atau Balik untuk bersambung ke rangkaian WLAN lain</string>
+    <string name="data_usage_menu_show_wifi">Tunjukkan penggunaan data WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Jika anda sekat data mudah alih latar belakang, apl dan perkhidmatan tidak berfungsi melainkan disambungkan ke WLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"Jika anda sekat data mudah alih latar belakang, apl dan perkhidmatan tidak berfungsi melainkan disambungkan ke WLAN.
+
+Tetapan ini untuk semua pengguna telefon ini."</string>
+    <string name="data_usage_metered_body">Pilih rangkaian WLAN yang merupakan hotspot mudah alih. Apl disekat daripada menggunakan rangkaian ini apabila dijalankan di latar belakang dan anda mungkin menerima pemberitahuan sebelum apl menggunakan sambungan untuk memuat turun fail besar.</string>
+    <string name="data_usage_metered_wifi">Rangkaian WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Untuk memilih hotspot mudah alih, aktifkan WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN dan mudah alih</string>
+    <string name="restriction_wifi_config_summary">Benarkan perubahan pada tetapan WLAN dan mudah alih</string>
+    <string name="data_usage_menu_show_wifi_hide">Sembunyikan penggunaan WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">Tunjukkan penggunaan data WLAN</string>
+    <string name="mobile_data_switch_summary">Ke dalam talian menggunakan salah satu SIM apabila tiada WLAN</string>
+</resources>

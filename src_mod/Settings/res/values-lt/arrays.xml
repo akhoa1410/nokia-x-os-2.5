@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="timezone_filters">
+        <item>Amerika</item>
+        <item>Europa</item>
+        <item>Afrika</item>
+        <item>Azija</item>
+        <item>Australija</item>
+        <item>Ramiojo vandenyno</item>
+        <item>Visi</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 sek.</item>
+        <item>30 sek.</item>
+        <item>1 minutė</item>
+        <item>2 min.</item>
+        <item>5 min.</item>
+        <item>10 min.</item>
+        <item>30 min.</item>
+    </string-array>
+    <string-array name="dream_timeout_entries">
+        <item>Niekada</item>
+        <item>15 sek.</item>
+        <item>30 sek.</item>
+        <item>1 min.</item>
+        <item>2 min.</item>
+        <item>5 min.</item>
+        <item>10 min.</item>
+        <item>30 min.</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Nedelsiant</item>
+        <item>5 sek.</item>
+        <item>15 sek.</item>
+        <item>30 sek.</item>
+        <item>1 minutė</item>
+        <item>2 min.</item>
+        <item>5 min.</item>
+        <item>10 min.</item>
+        <item>30 min.</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Mažas</item>
+        <item>Normalus</item>
+        <item>Didelis</item>
+        <item>Labai didelis</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Labai lėta</item>
+        <item>Lėta</item>
+        <item>Normalus</item>
+        <item>Greita</item>
+        <item>Greitesnė</item>
+        <item>Labai greita</item>
+        <item>Sparti</item>
+        <item>Labai greita</item>
+        <item>Greičiausia</item>
+    </string-array>
+    <string-array name="tts_pitch_entries">
+        <item>Visiškai senka</item>
+        <item>Žemas</item>
+        <item>Įprastas</item>
+        <item>Aukšta</item>
+        <item>Labai aukštas</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Ieškoma</item>
+        <item>Prijungiama</item>
+        <item>Įsiregist.</item>
+        <item>IP adreso radimas</item>
+        <item>Prijungta</item>
+        <item>Pristabdytas</item>
+        <item>Atjungiama</item>
+        <item>Atjungtas</item>
+        <item>Nesėkmingai</item>
+        <item>Užblokuota</item>
+        <item>Prastas ryšys</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Ieškoma</item>
+        <item>Prijungiama prie %1$s…</item>
+        <item>Įsiregistruojama %1$s…</item>
+        <item>IP adreso ieškoma %1$s…</item>
+        <item>Prijungta prie %1$s</item>
+        <item>Pristabdytas</item>
+        <item>Atjungiama nuo %1$s…</item>
+        <item>Atjungtas</item>
+        <item>Nesėkmingai</item>
+        <item>Užblokuota</item>
+        <item>Prastas ryšys</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_wps_setup">
+        <item>Mygtuko paspaudimas</item>
+        <item>PIN kodas iš susieto įrenginio</item>
+        <item>Šio įreng. PIN kodas</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Prijungta</item>
+        <item>Pakviesta</item>
+        <item>Nesėkmingai</item>
+        <item>Pasiekiami</item>
+        <item>Netelpa</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 min.</item>
+        <item>5 min.</item>
+        <item>1 val.</item>
+        <item>Niekada</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Pras</item>
+        <item>Geras</item>
+        <item>Geras</item>
+        <item>Puiku</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Visada</item>
+        <item>Tik kai kraunama</item>
+        <item>Niekada (naud. daug. duom.)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Visada</item>
+        <item>Tik kai kraunama</item>
+        <item>Niekada</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Autom.</item>
+        <item>Tik 5 GHz</item>
+        <item>Tik 2,4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Naudojimo laikas</item>
+        <item>Paleisti skait.</item>
+        <item>Prog. pav.</item>
+    </string-array>
+    <string-array name="wifi_eap_entries">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Nėra</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Nėra</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Statinis</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Nėra</item>
+        <item>Neautomatinis</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Išjungta</item>
+        <item>Įspėj.</item>
+        <item>Vibruoti</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Nėra</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP ar CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Nenurodyta</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>Jokių</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Telefono atmintis</item>
+        <item>Atminties kortelė</item>
+        <item>Leisti spręsti sistemai</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Leidžiama</item>
+        <item>Nepaisoma</item>
+        <item>Visada klausti</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Vieta</item>
+        <item>Asmenin.</item>
+        <item>Pranešimai</item>
+        <item>Telefonas</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>rasti apytikslę vietą</item>
+        <item>tiksli vieta</item>
+        <item>GPS</item>
+        <item>vibruoti</item>
+        <item>skaityti adresatus</item>
+        <item>redag. adresų kn.</item>
+        <item>Skaityti skam. žurn.</item>
+        <item>Redaguoti naujaus. ryšius</item>
+        <item>skaityti kalendor.</item>
+        <item>keisti kalendorius ir įvykius</item>
+        <item>Ieškoti „Wi-Fi“ tinklų</item>
+        <item>perspėjimas</item>
+        <item>ryšio ieška</item>
+        <item>tel. skam.</item>
+        <item>skaityti tekstinius pranešimus</item>
+        <item>rašyti tekstinius pranešimus</item>
+        <item>gauti tekstinį pranešimą</item>
+        <item>gauti įspėjamuosius pranešimus</item>
+        <item>gauti MMS</item>
+        <item>gauti WAP greitąjį pr.</item>
+        <item>siųsti tekstinius pranešimus</item>
+        <item>skaityti ICC SMS</item>
+        <item>rašyti ICC SMS</item>
+        <item>redaguoti parametrus</item>
+        <item>vilkti į viršų</item>
+        <item>pasiekti pranešimus</item>
+        <item>Kamera</item>
+        <item>įrašyti garso įrašą</item>
+        <item>leisti gars. įr.</item>
+        <item>skaityti mainų sritį</item>
+        <item>redag. mainų sritį</item>
+        <item>keisti „Wi-Fi“ tinklus</item>
+        <item>keisti „Bluetooth“ parametrus</item>
+        <item>datos keitimas</item>
+        <item>siųsti MMS</item>
+        <item>skaityti MMS</item>
+        <item>rašyti MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Vieta</item>
+        <item>Vieta</item>
+        <item>Vieta</item>
+        <item>Vibruoti</item>
+        <item>Skaityti adresatus</item>
+        <item>Redag. adresatus</item>
+        <item>Skaityti naujus ryšius</item>
+        <item>Redaguoti naujaus. ryšius</item>
+        <item>Skaityti kalendor.</item>
+        <item>Redaguoti kalend.</item>
+        <item>Vieta</item>
+        <item>Siųsti perspėjimus</item>
+        <item>Vieta</item>
+        <item>Skamb. telefonu</item>
+        <item>Skaityti tekstinius pranešimus</item>
+        <item>Rašyti tekstinius praneš.</item>
+        <item>Gauti tekstinius pranešimus</item>
+        <item>Gauti tekstinius pranešimus</item>
+        <item>Priimti MMS</item>
+        <item>Gauti tekstinius pranešimus</item>
+        <item>Siųsti SMS</item>
+        <item>Skaityti tekstinius pranešimus</item>
+        <item>Rašyti tekstinius praneš.</item>
+        <item>Redaguoti param.</item>
+        <item>Vilkti į viršų</item>
+        <item>Pasiekti perspėjimus</item>
+        <item>Kamera</item>
+        <item>Įrašyti garso įr.</item>
+        <item>Leisti gar. įrašą</item>
+        <item>Skaityti mainų sritį</item>
+        <item>Redag. mainų sr.</item>
+        <item>„Wi-Fi“ keit</item>
+        <item>„Bluetooth“ keitimas</item>
+        <item>Duom. keitimas</item>
+        <item>Siųsti MMS</item>
+        <item>Skaityti MMS</item>
+        <item>Kurti MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Trumpas</item>
+        <item>Vidutinis</item>
+        <item>Ilg.</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Niekada</item>
+        <item>Tik DRM turiniui</item>
+        <item>Visada</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Niekada nenaudoti HDCP tikrinimo</item>
+        <item>HDCP tikrinimą naudokite tik DRM turiniui</item>
+        <item>Visada naudoti HDCP tikrinimą</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Anim. pav. išjungtas</item>
+        <item>Anim. paveiks. mastelis 0,5x</item>
+        <item>Anim. paveiks. mastelis 1x</item>
+        <item>Anim. paveiks. mastelis 1,5x</item>
+        <item>Anim. paveiks. mastelis 2x</item>
+        <item>Anim. paveiks. mastelis 5x</item>
+        <item>Anim. paveiks. mastelis 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Anim. pav. išjungtas</item>
+        <item>Anim. paveiks. mastelis 0,5x</item>
+        <item>Anim. paveiks. mastelis 1x</item>
+        <item>Anim. paveiks. mastelis 1,5x</item>
+        <item>Anim. paveiks. mastelis 2x</item>
+        <item>Anim. paveiks. mastelis 5x</item>
+        <item>Anim. paveiks. mastelis 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Anim. pav. išjungtas</item>
+        <item>Anim. paveiks. mastelis 0,5x</item>
+        <item>Anim. paveiks. mastelis 1x</item>
+        <item>Anim. paveiks. mastelis 1,5x</item>
+        <item>Anim. paveiks. mastelis 2x</item>
+        <item>Anim. paveiks. mastelis 5x</item>
+        <item>Anim. paveiks. mastelis 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Nėra</item>
+        <item>720 x 480 mdpi</item>
+        <item>1 280 x 720 tvdpi</item>
+        <item>1 920 x 1 080 xhdpi</item>
+        <item>1 280x720 tvdpi ir 1 920x1 080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Nėra</item>
+        <item>Logcat</item>
+        <item>„Systrace“ (grafika)</item>
+        <item>Skam. užstrigo dėl „glGetError“</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Išjungta</item>
+        <item>Piešti nestačiakampės iškarpos sritį mėlynai</item>
+        <item>Paryškinti išbandytas paieškos komandas žaliai</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Išjungta</item>
+        <item>Rodyti kaip juostinę diagramą</item>
+        <item>Rodyti kaip linijinę diagramą</item>
+        <item>Vykdyti „dumpsys gfxinfo in adb shell“</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Standartinis</item>
+        <item>Nėra</item>
+        <item>Daugiausia 1 procesas</item>
+        <item>Daugiausia 2 procesai</item>
+        <item>Daugiausia 3 procesai</item>
+        <item>Daugiausia 4 procesai</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPT</item>
+        <item>„L2TP“ / „IPSec“ VPT su iš anksto bendrinamais raktais</item>
+        <item>„L2TP“ / „IPSec“ VPT su pažymomis</item>
+        <item>„IPSec“ VPT su iš anksto bendrinamais raktais ir „Xauth“ atpažinimu</item>
+        <item>„IPSec“ VPT su sertifikatais ir „Xauth“ atpažinimu</item>
+        <item>„IPSec“ VPT su sertifikatais ir hibridiniu atpažinimu</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Atjungtas</item>
+        <item>Atidaromas VPT</item>
+        <item>Prijungiama</item>
+        <item>Prijungta</item>
+        <item>Skirtasis laikas</item>
+        <item>Nesėkmingai</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Klausti</item>
+        <item>Niekada</item>
+        <item>Visada</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 sek.</item>
+        <item>1 minutė</item>
+        <item>5 min.</item>
+        <item>15 min.</item>
+        <item>1 val.</item>
+        <item>2 val.</item>
+        <item>Visada įjungta</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Tik 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Išjungta</item>
+        <item>Tik nacionalinis</item>
+        <item>Tarptautinis</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

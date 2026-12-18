@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="@dimen/widget_picker_preview_tile" android:layout_height="@dimen/widget_picker_preview_tile"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:background="@drawable/view_widget_background" android:layout_width="@dimen/widget_picker_preview_tile" android:layout_height="@dimen/widget_picker_preview_tile">
+        <ImageView android:gravity="center" android:id="@id/preview" android:padding="@dimen/widget_picker_padding" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerInside" />
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="bottom" android:orientation="vertical" android:background="@color/dim" android:layout_width="fill_parent" android:layout_height="@dimen/widget_picker_preview_info_box" android:paddingStart="@dimen/widget_picker_padding">
+            <TextView android:textAppearance="?android:textAppearanceSmall" android:textStyle="bold" android:id="@id/name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" />
+            <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="?android:textColorSecondary" android:id="@id/size" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

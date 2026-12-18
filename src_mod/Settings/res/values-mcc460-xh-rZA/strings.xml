@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Qhgms kwiWLAN ukuz ufmn imb engnngc</string>
+    <string name="wifi_settings">IWLAN</string>
+    <string name="wifi_settings_category">Useto lweWLAN</string>
+    <string name="wifi_settings_title">IWLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Iyavula iWLAN</string>
+    <string name="wifi_stopping">Icima iWLAN</string>
+    <string name="wifi_poor_network_detection_summary">Suksbnzs ntwkh yeWLAN ngphndl kkba inqhgmshlw we-intnth olhle</string>
+    <string name="wifi_scan_always_available_summary">Yenza ii-aplik zifune iinetwkh, nokub iWLAN icimile</string>
+    <string name="wifi_scan_notify_text_location_on">Ukuphucula ukuchaneka kwendawo nezinye iinjongo, ezinye ii-aplik zingaskenela iinetwekhi ezikufutshane, naxa iWLAN icimile. Ukuba awfn oku kwnzk, yiya klPhambili > Ukuskn kusoloko kukhona.</string>
+    <string name="wifi_scan_notify_text_location_off">Ii-aplik zingakhangela iinetwekh ezkftshn, naxa iWLAN icimile. Ukuba awufn kwenzeke oku, yiya koluPhambili.</string>
+    <string name="wifi_setting_sleep_policy_title">Gcina iWLAN ngexesh lklal</string>
+    <string name="wifi_suspend_optimizations_summary">Yonga ibhetri xa uqhagamshelwe kwiWLAN</string>
+    <string name="wifi_access_points">Iintwk zeWLAN</string>
+    <string name="wifi_menu_p2p">I-WLAN Drct</string>
+    <string name="wifi_menu_connect">Qhagm kwiWLAN</string>
+    <string name="wifi_empty_list_wifi_off">Vula iWLAN ukuze ubone iintwkh ezifmnky</string>
+    <string name="wifi_empty_list_wifi_on">Ifn uthngl lweentwk zeWLAN…</string>
+    <string name="wifi_empty_list_user_restricted">Akunamvume yokuhlela inetwekhi yeWLAN.</string>
+    <string name="wifi_wps_onstart_pbc">Cofa iqhosha eliKhuselwe ngoSeto lweWLAN kwiruth yakho. Ingbizw i WPS okanye iqult le simboli:</string>
+    <string name="wifi_wps_onstart_pin">Faka iPIN %1$s kweyakho irutha yeWLAN. Useto lngthath ukuy kwimizuzu emibini ukugqiba.</string>
+    <string name="wifi_wps_connected">Iqhagamshelwe kwinetwekhi yeWLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"Ngokchnka kwebhetri, %1$s ifuna ukfun indaw yakho, naxa ungqhgmshlwng kwiWLAN.
+
+Ingaba KULUNGILE oku?"</string>
+    <string name="wifi_skipped_message">Ukuset ifown yakh ngphndl kqhgmshl lweWLAN kngkhklel kwiindleko ezininzi zedatha</string>
+    <string name="wifi_setting_frequency_band_title">Ibhnd yfrkwnsi yWLAN</string>
+    <string name="wifi_p2p_settings_title">I-WLAN Drct</string>
+    <string name="wifi_p2p_cancel_connect_message">Mus ukqhgm no %1$s usbnzs i-WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Indw edml ephtk WLAN</string>
+    <string name="wifi_tether_configure_ap_text">Set ind edml yeWLAN</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s ind edml ephthk WLAN</string>
+    <string name="wifi_tether_configure_ssid_default">Ind dml WLAN</string>
+    <string name="status_wifi_mac_address">Idiles yeWLAN MAC</string>
+    <string name="location_network_based">I-WLAN nenetwkhi ymbhyl</string>
+    <string name="location_neighborhood_level">Yenza ii-aplik zisebenzis iWLAN nenknz yzinzs lwntwkh ebnlelw yiHERE.</string>
+    <string name="battery_stats_wifi_running_label">IWLAN</string>
+    <string name="power_wifi">IWLAN</string>
+    <string name="usage_type_wifi_running">I-WLAN iysbnz</string>
+    <string name="battery_desc_wifi">Ibhtr estynzsw yiWLAN</string>
+    <string name="battery_sugg_wifi">Cima iWLAN xa ungayisebenzisiyo okanye xa inetwekhi ingafumaneki</string>
+    <string name="gadget_wifi">IWLAN</string>
+    <string name="backup_data_summary">Xhasa i-aplik yedatha, iipaswedi zeWLAN. noluny useto kwiisv ezngphndl</string>
+    <string name="backup_erase_dialog_message">Yeke ukuxhasa iipaswedi zeWLAN zakho, iibhukmakhi, oluny uset, ne-aplik ydath, nokucim zonk iikop zeesev zngphandle?</string>
+    <string name="wifi_setup_title">Ust lwWLAN</string>
+    <string name="wifi_setup_eap_not_supported">Awnkwkhl uqhgmshl lwe-EAP WLAN ngexesha lseto. Emva kseto, ungkwnz oko kSeto lwe > eNgenthnglw lcing &amp; iintwkhi.</string>
+    <string name="wifi_setup_description_connected">"Bet uLndly ukqhbk, okanye uByel'umv ukqhg kwntwk yeWLAN eyhlkl"</string>
+    <string name="data_usage_menu_show_wifi">Bn uksty kwdt WLAN</string>
+    <string name="data_usage_tab_wifi">IWLAN</string>
+    <string name="data_usage_restrict_background">Ukuba unyina imvelaphi yemobhayl datha, ezinye ii-aplik neenknz azizoksbnz ngphndl kokuba uqhgm kwntwk yeWLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"Ukuba unyina umv wmbhyl datha, ezinye ii-aplik nnknz azizksbnz. ngphndl kokuba uqhgms kwntwkhi yeWLAN
+
+-Fi.Olu seto lchphzl bonke absbnzs abakule fowuni."</string>
+    <string name="data_usage_metered_body">Khetha iinetwekhi zeWLAN ezidumileyo kwimobhayl. Ii-aplik zinganyinwa ekusebenziseni ezi netwekhi xa zisebenza ngasemva, kwaye ungafumana isaziso phambi kokuba ii-aplik zisebenzise olu qhagamshelo ukukhuphela iifayili ezinkulu.</string>
+    <string name="data_usage_metered_wifi">Iintwk zeWLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Ukz ukhth indw edmily. ymbhyl, vula iWLAN.</string>
+    <string name="restriction_wifi_config_title">I-WLAN nemobhayl</string>
+    <string name="restriction_wifi_config_summary">Vumela iinguqi kwiWLAN nakuseto lwmbhyl</string>
+    <string name="data_usage_menu_show_wifi_hide">Fhl ksty kwWLAN</string>
+    <string name="data_usage_menu_show_wifi_show">Bn uksty kwdt WLAN</string>
+    <string name="mobile_data_switch_summary">Yiya kwi-intanethi usebenzisa iiSIM zakho xa kungekho iWLAN</string>
+</resources>

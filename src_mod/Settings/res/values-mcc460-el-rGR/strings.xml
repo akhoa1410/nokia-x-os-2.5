@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Σύνδεση σε WLAN για εύρεση ασύρματων οθονών</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Ρυθμίσεις WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Ενεργοποίηση WLAN...</string>
+    <string name="wifi_stopping">Απενεργοποίηση WLAN...</string>
+    <string name="wifi_poor_network_detection_summary">Να μην γίνεται χρήση δικτύων WLAN που δεν έχουν καλή σύνδεση Διαδικτύου</string>
+    <string name="wifi_scan_always_available_summary">Να επιτρέπεται η αναζήτηση δικτύων από εφαρμογές, ακόμα και όταν το WLAN είναι απενεργοποιημένο</string>
+    <string name="wifi_scan_notify_text_location_on">Για τη βελτίωση της ακρίβειας εντοπισμού θέσης και για άλλους σκοπούς, ορισμένες εφαρμογές ενδέχεται να πραγματοποιούν ανίχνευση για κοντινά δίκτυα ακόμα και όταν το WLAN είναι απενεργοποιημένο. Εάν δεν θέλετε να γίνεται αυτό, μεταβείτε στο μενού Σύνθετες ρυθμίσεις > Ανίχνευση πάντα διαθέσιμη.</string>
+    <string name="wifi_scan_notify_text_location_off">Οι εφαρμογές μπορεί να αναζητούν κοντινά δίκτυα, ακόμα και όταν το WLAN είναι απενεργοποιημένο. Εάν δεν θέλετε να γίνεται αυτό, μεταβείτε στις Σύνθετες ρυθμίσεις.</string>
+    <string name="wifi_setting_sleep_policy_title">WLAN ενεργό κατά τη λειτουργία νάρκης</string>
+    <string name="wifi_suspend_optimizations_summary">Εξοικονόμηση μπαταρίας όταν είστε συνδεδεμένοι σε WLAN</string>
+    <string name="wifi_access_points">Δίκτυα WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Σύνδεση σε WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Ενεργοποιήστε το WLAN για να δείτε τα διαθέσιμα δίκτυα</string>
+    <string name="wifi_empty_list_wifi_on">Αναζήτηση δικτύων WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">Δεν έχετε άδεια για επεξεργασία του δικτύου WLAN.</string>
+    <string name="wifi_wps_onstart_pbc">Πατήστε το κουμπί ρύθμισης προστατευμένου WLAN στο δρομολογητή σας. Το κουμπί μπορεί να ονομάζεται WPS ή να περιέχει αυτό το σύμβολο:</string>
+    <string name="wifi_wps_onstart_pin">Εισαγάγετε το PIN %1$s στο δρομολογητή WLAN σας. Η ρύθμιση μπορεί να διαρκέσει έως και δύο λεπτά.</string>
+    <string name="wifi_wps_connected">Έγινε σύνδεση στο δίκτυο WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"Για καλύτερη ακρίβεια, το %1$s θέλει να πραγματοποιεί αναζήτηση για τη θέση σας, ακόμα και όταν δεν είστε συνδεδεμένοι σε WLAN.
+
+OK;"</string>
+    <string name="wifi_skipped_message">Η ρύθμιση του τηλεφώνου σας χωρίς σύνδεση WLAN μπορεί να επιφέρει σημαντικές χρεώσεις δεδομένων</string>
+    <string name="wifi_setting_frequency_band_title">Περιοχή συχνοτήτων WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Να μην γίνει σύνδεση με το %1$s με χρήση WLAN Direct;</string>
+    <string name="wifi_tether_checkbox_text">Φορητό WLAN hotspot</string>
+    <string name="wifi_tether_configure_ap_text">Ρύθμιση WLAN hotspot</string>
+    <string name="wifi_tether_configure_subtext">Φορητό WLAN hotspot %1$s %2$s</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN hotspot</string>
+    <string name="status_wifi_mac_address">Διεύθυνση MAC WLAN</string>
+    <string name="location_network_based">WLAN και δίκτυο κινητής τηλεφωνίας</string>
+    <string name="location_neighborhood_level">Επιτρέπει στις εφαρμογές να χρησιμοποιούν την υπηρεσία εντοπισμού θέσης μέσω WLAN και μέσω δικτύων που παρέχεται από το HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN σε λειτουργία</string>
+    <string name="battery_desc_wifi">Χρήση μπαταρίας από WLAN</string>
+    <string name="battery_sugg_wifi">Απενεργοποιείτε το WLAN όταν δεν το χρησιμοποιείτε ή όταν δεν διατίθεται δίκτυο</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Δημιουργία αντιγράφων ασφαλείας για δεδομένα εφαρμογών, κωδικούς πρόσβασης WLAN και άλλες ρυθμίσεις σε εξωτερικούς διακομιστές</string>
+    <string name="backup_erase_dialog_message">Διακοπή δημιουργίας αντιγράφων ασφαλείας για κωδικούς πρόσβασης WLAN, σελιδοδείκτες, άλλες ρυθμίσεις και δεδομένα εφαρμογών και σβήσιμο όλων των αντιγράφων σε εξωτερικούς διακομιστές;</string>
+    <string name="wifi_setup_title">Ρύθμιση WLAN</string>
+    <string name="wifi_setup_eap_not_supported">Δεν είναι δυνατή η διαμόρφωση σύνδεσης WLAN EAP κατά τη διάρκεια της ρύθμισης. Αυτό μπορεί να γίνει μετά τη ρύθμιση από το μενού Ρυθμίσεις > Ασύρματο &amp; δίκτυα.</string>
+    <string name="wifi_setup_description_connected">Πατήστε Επόμενο για συνέχεια ή Πίσω για σύνδεση σε άλλο δίκτυο WLAN</string>
+    <string name="data_usage_menu_show_wifi">Εμφάνιση χρήσης δεδομένων WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Εάν περιορίσετε τα δεδομένα δικτύου κινητής τηλεφωνίας στο παρασκήνιο, ορισμένες εφαρμογές και υπηρεσίες δεν θα λειτουργούν παρά μόνο εάν συνδεθείτε σε δίκτυο WLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"Εάν περιορίσετε τα παρασκηνιακά δεδομένα δικτύου κινητής τηλεφωνίας, κάποιες εφαρμογές και υπηρεσίες δεν θα λειτουργούν παρά μόνο εάν είστε συνδεδεμένοι σε δίκτυο WLAN.
+
+Αυτή η ρύθμιση ισχύει για όλους τους χρήστες στο τηλέφωνο."</string>
+    <string name="data_usage_metered_body">Επιλέξτε τα δίκτυα WLAN που είναι hotspot για κινητές συσκευές. Οι εφαρμογές μπορεί να εμποδίζονται να χρησιμοποιούν αυτά τα δίκτυα όταν εκτελούνται στο παρασκήνιο και ενδέχεται να λαμβάνετε ειδοποίηση προτού οι εφαρμογές χρησιμοποιήσουν αυτές τις συνδέσεις για να κάνουν λήψη μεγάλων αρχείων.</string>
+    <string name="data_usage_metered_wifi">Δίκτυα WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Για επιλογή hotspot για κινητό, ενεργοποιήστε το WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN και δίκτυα κινητής τηλεφωνίας</string>
+    <string name="restriction_wifi_config_summary">Να επιτρέπονται αλλαγές στις ρυθμίσεις WLAN και δεδομένων δικτύου κινητής τηλεφωνίας</string>
+    <string name="data_usage_menu_show_wifi_hide">Απόκρυψη χρήσης WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">Εμφάνιση χρήσης δεδομένων WLAN</string>
+    <string name="mobile_data_switch_summary">Σύνδεση στο Διαδίκτυο με μία από τις SIM όταν δεν διατίθεται WLAN</string>
+</resources>

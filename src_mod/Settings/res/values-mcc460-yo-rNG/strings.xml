@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">So pọ̀ mọ́ WLAN láti rì awọn àfihàn aláìlowáyà</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Ètò WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Ntan WLAN</string>
+    <string name="wifi_stopping">Npa WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Máṣe lo nẹtiwọki WLAN àfi bí ó bá ní àsopọ̀ íntanẹẹti tó dára</string>
+    <string name="wifi_scan_always_available_summary">Jẹ́ kí ohun èlò wá awọn nẹtiwọki, pàápàá bí WLAN bá wà ní pípa</string>
+    <string name="wifi_scan_notify_text_location_on">Láti mú ìlọsíwájú bá ìmọ̀ pípéye nípa ipò ati fún awọn ìdí mìíràn, awọn ohun èlò kan lè wá awọn nẹtiwọki tó wà nítòsí kiri, bí WLAN bá tilẹ̀ wà ní pípa. Bí o kò bá fẹ́ kí èyí wáyé, lọ sí Titẹ̀síwájú > Wíwá kiri a má a wáyé nígbà gbogbo.</string>
+    <string name="wifi_scan_notify_text_location_off">Ohun èlò lè wá awọn nẹtiwọki tó wà nítòsí, bí WLAN bá tilẹ̀ wà ní pípa. Bí o kò bá fẹ́ kí èyí wáyé, lọ sí Titẹ̀síwájú.</string>
+    <string name="wifi_setting_sleep_policy_title">Tan WLAN sílẹ̀ nígbà tó nsùn</string>
+    <string name="wifi_suspend_optimizations_summary">Fi batiri pamọ́ bí o bá ní àsopọ̀ pẹ̀lú WLAN</string>
+    <string name="wifi_access_points">Awọn nẹtiwọki WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">So pọ̀ mọ́ WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Tan WLAN láti rí awọn nẹtiwọki tó wà</string>
+    <string name="wifi_empty_list_wifi_on">Nwá nẹtiwọki WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">O kò ní àṣẹ láti ṣàtúnkọ sí nẹtiwọki WLAN.</string>
+    <string name="wifi_wps_onstart_pbc">Tẹ bọtìnì Ìṣètò tó ní Ààbò WLAN lórí router rẹ. A lè pè é ní WPS tàbí kí ó ní ààmì yìí:</string>
+    <string name="wifi_wps_onstart_pin">Tẹ PIN %1$s sórí router WLAN rẹ. Ètò náà lè gbà tó ìṣẹ́jú méjì láti parí.</string>
+    <string name="wifi_wps_connected">Ti so pọ̀ mọ́ nẹtiwọki WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"Fún ìmọ̀ tí ó péye, %1$s fẹ́ wá ipò rẹ rí, bí o kò tilẹ̀ ní àsopọ̀ pẹ̀lú WLAN.
+
+Njẹ́ èyí dára bí?"</string>
+    <string name="wifi_skipped_message">Ṣíṣètò fóònù rẹ láìsí àsopọ̀ WLAN lè mú kí sísan owó púpọ̀ fún data wáyé</string>
+    <string name="wifi_setting_frequency_band_title">Ipò ìgbóhùnsáfẹ́fẹ́ WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Máṣe so pọ̀ mọ́ %1$s nípa lílo WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Ibi ìráàyèsí WLAN àgbédání</string>
+    <string name="wifi_tether_configure_ap_text">Ṣètò ibi ìráàyèsí WLAN</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s Ibi ìráàyèsí WLAN àgbédání</string>
+    <string name="wifi_tether_configure_ssid_default">Ibi ìráàyèsí WLAN</string>
+    <string name="status_wifi_mac_address">Adirẹsi WLAN MAC</string>
+    <string name="location_network_based">Nẹtiwọki WLAN ati ti alagbeka</string>
+    <string name="location_neighborhood_level">Gba ohun èlò láàyè láti lo WLAN ati iṣẹ́ ipò nẹtiwọki tí HERE pèsè.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN nṣiṣẹ́ lọ́wọ́</string>
+    <string name="battery_desc_wifi">Batiri tí WLAN lò</string>
+    <string name="battery_sugg_wifi">Pa WLAN nígbàtí o kò bá lò ó tàbí nígbàtí nẹtiwọki ti nṣiṣẹ́ kò bá sí</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Ṣe àfẹ̀hìntì data, ọ̀rọ̀ ìgbaniwọlé WLAN, ati awọn ètò mìíràn sínú awọn olùpín ìta gbangba</string>
+    <string name="backup_erase_dialog_message">Dá ṣíṣe àfẹ̀hìntì awọn ọ̀rọ̀ ìgbaniwọlé WLAN rẹ, awọn ètò mìíràn, ati data ohun èlò dúró, sì pa gbogbo ẹ̀dà tó wà lórí awọn olùpín ìta gbangba rẹ́ bí?</string>
+    <string name="wifi_setup_title">Ṣíṣètò WLAN</string>
+    <string name="wifi_setup_eap_not_supported">O kò lè ṣàtúntò àsopọ̀ EAP WLAN ní àkókò ìṣètò. Lẹ́yìn ìṣètò, o lè ṣe èyí ní Awọn ètò > Aláìlowáyà &amp; awọn nẹtiwọki.</string>
+    <string name="wifi_setup_description_connected">Fọwọ́lu Àtẹ̀lé láti tẹ̀síwájú, tàbí Padà láti so pọ̀ mọ́ nẹtiwọki WLAN mìíràn</string>
+    <string name="data_usage_menu_show_wifi">Fi lílò data WLAN hàn</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Bí o bá fi ìhámọ́ sí data alagbeka ti nṣiṣẹ́ nísàlẹ̀, awọn ohun èlò kan kì yóò ṣiṣẹ́ àfi bí o bá ní àsopọ̀ pẹ̀lú nẹtiwọki WLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"Bí o bá fi ìhámọ́ sí data alagbeka ti nṣiṣẹ́ nísàlẹ̀, awọn ohun èlò kan kì yóò ṣiṣẹ́ àfi bí o bá ní àsopọ̀ pẹ̀lú nẹtiwọki WLAN.
+
+Ètò yìí kan gbogbo olùmúlò lórí fóònù yìí."</string>
+    <string name="data_usage_metered_body">Yan awọn nẹtiwọki WLAN tí ó jẹ́ ibi ìráàyèsí alagbeka. Awọn ohun èlò lè ní ìhámọ́ láti lo awọn nẹtiwọki yìí nígbàtí wọ́n bá nṣiṣẹ́ nísàlẹ̀, o sì lè gba ìwífúnni kí awọn ohun èlò tó lè lo awọn àsopọ̀ yìí láti gbé awọn fáìlì nlá wálẹ̀ láti ayélujára.</string>
+    <string name="data_usage_metered_wifi">Awọn nẹtiwọki WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Láti yan ibi ìráàyèsí alagbeka, tan WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN ati alagbeka</string>
+    <string name="restriction_wifi_config_summary">Gba àyípadà sí ètò WLAN ati alagbeka láàyè</string>
+    <string name="data_usage_menu_show_wifi_hide">Fi ìmúlò WLAN pamọ́</string>
+    <string name="data_usage_menu_show_wifi_show">Fi lílò data WLAN hàn</string>
+    <string name="mobile_data_switch_summary">Lọ sí ayélujár nípasẹ̀ ọ̀kan nínú káàdì SIM rẹ bí kò bá sí WLAN</string>
+</resources>

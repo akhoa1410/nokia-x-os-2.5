@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">वायरलेस डिस्प्ले शोधण्यासाठी WLAN-ला जोडा</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN सेटिंग</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN चालू करत आहे</string>
+    <string name="wifi_stopping">WLAN बंद करत आहे</string>
+    <string name="wifi_poor_network_detection_summary">चांगली इंटरनेट जोडणी असल्याशिवाय WLAN नेटवर्क वापरू नये</string>
+    <string name="wifi_scan_always_available_summary">WLAN बंद असतानाही अनुप्रयोगांना नेटवर्क्स शोधू द्या</string>
+    <string name="wifi_scan_notify_text_location_on">स्थान अचूकता सुधारण्यासाठी आणि इतर कारणांसाठी, WLAN बंद असलेतरी काही अनुप्रयोग जवळपासचे नेटवर्क स्कॅन करू शकतात. असे न होण्याची आपली इच्छा असल्यास प्रगत इथे जा > स्कॅनिंग नेहमीच उपलब्ध राहील.</string>
+    <string name="wifi_scan_notify_text_location_off">WLAN बंद असलेतरी अनुप्रयोग जवळपासचे नेटवर्क शोधू शकतात. असे न होण्याची आपली इच्छा असल्यास, प्रगत इथे जा.</string>
+    <string name="wifi_setting_sleep_policy_title">सुप्तावस्थेदरम्यान WLAN चालू ठेवा</string>
+    <string name="wifi_suspend_optimizations_summary">WLAN-शी जोडलेले असताना बॅटरीची बचत करा</string>
+    <string name="wifi_access_points">WLAN नेटवर्क</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">WLAN-ला जोडा</string>
+    <string name="wifi_empty_list_wifi_off">उपलब्ध नेटवर्क पाहण्यासाठी WLAN चालू करा</string>
+    <string name="wifi_empty_list_wifi_on">WLAN नेटवर्क्स शोधत आहे…</string>
+    <string name="wifi_empty_list_user_restricted">आपणांस WLAN नेटवर्क संपादित करण्याची परवानगी नाही.</string>
+    <string name="wifi_wps_onstart_pbc">आपल्या राउटरवरील WLAN संरक्षित सेटअप बटण दाबा. त्याला WPS असे म्हटले जाऊ शकते किंवा त्यात हे चिन्ह असू शकते:</string>
+    <string name="wifi_wps_onstart_pin">आपल्या WLAN राउटरवरील %1$s पिन घाला. सेटअप पूर्ण होण्यासाठी दोन मिनिटे लागू शकतील.</string>
+    <string name="wifi_wps_connected">WLAN नेटवर्क %s शी जोडलेले</string>
+    <string name="wifi_scan_always_turnon_message">"अधिक अचूकतेसाठी, आपण WLAN-शी जोडलेले नसाल तरी %1$s ला आपले स्थान शोधायचे आहे.
+
+हे ठीक आहे का?"</string>
+    <string name="wifi_skipped_message">WLAN जोडणीशिवाय आपला फोन सेट अप केल्याने बरेच शुल्क लागू शकतात.</string>
+    <string name="wifi_setting_frequency_band_title">WLAN फ्रीक्वेन्सी बँड</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">WLAN Direct वापरून %1$s शी जोडू नका?</string>
+    <string name="wifi_tether_checkbox_text">सुवहनी WLAN हॉटस्पॉट</string>
+    <string name="wifi_tether_configure_ap_text">WLAN हॉटस्पॉट सेट अप करा</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s सुवहनी WLAN हॉटस्पॉट</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN हॉटस्पॉट</string>
+    <string name="status_wifi_mac_address">WLAN MAC पत्ता</string>
+    <string name="location_network_based">WLAN आणि मोबाईल नेटवर्क</string>
+    <string name="location_neighborhood_level">अनुप्रयोगांना WLAN आणि HERE-ने प्रदान केलेल्या नेटवर्क स्थान निश्चिती सेवा वापरू द्या.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN चालू</string>
+    <string name="battery_desc_wifi">WLAN वापरत असलेली बॅटरी</string>
+    <string name="battery_sugg_wifi">आपण WLAN वापरत नसताना किंवा नेटवर्क उपलब्ध नसताना त्यास बंद करा</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">बाह्य सर्व्हर्सवर अनुप्रयोग डेटा, WLAN संकेतशब्द, आणि अन्य सेटिंगचा बॅकअप घ्या</string>
+    <string name="backup_erase_dialog_message">आपल्या WLAN संकेतशब्द, बुकमार्क्स, अन्य सेटिंग, आणि अनुप्रयोग डेटाचा बॅकअप घेणे थांबवू, तसेच बाह्य सर्व्हर्सवरील सर्व कॉपी काढून टाकू?</string>
+    <string name="wifi_setup_title">WLAN सेटअप</string>
+    <string name="wifi_setup_eap_not_supported">सेटअपच्या दरम्यान आपण एक EAP WLAN जोडणी कॉन्फिगर करू शकत नाही. सेटअपनंतर, आपण सेटिंग > वायरलेस &amp; नेटवर्कमध्ये ते करू शकता.</string>
+    <string name="wifi_setup_description_connected">चालू ठेवण्यास पुढील, किंवा अन्य WLAN नेटवर्कशी जोडण्यास मागे टॅप करा</string>
+    <string name="data_usage_menu_show_wifi">WLAN डेटा वापर दाखवा</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">आपण पार्श्वभूमी मोबाईल डेटा निर्बंधित केल्यास,आपण WLAN नेटवर्कशी जोडलेले असेपर्यंत काही अनुप्रयोग व सेवा काम करणार नाहीत.</string>
+    <string name="data_usage_restrict_background_multiuser">"जर आपण पार्श्वभूमी मोबाईल डेटा डेटा निर्बंधित केला, तर आपण WLAN नेटवर्कशी जोडलेले असेपर्यंत काही अनुप्रयोग व सेवा काम करणार नाहीत.
+
+या सेटिंगचा परिणाम हा फोन वापरणार्‍या सर्व प्रयोक्तांवर होईल."</string>
+    <string name="data_usage_metered_body">मोबाईल हॉटस्पॉट असणारे WLAN नेटवर्क निवडा. पार्श्वभूमीमध्ये अनुप्रयोग चालत असताना हे नेटवर्क वापरण्यापासून निर्बंधित होऊ शकतात आणि अनुप्रयोगांनी मोठ्या फाइल्स डाउनलोड करण्यास या जोडण्यांचा वापर करण्यापूर्वी आपणांस अधिसूचना मिळू शकते.</string>
+    <string name="data_usage_metered_wifi">WLAN नेटवर्क</string>
+    <string name="data_usage_metered_wifi_disabled">मोबाईल हॉटस्पॉट निवडण्यासाठी, WLAN चालू करा.</string>
+    <string name="restriction_wifi_config_title">WLAN आणि मोबाईल</string>
+    <string name="restriction_wifi_config_summary">WLAN व मोबाईल सेटिंगमध्ये बदल करण्यास अनुमती द्या</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN वापर लपवा</string>
+    <string name="data_usage_menu_show_wifi_show">WLAN डेटा वापर दाखवा</string>
+    <string name="mobile_data_switch_summary">जेव्हाWLAN उपलब्ध नसेल तेव्हा आपण सिमपैकी एक वापरून ऑनलाइन रहा</string>
+</resources>

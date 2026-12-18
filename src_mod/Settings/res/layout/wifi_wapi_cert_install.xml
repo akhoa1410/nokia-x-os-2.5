@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:id="@id/wapi_cert_create_subdir_text" android:text="@string/wifi_wapi_cert_create_subdir" style="@style/wifi_item_label" />
+        <EditText android:id="@id/wapi_cert_create_subdir_edit" android:singleLine="true" style="@style/wifi_item_edit_content" />
+        <TextView android:text="@string/wapi_storage_information" style="@style/wifi_item_information" />
+        <TextView android:id="@id/wapi_as_cert_text" android:text="@string/wifi_wapi_as_cert" style="@style/wifi_item_label" />
+        <EditText android:id="@id/wapi_as_cert_edit" android:singleLine="true" style="@style/wifi_item_edit_content" />
+        <TextView android:id="@id/wapi_user_cert_text" android:text="@string/wifi_wapi_user_cert" style="@style/wifi_item_label" />
+        <EditText android:id="@id/wapi_user_cert_edit" android:singleLine="true" style="@style/wifi_item_edit_content" />
+    </LinearLayout>
+</ScrollView>

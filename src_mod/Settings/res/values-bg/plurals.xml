@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Още %1$d стъпки и ставате разработчик</item>
+        <item quantity="one">Още %1$d стъпка и ставате разработчик</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">В паролата трябва да има поне %d букви</item>
+        <item quantity="one">В паролата трябва да има поне 1 буква</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">В паролата трябва да има поне %d малки букви</item>
+        <item quantity="one">В паролата трябва да има поне 1 малка буква</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">В паролата трябва да има поне %d главни букви</item>
+        <item quantity="one">В паролата трябва да има поне 1 главна буква</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">В паролата трябва да има поне %d числа</item>
+        <item quantity="one">В паролата трябва да има поне 1 число</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">В паролата трябва да има поне %d специални символа</item>
+        <item quantity="one">В паролата трябва да има поне 1 специален символ</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">В паролата трябва да има поне %d символа, различни от букви</item>
+        <item quantity="one">Паролата не може да е само букви</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d приложения могат да четат известия</item>
+        <item quantity="one">%d приложение може да чете известия</item>
+    </plurals>
+</resources>

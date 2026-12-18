@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">अब आप एक डेवलपर बनने से %1$d चरण दूर हैं</item>
+        <item quantity="one">अब आप एक डेवलपर बनने से %1$d चरण दूर हैं</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">आपके पासवर्ड में कम से कम %d अक्षर होने चाहिए</item>
+        <item quantity="one">पासवर्ड में कम से कम 1 अक्षर होना चाहिए</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">आपके पासवर्ड में कम से कम %d लोअर केस अक्षर होने चाहिए</item>
+        <item quantity="one">पासवर्ड में कम से कम 1 लोअर केस अक्षर होना चाहिए</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">आपके पासवर्ड में कम से कम %d कैपिटल अक्षर होने चाहिए</item>
+        <item quantity="one">आपके पासवर्ड में कम से कम 1 कैपिटल अक्षर होना चाहिए</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">आपके पासवर्ड में कम से कम %d नंबर होने चाहिए</item>
+        <item quantity="one">आपके पासवर्ड में कम से कम 1 नंबर होना चाहिए</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">पासवर्ड में कम से कम %d विशेष वर्ण होने चाहिए</item>
+        <item quantity="one">आपके पासवर्ड में कम से कम 1 विशेष वर्ण होना चाहिए</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">आपके पासवर्ड में कम से कम %d वर्ण होने चाहिए जो अक्षर न हों</item>
+        <item quantity="one">आपके पासवर्ड में केवल अक्षर नहीं हो सकते</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d एप्स सूचनाएँ पढ़ सकते हैं</item>
+        <item quantity="one">%d एप्स सूचना पढ़ सकता है</item>
+    </plurals>
+</resources>

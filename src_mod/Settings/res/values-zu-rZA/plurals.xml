@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Kusele izinyathelo ezi-%1$d ube ngumklami</item>
+        <item quantity="one">Kusele isinyathelo esi-%1$d ube ngumklami</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Iphswd kufanele ibe nezinhlamvu ezi-%d</item>
+        <item quantity="one">Iphswd kufanele ibe nohlamvu olu-1</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Iphasiwedi kufanele ibe nezinhlamvu ezi-%d ezincane</item>
+        <item quantity="one">Iphasiwedi kufanele ibe nohlamvu olu-1 oluncane</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Iphswd kufanele ibe nosonhlamvukazi abangu-%d</item>
+        <item quantity="one">Iphswd kufanele ibe nohlamvu olu-1 olukhulu</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Iphswd kufanele ibe nezinombolo ezi-%d</item>
+        <item quantity="one">Iphswd kufanele ibe nenombolo eyo-1</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Phswd kufanele ibe nezinhlamvu ezingu-%d ezikhethekile</item>
+        <item quantity="one">Phswed kufanele ibe nohlamvu olu-1 olukhethekile</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Phswd kufanele ibe nezinhlamvu ezingu-%d ezingewona amagama</item>
+        <item quantity="one">Phswd ayinakuba yizinhlamvu zodwa</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d izinhlelo ezifunda izaziso</item>
+        <item quantity="one">%d uhlelo lufunda izaziso</item>
+    </plurals>
+</resources>

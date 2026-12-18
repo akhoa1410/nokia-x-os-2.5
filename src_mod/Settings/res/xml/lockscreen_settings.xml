@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/lockscreen_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/lockscreen_main_heading" android:key="main" />
+    <Preference android:persistent="false" android:title="@string/lockscreen_background_picture_title" android:key="lockscreen_background_picture" />
+</PreferenceScreen>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">አሁን %1$d ዴቨሎፐር ሊሆኑ ምንም አልቀረዎትም</item>
+        <item quantity="one">አሁን %1$d ዴቨሎፐር ሊሆኑ ምንም አልቀረዎትም</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">የይለፍ ቃልዎ ቢያንስ %d ፊደላት ሊኖሩት ይገባል</item>
+        <item quantity="one">የይለፍ ቃልዎ ቢያንስ 1 ፊደል ሊኖረው ይገባል</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">የይለፍ ቃልዎ ቢያንስ %d ትንሽ ፊደል ሊኖረው ይገባል</item>
+        <item quantity="one">የይለፍ ቃልዎ ቢያንስ አንድ ትንሽ ፊደል ሊኖረው ይገባል</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">የይለፍ ቃልዎ ቢያንስ %d ትላልቅ ፊደላት ሊኖሩት ይገባል</item>
+        <item quantity="one">የይለፍ ቃልዎ ቢያንስ 1 ትልቅ ፊደል ሊኖረው ይገባል</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">የይለፍ ቃልዎ ቢያንስ %d ቁጥሮች ሊኖሩት ይገባል</item>
+        <item quantity="one">የይለፍ ቃልዎ ቢያንስ 1 ቁጥር ሊኖረው ይገባል</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">የይለፍ ቃልዎ ቢያንስ%d ልዩ ሆሄያት ሊኖሩት ይገባል</item>
+        <item quantity="one">የይለፍ ቃልዎ ቢያንስ 1 ልዩ ሆሄ ሊያካትት ይገባል</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">የይለፍ ቃልዎ ቢያንስ %d ፊደል ያልሆኑ ሆሄያት ሊኖሩት ይገባል</item>
+        <item quantity="one">የይለፍ ቃልዎ ሁሉም ፊደል ሊሆን አይችልም</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d አፕሊኬሽኖች ማሳወቂያዎችን ማንበብ ይችላሉ</item>
+        <item quantity="one">%d አፕሊኬሽኑ ማሳወቂያዎችን ማንበብ ይችላል</item>
+    </plurals>
+</resources>

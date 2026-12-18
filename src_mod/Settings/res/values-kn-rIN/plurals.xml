@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">ಡೆವಲಪರ್ ಆಗಲು ನೀವು %1$d ಹೆಜ್ಜೆಗಳಷ್ಟು ದೂರವಿದ್ದೀರಿ</item>
+        <item quantity="one">ಡೆವಲಪರ್ ಆಗಲು ನೀವು %1$d ಹೆಜ್ಜೆಯಷ್ಟು ದೂರವಿದ್ದೀರಿ</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ %d ಅಕ್ಷರಗಳನ್ನು ಹೊಂದಿರಬೇಕು</item>
+        <item quantity="one">ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ 1 ಅಕ್ಷರ ಹೊಂದಿರಬೇಕು</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ %d ಸಣ್ಣಕ್ಷರಗಳನ್ನು ಹೊಂದಿರಬೇಕಾಗುತ್ತದೆ</item>
+        <item quantity="one">ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ 1 ಸಣ್ಣಕ್ಷರ ಹೊಂದಿರಬೇಕಾಗುತ್ತದೆ</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ %d ದೊಡ್ಡಕ್ಷರಗಳನ್ನು ಹೊಂದಿರಬೇಕು</item>
+        <item quantity="one">ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ 1 ಕ್ಯಾಪಿಟಲ್ ಅಕ್ಷರ ಹೊಂದಿರಬೇಕು</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ %d ಸಂಖ್ಯೆಗಳನ್ನು ಹೊಂದಿರಬೇಕು</item>
+        <item quantity="one">ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ 1 ಸಂಖ್ಯೆ ಹೊಂದಿರಬೇಕು</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ %d ವಿಶೇಷ ಅಕ್ಷರಗಳನ್ನು ಹೊಂದಿರಬೇಕು</item>
+        <item quantity="one">ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ 1 ವಿಶೇಷ ಅಕ್ಷರವನ್ನು ಹೊಂದಿರಬೇಕು</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಅಕ್ಷರಗಳಲ್ಲದ ಕನಿಷ್ಠ %d ವಿಶೇಷ ಚಿಹ್ನೆಗಳನ್ನು ಹೊಂದಿರಬೇಕು</item>
+        <item quantity="one">ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಎಲ್ಲವೂ ಅಕ್ಷರಗಳೇ ಇರುವಂತಿಲ್ಲ</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d ಅಪ್ಲಿ.ಗಳು ಸೂಚನೆಗಳನ್ನು ಓದಬಲ್ಲವು</item>
+        <item quantity="one">%d ಅಪ್ಲಿ.ಯು ಸೂಚನೆಗಳನ್ನು ಓದಬಹುದು</item>
+    </plurals>
+</resources>

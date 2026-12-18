@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="timezone_filters">
+        <item>Châu Mỹ</item>
+        <item>Châu Âu</item>
+        <item>Châu Phi</item>
+        <item>Châu Á</item>
+        <item>Úc</item>
+        <item>Thái Bình Dương</item>
+        <item>Tất cả</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 giây</item>
+        <item>30 giây</item>
+        <item>1 phút</item>
+        <item>2 phút</item>
+        <item>5 phút</item>
+        <item>10 phút</item>
+        <item>30 phút</item>
+    </string-array>
+    <string-array name="dream_timeout_entries">
+        <item>Không bao giờ</item>
+        <item>15 giây</item>
+        <item>30 giây</item>
+        <item>1 phút</item>
+        <item>2 phút</item>
+        <item>5 phút</item>
+        <item>10 phút</item>
+        <item>30 phút</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Ngay lập tức</item>
+        <item>5 giây</item>
+        <item>15 giây</item>
+        <item>30 giây</item>
+        <item>1 phút</item>
+        <item>2 phút</item>
+        <item>5 phút</item>
+        <item>10 phút</item>
+        <item>30 phút</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Nhỏ</item>
+        <item>Bình thường</item>
+        <item>Lớn</item>
+        <item>Rất lớn</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Rất chậm</item>
+        <item>Chậm</item>
+        <item>Bình thường</item>
+        <item>Nhanh</item>
+        <item>Nhanh hơn</item>
+        <item>Rất nhanh</item>
+        <item>Nhanh</item>
+        <item>Rất nhanh</item>
+        <item>Nhanh nhất</item>
+    </string-array>
+    <string-array name="tts_pitch_entries">
+        <item>Rất thấp</item>
+        <item>Thấp</item>
+        <item>Thường</item>
+        <item>Cao</item>
+        <item>Rất cao</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Đang tìm kiếm</item>
+        <item>Đang kết nối</item>
+        <item>Đang đăng nhập</item>
+        <item>Đang tìm địa chỉ IP</item>
+        <item>Đã kết nối</item>
+        <item>Đã tạm ngưng</item>
+        <item>Đang ngắt kết nối</item>
+        <item>Đã ngắt kết nối</item>
+        <item>Không thành công</item>
+        <item>Đã chặn</item>
+        <item>Kết nối kém</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Đang tìm kiếm</item>
+        <item>Đg kết nối với %1$s…</item>
+        <item>Đang đăng nhập %1$s…</item>
+        <item>Đang tìm địa chỉ IP từ %1$s…</item>
+        <item>Đã kết nối với %1$s</item>
+        <item>Đã tạm ngưng</item>
+        <item>Đg ngắt kết nối từ %1$s…</item>
+        <item>Đã ngắt kết nối</item>
+        <item>Không thành công</item>
+        <item>Đã chặn</item>
+        <item>Kết nối kém</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_wps_setup">
+        <item>Nút bấm</item>
+        <item>Mã PIN từ thiết bị ngang hàng</item>
+        <item>Mã PIN từ th.bị này</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Đã kết nối</item>
+        <item>Đã mời</item>
+        <item>Không thành công</item>
+        <item>Sẵn sàng</item>
+        <item>Ngoài phạm vi</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 phút</item>
+        <item>5 phút</item>
+        <item>1 giờ</item>
+        <item>Không bao giờ</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Kém</item>
+        <item>Tốt</item>
+        <item>Tốt</item>
+        <item>Xuất sắc</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Luôn luôn</item>
+        <item>Chỉ khi sạc pin</item>
+        <item>Ko b.g (tăng s.dụng d.liệu)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Luôn luôn</item>
+        <item>Chỉ khi sạc pin</item>
+        <item>Không bao giờ</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Tự động</item>
+        <item>Chỉ 5 GHz</item>
+        <item>Chỉ 2.4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Thời gian sử dụng</item>
+        <item>Số lần k.chạy</item>
+        <item>Tên ứ.dg</item>
+    </string-array>
+    <string-array name="wifi_eap_entries">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Ko có</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Ko có</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Tĩnh</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Ko có</item>
+        <item>T.công</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Tắt</item>
+        <item>Cảnh báo</item>
+        <item>Rung</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Ko có</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP/CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Chưa chỉ định</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>Không có</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Bộ nhớ máy</item>
+        <item>Thẻ nhớ</item>
+        <item>Để hệ thống quyết định</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Được phép</item>
+        <item>Bỏ qua</item>
+        <item>Luôn hỏi</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Vị trí</item>
+        <item>Cá nhân</item>
+        <item>Nhắn tin</item>
+        <item>Điện thoại</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>tìm vị trí gần đúng của bạn</item>
+        <item>vị trí chính xác</item>
+        <item>GPS</item>
+        <item>rung</item>
+        <item>đọc số liên lạc</item>
+        <item>chỉnh sửa số liên lạc</item>
+        <item>Đọc nhật ký cuộc gọi</item>
+        <item>Chỉnh sửa cuộc gọi gần đây</item>
+        <item>đọc lịch</item>
+        <item>thay đổi lịch và sự kiện</item>
+        <item>Tìm kiếm mạng Wi-Fi</item>
+        <item>thông báo</item>
+        <item>quét mạng</item>
+        <item>gọi điện thoại</item>
+        <item>đọc tin nhắn văn bản</item>
+        <item>viết tin nhắn văn bản</item>
+        <item>nhận tin nhắn văn bản</item>
+        <item>nhận tin nhắn khẩn cấp</item>
+        <item>nhận MMS</item>
+        <item>nhận đẩy WAP</item>
+        <item>gửi tin nhắn văn bản</item>
+        <item>đọc ICC SMS</item>
+        <item>viết ICC SMS</item>
+        <item>chỉnh sửa cài đặt</item>
+        <item>vẽ trên cùng</item>
+        <item>truy cập thông báo</item>
+        <item>Máy ảnh</item>
+        <item>ghi âm</item>
+        <item>phát âm thanh</item>
+        <item>đọc bộ nhớ tạm</item>
+        <item>chỉnh sửa bộ nhớ tạm</item>
+        <item>thay đổi mạng Wi-Fi</item>
+        <item>thay đổi cài đặt Bluetooth</item>
+        <item>đổi dữ liệu</item>
+        <item>gửi MMS</item>
+        <item>đọc MMS</item>
+        <item>viết MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Vị trí</item>
+        <item>Vị trí</item>
+        <item>Vị trí</item>
+        <item>Rung</item>
+        <item>Đọc số liên lạc</item>
+        <item>Chỉnh sửa số liên lạc</item>
+        <item>Đọc cuộc gọi gần đây</item>
+        <item>Chỉnh sửa cuộc gọi gần đây</item>
+        <item>Đọc lịch</item>
+        <item>Chỉnh sửa lịch</item>
+        <item>Vị trí</item>
+        <item>Gửi thông báo</item>
+        <item>Vị trí</item>
+        <item>Gọi điện thoại</item>
+        <item>Đọc tin nhắn văn bản</item>
+        <item>Viết tin nhắn văn bản</item>
+        <item>Nhận tin nhắn văn bản</item>
+        <item>Nhận tin nhắn văn bản</item>
+        <item>Nhận MMS</item>
+        <item>Nhận tin nhắn văn bản</item>
+        <item>Gửi SMS</item>
+        <item>Đọc tin nhắn văn bản</item>
+        <item>Viết tin nhắn văn bản</item>
+        <item>Chỉnh sửa cài đặt</item>
+        <item>Vẽ trên cùng</item>
+        <item>Truy cập thông báo</item>
+        <item>Máy ảnh</item>
+        <item>Ghi âm</item>
+        <item>Phát âm thanh</item>
+        <item>Đọc bộ nhớ tạm</item>
+        <item>Chỉnh sửa bộ nhớ tạm</item>
+        <item>Thay đổi Wi-Fi</item>
+        <item>Thay đổi Bluetooth</item>
+        <item>Đổi dữ liệu</item>
+        <item>Gửi MMS</item>
+        <item>Đọc MMS</item>
+        <item>Tạo MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Ngắn</item>
+        <item>Trung bình</item>
+        <item>Dài</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Không bao giờ</item>
+        <item>Chỉ dành cho nội dung DRM</item>
+        <item>Luôn luôn</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Không bao giờ sử dụng HDCP khi kiểm tra</item>
+        <item>Chỉ sử dụng HDCP khi kiểm tra nội dung DRM</item>
+        <item>Luôn sử dụng HDCP khi kiểm tra</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Hình động tắt</item>
+        <item>Tỷ lệ hình động 5x</item>
+        <item>Tỷ lệ hình động 1x</item>
+        <item>Tỷ lệ hình động 1.5x</item>
+        <item>Tỷ lệ hình động 2x</item>
+        <item>Tỷ lệ hình động 5x</item>
+        <item>Tỷ lệ hình động 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Hình động tắt</item>
+        <item>Tỷ lệ hình động 5x</item>
+        <item>Tỷ lệ hình động 1x</item>
+        <item>Tỷ lệ hình động 1.5x</item>
+        <item>Tỷ lệ hình động 2x</item>
+        <item>Tỷ lệ hình động 5x</item>
+        <item>Tỷ lệ hình động 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Hình động tắt</item>
+        <item>Tỷ lệ hình động 5x</item>
+        <item>Tỷ lệ hình động 1x</item>
+        <item>Tỷ lệ hình động 1.5x</item>
+        <item>Tỷ lệ hình động 2x</item>
+        <item>Tỷ lệ hình động 5x</item>
+        <item>Tỷ lệ hình động 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Ko có</item>
+        <item>720x480 mdpi</item>
+        <item>tvdpi 1280x720</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi và 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Ko có</item>
+        <item>Logcat</item>
+        <item>Systrace (Đồ họa)</item>
+        <item>Ngăn xếp cuộc gọi trên glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Tắt</item>
+        <item>Vẽ vùng clip không phải hình chữ nhật màu xanh</item>
+        <item>Tô sáng lệnh vẽ thử nghiệm bằng màu xanh</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Tắt</item>
+        <item>Hiển thị dưới dạng biểu đồ thanh</item>
+        <item>Hiển thị dưới dạng biểu đồ đường kẻ</item>
+        <item>Chạy dumpsys gfxinfo trong adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Chuẩn</item>
+        <item>Ko có</item>
+        <item>Tối đa 1 quá trình</item>
+        <item>Tối đa 2 quá trình</item>
+        <item>Tối đa 3 quá trình</item>
+        <item>Tối đa 4 quá trình</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>VPN PPTP</item>
+        <item>VPN L2TP/IPSec có khóa chia sẻ trước</item>
+        <item>VPN L2TP/IPSec có chứng chỉ</item>
+        <item>VPN IPSec có khóa chia sẻ trước và xác thực mở rộng</item>
+        <item>VPN IPSec có chứng chỉ và xác thực mở rộng</item>
+        <item>VPN IPSec có chứng chỉ và xác thực lai</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Đã ngắt kết nối</item>
+        <item>Đang mở VPN</item>
+        <item>Đang kết nối</item>
+        <item>Đã kết nối</item>
+        <item>Hết thời gian</item>
+        <item>Không thành công</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Hỏi</item>
+        <item>Không bao giờ</item>
+        <item>Luôn luôn</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 giây</item>
+        <item>1 phút</item>
+        <item>5 phút</item>
+        <item>15 phút</item>
+        <item>1 giờ</item>
+        <item>2 giờ</item>
+        <item>Luôn bật</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Chỉ 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Tắt</item>
+        <item>Chỉ quốc gia</item>
+        <item>Quốc tế</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="home_grid_columns_entries">
+        <item>4 cột (Mặc định)</item>
+        <item>6 cột (Mở rộng)</item>
+    </string-array>
+</resources>

@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="timezone_filters">
+        <item>Amerika</item>
+        <item>Eropa</item>
+        <item>Afrika</item>
+        <item>Asia</item>
+        <item>Australia</item>
+        <item>Pasifik</item>
+        <item>Semua</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 detik</item>
+        <item>30 detik</item>
+        <item>1 menit</item>
+        <item>2 menit</item>
+        <item>5 menit</item>
+        <item>10 menit</item>
+        <item>30 menit</item>
+    </string-array>
+    <string-array name="dream_timeout_entries">
+        <item>Tidak pernah</item>
+        <item>15 detik</item>
+        <item>30 detik</item>
+        <item>1 menit</item>
+        <item>2 menit</item>
+        <item>5 menit</item>
+        <item>10 menit</item>
+        <item>30 menit</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Segera</item>
+        <item>5 detik</item>
+        <item>15 detik</item>
+        <item>30 detik</item>
+        <item>1 menit</item>
+        <item>2 menit</item>
+        <item>5 menit</item>
+        <item>10 menit</item>
+        <item>30 menit</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Kecil</item>
+        <item>Normal</item>
+        <item>Besar</item>
+        <item>Sangat besar</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Sangat lambat</item>
+        <item>Lambat</item>
+        <item>Normal</item>
+        <item>Cepat</item>
+        <item>Lebih cepat</item>
+        <item>Sangat cepat</item>
+        <item>Pesat</item>
+        <item>Sangat pesat</item>
+        <item>Tercepat</item>
+    </string-array>
+    <string-array name="tts_pitch_entries">
+        <item>Sangat rendah</item>
+        <item>Rendah</item>
+        <item>Normal</item>
+        <item>Tinggi</item>
+        <item>Sangat tinggi</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Mencari</item>
+        <item>Menyambung</item>
+        <item>Sedang sign in</item>
+        <item>Mencari alamat IP</item>
+        <item>Tersambung</item>
+        <item>Ditangguhkan</item>
+        <item>Memutus sambungan</item>
+        <item>Sambungan putus</item>
+        <item>Gagal</item>
+        <item>Diblokir</item>
+        <item>Sambungan buruk</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Mencari</item>
+        <item>Menyambung ke %1$s…</item>
+        <item>Sign in ke %1$s…</item>
+        <item>Mencari alamat IP dari %1$s…</item>
+        <item>Tersambung ke %1$s</item>
+        <item>Ditangguhkan</item>
+        <item>Memutuskan sambungan dari %1$s…</item>
+        <item>Sambungan putus</item>
+        <item>Gagal</item>
+        <item>Diblokir</item>
+        <item>Sambungan buruk</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_wps_setup">
+        <item>Tekan tombol</item>
+        <item>PIN dari perangkat rekan</item>
+        <item>PIN dari perangkat ini</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Tersambung</item>
+        <item>Diundang</item>
+        <item>Gagal</item>
+        <item>Ada</item>
+        <item>Di luar jangkauan</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 menit</item>
+        <item>5 menit</item>
+        <item>1 jam</item>
+        <item>Tidak pernah</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Brk</item>
+        <item>Baik</item>
+        <item>Bagus</item>
+        <item>Sempurna</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Selalu</item>
+        <item>Hanya bila mengisi daya</item>
+        <item>Jangan (pakai data tinggi)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Selalu</item>
+        <item>Hanya bila mengisi daya</item>
+        <item>Tidak pernah</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Otomatis</item>
+        <item>Hanya 5 GHz</item>
+        <item>Hanya 2,4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Waktu penggunaan</item>
+        <item>Jumlah akses</item>
+        <item>Nama aplikasi</item>
+    </string-array>
+    <string-array name="wifi_eap_entries">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Tiada</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Tiada</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Statis</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Tiada</item>
+        <item>Manual</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Matikan</item>
+        <item>Tanda</item>
+        <item>Getar</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Tiada</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP atau CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Tidak ditetapkan</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>Tidak ada</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Memori ponsel</item>
+        <item>Kartu memori</item>
+        <item>Biarkan sistem memutuskan</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Boleh</item>
+        <item>Diabaikan</item>
+        <item>Selalu tny</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Lokasi</item>
+        <item>Pribadi</item>
+        <item>Olah Pesan</item>
+        <item>Telepon</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>cari perkiraan lokasi Anda</item>
+        <item>lokasi sebenarnya</item>
+        <item>GPS</item>
+        <item>getar</item>
+        <item>baca kontak</item>
+        <item>edit kontak</item>
+        <item>Baca log pgln</item>
+        <item>"Edit pgln t'akhir"</item>
+        <item>baca kalender</item>
+        <item>ubah kalender dan aktivitas</item>
+        <item>Cari jaringan Wi-Fi</item>
+        <item>notifikasi</item>
+        <item>pemindaian sel</item>
+        <item>ponsel</item>
+        <item>baca pesan teks</item>
+        <item>tulis pesan teks</item>
+        <item>terima pesan teks</item>
+        <item>terima pesan darurat</item>
+        <item>terima MMS</item>
+        <item>terima push WAP</item>
+        <item>kirim pesan teks</item>
+        <item>baca SMS ICC</item>
+        <item>tulis SMS ICC</item>
+        <item>edit pengaturan</item>
+        <item>gambar di atas</item>
+        <item>akses notifikasi</item>
+        <item>Kamera</item>
+        <item>rekam audio</item>
+        <item>putar audio</item>
+        <item>baca clipboard</item>
+        <item>edit clipboard</item>
+        <item>ubah jaringan Wi-Fi</item>
+        <item>ubah pengaturan Bluetooth</item>
+        <item>perubahan data</item>
+        <item>kirim MMS</item>
+        <item>baca MMS</item>
+        <item>tulis MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Lokasi</item>
+        <item>Lokasi</item>
+        <item>Lokasi</item>
+        <item>Getar</item>
+        <item>Baca kontak</item>
+        <item>Edit kontak</item>
+        <item>Baca panggilan terakhir</item>
+        <item>"Edit pgln t'akhir"</item>
+        <item>Baca kalender</item>
+        <item>Edit kalender</item>
+        <item>Lokasi</item>
+        <item>"Kirim p'beritahuan"</item>
+        <item>Lokasi</item>
+        <item>Hubungi telepon</item>
+        <item>Baca pesan teks</item>
+        <item>Tulis pesan teks</item>
+        <item>Terima pesan teks</item>
+        <item>Terima pesan teks</item>
+        <item>Terima MMS</item>
+        <item>Terima pesan teks</item>
+        <item>Kirim SMS</item>
+        <item>Baca pesan teks</item>
+        <item>Tulis pesan teks</item>
+        <item>Edit pengaturan</item>
+        <item>Gambar di atas</item>
+        <item>Pemberitahuan akses</item>
+        <item>Kamera</item>
+        <item>Rekam audio</item>
+        <item>Putar audio</item>
+        <item>Baca clipboard</item>
+        <item>Edit clipboard</item>
+        <item>"P'ubahn WiFi"</item>
+        <item>Perubahan Bluetooth</item>
+        <item>Perubahan data</item>
+        <item>Kirim MMS</item>
+        <item>Baca MMS</item>
+        <item>Buat MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Pintas</item>
+        <item>Sedang</item>
+        <item>Panjang</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Tidak pernah</item>
+        <item>Hanya untuk konten DRM</item>
+        <item>Selalu</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Jangan gunakan pemeriksaan HDCP</item>
+        <item>Hanya gunakan pemeriksaan HDCP untuk konten DRM</item>
+        <item>Selalu gunakan pemeriksaan HDCP</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Animasi tidak aktif</item>
+        <item>Skala animasi 0,5x</item>
+        <item>Skala animasi 1x</item>
+        <item>Skala animasi 1,5x</item>
+        <item>Skala animasi 2x</item>
+        <item>Skala animasi 5x</item>
+        <item>Skala animasi 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Animasi tidak aktif</item>
+        <item>Skala animasi 0,5x</item>
+        <item>Skala animasi 1x</item>
+        <item>Skala animasi 1,5x</item>
+        <item>Skala animasi 2x</item>
+        <item>Skala animasi 5x</item>
+        <item>Skala animasi 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Animasi tidak aktif</item>
+        <item>Skala animasi 0,5x</item>
+        <item>Skala animasi 1x</item>
+        <item>Skala animasi 1,5x</item>
+        <item>Skala animasi 2x</item>
+        <item>Skala animasi 5x</item>
+        <item>Skala animasi 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Tiada</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi dan 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Tiada</item>
+        <item>Logcat</item>
+        <item>Systrace (Grafis)</item>
+        <item>Panggilan terhenti di glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Matikan</item>
+        <item>Gambar klip non persegi dg wrn biru</item>
+        <item>Sorot hijau perintah gambar diuji</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Matikan</item>
+        <item>Tampilkan sebagai grafik batang</item>
+        <item>Tampilkan sebagai grafik garis</item>
+        <item>Jalankan dumpsys gfxinfo di adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Standar</item>
+        <item>Tiada</item>
+        <item>Maksimal 1 proses</item>
+        <item>Maksimal 2 proses</item>
+        <item>Maksimal 3 proses</item>
+        <item>Maksimal 4 proses</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>VPN PPTP</item>
+        <item>VPN L2TP/IPSec dengan kunci bersama</item>
+        <item>VPN L2TP/IPSec bersertifikat</item>
+        <item>VPN IPSec dengan otentikasi Xauth dan kunci yang dibagi sebelumnya</item>
+        <item>VPN IPSec dengan sertifikat dan otentikasi Xauth</item>
+        <item>VPN IPSec dengan sertifikat dan otentikasi hybrid</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Sambungan putus</item>
+        <item>Membuka VPN</item>
+        <item>Menyambung</item>
+        <item>Tersambung</item>
+        <item>Batas waktu</item>
+        <item>Gagal</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Tanyakan</item>
+        <item>Tidak pernah</item>
+        <item>Selalu</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 detik</item>
+        <item>1 menit</item>
+        <item>5 menit</item>
+        <item>15 menit</item>
+        <item>1 jam</item>
+        <item>2 jam</item>
+        <item>Selalu aktif</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Hanya 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Matikan</item>
+        <item>Hanya nasional</item>
+        <item>Internasional</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

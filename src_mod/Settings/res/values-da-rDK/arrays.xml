@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>15 sekunder</item>
+        <item>30 sekunder</item>
+        <item>1 minut</item>
+        <item>2 minutter</item>
+        <item>5 minutter</item>
+        <item>10 minutter</item>
+        <item>30 minutter</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Straks</item>
+        <item>5 sekunder</item>
+        <item>15 sekunder</item>
+        <item>30 sekunder</item>
+        <item>1 minut</item>
+        <item>2 minutter</item>
+        <item>5 minutter</item>
+        <item>10 minutter</item>
+        <item>30 minutter</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Lille</item>
+        <item>Normal</item>
+        <item>Stor</item>
+        <item>Meget stor</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Meget langsom</item>
+        <item>Langsom</item>
+        <item>Normal</item>
+        <item>Hurtig</item>
+        <item>Hurtigere</item>
+        <item>Meget hurtig</item>
+        <item>Lynhurtig</item>
+        <item>Meget lynhurtig</item>
+        <item>Hurtigst</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Søger</item>
+        <item>Tilslutter</item>
+        <item>Logger på</item>
+        <item>Henter IP-adresse</item>
+        <item>Tilsluttet</item>
+        <item>Suspenderet</item>
+        <item>Fjerner</item>
+        <item>Afbrudt</item>
+        <item>Mislykkedes</item>
+        <item>Blokeret</item>
+        <item>Dårlig forbindelse</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Søger</item>
+        <item>Forbinder til %1$s…</item>
+        <item>Logger på %1$s…</item>
+        <item>Henter IP-adresse fra %1$s…</item>
+        <item>Forbundet til %1$s</item>
+        <item>Suspenderet</item>
+        <item>Afbryder fra %1$s…</item>
+        <item>Afbrudt</item>
+        <item>Mislykkedes</item>
+        <item>Blokeret</item>
+        <item>Dårlig forbindelse</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Tilsluttet</item>
+        <item>Inviteret</item>
+        <item>Mislykkedes</item>
+        <item>Tilgængelig</item>
+        <item>Uden for område</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 minutter</item>
+        <item>5 minutter</item>
+        <item>1 time</item>
+        <item>Aldrig</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Dårlig</item>
+        <item>Fair</item>
+        <item>God</item>
+        <item>Meget god</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Altid</item>
+        <item>Kun ved opladning</item>
+        <item>Aldrig (øger databrug)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Altid</item>
+        <item>Kun ved opladning</item>
+        <item>Aldrig</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Auto</item>
+        <item>Kun 5 GHz</item>
+        <item>Kun 2,4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Brugstid</item>
+        <item>Start-tæller</item>
+        <item>Appnavn</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Ingen</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Ingen</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Statisk</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Ingen</item>
+        <item>Manuel</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Fra</item>
+        <item>Signal</item>
+        <item>Vibrer</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Ingen</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP eller CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Uspecificeret</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Telefonhukommelse</item>
+        <item>Datakort</item>
+        <item>Lad systemet vælge</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Tilladt</item>
+        <item>Ignoreret</item>
+        <item>Spørg altid</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Position</item>
+        <item>Personlig</item>
+        <item>Beskeder</item>
+        <item>Telefon</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>finde din anslåede position</item>
+        <item>præcise position</item>
+        <item>GPS</item>
+        <item>vibrere</item>
+        <item>læse kontakter</item>
+        <item>redigere kontakter</item>
+        <item>Læse opkaldslog</item>
+        <item>Ændre nylige opkald</item>
+        <item>læse kalender</item>
+        <item>skifte kalendere og begivenheder</item>
+        <item>Søg efter Wi-Fi-netværk</item>
+        <item>meddelelse</item>
+        <item>cellescanning</item>
+        <item>ringe til telefon</item>
+        <item>læse sms-beskeder</item>
+        <item>skrive sms-beskeder</item>
+        <item>modtage sms-beskeder</item>
+        <item>modtage nødopkaldsbeskeder</item>
+        <item>modtage mms</item>
+        <item>modtage WAP-push</item>
+        <item>sende sms-beskeder</item>
+        <item>læse ICC SMS</item>
+        <item>skrive ICC SMS</item>
+        <item>rette indstillinger</item>
+        <item>tegne øverst</item>
+        <item>adgang til meddelelser</item>
+        <item>Kamera</item>
+        <item>optage lyd</item>
+        <item>afspille lyd</item>
+        <item>læse udklipsholder</item>
+        <item>redigere udklipsholder</item>
+        <item>skifte Wi-Fi-netværk</item>
+        <item>skifte Bluetooth-indstillinger</item>
+        <item>dataændring</item>
+        <item>sende mms</item>
+        <item>læse mms</item>
+        <item>skrive mms</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Position</item>
+        <item>Position</item>
+        <item>Position</item>
+        <item>Vibrer</item>
+        <item>Læs kontakter</item>
+        <item>Ret kontakter</item>
+        <item>Læs nylige opkald</item>
+        <item>Ændre nylige opkald</item>
+        <item>Læse kalender</item>
+        <item>Rediger kalender</item>
+        <item>Position</item>
+        <item>Send meddelelser</item>
+        <item>Position</item>
+        <item>Ringe til telefon</item>
+        <item>Læs sms-beskeder</item>
+        <item>Skriv sms-beskeder</item>
+        <item>Modtage sms-beskeder</item>
+        <item>Modtage sms-beskeder</item>
+        <item>Modtag mms</item>
+        <item>Modtage sms-beskeder</item>
+        <item>Send sms</item>
+        <item>Læs sms-beskeder</item>
+        <item>Skriv sms-beskeder</item>
+        <item>Rediger indstillinger</item>
+        <item>Tegn øverst</item>
+        <item>Adgangsmeddelelser</item>
+        <item>Kamera</item>
+        <item>Optage lyd</item>
+        <item>Afspil lyd</item>
+        <item>Læse udklipsholder</item>
+        <item>Rediger udklipsholder</item>
+        <item>Wi-Fi-ændring</item>
+        <item>Bluetooth-skift</item>
+        <item>Dataændring</item>
+        <item>Send mms</item>
+        <item>Læse mms</item>
+        <item>Opret mms</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Kort</item>
+        <item>Mellem</item>
+        <item>Lang</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Aldrig</item>
+        <item>Kun for DRM-indhold</item>
+        <item>Altid</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Brug aldrig HDCP-kontrol</item>
+        <item>Brug kun HDCP-kontrol til DRM-indhold</item>
+        <item>Brug altid HDCP-kontrol</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Animation er slået fra</item>
+        <item>Animationsskalering 0,5x</item>
+        <item>Animationsskalering 1x</item>
+        <item>Animationsskalering 1,5x</item>
+        <item>Animationsskalering 2x</item>
+        <item>Animationsskalering 5x</item>
+        <item>Animationsskalering 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Animation er slået fra</item>
+        <item>Animationsskalering 0,5x</item>
+        <item>Animationsskalering 1x</item>
+        <item>Animationsskalering 1,5x</item>
+        <item>Animationsskalering 2x</item>
+        <item>Animationsskalering 5x</item>
+        <item>Animationsskalering 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Animation er slået fra</item>
+        <item>Animationsskalering 0,5x</item>
+        <item>Animationsskalering 1x</item>
+        <item>Animationsskalering 1,5x</item>
+        <item>Animationsskalering 2x</item>
+        <item>Animationsskalering 5x</item>
+        <item>Animationsskalering 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Ingen</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi og 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Ingen</item>
+        <item>Logcat</item>
+        <item>Systrace (grafik)</item>
+        <item>Opkaldsstak ved glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Fra</item>
+        <item>Tegn non-rektangulært klipområde i blå</item>
+        <item>Fremhæv testede tegnekommandoer i grøn</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Fra</item>
+        <item>Vis som bjælkegraf</item>
+        <item>Vis som linjegraf</item>
+        <item>Kør dumpsys gfxinfo i adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Standard</item>
+        <item>Ingen</item>
+        <item>Højst 1 proces</item>
+        <item>Højst 2 processer</item>
+        <item>Højst 3 processer</item>
+        <item>Højst 4 processer</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN med forhåndsdelte nøgler</item>
+        <item>L2TP/IPSec VPN med certifikater</item>
+        <item>IPSec VPN med forhåndsdelte nøgler og Xauth-godkendelse</item>
+        <item>IPSec VPN med certifikater og Xauth-godkendelse</item>
+        <item>IPSec VPN med certifikater og hybrid-godkendelse</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Afbrudt</item>
+        <item>Åbner VPN</item>
+        <item>Tilslutter</item>
+        <item>Tilsluttet</item>
+        <item>Timeout</item>
+        <item>Mislykkedes</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Spørg</item>
+        <item>Aldrig</item>
+        <item>Altid</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 sekunder</item>
+        <item>1 minut</item>
+        <item>5 minutter</item>
+        <item>15 minutter</item>
+        <item>1 time</item>
+        <item>2 timer</item>
+        <item>Altid slået til</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Kun 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Fra</item>
+        <item>Kun nationalt</item>
+        <item>International</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Kết nối WLAN để tìm hiển thị không dây</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Cài đặt WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Đang bật WLAN</string>
+    <string name="wifi_stopping">Đang tắt WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Không sử dụng mạng WLAN trừ khi mạng WLAN có kết nối internet tốt</string>
+    <string name="wifi_scan_always_available_summary">Để ứng dụng tìm kiếm mạng, ngay cả khi WLAN tắt</string>
+    <string name="wifi_scan_notify_text_location_on">Để cải thiện độ chính xác vị trí và cho các mục đích khác, một số ứng dụng có thể quét các mạng ở gần, ngay cả khi WLAN tắt. Nếu bạn không muốn điều này xảy ra, hãy chuyển đến Quét > Nâng cao luôn có sẵn.</string>
+    <string name="wifi_scan_notify_text_location_off">Ứng dụng có thể tìm kiếm các mạng ở gần, ngay cả khi WLAN tắt. Nếu bạn ko muốn điều này xảy ra, hãy chuyển đến Nâng cao.</string>
+    <string name="wifi_setting_sleep_policy_title">Tiếp tục bật WLAN trong khi ngủ</string>
+    <string name="wifi_suspend_optimizations_summary">Tiết kiệm pin khi bạn đã kết nối WLAN</string>
+    <string name="wifi_access_points">Mạng WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Kết nối với WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Bật WLAN để xem mạng có sẵn</string>
+    <string name="wifi_empty_list_wifi_on">Đang tìm mạng WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">Bạn không được phép chỉnh sửa mạng WLAN.</string>
+    <string name="wifi_wps_onstart_pbc">Nhấn nút Thiết lập Bảo vệ WLAN trên bộ định tuyến của bạn. Có thể gọi nút này là WPS hoặc chứa ký hiệu này:</string>
+    <string name="wifi_wps_onstart_pin">Nhập PIN %1$s trên bộ định tuyến WLAN. Có thể mất đến 2 phút để hoàn tất thiết lập.</string>
+    <string name="wifi_wps_connected">Đã kết nối mạng WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"Để chính xác hơn, %1$s muốn tìm kiếm vị trí của bạn, ngay cả khi bạn không kết nối WLAN.
+
+OK?"</string>
+    <string name="wifi_skipped_message">Việc thiết lập điện thoại mà không có kết nối WLAN có thể dẫn đến chi phí dữ liệu đáng kể</string>
+    <string name="wifi_setting_frequency_band_title">Băng tần WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Không kết nối với %1$s bằng WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Hotspot WLAN di động</string>
+    <string name="wifi_tether_configure_ap_text">Thiết lập hotspot WLAN</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s hotspot WLAN di động</string>
+    <string name="wifi_tether_configure_ssid_default">Hotspot WLAN</string>
+    <string name="status_wifi_mac_address">Địa chỉ MAC WLAN</string>
+    <string name="location_network_based">WLAN và mạng di động</string>
+    <string name="location_neighborhood_level">Cho phép ứng dụng sử dụng WLAN và dịch vụ định vị mạng được cung cấp bởi HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN đang chạy</string>
+    <string name="battery_desc_wifi">Pin được WLAN sử dụng</string>
+    <string name="battery_sugg_wifi">Tắt WLAN khi bạn không sử dụng hoặc khi mạng không khả dụng</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Sao lưu dữ liệu ứng dụng, mật khẩu WLAN và các cài đặt khác vào máy chủ bên ngoài</string>
+    <string name="backup_erase_dialog_message">Ngừng sao lưu mật khẩu WLAN, bookmark, cài đặt khác và dữ liệu ứng dụng, cũng như xóa tất cả các bản sao trên máy chủ bên ngoài?</string>
+    <string name="wifi_setup_title">Thiết lập WLAN</string>
+    <string name="wifi_setup_eap_not_supported">Bạn không thể định cấu hình kết nối WLAN EAP trong khi thiết lập. Sau khi thiết lập, bạn có thể thực hiện điều đó trong Cài đặt > Mạng &amp; không dây.</string>
+    <string name="wifi_setup_description_connected">Chạm vào Tiếp theo để tiếp tục hoặc Quay lại để kết nối với mạng WLAN khác</string>
+    <string name="data_usage_menu_show_wifi">Hiển thị sử dụng dữ liệu WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Nếu bạn hạn chế dữ liệu di động nền, một số ứng dụng và dịch vụ sẽ không hoạt động trừ khi bạn đã kết nối mạng WLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"Nếu bạn hạn chế dữ liệu di động nền, một số ứng dụng và dịch vụ sẽ không hoạt động trừ khi bạn đã kết nối mạng WLAN.
+
+Cài đặt này ảnh hưởng đến tất cả người dùng trên điện thoại này."</string>
+    <string name="data_usage_metered_body">Chọn các mạng WLAN là hotspot di động. Ứng dụng có thể bị hạn chế sử dụng các mạng này khi chúng đang chạy ở chế độ nền và bạn có thể nhận được thông báo trước khi ứng dụng sử dụng các kết nối này để tải về tập tin lớn.</string>
+    <string name="data_usage_metered_wifi">Mạng WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Để chọn hotspot di động, hãy bật WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN và di động</string>
+    <string name="restriction_wifi_config_summary">Cho phép đổi sang WLAN và cài đặt di động</string>
+    <string name="data_usage_menu_show_wifi_hide">Ẩn sử dụng WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">Hiển thị sử dụng dữ liệu WLAN</string>
+    <string name="mobile_data_switch_summary">Trực tuyến bằng một trong các SIM khi không có WLAN</string>
+</resources>

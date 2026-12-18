@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Sada vas %1$d koraka deli od toga da postanete programer</item>
+        <item quantity="one">Sada vas %1$d korak deli od toga da postanete programer</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Lozinka mora da ima slova – najmanje %d</item>
+        <item quantity="one">Lozinka mora da ima najmanje 1 slovo</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Lozinka mora da ima mala slova – najmanje %d</item>
+        <item quantity="one">Lozinka mora da ima najmanje 1 malo slovo</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Lozinka mora da ima velika slova – najmanje %d</item>
+        <item quantity="one">Lozinka mora da ima najmanje 1 veliko slovo</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Lozinka mora da ima brojeve – najmanje %d</item>
+        <item quantity="one">Lozinka mora da ima najmanje 1 broj</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Lozinka mora da ima specijalne znakove – najmanje %d</item>
+        <item quantity="one">Lozinka mora da ima najmanje 1 specijalan znak</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Lozinka mora da ima druge znakove osim slova – najmanje %d</item>
+        <item quantity="one">Lozinka ne može da ima samo slova</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">Broj aplikacija koje mogu da čitaju obaveštenja: %d</item>
+        <item quantity="one">%d aplikacija može da čita obaveštenja</item>
+    </plurals>
+</resources>

@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="timezone_filters">
+        <item>אמריקה</item>
+        <item>אירופה</item>
+        <item>אפריקה</item>
+        <item>אסיה</item>
+        <item>אוסטרליה</item>
+        <item>האוקיינוס השקט</item>
+        <item>הכל</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 שניות</item>
+        <item>30 שניות</item>
+        <item>דקה אחת</item>
+        <item>2 דקות</item>
+        <item>5 דקות</item>
+        <item>10 דקות</item>
+        <item>30 דקות</item>
+    </string-array>
+    <string-array name="dream_timeout_entries">
+        <item>אף פעם</item>
+        <item>15 שניות</item>
+        <item>30 שניות</item>
+        <item>דקה אחת</item>
+        <item>2 דקות</item>
+        <item>חמש דקות</item>
+        <item>עשר דקות</item>
+        <item>30 דקות</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>מיד</item>
+        <item>5 שניות</item>
+        <item>15 שניות</item>
+        <item>30 שניות</item>
+        <item>דקה אחת</item>
+        <item>2 דקות</item>
+        <item>5 דקות</item>
+        <item>10 דקות</item>
+        <item>30 דקות</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>קטן</item>
+        <item>רגיל</item>
+        <item>גדול</item>
+        <item>גדול מאוד</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>איטי מאוד</item>
+        <item>איטי</item>
+        <item>רגיל</item>
+        <item>מהיר</item>
+        <item>מהר יותר</item>
+        <item>מהיר מאוד</item>
+        <item>שוטף</item>
+        <item>שוטף מאוד</item>
+        <item>המהיר ביותר</item>
+    </string-array>
+    <string-array name="tts_pitch_entries">
+        <item>נמוך מאוד</item>
+        <item>נמוך</item>
+        <item>רגיל</item>
+        <item>גבוה</item>
+        <item>גבוה מאוד</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>מחפש</item>
+        <item>מתחבר</item>
+        <item>נכנס</item>
+        <item>מחפש כתובת IP</item>
+        <item>מחובר</item>
+        <item>מושעה</item>
+        <item>מתנתק</item>
+        <item>מנותק</item>
+        <item>לא הצליח</item>
+        <item>חסימה</item>
+        <item>חיבור גרוע</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>מחפש</item>
+        <item>מתחבר ל-%1$s…</item>
+        <item>נכנס‏‎ ל-%1$s…</item>
+        <item>מחפש כתובת IP מ-%1$s…</item>
+        <item>מחובר ל-%1$s</item>
+        <item>מושעה</item>
+        <item>מתנתק מ-%1$s…</item>
+        <item>מנותק</item>
+        <item>לא הצליח</item>
+        <item>חסימה</item>
+        <item>חיבור גרוע</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_wps_setup">
+        <item>לחצן דחיפה</item>
+        <item>PIN ממכשיר עמית</item>
+        <item>PIN ממכשיר זה</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>מחובר</item>
+        <item>מוזמן</item>
+        <item>לא הצליח</item>
+        <item>זמין</item>
+        <item>מחוץ לטווח</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 דקות</item>
+        <item>5 דקות</item>
+        <item>שעה</item>
+        <item>אף פעם</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>גרוע</item>
+        <item>סביר</item>
+        <item>טוב</item>
+        <item>מצוין</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>תמיד</item>
+        <item>רק בעת טעינה</item>
+        <item>אף פעם (מגדיל שימוש בנתונים)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>תמיד</item>
+        <item>רק בעת טעינה</item>
+        <item>אף פעם</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>"אוטו'"</item>
+        <item>5‎ GHz בלבד</item>
+        <item>2.4‎ GHz בלבד</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>זמן שימוש</item>
+        <item>הפעל ספירה</item>
+        <item>שם יישום</item>
+    </string-array>
+    <string-array name="wifi_eap_entries">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>ללא</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>ללא</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>סטטי</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>ללא</item>
+        <item>ידני</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>כבוי</item>
+        <item>התראה</item>
+        <item>רטט</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>ללא</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>‎‫PAP או CHAP‬</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>לא צוין</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>ללא</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>"זיכרון טלפ'"</item>
+        <item>כרטיס זיכרון</item>
+        <item>אפשר למערכת להחליט</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>מורשה</item>
+        <item>התעלמות</item>
+        <item>שאל תמיד</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>מיקום</item>
+        <item>אישי</item>
+        <item>הודעות</item>
+        <item>טלפון</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>מצא את המיקום המשוער שלך</item>
+        <item>מיקום מדויק</item>
+        <item>‏GPS</item>
+        <item>רטט</item>
+        <item>קרא אנשי קשר</item>
+        <item>ערוך אנשי קשר</item>
+        <item>"קרא יומן שיח'"</item>
+        <item>"ערוך שיח' אחרונות"</item>
+        <item>קרא לוח שנה</item>
+        <item>שנה לוחות שנה ואירועים</item>
+        <item>‎‫חיפוש רשתות Wi-Fi‬</item>
+        <item>התראה</item>
+        <item>סריקה סלולרית</item>
+        <item>שיחה לטלפון</item>
+        <item>קרא הודעות טקסט</item>
+        <item>כתוב הודעות טקסט</item>
+        <item>קבל הודעות טקסט</item>
+        <item>קבל הודעות חירום</item>
+        <item>קבל MMS</item>
+        <item>קבל דחיפת WAP</item>
+        <item>שלח הודעות טקסט</item>
+        <item>קרא ICC SMS</item>
+        <item>כתוב ICC SMS</item>
+        <item>ערוך הגדרות</item>
+        <item>צייר למעלה</item>
+        <item>קבל גישה להתראות</item>
+        <item>מצלמה</item>
+        <item>הקלט שמע</item>
+        <item>הפעל שמע</item>
+        <item>קרא לוח</item>
+        <item>ערוך לוח</item>
+        <item>‎‫שנה רשתות Wi-Fi‬</item>
+        <item>שנה הגדרות Bluetooth</item>
+        <item>שינוי נתונים</item>
+        <item>שלח MMS</item>
+        <item>קרא MMS</item>
+        <item>כתוב MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>מיקום</item>
+        <item>מיקום</item>
+        <item>מיקום</item>
+        <item>רטט</item>
+        <item>קרא אנשי קשר</item>
+        <item>ערוך איש קשר</item>
+        <item>קרא שיחות אחרונות</item>
+        <item>"ערוך שיח' אחרונות"</item>
+        <item>קרא לוח שנה</item>
+        <item>ערוך לוח שנה</item>
+        <item>מיקום</item>
+        <item>שליחת התראות</item>
+        <item>מיקום</item>
+        <item>שיחה לטלפון</item>
+        <item>קרא הודעות טקסט</item>
+        <item>כתוב הודעות טקסט</item>
+        <item>קבלת הודעות טקסט</item>
+        <item>קבלת הודעות טקסט</item>
+        <item>קבל MMS</item>
+        <item>קבלת הודעות טקסט</item>
+        <item>שלח SMS</item>
+        <item>קרא הודעות טקסט</item>
+        <item>כתוב הודעות טקסט</item>
+        <item>ערוך הגדרות</item>
+        <item>צייר למעלה</item>
+        <item>קבלת גישה להתראות</item>
+        <item>מצלמה</item>
+        <item>הקלט שמע</item>
+        <item>הפעל שמע</item>
+        <item>קרא לוח</item>
+        <item>ערוך לוח</item>
+        <item>שינוי Wi-Fi</item>
+        <item>שינוי Bluetooth</item>
+        <item>שינוי נתונים</item>
+        <item>שלח MMS</item>
+        <item>קרא MMS</item>
+        <item>צור MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>קצר</item>
+        <item>בינוני</item>
+        <item>ארוך</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>אף פעם</item>
+        <item>רק עבור תוכן DRM</item>
+        <item>תמיד</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>אל תשתמש לעולם בבדיקת HDCP</item>
+        <item>השתמש בבדיקת HDCP עבור תוכן DRM בלבד</item>
+        <item>השתמש תמיד בבדיקת HDCP</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>הנפשה מבוטלת</item>
+        <item>קנה מידה של הנפשה ‎0.5x</item>
+        <item>קנה מידה של הנפשה 1x</item>
+        <item>קנה מידה של הנפשה 1.5x</item>
+        <item>קנה מידה של הנפשה 2x</item>
+        <item>קנה מידה של הנפשה 5x</item>
+        <item>קנה מידה של הנפשה 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>הנפשה מבוטלת</item>
+        <item>קנה מידה של הנפשה ‎0.5x</item>
+        <item>קנה מידה של הנפשה 1x</item>
+        <item>קנה מידה של הנפשה 1.5x</item>
+        <item>קנה מידה של הנפשה 2x</item>
+        <item>קנה מידה של הנפשה 5x</item>
+        <item>קנה מידה של הנפשה 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>הנפשה מבוטלת</item>
+        <item>קנה מידה של הנפשה ‎0.5x</item>
+        <item>קנה מידה של הנפשה 1x</item>
+        <item>קנה מידה של הנפשה 1.5x</item>
+        <item>קנה מידה של הנפשה 2x</item>
+        <item>קנה מידה של הנפשה 5x</item>
+        <item>קנה מידה של הנפשה 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>ללא</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi ‎ו‎-1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>ללא</item>
+        <item>‏Logcat</item>
+        <item>‏Systrace‏ (גרפיקה)</item>
+        <item>מחסנית שיחות ב-glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>כבוי</item>
+        <item>צייר אזור קליפ לא מלבני בכחול</item>
+        <item>סמן בירוק פקודות ציור שנבדקו</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>כבוי</item>
+        <item>הצג כתרשים עמודות</item>
+        <item>הצג כגרף קווים</item>
+        <item>הפעל את dumpsys gfxinfo במעטפת adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>רגיל</item>
+        <item>ללא</item>
+        <item>תהליך אחד לכל היותר</item>
+        <item>2 תהליכים לכל היותר</item>
+        <item>3 תהליכים לכל היותר</item>
+        <item>4 תהליכים לכל היותר</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>‏PPTP VPN</item>
+        <item>‏L2TP/IPSec VPN עם מפתחות ששותפו מראש</item>
+        <item>‏L2TP/IPSec VPN עם אישורים</item>
+        <item>‏IPSec VPN עם מפתחות ששותפו מראש ואימות Xauth</item>
+        <item>‏IPSec VPN עם אישורים ואימות Xauth</item>
+        <item>‏IPSec VPN עם אישורים ואימות היברידי</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>מנותק</item>
+        <item>פותח VPN</item>
+        <item>מתחבר</item>
+        <item>מחובר</item>
+        <item>פסק זמן</item>
+        <item>לא הצליח</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>שאל</item>
+        <item>אף פעם</item>
+        <item>תמיד</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 שניות</item>
+        <item>דקה אחת</item>
+        <item>5 דקות</item>
+        <item>15 דקות</item>
+        <item>שעה</item>
+        <item>שעתיים</item>
+        <item>תמיד מופעל</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>‎‫3G ‬בלבד</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>כבוי</item>
+        <item>לאומי בלבד</item>
+        <item>בינלאומי</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

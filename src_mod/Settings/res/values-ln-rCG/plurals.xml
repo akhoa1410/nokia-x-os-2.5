@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Oza ba étape %1$d po na kokoma dévélopeur</item>
+        <item quantity="one">Oza étape %1$d po na kokoma dévélopeur</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Mot de passe esengeli ezala na ata %d lèttre</item>
+        <item quantity="one">Mot de passe esengeli ezala na lèttre ata 1</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Mot de passe esengeli ezala au moins na %d lèttre minuscule</item>
+        <item quantity="one">Mot de passe na yo esengeli ezala na minuscule ata 1</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Mot de passe esengeli ezala ata %d lèttre majuscule</item>
+        <item quantity="one">Mot de passe esengeli ezala na lèttre majuscule ata 1</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Mot de passe esengeli ezala na ata %d chiffre</item>
+        <item quantity="one">Mot de passe esengeli ezala na ata 1 chiffre</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Mot de passe esengeli kozala na ba charactère spécial ata %d</item>
+        <item quantity="one">Mot de passe esengeli kozala ata na 1 charactère spécial</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">"Mot de passe esengeli kozala ata na %d charactère oy'eza ba lètre te"</item>
+        <item quantity="one">Mot de passe ekokaki kozala ba lèttre kaka te</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">"%d appl ekoki'otanga ba notification"</item>
+        <item quantity="one">%d appl ekoki kotanga ba notification</item>
+    </plurals>
+</resources>

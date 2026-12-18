@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Симсиз дисплейларни топиш учун WLAN-га уланинг</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN созлаши</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN ёқилмоқда</string>
+    <string name="wifi_stopping">WLAN-ни ўчириш</string>
+    <string name="wifi_poor_network_detection_summary">WLAN тармоғида яхши интернет уланиш бўлмагунча ундан фойдаланманг</string>
+    <string name="wifi_scan_always_available_summary">Ҳатто WLAN ўчирилган бўлса ҳам, дастурларга тармоқларни излашга имкон беради</string>
+    <string name="wifi_scan_notify_text_location_on">Ўрнашган жой аниқлигини яхшилатиш ва бошқа мақсадлар учун WLAN ўчирилган бўлганда ҳам, баъзи бир дастурлар яқин атрофдаги тармоқларни қидириши мумкин. Бундай бўлишни истамасангиз, Кенгайтирилган-га ўтинг > Сканерлаш доимо мавжуд.</string>
+    <string name="wifi_scan_notify_text_location_off">WLAN ўчирилган бўлганда ҳам, дастурл. яқин тармоқл. қидир. м-н. Бундай бўл. истамас-з, Кенгайтирилган-га ўтинг.</string>
+    <string name="wifi_setting_sleep_policy_title">Фаолиятсизлик режимида WLAN ёқилган бўлсин</string>
+    <string name="wifi_suspend_optimizations_summary">WLAN-га уланган бўлганда батареяни тежанг</string>
+    <string name="wifi_access_points">WLAN тармоқлари</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">WLAN-га уланиш</string>
+    <string name="wifi_empty_list_wifi_off">Мавжуд тармоқларни кўриш учун WLAN-ни ёқинг</string>
+    <string name="wifi_empty_list_wifi_on">WLAN тармоқлари қидирилмоқда…</string>
+    <string name="wifi_empty_list_user_restricted">WLAN тармоғини таҳрирлаш учун рухсатингиз йўқ.</string>
+    <string name="wifi_wps_onstart_pbc">Роутерда WLAN ҳимояланган созлаши тугмасини босинг. У WPS деб номланган ёки таркибида бу белги бўлиши мумкин:</string>
+    <string name="wifi_wps_onstart_pin">PIN-ни %1$s WLAN рутерингизда киритинг. Ўрнатиш тугатиш учун икки дақиқа вақтни олиши мумкин.</string>
+    <string name="wifi_wps_connected">WLAN тармоғига уланган %s</string>
+    <string name="wifi_scan_always_turnon_message">"Кўпроқ аниқлик учун %1$s ўрнашган жойингизни изламоқчи, ҳатто WLAN-га уланмаган бўлсангиз ҳам.
+
+Майлими?"</string>
+    <string name="wifi_skipped_message">Телефонни WLAN уланишисиз созлаш сезиларли даражада тўловларни олинишига олиб келиши мумкин</string>
+    <string name="wifi_setting_frequency_band_title">WLAN частота полосаси</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">WLAN Direct-дан фойдаланиб, %1$s-га уланмасинми?</string>
+    <string name="wifi_tether_checkbox_text">Кўчма WLAN нуқтаси</string>
+    <string name="wifi_tether_configure_ap_text">WLAN нуқтасини созлаш</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s кўчма WLAN нуқтаси</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN нуқтаси</string>
+    <string name="status_wifi_mac_address">WLAN MAC манзил</string>
+    <string name="location_network_based">WLAN ва мобил тармоқ</string>
+    <string name="location_neighborhood_level">Дастурларга HERE томонидан тақдим қилинган WLAN ва тармоқ жойлашган ер хизматидан фойдаланиш имконини беринг.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN ишламоқда</string>
+    <string name="battery_desc_wifi">WLAN томонидан ишлатилган батарея</string>
+    <string name="battery_sugg_wifi">WLAN-ни ишлатмаётганда ёки тармоқ мавжуд бўлмаганда уни ўчиринг</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Дастур маълумотлари, WLAN пароллари ва бошқа созлашни ташқи серверларга захираланг</string>
+    <string name="backup_erase_dialog_message">WLAN пароллари, манзил белгилари, бошқа созлаш ва дастур маълумотларини захиралаш тўхтатилиб, ҳамда ташқи серверлардаги барча нусхалар ҳам ўчирилсинми?</string>
+    <string name="wifi_setup_title">WLAN созлаши</string>
+    <string name="wifi_setup_eap_not_supported">Сиз созлаш пайтида EAP WLAN уланишини ўзгартира олмайсиз. Созлашдан кейин уни Созлаш > Симсиз &amp; тармоқларда бажаришингиз мумкин.</string>
+    <string name="wifi_setup_description_connected">Давом эттириш учун Кейинги ёки бошқа WLAN тармоғига уланиш учун Орқага-ни босинг</string>
+    <string name="data_usage_menu_show_wifi">WLAN маъл. фойдал. кўрсат.</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Агар фондаги мобил маълумотни чекласангиз, WLAN тармоғига уланмагунча баъзи дастурлар ва хизматлар ишламаслиги мумкин.</string>
+    <string name="data_usage_restrict_background_multiuser">"Агар фондаги мобил маълумотни чекласангиз, WLAN тармоғига уланмаган баъзи дастурлар ва хизматлар ишламаслиги мумкин.
+
+Бу созлаш бу телефондаги барча фойдаланувчиларга таъсир қилади."</string>
+    <string name="data_usage_metered_body">Мобил нуқталар ҳисобланган WLAN тармоқларини танланг. Дастурлар фонда ишлаётган пайтда бу тармоқлардан фойдланишлари чекланган бўлиши мумкин ва дастурлар бу уланишлардан фойдаланиб катта файлларни юклаб олишларидан аввал сиз хабарнома олишингиз мумкин.</string>
+    <string name="data_usage_metered_wifi">WLAN тармоқлари</string>
+    <string name="data_usage_metered_wifi_disabled">Мобил нуқтани танлаш учун WLAN-ни ёқинг.</string>
+    <string name="restriction_wifi_config_title">WLAN ва мобил</string>
+    <string name="restriction_wifi_config_summary">WLAN мобил созлашга ўзгартиришларга рухсат бериш</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN фойдаланишини яшириш</string>
+    <string name="data_usage_menu_show_wifi_show">WLAN маъл. фойдал. кўрсат.</string>
+    <string name="mobile_data_switch_summary">WLAN мавжуд бўлмаганда, SIM-ларнинг биридан фойдаланиб интернетга киринг</string>
+</resources>

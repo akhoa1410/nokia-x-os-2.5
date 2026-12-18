@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>Imzzw el15</item>
+        <item>Imzzw e30</item>
+        <item>umzuzu o-1</item>
+        <item>Imz emi-2</item>
+        <item>Imz emi-5</item>
+        <item>Imz eli-10</item>
+        <item>Imz eng-30</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Kwangoko</item>
+        <item>Imzuzw e3</item>
+        <item>Imzzw el15</item>
+        <item>Imzzw e30</item>
+        <item>umzuzu o-1</item>
+        <item>Imz emi-2</item>
+        <item>Imz emi-5</item>
+        <item>Imz eli-10</item>
+        <item>Imz eng-30</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Encnc</item>
+        <item>Qhelekl</item>
+        <item>Enkulu</item>
+        <item>Mkhl kakhul</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Icotha kakhulu</item>
+        <item>Cotha</item>
+        <item>Qhelekl</item>
+        <item>Khawuleza</item>
+        <item>Iyakhawuleza</item>
+        <item>Ikhawuleza kakhulu</item>
+        <item>Ikhawuleza kakhulu</item>
+        <item>Khawuleza kakhulu</item>
+        <item>Okona kukhawulezayo</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Iyafuna</item>
+        <item>Iyaqhagamshela</item>
+        <item>Iyangena</item>
+        <item>Ifumana idilesi ye-IP</item>
+        <item>Iqhagamshelwe</item>
+        <item>Inqunyanyisiwe</item>
+        <item>Iqhawula uqhagamshelo</item>
+        <item>Uqhagamshelo luqhawulwe</item>
+        <item>Awphmlelng</item>
+        <item>Uthintelwe</item>
+        <item>Uqhgm. olnglhl.</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Iyafuna</item>
+        <item>Iqhagamshela ku %1$s…</item>
+        <item>Ingena ku %1$s…</item>
+        <item>Ukufumana idilesi ye-IP kwa %1$s…</item>
+        <item>Iqhagamshela kwi %1$s</item>
+        <item>Inqunyanyisiwe</item>
+        <item>Iqhawula uqhagamshelo kwi %1$s…</item>
+        <item>Uqhagamshelo luqhawulwe</item>
+        <item>Awphmlelng</item>
+        <item>Uthintelwe</item>
+        <item>Uqhgm. olnglhl.</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Iqhagamshelwe</item>
+        <item>Menyiwe</item>
+        <item>Awphmlelng</item>
+        <item>Ndyfm</item>
+        <item>Ayikho kluhl</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>Imz emi-2</item>
+        <item>Imz emi-5</item>
+        <item>Iyr e1</item>
+        <item>Ngaze</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Imbi</item>
+        <item>Phkt</item>
+        <item>Mahl</item>
+        <item>Abalasele</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Rhoqo</item>
+        <item>Xa itshaja kuphela</item>
+        <item>Znge ( ands ustynzs lwdth)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Rhoqo</item>
+        <item>Xa itshaja kuphela</item>
+        <item>Ngaze</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Ngkznz</item>
+        <item>I-5 GHz kp</item>
+        <item>I-2.4 GHz kp</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Ixsh lstynzs</item>
+        <item>Ubalo lsnglo</item>
+        <item>Ig laplk</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Nany</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Nany</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Olumileyo</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Nany</item>
+        <item>Ngsndl</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Cima</item>
+        <item>Islmk</item>
+        <item>Ngcngcz</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Nany</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP ok CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Ngabalulwng</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Imemori yefowuni</item>
+        <item>Immori khdi</item>
+        <item>Vumela isixokelelwano sithathe isigqibo</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Kuvunyelwe</item>
+        <item>Ngnakni</item>
+        <item>Buza rhoqo</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Indawo</item>
+        <item>Ubuqu</item>
+        <item>Ubhalo myalezo</item>
+        <item>Ifown</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>fumana indawo ekufuphi yakho</item>
+        <item>indw eth ngq</item>
+        <item>GPS</item>
+        <item>ngcngc</item>
+        <item>fund. abfwnl.</item>
+        <item>lung abfwnlw.</item>
+        <item>Fnd ilog mnx</item>
+        <item>Lungisa iminxeba yakutsha nje</item>
+        <item>funda ikhlnd</item>
+        <item>tshintsha iikhalenda nemisith</item>
+        <item>Funa iinetwekhi ze-Wi-Fi</item>
+        <item>isaziso</item>
+        <item>cell scan</item>
+        <item>icall phone</item>
+        <item>fund. imyl ebhlwy.</item>
+        <item>bhal. imyl ebhlwy.</item>
+        <item>fumana imyalz ebhal</item>
+        <item>fumana imiyalezo kaxakeka</item>
+        <item>fuman MMS</item>
+        <item>fumn iWAP push</item>
+        <item>thml. imyl ebhlwy.</item>
+        <item>fund SMS ICC</item>
+        <item>bhl SMS ICC</item>
+        <item>lungisa useto</item>
+        <item>rhuqa phezulu</item>
+        <item>izaziso zokufikelela</item>
+        <item>Ikhamera</item>
+        <item>rkhds i-odyo</item>
+        <item>dlal i-ody</item>
+        <item>fnda iklphbhdi</item>
+        <item>lungsa iklpbh</item>
+        <item>tshi iinetwekh ze-Wi-Fi</item>
+        <item>tshn. useto lwe-Bluetooth</item>
+        <item>idatha itshintshile</item>
+        <item>thm. MMS</item>
+        <item>fnd iMMS</item>
+        <item>bhl iMMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Indawo</item>
+        <item>Indawo</item>
+        <item>Indawo</item>
+        <item>Ngcngcz</item>
+        <item>Funda abafowunelwa</item>
+        <item>Lungisa abafowunelwa</item>
+        <item>Funda iminxeba yakutsha nje</item>
+        <item>Lungisa iminxeba yakutsha nje</item>
+        <item>Funda ikhlnd</item>
+        <item>Lungs ikhlnd</item>
+        <item>Indawo</item>
+        <item>Thumela izaziso</item>
+        <item>Indawo</item>
+        <item>Fow ifowun</item>
+        <item>Funda imiyalezo ebhaliweyo</item>
+        <item>Bhala imiyalezo ebhalwayo</item>
+        <item>Fumana imiyalezo ebhaliweyo</item>
+        <item>Fumana imiyalezo ebhaliweyo</item>
+        <item>Fumana iMMS</item>
+        <item>Fumana imiyalezo ebhaliweyo</item>
+        <item>Thumela iSMS</item>
+        <item>Funda imiyalezo ebhaliweyo</item>
+        <item>Bhala imiyalezo ebhalwayo</item>
+        <item>Lungisa useto</item>
+        <item>Zoba phezl</item>
+        <item>Izaziso zokufikelela</item>
+        <item>Ikhamera</item>
+        <item>Shclel i-odiyo</item>
+        <item>Dlal iodyo</item>
+        <item>Fnda iklphbhdi</item>
+        <item>Lngs iklphbhdi</item>
+        <item>tshnts Wi-Fi</item>
+        <item>Utsh lwBluetooth</item>
+        <item>Utshnt lwdt</item>
+        <item>Thumela iMMS</item>
+        <item>Fnd iMMS</item>
+        <item>Dala iMMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Mftshn</item>
+        <item>Ephakat</item>
+        <item>Inde</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Ngaze</item>
+        <item>Kuphel ngsqlt seDRM</item>
+        <item>Rhoqo</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Ungz usbnzs ukhngl lwHDCP</item>
+        <item>Sebenzisa iHDCP ukukhangela isiqulatho seDRM kuphela</item>
+        <item>Sbnzs ukhngl lweHDCP rhq</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>I-animat icinyw</item>
+        <item>Iskali se-animat .5x</item>
+        <item>Iskali se-animat 1x</item>
+        <item>Iskali se-animat 1.5x</item>
+        <item>Iskali se-animat 2x</item>
+        <item>Iskali se-animat 5x</item>
+        <item>Iskali se-animat 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>I-animat icinyw</item>
+        <item>Iskali se-animat .5x</item>
+        <item>Iskali se-animat 1x</item>
+        <item>Iskali se-animat 1.5x</item>
+        <item>Iskali se-animat 2x</item>
+        <item>Iskali se-animat 5x</item>
+        <item>Iskali se-animat 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>I-animat icinyw</item>
+        <item>Iskali se-animat .5x</item>
+        <item>Iskali se-animat 1x</item>
+        <item>Iskali se-animat 1.5x</item>
+        <item>Iskali se-animat 2x</item>
+        <item>Iskali se-animat 5x</item>
+        <item>Iskali se-animat 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Nany</item>
+        <item>I-720x480 mdpi</item>
+        <item>I-1280x720 tvdpi</item>
+        <item>I-1920x1080 xhdpi</item>
+        <item>I-1280x720 tvdpi ne-1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Nany</item>
+        <item>Logcat</item>
+        <item>I-Systrace (Imifanekiso)</item>
+        <item>Imfumba yefowuni kwi-glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Cima</item>
+        <item>Zoba ingingqi yklip engk bxand bhlu</item>
+        <item>Qaqambisa iimfuno ezimandla zomzobo luhlaza</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Cima</item>
+        <item>Bonisa njengetshati yebha</item>
+        <item>Bonisa njengomgca wegrafu</item>
+        <item>Sebenzisa ii-dumpsys gfxinfo kwi-adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Esesiqhelo</item>
+        <item>Nany</item>
+        <item>Ubuninzi inkqubo e-1</item>
+        <item>Ubuninzi iinkqubo ezi-2</item>
+        <item>Ubuninzi iinkqubo ezi-3</item>
+        <item>Ubuninzi iinkqubo ezi-4</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>I-PPTP VPN</item>
+        <item>I-L2TP/IPSec VPN nmq abw ngphmb</item>
+        <item>I-L2TP/IPSec VPN nezatifiketi</item>
+        <item>I-IPSec VPN enztshx ezabw kwngphmbl nongqns lwe-Xauth</item>
+        <item>I-IPSec VPN enezatifiketi nongqinisiso lwe-Xauth</item>
+        <item>I-IPSec VPN enezatifiketi nongqinisiso lwebhastile</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Uqhagamshelo luqhawulwe</item>
+        <item>Ivula iVPN</item>
+        <item>Iyaqhagamshela</item>
+        <item>Iqhagamshelwe</item>
+        <item>Ixesha liphelile</item>
+        <item>Awphmlelng</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Buza</item>
+        <item>Ngaze</item>
+        <item>Rhoqo</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>Imzzw el15</item>
+        <item>umzuzu o-1</item>
+        <item>Imz emi-5</item>
+        <item>Imz eli-15</item>
+        <item>Iyr e1</item>
+        <item>Iiyur 2</item>
+        <item>Slk svuliw</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>3G kphl</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Cima</item>
+        <item>Lwesizw kuphl</item>
+        <item>Lwehlabathi</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

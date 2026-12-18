@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>15 секунд</item>
+        <item>30 секунд</item>
+        <item>1 минут</item>
+        <item>2 минут</item>
+        <item>5 минут</item>
+        <item>10 минут</item>
+        <item>30 минут</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Дереу</item>
+        <item>5 секунд</item>
+        <item>15 секунд</item>
+        <item>30 секунд</item>
+        <item>1 минут</item>
+        <item>2 минут</item>
+        <item>5 минут</item>
+        <item>10 минут</item>
+        <item>30 минут</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Шағын</item>
+        <item>Қалыпты</item>
+        <item>Үлкен</item>
+        <item>Өте үлкен</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Өте баяу</item>
+        <item>Баяу</item>
+        <item>Қалыпты</item>
+        <item>Тез</item>
+        <item>Тезірек</item>
+        <item>Өте тез</item>
+        <item>Жылдам</item>
+        <item>Өте жылдам</item>
+        <item>Ең тез</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Ізделуде</item>
+        <item>Қосылуда</item>
+        <item>Кіру ор-да</item>
+        <item>IP мекенжайын табу</item>
+        <item>Қосылған</item>
+        <item>Кід-тілді</item>
+        <item>Ажыратылуда</item>
+        <item>Ажыр-ды</item>
+        <item>Сәтті емес</item>
+        <item>Тыйым сал-ды</item>
+        <item>Нашар байланыс</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Ізделуде</item>
+        <item>"
+ %1$s
+ … жел-не қосылуда"</item>
+        <item>%1$s… желісіне кіру орындалуда</item>
+        <item>%1$s… желісінен IP мекенжайын табу</item>
+        <item>"
+ %1$s жел-не қосылды"</item>
+        <item>Кід-тілді</item>
+        <item>"
+ %1$s
+ … жел-нен ажыр-да"</item>
+        <item>Ажыр-ды</item>
+        <item>Сәтті емес</item>
+        <item>Тыйым сал-ды</item>
+        <item>Нашар байланыс</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Қосылған</item>
+        <item>Шақ-ды</item>
+        <item>Сәтті емес</item>
+        <item>Орнында</item>
+        <item>Ауқымнан тыс</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 минут</item>
+        <item>5 минут</item>
+        <item>1 сағат</item>
+        <item>Ешқ.</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Нашар</item>
+        <item>Орташа</item>
+        <item>Жақсы</item>
+        <item>Тамаша</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Әрдайым</item>
+        <item>Тек зарядтап жатқанда</item>
+        <item>Ешқ. (дер. пайд. арт-ды)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Әрдайым</item>
+        <item>Тек зарядтап жатқанда</item>
+        <item>Ешқ.</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Автоматты</item>
+        <item>Тек 5 ГГц</item>
+        <item>Тек 2.4 ГГц</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Пайдалану уақыты</item>
+        <item>Іс. қосу. саны</item>
+        <item>Қолд. аты</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Жоқ</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Жоқ</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Статикалық</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Жоқ</item>
+        <item>Қолмен</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Өшірулі</item>
+        <item>Дабыл</item>
+        <item>Дірілдеу</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Жоқ</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP не CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Көр-меген</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Телефон жады</item>
+        <item>Жад картасы</item>
+        <item>Шешімді жүйеге қалдыру</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Рұқсат етілген</item>
+        <item>Елен-н</item>
+        <item>Әрдайым сұрау</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Орын</item>
+        <item>Жеке</item>
+        <item>Хабарлар</item>
+        <item>Телефон</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>шамамен алынған орынды табу</item>
+        <item>дәл орын</item>
+        <item>GPS</item>
+        <item>дірілдеу</item>
+        <item>контактілерді оқу</item>
+        <item>контактілерді өңдеу</item>
+        <item>Қоңыраулар журналын оқу</item>
+        <item>Соңғы қоңырауларды өзгерту</item>
+        <item>күнтізбені оқу</item>
+        <item>күнтізбелерді және оқиғаларды өзгерту</item>
+        <item>Wi-Fi желілерін іздеу</item>
+        <item>ескерту</item>
+        <item>ұялы желіні іздеу</item>
+        <item>телефонға қоңырау шалу</item>
+        <item>мәтінді хабарларды оқу</item>
+        <item>мәтінді хабарларды жазу</item>
+        <item>мәтінді хабарларды алу</item>
+        <item>төтенше жағдай туралы хабарларды алу</item>
+        <item>MMS қабылдау</item>
+        <item>WAP push ескертулерін алу</item>
+        <item>мәтінді хабарларды жіберу</item>
+        <item>ICC SMS оқу</item>
+        <item>ICC SMS жазу</item>
+        <item>параметрлерді өңдеу</item>
+        <item>үстінде салу</item>
+        <item>ескертулерге қол жеткізу</item>
+        <item>Камера</item>
+        <item>дыбыс жазу</item>
+        <item>дыбысты ойнату</item>
+        <item>буферді оқу</item>
+        <item>буферді өңдеу</item>
+        <item>Wi-Fi желілерін өзгерту</item>
+        <item>Bluetooth параметрлерін өзгерту</item>
+        <item>деректерді өзгерту</item>
+        <item>MMS жіберу</item>
+        <item>MMS оқу</item>
+        <item>MMS жазу</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Орын</item>
+        <item>Орын</item>
+        <item>Орын</item>
+        <item>Дірілдеу</item>
+        <item>Контактілерді оқу</item>
+        <item>Контактілерді өңдеу</item>
+        <item>Соңғы қоңырауларды оқу</item>
+        <item>Соңғы қоңырауларды өзгерту</item>
+        <item>Күнтізбені оқу</item>
+        <item>Күнтізбені өңдеу</item>
+        <item>Орын</item>
+        <item>Ескерту-ді жіберу</item>
+        <item>Орын</item>
+        <item>Телефонға қоңырау шалу</item>
+        <item>Мәтінді хабарларды оқу</item>
+        <item>Мәтінді хабарларды жазу</item>
+        <item>Мәтінді хабар-ды алу</item>
+        <item>Мәтінді хабар-ды алу</item>
+        <item>MMS қаб-у</item>
+        <item>Мәтінді хабар-ды алу</item>
+        <item>SMS жіберу</item>
+        <item>Мәтінді хабарларды оқу</item>
+        <item>Мәтінді хабарларды жазу</item>
+        <item>Параметрлерді өзгерту</item>
+        <item>Үстінде салу</item>
+        <item>Қатынасу туралы ескертулер</item>
+        <item>Камера</item>
+        <item>Дыбысты жазу</item>
+        <item>Дыбысты ойнату</item>
+        <item>Буферді оқу</item>
+        <item>Буферді өңдеу</item>
+        <item>Wi-Fi өзг-у</item>
+        <item>Bluetooth өзгерту</item>
+        <item>Деректерді өзгерту</item>
+        <item>MMS жіберу</item>
+        <item>MMS оқу</item>
+        <item>MMS жасау</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Қысқа</item>
+        <item>Орташа</item>
+        <item>Ұзақ</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Ешқ.</item>
+        <item>Тек DRM мазмұны үшін</item>
+        <item>Әрдайым</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>HDCP тексеруді ешқашан пайдаланбау</item>
+        <item>HDCP тексеруді тек DRM мазмұны үшін пайдалану</item>
+        <item>HDCP тексеруді әрқашан пайдалану</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Анимация өшірулі</item>
+        <item>Анимация масштабы 0,5x</item>
+        <item>Анимация масштабы 1x</item>
+        <item>Анимация масштабы 1,5x</item>
+        <item>Анимация масштабы 2x</item>
+        <item>Анимация масштабы 5x</item>
+        <item>Анимация масштабы 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Анимация өшірулі</item>
+        <item>Анимация масштабы 0,5x</item>
+        <item>Анимация масштабы 1x</item>
+        <item>Анимация масштабы 1,5x</item>
+        <item>Анимация масштабы 2x</item>
+        <item>Анимация масштабы 5x</item>
+        <item>Анимация масштабы 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Анимация өшірулі</item>
+        <item>Анимация масштабы 0,5x</item>
+        <item>Анимация масштабы 1x</item>
+        <item>Анимация масштабы 1,5x</item>
+        <item>Анимация масштабы 2x</item>
+        <item>Анимация масштабы 5x</item>
+        <item>Анимация масштабы 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Жоқ</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi және 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Жоқ</item>
+        <item>Logcat</item>
+        <item>Systrace (графика)</item>
+        <item>glGetError ішіндегі қоңырау стегі</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Өшірулі</item>
+        <item>Тікбұрышты емес кесу аймағын көкпен салу</item>
+        <item>Сыналған салу пәрмендерін жасылмен бөлектеу</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Өшірулі</item>
+        <item>Жолақты диаграмма ретінде көрсету</item>
+        <item>Сызықтық график түрінде көрсету</item>
+        <item>adb shell ішінде dumpsys gfxinfo пәрменін орындаңыз</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Стандартты</item>
+        <item>Жоқ</item>
+        <item>Ең көбі 1 процесс</item>
+        <item>Ең көбі 2 процесс</item>
+        <item>Ең көбі 3 процесс</item>
+        <item>Ең көбі 4 процесс</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>Алдын ала бөлісілген кілттер бар L2TP/IPSec VPN</item>
+        <item>Сертификаттар бар L2TP/IPSec VPN</item>
+        <item>Алдын ала бөлісілген кілттер және Xauth куәландыру бар IPSec VPN</item>
+        <item>Сертификаттар және Xauth куәландыру бар IPSec VPN</item>
+        <item>Сертификаттар және гибридтік куәландыру бар IPSec VPN</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Ажыр-ды</item>
+        <item>VPN ашылуда</item>
+        <item>Қосылуда</item>
+        <item>Қосылған</item>
+        <item>Күту уақыты</item>
+        <item>Сәтті емес</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Сұрау</item>
+        <item>Ешқ.</item>
+        <item>Әрдайым</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 секунд</item>
+        <item>1 минут</item>
+        <item>5 минут</item>
+        <item>15 минут</item>
+        <item>1 сағат</item>
+        <item>2 сағат</item>
+        <item>Әрдайым қосулы</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Тек 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Өшірулі</item>
+        <item>Тек ел ішінде</item>
+        <item>Халықаралық</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

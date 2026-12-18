@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">وائرلیس ڈسپلیز ڈھونڈ نکالنے کیلئے WLAN سے جڑيں</string>
+    <string name="wifi_settings">‏WLAN</string>
+    <string name="wifi_settings_category">‏WLAN ترتیبات</string>
+    <string name="wifi_settings_title">‏WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">‏WLAN چالو کررہا ہے</string>
+    <string name="wifi_stopping">‏WLAN بند کررہا ہے</string>
+    <string name="wifi_poor_network_detection_summary">‏WLAN نیٹورک اس وقت تک استعمال نہ کریں اگر اچھا انٹرنیٹ کنشکن نہ ہو</string>
+    <string name="wifi_scan_always_available_summary">‏WLAN بند ہونے پر بھی پروگرامز کو نیٹورکس تلاش کرنے کی اجازت دیں۔</string>
+    <string name="wifi_scan_notify_text_location_on">جائے وقوع کی درستگی بہتر بنانے اور دیگر مقاصد کیلئے بعض پروگرامز قریبی نیٹورکس تلاش کرتے ہیں چاہے WLAN بند ہی کیوں نہ ہو۔ اگر آپ ایسا نہیں چاہتے ہیں تو ایڈوانسڈ > اسکینگ ہمیشہ دستیاب پر جائيں۔</string>
+    <string name="wifi_scan_notify_text_location_off">پروگرامز قریبی نیٹورک تلاش کرسکتے ہیں جب WLAN بند ہو۔ اگر آپ ایسا نہیں چاہتے ہیں تو اعلی پر جائيں۔</string>
+    <string name="wifi_setting_sleep_policy_title">سلیپ کے دوران WLAN چالو رکھیں</string>
+    <string name="wifi_suspend_optimizations_summary">بیٹری بچائيں جب WLAN سے متصل ہوں</string>
+    <string name="wifi_access_points">‏WLAN نیٹ ورکس</string>
+    <string name="wifi_menu_p2p">‏WLAN براہ راست</string>
+    <string name="wifi_menu_connect">‏WLAN سے جڑیں</string>
+    <string name="wifi_empty_list_wifi_off">دستیاب نیٹورکس دیکھنے کیلئے WLAN کھولیں</string>
+    <string name="wifi_empty_list_wifi_on">‏WLAN نیٹ ورکس تلاش کررہا ہے…</string>
+    <string name="wifi_empty_list_user_restricted">‏WLAN نیٹورک ترمیم کرنے کیلئے آپکے پاس اجازت نہیں ہے</string>
+    <string name="wifi_wps_onstart_pbc">اپنے راؤٹر پر WLAN تحفظ یافتہ سیٹ اپ بٹن دبائيں۔ اس کا نام WPS بھی ہوسکتا ہے یا اس علامت کا حامل بھی ہوسکتا ہے:</string>
+    <string name="wifi_wps_onstart_pin">اپنے WLAN راؤٹر پر PIN %1$s درج کریں۔ سیٹ اپ مکمل ہوجانے تک دو منٹ لگ سکتے ہیں۔</string>
+    <string name="wifi_wps_connected">‏WLAN نیٹورک سے متصل ہے %s</string>
+    <string name="wifi_scan_always_turnon_message">"بہتر درستگی کیلئے، %1$s آپ کا جائے وقوع تلاش کرنا چاہتا ہے چاہے آپ WLAN سے نا متصل ہی کیوں نہ ہوں۔
+
+ٹھیک ہے؟"</string>
+    <string name="wifi_skipped_message">فون کو WLAN کنکشن کے بغیر سیٹ کرنا، بھاری ڈیٹا چارجز کا سبب ہوسکتا ہے</string>
+    <string name="wifi_setting_frequency_band_title">‏WLAN فریکونسی بینڈ</string>
+    <string name="wifi_p2p_settings_title">‏WLAN براہ راست</string>
+    <string name="wifi_p2p_cancel_connect_message">‏WLAN ڈائریکٹ استعمال کرکے %1$s سے نہ جڑیں؟</string>
+    <string name="wifi_tether_checkbox_text">‏WLAN نقل پذیر ہاٹ سپاٹ</string>
+    <string name="wifi_tether_configure_ap_text">‏WLAN ہاٹ سپاٹ سیٹ کریں</string>
+    <string name="wifi_tether_configure_subtext">‏%1$s %2$sWLAN نقل پذیر ہاٹ سپاٹ</string>
+    <string name="wifi_tether_configure_ssid_default">‏WLAN ہاٹ سپاٹ</string>
+    <string name="status_wifi_mac_address">‏WLAN MAC پتہ</string>
+    <string name="location_network_based">‏WLAN اور موبائل نیٹورک</string>
+    <string name="location_neighborhood_level">پروگرامز کو WLAN اور HERE کیذریعے فراہم کردہ نیٹ ورک پوزشننگ استعمال کرنے کی اجازت دیں۔</string>
+    <string name="battery_stats_wifi_running_label">‏WLAN</string>
+    <string name="power_wifi">‏WLAN</string>
+    <string name="usage_type_wifi_running">‏WLAN چل رہا ہے</string>
+    <string name="battery_desc_wifi">‏WLAN کیذریعے استعمال کردہ بیٹری</string>
+    <string name="battery_sugg_wifi">‏WLAN کو استعمال نہ کرنے یا نیٹورک غیر دستیاب ہونے کے دوران بند کریں</string>
+    <string name="gadget_wifi">‏WLAN</string>
+    <string name="backup_data_summary">پروگرام کا ڈیٹا، WLAN کے الفاظ شناخت اور بیرونی سرورز کی ترتیبات بیک اپ کريں</string>
+    <string name="backup_erase_dialog_message">اپنے WLAN کے الفاظ شناخت، بک مارک دیگر ترتیبات اور پروگرام کا بیک اپ کرنا روکیں اور خارجی سرورز کی تمام کاپیاں مائيں؟</string>
+    <string name="wifi_setup_title">‏WLAN سیٹ اپ کریں</string>
+    <string name="wifi_setup_eap_not_supported">آپ سیٹ اپ کے دوران ایک EAP WLAN تشکیل نہیں کرسکتے ہیں۔ سیٹ اپ کے بعد آپ ایسا ترتیبات > وائرلیس &amp;نیٹورکس کی ترتیبات میں کرسکتے ہیں۔</string>
+    <string name="wifi_setup_description_connected">جاری رکھنے کیلئے اگلا یا مختلف WLAN نیٹورک سے جڑنے کیلئے واپس پر ٹیپ کریں</string>
+    <string name="data_usage_menu_show_wifi">‏WLAN ڈیٹا کا استعمال دھکائيں</string>
+    <string name="data_usage_tab_wifi">‏WLAN</string>
+    <string name="data_usage_restrict_background">اگر آپ پس منظر کا موبائل ڈیٹا محدود کرتے ہیں تو بعض پروگرامز اور خدمات اس وقت تک کام نہیں کریں گے جب تک آپ WLAN سے نہ جڑ جائيں۔</string>
+    <string name="data_usage_restrict_background_multiuser">"اگر آپ موبائل ڈیٹا پر پابندی عائد کرتے ہیں تو بعض اپیس اور خدمات WLAN نیٹورک سے متصل ہونے تک ٹھیک سے کام نہیں کریں گے۔
+
+یہ ترتیبت اس فون کے تمام صارفوں پر اثر انداز ہوتی ہے۔"</string>
+    <string name="data_usage_metered_body">موبائل ہاٹ اسپاٹس والے WLAN نیٹورک منتخب کریں۔جب پروگرامز پس منظر میں چل رہے ہوں تو انکو یہ نیٹورکس استعمال کرنے سےروکا جاتا ہے اور بڑی فائلیں ڈاؤنلوڈ کرنے کیلئے پروگراموں کیذریعے یہ کنکشز استعمال کیےجانے سے پہلےآپکو اطلاع ملتی ہے۔</string>
+    <string name="data_usage_metered_wifi">‏WLAN نیٹ ورکس</string>
+    <string name="data_usage_metered_wifi_disabled">موبائل ہاٹ اسپاٹ چننے کیلئے WLAN چالو کریں۔</string>
+    <string name="restriction_wifi_config_title">‏WLAN اور موبائل</string>
+    <string name="restriction_wifi_config_summary">‏WLAN اور موبائل ترتیبات میں تبدیلی کی اجازت دیں</string>
+    <string name="data_usage_menu_show_wifi_hide">‏WLAN کا استعمال چھپائيں</string>
+    <string name="data_usage_menu_show_wifi_show">‏WLAN ڈیٹا کا استعمال دھکائيں</string>
+    <string name="mobile_data_switch_summary">جب WLAN دستیاب نہ ہو تو اپنے دونوں SIM کارڈز میں سے ایک کے ذریعہ آن لا‏ئن جائيں</string>
+</resources>

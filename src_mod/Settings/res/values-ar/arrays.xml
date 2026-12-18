@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="timezone_filters">
+        <item>أمريكا</item>
+        <item>أوروبا</item>
+        <item>إفريقيا</item>
+        <item>آسيا</item>
+        <item>أستراليا</item>
+        <item>المحيط الهادئ</item>
+        <item>الكل</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 ثانية</item>
+        <item>30 ثانية</item>
+        <item>دقيقة</item>
+        <item>دقيقتان</item>
+        <item>5 دقائق</item>
+        <item>10 دقائق</item>
+        <item>30 دقيقة</item>
+    </string-array>
+    <string-array name="dream_timeout_entries">
+        <item>مطلقًا</item>
+        <item>15 ثانية</item>
+        <item>30 ثانية</item>
+        <item>دقيقة واحدة</item>
+        <item>دقيقتان</item>
+        <item>5 دقائق</item>
+        <item>10 دقائق</item>
+        <item>30 دقيقة</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>على الفور</item>
+        <item>5 ثوانٍ</item>
+        <item>15 ثانية</item>
+        <item>30 ثانية</item>
+        <item>دقيقة</item>
+        <item>دقيقتان</item>
+        <item>5 دقائق</item>
+        <item>10 دقائق</item>
+        <item>30 دقيقة</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>صغير</item>
+        <item>عادي</item>
+        <item>كبير</item>
+        <item>كبير جدًا</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>بطيء جدًا</item>
+        <item>بطيء</item>
+        <item>عادي</item>
+        <item>سريع</item>
+        <item>أسرع</item>
+        <item>سريع جدًا</item>
+        <item>سريع</item>
+        <item>سريع جدًا</item>
+        <item>الأسرع</item>
+    </string-array>
+    <string-array name="tts_pitch_entries">
+        <item>منخفضة جدًا</item>
+        <item>منخفضة</item>
+        <item>عادي</item>
+        <item>مرتفعة</item>
+        <item>عالية جدًا</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>البحث</item>
+        <item>اتصال</item>
+        <item>تسجيل الدخول</item>
+        <item>البحث عن عنوان IP</item>
+        <item>متصل</item>
+        <item>معلقة</item>
+        <item>جارٍ الفصل</item>
+        <item>تم الفصل</item>
+        <item>غير ناجح</item>
+        <item>محظورة</item>
+        <item>اتصال رديء</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>البحث</item>
+        <item>جارٍ الاتصال بـ %1$s…</item>
+        <item>جارٍ تسجيل الدخول إلى %1$s…</item>
+        <item>البحث عن عنوان IP من %1$s…</item>
+        <item>متصلة بـ %1$s</item>
+        <item>معلقة</item>
+        <item>جارٍ قطع الاتصال عن %1$s…</item>
+        <item>تم الفصل</item>
+        <item>غير ناجح</item>
+        <item>محظورة</item>
+        <item>اتصال رديء</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_wps_setup">
+        <item>زر الدفع</item>
+        <item>رقم تعريف شخصي من جهاز نظير</item>
+        <item>رقم التعريف من هذا الجهاز</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>متصل</item>
+        <item>تمت الدعوة</item>
+        <item>غير ناجح</item>
+        <item>متاح</item>
+        <item>خارج النطاق</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>دقيقتان</item>
+        <item>5 دقائق</item>
+        <item>ساعة</item>
+        <item>أبدًا</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>ضعيفة</item>
+        <item>مناسب</item>
+        <item>جيدة</item>
+        <item>ممتازة</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>دائمًا</item>
+        <item>عند الشحن فقط</item>
+        <item>أبدًا (زيادة استخدام البيانات)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>دائمًا</item>
+        <item>عند الشحن فقط</item>
+        <item>أبدًا</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>آلي</item>
+        <item>5 جيجا هرتز فقط</item>
+        <item>2.4 جيجا هرتز فقط</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>وقت الاستخدام</item>
+        <item>عدد مرات التشغيل</item>
+        <item>اسم التطبيق</item>
+    </string-array>
+    <string-array name="wifi_eap_entries">
+        <item>PEAP</item>
+        <item>طبقة النقل الآمنة</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>بلا</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>بلا</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>ثابت</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>بلا</item>
+        <item>يدوي</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>إيقاف</item>
+        <item>تنبيه</item>
+        <item>اهتزاز</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>بلا</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>‎‫PAP أو CHAP‬</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>غير محدد</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>None</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>ذاكرة الهاتف</item>
+        <item>بطاقة ذاكرة</item>
+        <item>دع النظام يقرر</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>مسموح</item>
+        <item>تم التجاهل</item>
+        <item>السؤال دومًا</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>الموقع</item>
+        <item>شخصي</item>
+        <item>رسائل</item>
+        <item>هاتف</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>البحث عن الموقع التقريبي</item>
+        <item>الموقع بالضبط</item>
+        <item>GPS</item>
+        <item>اهتزاز</item>
+        <item>قراءة الأسماء</item>
+        <item>تعديل الأسماء</item>
+        <item>قراءة سجل المكالمات</item>
+        <item>تعديل المكالمات الأخيرة</item>
+        <item>قراءة التقويم</item>
+        <item>تغيير التقويمات والأحداث</item>
+        <item>‎‫بحث عن شبكات Wi-Fi‬</item>
+        <item>إشعار</item>
+        <item>بحث عن خلايا</item>
+        <item>الاتصال بالهاتف</item>
+        <item>قراءة الرسائل النصية</item>
+        <item>كتابة الرسائل النصية</item>
+        <item>استلام رسائل نصية</item>
+        <item>استلام رسائل الطوارئ</item>
+        <item>استلام MMS</item>
+        <item>استلام دفع WAP</item>
+        <item>إرسال رسائل نصية</item>
+        <item>قراءة ICC SMS</item>
+        <item>كتابة ICC SMS</item>
+        <item>تعديل الضبط</item>
+        <item>رسم في الأعلى</item>
+        <item>الوصول للإشعارات</item>
+        <item>كاميرا</item>
+        <item>تسجيل صوت</item>
+        <item>تشغيل الصوت</item>
+        <item>قراءة الحافظة</item>
+        <item>تعديل الحافظة</item>
+        <item>‎‫تغيير شبكات Wi-Fi‬</item>
+        <item>تغيير ضبط Bluetooth</item>
+        <item>تغيير البيانات</item>
+        <item>إرسال MMS</item>
+        <item>قراءة MMS</item>
+        <item>كتابة MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>الموقع</item>
+        <item>الموقع</item>
+        <item>الموقع</item>
+        <item>اهتزاز</item>
+        <item>قراءة الأسماء</item>
+        <item>تعديل الأسماء</item>
+        <item>قراءة آخر مكالمات</item>
+        <item>تعديل المكالمات الأخيرة</item>
+        <item>قراءة التقويم</item>
+        <item>تعديل التقويم</item>
+        <item>الموقع</item>
+        <item>إرسال الإشعارات</item>
+        <item>الموقع</item>
+        <item>الاتصال بالهاتف</item>
+        <item>قراءة رسائل نصية</item>
+        <item>كتابة رسائل نصية</item>
+        <item>استلام رسائل نصية</item>
+        <item>استلام رسائل نصية</item>
+        <item>استلام MMS</item>
+        <item>استلام رسائل نصية</item>
+        <item>إرسال SMS</item>
+        <item>قراءة رسائل نصية</item>
+        <item>كتابة رسائل نصية</item>
+        <item>تعديل الضبط</item>
+        <item>رسم في الأعلى</item>
+        <item>الوصول للإشعارات</item>
+        <item>كاميرا</item>
+        <item>تسجيل صوت</item>
+        <item>تشغيل الراديو</item>
+        <item>قراءة الحافظة</item>
+        <item>تعديل الحافظة</item>
+        <item>تغيير Wi-Fi</item>
+        <item>تغيير Bluetooth</item>
+        <item>تغيير البيانات</item>
+        <item>إرسال MMS</item>
+        <item>قراءة MMS</item>
+        <item>إنشاء MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>قصير</item>
+        <item>وسيط</item>
+        <item>طويل</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>أبدًا</item>
+        <item>لمحتوى DRM فقط</item>
+        <item>دائمًا</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>عدم استخدام تحقق HDCP أبدًا</item>
+        <item>استخدام تحقق HDCP لمحتوى DRM فقط</item>
+        <item>استخدام تحقق HDCP دائمًا</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>تم إيقاف الصورة المتحركة</item>
+        <item>مقياس الصورة المتحركة ‎.5x</item>
+        <item>مقياس الصورة المتحركة 1x</item>
+        <item>مقياس الصورة المتحركة 1.5x</item>
+        <item>مقياس الصورة المتحركة 2x</item>
+        <item>مقياس الصورة المتحركة 5x</item>
+        <item>مقياس الصورة المتحركة 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>تم إيقاف الصورة المتحركة</item>
+        <item>مقياس الصورة المتحركة ‎.5x</item>
+        <item>مقياس الصورة المتحركة 1x</item>
+        <item>مقياس الصورة المتحركة 1.5x</item>
+        <item>مقياس الصورة المتحركة 2x</item>
+        <item>مقياس الصورة المتحركة 5x</item>
+        <item>مقياس الصورة المتحركة 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>تم إيقاف الصورة المتحركة</item>
+        <item>مقياس الصورة المتحركة ‎.5x</item>
+        <item>مقياس الصورة المتحركة 1x</item>
+        <item>مقياس الصورة المتحركة 1.5x</item>
+        <item>مقياس الصورة المتحركة 2x</item>
+        <item>مقياس الصورة المتحركة 5x</item>
+        <item>مقياس الصورة المتحركة 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>بلا</item>
+        <item>720×480 mdpi</item>
+        <item>1280×720 tvdpi</item>
+        <item>1920×1080 xhdpi</item>
+        <item>1280×720 tvdpi ‎و‎1920×1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>بلا</item>
+        <item>‏Logcat</item>
+        <item>‏Systrace‏ (الرسومات)</item>
+        <item>تكدس المكالمات على glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>إيقاف</item>
+        <item>رسم منطقة القص غير المستطيلة بالأزرق</item>
+        <item>تمييز أوامر الرسم المختبرة بالأخضر</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>إيقاف</item>
+        <item>إظهار كمخطط شريطي</item>
+        <item>إظهار كرسم بياني خطي</item>
+        <item>Run dumpsys gfxinfo in adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>قياسي</item>
+        <item>بلا</item>
+        <item>عملية واحدة كحد أقصى</item>
+        <item>عمليتان كحد أقصى</item>
+        <item>3 عمليات كحد أقصى</item>
+        <item>4 عمليات كحد أقصى</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>‏PPTP VPN</item>
+        <item>‏L2TP/IPSec VPN بمفاتيح مشتركة مسبقًا</item>
+        <item>‏L2TP/IPSec VPN بشهادات</item>
+        <item>‏IPSec VPN المزودة بمفاتيح مشتركة مسبقًا ومصادقة Xauth</item>
+        <item>‏IPSec VPN مع شهادات ومصادقة Xauth</item>
+        <item>‏IPSec VPN مع الشهادات والمصادقة المختلطة</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>تم الفصل</item>
+        <item>فتح VPN</item>
+        <item>اتصال</item>
+        <item>متصل</item>
+        <item>انتهى الوقت</item>
+        <item>غير ناجح</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>السؤال</item>
+        <item>أبدًا</item>
+        <item>دائمًا</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 ثانية</item>
+        <item>دقيقة</item>
+        <item>5 دقائق</item>
+        <item>15 دقيقة</item>
+        <item>ساعة</item>
+        <item>ساعتان</item>
+        <item>التشغيل دومًا</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>‎‫3G ‬فقط</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>إيقاف</item>
+        <item>محلي فقط</item>
+        <item>دولي</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

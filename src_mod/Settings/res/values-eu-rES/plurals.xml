@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Sustatzailea izateko %1$d urrats falta zaizkizu</item>
+        <item quantity="one">Sustatzailea izateko %1$d urrats falta zaizkizu</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Gutxienez %d letra izan behar ditu</item>
+        <item quantity="one">Gutxienez letra bat izan behar du</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Pasahitzak gutxienez %d minuskula izan behar ditu</item>
+        <item quantity="one">Pasahitzak gutxienez letra xehe bat izan behar du</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Pasahitzak gutxienez %d maiuskula izan behar ditu</item>
+        <item quantity="one">Pasahitzak gutxienez maiuskula bat izan behar du</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Gutxienez %d zenbaki izan behar ditu</item>
+        <item quantity="one">Gutxienez zenbaki bat izan behar du</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Gutxienez %d karaktere berezi izan behar ditu</item>
+        <item quantity="one">Gutxienez karaktere berezi bat izan behar du</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Pasahitzak hizkiak ez diren gutxienez %d karaktere izan behar ditu</item>
+        <item quantity="one">Pasahitzak ezin letrak soilik izan</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d aplikaziok jakinarazpenak irakur ditzakete</item>
+        <item quantity="one">%d aplikaziok jakinarazpenak irakur ditzakete</item>
+    </plurals>
+</resources>

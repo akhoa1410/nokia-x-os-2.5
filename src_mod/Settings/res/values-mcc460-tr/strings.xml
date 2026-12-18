@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">"Kablosuz ekranlar bulmak için WLAN'e bağlan"</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN ayarları</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN açılıyor</string>
+    <string name="wifi_stopping">WLAN kapatılıyor</string>
+    <string name="wifi_poor_network_detection_summary">İnternet bağlantısı iyi olmadığı müddetçe WLAN ağını kullanmayın</string>
+    <string name="wifi_scan_always_available_summary">WLAN kapalı olduğunda bile uygulamaların ağ araması yapmasına izin ver</string>
+    <string name="wifi_scan_notify_text_location_on">Konum bilgisi doğruluğunu artırmak ve diğer amaçlar için, uygulamalar WLAN kapalıyken bile yakınlardaki ağları tarayabilir. Bunun olmasını istemiyorsanız her zaman etkin olan Gelişmiş > Tarama özelliğine gidin.</string>
+    <string name="wifi_scan_notify_text_location_off">"Uygulamalar WLAN kapalıyken bile yakınlardaki ağları arayabilir. Bunun olmasını istemiyorsanız Gelişmiş'e gidin."</string>
+    <string name="wifi_setting_sleep_policy_title">"WLAN'ı uyku modunda açık tut"</string>
+    <string name="wifi_suspend_optimizations_summary">"WLAN'e bağlandığınızda pil tasarrufu sağlar"</string>
+    <string name="wifi_access_points">WLAN ağları</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">"WLAN'a bağlan"</string>
+    <string name="wifi_empty_list_wifi_off">"Kullanılabilir ağları görüntülemek için WLAN'ı aç"</string>
+    <string name="wifi_empty_list_wifi_on">WLAN ağları aranıyor…</string>
+    <string name="wifi_empty_list_user_restricted">WLAN ağını düzenleme izniniz yok.</string>
+    <string name="wifi_wps_onstart_pbc">"Router'ınızdaki WLAN Korumalı Kurulum düğmesine basın. Adı WPS olabilir veya şu sembolü taşıyabilir:"</string>
+    <string name="wifi_wps_onstart_pin">"PIN %1$s kodunu WLAN router'ınıza girin. Kurulumun tamamlanması iki dakika kadar sürebilir."</string>
+    <string name="wifi_wps_connected">WLAN ağına bağlanıldı %s</string>
+    <string name="wifi_scan_always_turnon_message">"%1$s, daha doğru bilgiler için, WLAN'e bağlı olmadığınızda bile konumunuzu aramak istiyor.
+
+İzin verilsin mi?"</string>
+    <string name="wifi_skipped_message">Telefonunuzu WLAN bağlantısı olmadan kurmak ciddi veri ücretlerine neden olabilir</string>
+    <string name="wifi_setting_frequency_band_title">WLAN frekans bandı</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">WLAN Direct kullanarak %1$s ağına bağlanılmasın mı?</string>
+    <string name="wifi_tether_checkbox_text">Taşınabilir WLAN erişim noktası</string>
+    <string name="wifi_tether_configure_ap_text">WLAN erişim noktasını ayarla</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s taşınabilir WLAN erişim noktası</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN erişim noktası</string>
+    <string name="status_wifi_mac_address">WLAN MAC adresi</string>
+    <string name="location_network_based">WLAN ve mobil ağ</string>
+    <string name="location_neighborhood_level">Uygulamanın WLAN ve HERE tarafından sunulan şebeke konumlama servisini kullanmasına izin ver.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN çalışıyor</string>
+    <string name="battery_desc_wifi">WLAN tarafından kullanılan pil</string>
+    <string name="battery_sugg_wifi">"Kullanmadığınızda veya ağ kullanılabilir olmadığında WLAN'ı kapatın"</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Uygulama verilerini, WLAN şifrelerini ve diğer ayarları harici sunuculara yedekler</string>
+    <string name="backup_erase_dialog_message">WLAN şifreleriniz, yer imleriniz, diğer ayarlarınız ve uygulama verileriniz ile ilgili yedekleme işlemleri durdurulup, harici sunuculardaki tüm kopyalar da silinsin mi?</string>
+    <string name="wifi_setup_title">WLAN kurulumu</string>
+    <string name="wifi_setup_eap_not_supported">Kurulum sırasında EAP WLAN bağlantısı yapılandıramazsınız. Bu işlemi kurulumu takiben, Ayarlar > Kablosuz &amp; ağlardan yapabilirsiniz.</string>
+    <string name="wifi_setup_description_connected">"Devam etmek için Sonraki'ye basın veya farklı bir WLAN ağına bağlanmak için Geri'ye basın"</string>
+    <string name="data_usage_menu_show_wifi">WLAN veri kullanımını göster</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Arkaplan mobil verilerini kısıtlarsanız bazı uygulama veya servisler WLAN ağına bağlanmadığınız sürece çalışmaz.</string>
+    <string name="data_usage_restrict_background_multiuser">"Arka plan mobil verilerini kısıtlarsanız bazı uygulama veya servisler WLAN ağına bağlanmadığınız sürece çalışmaz.
+
+Bu ayar bu telefondaki tüm kullanıcıları etkiler."</string>
+    <string name="data_usage_metered_body">Mobil erişim noktası olan WLAN ağlarını seçin. Uygulamalar arka planda çalışırken bu ağları kısıtlı olarak kullanabilir ve uygulamalar büyük dosyaları indirmek için bu bağlantıları kullanmadan önce bildirim alabilirsiniz.</string>
+    <string name="data_usage_metered_wifi">WLAN ağları</string>
+    <string name="data_usage_metered_wifi_disabled">"Mobil erişim noktasını seçmek için WLAN'ı açın."</string>
+    <string name="restriction_wifi_config_title">WLAN ve mobil</string>
+    <string name="restriction_wifi_config_summary">WLAN ve mobil ayarlar değişikliklerine izin ver</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN kullanımını gizle</string>
+    <string name="data_usage_menu_show_wifi_show">WLAN veri kullanımını göster</string>
+    <string name="mobile_data_switch_summary">"WLAN kullanılabilir olmadığında çevrimiçi olmak için SIM'lerden birini kullan"</string>
+</resources>

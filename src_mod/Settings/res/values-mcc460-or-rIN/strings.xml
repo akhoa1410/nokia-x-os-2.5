@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">ୱାୟରଲେସ ପ୍ରଦର୍ଶନଗୁଡିକ ସନ୍ଧାନ ପାଇଁ WLAN ସହ ସଂଯୁକ୍ତ କରନ୍ତୁ</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN ସେଟିଂସମୂହ</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN ଟର୍ନ୍ ଅନ୍ କରୁଛି</string>
+    <string name="wifi_stopping">WLAN ଟର୍ନ୍ ଅଫ କରୁଛି</string>
+    <string name="wifi_poor_network_detection_summary">ଯଦି ଭଲ ଇଣ୍ଟର୍ନେଟ୍ ସଂଯୋଗ ନଥାଏ ତେବେ ଏକ WLAN ନେଟୱାର୍କ ବ୍ୟବହାର କରନ୍ତୁ ନାହିଁ</string>
+    <string name="wifi_scan_always_available_summary">WLAN ବନ୍ଦ ଥିବା ବେଳେ ମଧ୍ୟ, ଆପ୍ଲିକେସନ୍‌କୁ ନେଟୱାର୍କ ସନ୍ଧାନ କରିବା ପାଇଁ ଦିଅନ୍ତୁ</string>
+    <string name="wifi_scan_notify_text_location_on">ଅବସ୍ଥାନର ନିର୍ଭୁଲତା ଉନ୍ନତ କରିବା ପାଇଁ ଏବଂ ଅନ୍ୟାନ୍ୟ ବ୍ୟାପାରର ପାଇଁ, କିଛି ଆପ୍ଲିକେସନ ନିକଟରେ ନେଟ୍‌ୱାର୍କ ସ୍କ୍ୟାନ୍‌ କରି ପାରେ, ଏପରିକି ଯେତେବେଳେ WLAN ବନ୍ଧ. ଯଦି ଆପଣ ଏହା କରିବାକୁ ଚାହାନ୍ତି ନାହିଁ, ତେବେ ଉନ୍ନତ > ସର୍ବଦା ସ୍କ୍ୟାନିଂ ଉପଲବ୍ଧତାକୁ ଯାଆନ୍ତୁ.</string>
+    <string name="wifi_scan_notify_text_location_off">ଯେତେବେଳେ ଆପ୍ଲିକେସନ ନେଟ୍‌ୱାର୍କ ନିକଟରେ ଦେଖାଯାଏ ସେତେବେଳେ WLAN ବନ୍ଦ. ଯଦି ଆପଣ ଏହା କରିବାକୁ ଚାହାନ୍ତି ନାହିଁ ତେବେ ଉନ୍ନତକୁ ଯାଆନ୍ତୁ.</string>
+    <string name="wifi_setting_sleep_policy_title">ଶୟନ ସମୟରେ WLAN ଅନ୍ ରଖନ୍ତୁ</string>
+    <string name="wifi_suspend_optimizations_summary">ଯେତେବେଳେ ଆପଣ WLAN ସହ ସଂଯୁକ୍ତ ହେବେ ସେତେବେଳେ ବ୍ୟାଟେରୀ ସଞ୍ଚୟ କରନ୍ତୁ</string>
+    <string name="wifi_access_points">WLAN ନେଟୱାର୍କ</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">WLAN ସଂଯୋଗ କରନ୍ତୁ</string>
+    <string name="wifi_empty_list_wifi_off">ଉପଲବ୍ଧ ନେଟୱାର୍କ ଦେଖିବା ପାଇଁ WLAN ଅନ୍ କରନ୍ତୁ</string>
+    <string name="wifi_empty_list_wifi_on">WLAN ନେଟୱାର୍କ ଗୁଡିକ ପାଇଁ ସନ୍ଧାନ କରୁଛି…</string>
+    <string name="wifi_empty_list_user_restricted">ଆପଣଙ୍କର ଏହି WLAN ନେଟୱାର୍କ ସଂପାଦନ କରିବା ପାଇଁ ଅନୁମତି ନାହିଁ.</string>
+    <string name="wifi_wps_onstart_pbc">ଆପଣଙ୍କର ରାଉଟର ଉପରେ WLAN ସୁରକ୍ଷିତ ସେଟ ଅପ୍ ବଟନ୍‌ ଚାପନ୍ତୁ. ଏହା WPS କିମ୍ୱା ସଙ୍କେତ ଧାରଣ ହୋଇ ପାରେ:</string>
+    <string name="wifi_wps_onstart_pin">ପ୍ରବେଶ କରାନ୍ତୁ %1$s ଏହି PIN ଆପଣଙ୍କର WLAN ରାଉଟରରେ. ଏହି ସେଟ୍ଅପ୍ ସଂପୂର୍ଣ୍ଣ ହେବା ପାଇଁ ଦୁଇ ମିନିଟ୍ ସମୟ ନେଇପାରେ.</string>
+    <string name="wifi_wps_connected">WLAN ନେଟୱାର୍କ୍ %s ସଂଯୋଜିତ ହେଉଛି</string>
+    <string name="wifi_scan_always_turnon_message">"ଉତ୍ତମ ସଠିକତା ପାଇଁ, %1$s ଆପଣଙ୍କର WLAN ସହିତ ସଂଯୋଗ ନ କରନ୍ତି, ଏପରିକି ଯେତେବେଳେ ଆପଣ ଅବସ୍ଥାନ ପାଇଁ ସନ୍ଧାନ କରିବକୁ ଚାହେଁ.
+
+ଏହା ଠିକ୍ ଅଛି?"</string>
+    <string name="wifi_skipped_message">ଗୋଟିଏ WLAN ସଂଯୋଗ ଛଡା ଆପଣଙ୍କର ଫୋନ୍‌ ସେଟ୍‌ ଅପ୍‌ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ତଥ୍ୟ ଚାର୍ଜ୍ୟ ହୋଇ ଉଠିପାରେ</string>
+    <string name="wifi_setting_frequency_band_title">WLAN ଫ୍ରିକ୍ୟୁଏନ୍ସି ବ୍ୟାଣ୍ଡ</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">WLAN Direct ବ୍ୟବହାର କରି %1$s ସହିତ ସଂଯୋଗ କରନ୍ତୁ ନାହିଁ?</string>
+    <string name="wifi_tether_checkbox_text">ପୋଟେବଲ WLAN ହଟ୍‌ସ୍ପଟ୍</string>
+    <string name="wifi_tether_configure_ap_text">WLAN ହଟ୍‌ସ୍ପଟ୍ ସେଟ୍‌ କରନ୍ତୁ</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s ପୋଟେବଲ WLAN ହଟ୍‌ସ୍ପଟ୍</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN ହଟ୍‌ସ୍ପଟ୍</string>
+    <string name="status_wifi_mac_address">WLAN MAC ଠିକଣା</string>
+    <string name="location_network_based">WLAN ଏବଂ ମୋବାଇଲ୍ ନେଟ୍‌ୱାର୍କ୍</string>
+    <string name="location_neighborhood_level">ଆପ୍ଲିକେସନ୍‌କୁ ଅବସ୍ଥାନିକ WLAN ଏବଂ HERE ଦ୍ୱାରା ପ୍ରଦାନ କରାଯାଇଥିବା ନେଟୱାର୍କ ଅବସ୍ଥାନିକ ବ୍ୟବହାର କରିବାକୁ ଦିଅନ୍ତୁ.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN ଚାଲୁଛି</string>
+    <string name="battery_desc_wifi">WLAN ଦ୍ଵାରା ବ୍ୟାଟେରୀ ବ୍ୟବହୃତ ହୋଇଛି</string>
+    <string name="battery_sugg_wifi">ଯେତେବେଳେ ନେଟୱାର୍କ ଉପଲବ୍ଧ ନାହିଁ କିମ୍ବା ଆପଣ ବ୍ୟବହାର କରୁନାହାନ୍ତି WLAN ଅଫ୍ କରନ୍ତୁ</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">ବର୍ହିଗମଣ ସର୍ଭାର ପାଇଁ ଆପ୍ଲିକେସନ୍‌ ଡାଟା, WLAN ପାସୱାର୍ଡଗୁଡିକ, ଏବଂ ଅନ୍ୟାନ୍ୟ ସେଟିଂ ବ୍ୟାକଅପ୍‌ କରନ୍ତୁ</string>
+    <string name="backup_erase_dialog_message">ଆପଣଙ୍କର WLAN ପାସୱାର୍ଡ, ବୁକ୍‌ମାର୍କ, ଅନ୍ୟାନ୍ୟ ସେଟିଂ ଏବଂ ଆପ୍ଲିକେସନ୍‌ ଡାଟା ବ୍ୟାକ୍‌ ଅପ୍‌ ନେବା ବନ୍ଧ କରନ୍ତୁ, ତାହା ସହିତ ବାହାର ସର୍ଭରରେ ଥିବା ସମସ୍ତ କପି ବିଲୋପ କରିବେ?</string>
+    <string name="wifi_setup_title">WLAN ସେଟ୍ ଅପ୍</string>
+    <string name="wifi_setup_eap_not_supported">ଆପଣ ସେଟ୍‌ ଅପ୍‌ ସମୟରେ ଗୋଟିଏ EAP WLAN ସଂଯୋଗ ବିନ୍ୟାସିକରଣ କରିପାରିବେ ନାହିଁ. ସେଟ ଅପ୍‌ କରିବା ପରେ, ଆପଣ ସେଟିଂ ମଧ୍ୟରେ ତାହା କରି ପାରନ୍ତି ୱାୟାର୍‌ଲେସ୍ > ନେଟ୍‌ୱାର୍କ୍‌ଗୁଡିକ.</string>
+    <string name="wifi_setup_description_connected">ପରବର୍ତ୍ତୀ ଜାରିରଖିବା ପାଇଁ ଏକ ଭିନ୍ନ WLAN ନେଟ୍‌ୱାର୍କ ସଂଯୋଗ କରି ଟ୍ୟାପ୍‌ କରନ୍ତୁ</string>
+    <string name="data_usage_menu_show_wifi">WLAN ର ଡାଟା ବ୍ୟବହାର ଦେଖନ୍ତୁ</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">ଯଦି ଆପଣ ପୃଷ୍ଠପଟ ମୋବାଇଲ୍ ଡାଟା ପ୍ରତିବନ୍ଧ କରିଛନ୍ତି, କିଛି ଆପ୍ଲିକେସନ୍ ଏବଂ ସେବାଗୁଡିକ ଆପଣ ଏକ WLAN ନେଟ୍‌ୱାର୍କ୍‌କୁ ନଯିବା ପର୍ଯ୍ୟନ୍ତ ସଂଯୋଗ କରିପାରିବେ ନାହିଁ.</string>
+    <string name="data_usage_restrict_background_multiuser">"ଯଦି ଆପଣ ପୃଷ୍ଠପଟ ମୋବାଇଲ୍ ଡାଟା ପ୍ରତିବନ୍ଧ କରିବେ, କିଛି ଆପ୍ଲିକେସନ୍ ଏବଂ ସେବାଗୁଡିକ କାର୍ଯ୍ୟ କରିବ ନାହିଁ ଯେପର୍ଯ୍ୟନ୍ତ ଆପଣ ଏକ WLAN ନେଟ୍‌ୱାର୍କ୍‌କୁ ସଂଯୋଗ ନହୋଇଛନ୍ତି.
+
+ଏହି ସେଟିଂ ଏହି ଫୋନ୍‌ରେ ସମସ୍ତ ଉପଭୋକ୍ତାଗଣଙ୍କୁ ପ୍ରଭାବିତ କରେ."</string>
+    <string name="data_usage_metered_body">ମୋବାଇଲ ହଟସ୍ପଟ ରେ ଯେଉଁ WLAN ନେଟ୍‌ୱାର୍କ ନିର୍ବାଚନ କରନ୍ତୁ. ଆପ୍ଲିକେସନ୍‌ ତାହାର ପୃଷ୍ଟଭୂମି ଚଳମାନ ଯେତେବେଳେ ଏହି ନେଟ୍‌ୱାର୍କ ବ୍ୟବହାରରୁ ଅବରୋଧ ହୋଇପାରେ, ଏବଂ ଆପ୍ଲିକେସନ୍ ରୁ ବଡ ଫାଇଲ୍ ଡାଉନ୍‌ଲୋଡ କରିବା ପାଇଁ ଏହି ସଂଯୋଗ ବ୍ୟବହାର କରିବା ପୂର୍ବରୁ ଆପଣ ଗୋଟିଏ ବିଜ୍ଞପ୍ତି ପାଇ ପାରନ୍ତି.</string>
+    <string name="data_usage_metered_wifi">WLAN ନେଟୱାର୍କ</string>
+    <string name="data_usage_metered_wifi_disabled">ଏକ ମୋବାଇଲ୍ ହଟ୍‌ସ୍ପଟ୍ ଚୟନ କରିବାକୁ, WLAN ଅନ୍ କରନ୍ତୁ.</string>
+    <string name="restriction_wifi_config_title">WLAN ଏବଂ ମୋବାଇଲ୍</string>
+    <string name="restriction_wifi_config_summary">WLAN ଏବଂ ମୋବାଇଲ୍ ସେଟିଂଗୁଡିକରେ ପରିବର୍ତ୍ତନ ପାଇଁ ଅନୁମତି ଦିଅନ୍ତୁ</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN ବ୍ୟବହାର ଲୁକାନ୍ତୁ</string>
+    <string name="data_usage_menu_show_wifi_show">WLAN ର ଡାଟା ବ୍ୟବହାର ଦେଖନ୍ତୁ</string>
+    <string name="mobile_data_switch_summary">ଯେତେବେଳେ କୌଣସି WLAN ଉପଲବ୍ଧ ନଥାଏ ସେତେବେଳେ ଆପଣଙ୍କର SIMଗୁଡିକୁ ବ୍ୟବହାର କରି ଅନ୍‌ଲାଇନ୍‌କୁ ଯାଆନ୍ତୁ</string>
+</resources>

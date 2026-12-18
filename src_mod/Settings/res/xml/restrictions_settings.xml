@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/restrictions_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:settings="http://schemas.android.com/apk/res/com.android.settings">
+    <PreferenceCategory android:title="@string/restrictAppUsage" android:key="appUsage" />
+    <com.android.settings.WrappingSwitchPreference android:persistent="true" android:title="@string/enableRestrictions" android:key="enableRestrictions" />
+    <Preference android:persistent="true" android:title="@string/changePasscode" android:key="changePasscode" />
+    <PreferenceCategory android:title="@string/askAppCode" android:key="askCode" />
+    <com.android.settings.WrappingSwitchPreference android:persistent="true" android:title="@string/launchingStore" android:key="launchstore_code_required" />
+    <com.android.settings.WrappingSwitchPreference android:persistent="true" android:title="@string/niap" android:key="niap_code_required" />
+</PreferenceScreen>

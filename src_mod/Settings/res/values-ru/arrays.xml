@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="timezone_filters">
+        <item>Америка</item>
+        <item>Европа</item>
+        <item>Африка</item>
+        <item>Азия</item>
+        <item>Австралия</item>
+        <item>Тихий океан</item>
+        <item>Все</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 секунд</item>
+        <item>30 секунд</item>
+        <item>1 минута</item>
+        <item>2 минуты</item>
+        <item>5 минут</item>
+        <item>10 минут</item>
+        <item>30 минут</item>
+    </string-array>
+    <string-array name="dream_timeout_entries">
+        <item>Никогда</item>
+        <item>15 сек.</item>
+        <item>30 сек.</item>
+        <item>1 мин.</item>
+        <item>2 мин.</item>
+        <item>5 мин.</item>
+        <item>10 мин.</item>
+        <item>30 мин.</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Немедленно</item>
+        <item>5 секунд</item>
+        <item>15 секунд</item>
+        <item>30 секунд</item>
+        <item>1 минута</item>
+        <item>2 минуты</item>
+        <item>5 минут</item>
+        <item>10 минут</item>
+        <item>30 минут</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Мелкий</item>
+        <item>Обычн.</item>
+        <item>Крупный</item>
+        <item>Оч. крупный</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Очень медленная</item>
+        <item>Медленная</item>
+        <item>Обычн.</item>
+        <item>Быстрая</item>
+        <item>Быстрее</item>
+        <item>Очень быстрая</item>
+        <item>Супербыстрая</item>
+        <item>Сверхбыстрая</item>
+        <item>Самая быстрая</item>
+    </string-array>
+    <string-array name="tts_pitch_entries">
+        <item>Очень низкий</item>
+        <item>Низкий</item>
+        <item>Обычный</item>
+        <item>Высокий</item>
+        <item>Очень высокий</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Поиск</item>
+        <item>Подключение</item>
+        <item>Вход</item>
+        <item>Поиск IP-адреса</item>
+        <item>Подключено</item>
+        <item>Приостан.</item>
+        <item>Отключение</item>
+        <item>Отключено</item>
+        <item>Неудачно</item>
+        <item>Заблокирован</item>
+        <item>Плохое соедин.</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Поиск</item>
+        <item>Подключение к %1$s…</item>
+        <item>Вход в %1$s…</item>
+        <item>Поиск IP-адреса в сети %1$s…</item>
+        <item>Подключено к %1$s</item>
+        <item>Приостан.</item>
+        <item>Отключение от %1$s…</item>
+        <item>Отключено</item>
+        <item>Неудачно</item>
+        <item>Заблокирован</item>
+        <item>Плохое соедин.</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_wps_setup">
+        <item>Push-кнопка</item>
+        <item>PIN-код с обнаруженного устройства</item>
+        <item>PIN-код этого устройства</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Подключено</item>
+        <item>Гость</item>
+        <item>Неудачно</item>
+        <item>Доступен</item>
+        <item>Вне зоны</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 минуты</item>
+        <item>5 минут</item>
+        <item>1 час</item>
+        <item>Никогда</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Плохое</item>
+        <item>Приемл.</item>
+        <item>Хорошее</item>
+        <item>Отличное</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Всегда</item>
+        <item>Только при зарядке</item>
+        <item>Никогда (увелич. трафик)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Всегда</item>
+        <item>Только при зарядке</item>
+        <item>Никогда</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Авто</item>
+        <item>Только 5 ГГц</item>
+        <item>Только 2,4 ГГц</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Время использ.</item>
+        <item>Запуски</item>
+        <item>Приложение</item>
+    </string-array>
+    <string-array name="wifi_eap_entries">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Нет</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Нет</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Статич.</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Нет</item>
+        <item>Вручную</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Выкл.</item>
+        <item>Оповещ.</item>
+        <item>Вибрация</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Нет</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP или CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Не задано</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>Нет</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Память тел.</item>
+        <item>Карта памяти</item>
+        <item>По выбору системы</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Разрешено</item>
+        <item>Игнор.</item>
+        <item>Всегда спрашивать</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Местоположение</item>
+        <item>Личное</item>
+        <item>Сообщения</item>
+        <item>Телефон</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>поиск приблизит. местополож.</item>
+        <item>точное местополож.</item>
+        <item>GPS</item>
+        <item>вибрация</item>
+        <item>чтение контактов</item>
+        <item>измен. конт.</item>
+        <item>Чтение журн. выз.</item>
+        <item>Изм. недавн. выз.</item>
+        <item>чтение календ.</item>
+        <item>изменение календарей и событий</item>
+        <item>Поиск сетей Wi-Fi</item>
+        <item>уведомление</item>
+        <item>поиск соты</item>
+        <item>вызов тел.</item>
+        <item>чтение SMS</item>
+        <item>создание SMS</item>
+        <item>получение SMS</item>
+        <item>получение экстр. сообщений</item>
+        <item>получение MMS</item>
+        <item>получ. push-сообщ. WAP</item>
+        <item>отправка SMS</item>
+        <item>чтение SMS ICC</item>
+        <item>создание SMS ICC</item>
+        <item>изменение парам.</item>
+        <item>рисование поверх</item>
+        <item>доступ к уведомлениям</item>
+        <item>Камера</item>
+        <item>запись звука</item>
+        <item>воспр. звука</item>
+        <item>чтение буфера</item>
+        <item>измен. буфера</item>
+        <item>изменение сетей Wi-Fi</item>
+        <item>изменение параметров BT</item>
+        <item>изменение данных</item>
+        <item>отправка MMS</item>
+        <item>чтение MMS</item>
+        <item>создание MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Местоположение</item>
+        <item>Местоположение</item>
+        <item>Местоположение</item>
+        <item>Вибрация</item>
+        <item>Чтение конт.</item>
+        <item>Измен. конт.</item>
+        <item>Чтение недавн. выз.</item>
+        <item>Изм. недавн. выз.</item>
+        <item>Чит. календарь</item>
+        <item>Изм. календарь</item>
+        <item>Местоположение</item>
+        <item>Отправка уведомл.</item>
+        <item>Местоположение</item>
+        <item>Вызов тел.</item>
+        <item>Чтение SMS</item>
+        <item>Создание SMS</item>
+        <item>Получение SMS</item>
+        <item>Получение SMS</item>
+        <item>Получ. MMS</item>
+        <item>Получение SMS</item>
+        <item>Отпр. SMS</item>
+        <item>Чтение SMS</item>
+        <item>Создание SMS</item>
+        <item>Измен. парам.</item>
+        <item>Рисов. поверх</item>
+        <item>Доступ к уведомл.</item>
+        <item>Камера</item>
+        <item>Запись звука</item>
+        <item>Воспр. звук</item>
+        <item>Чтение буфера</item>
+        <item>Измен. буфера</item>
+        <item>Измен. Wi-Fi</item>
+        <item>Измен. Bluetooth</item>
+        <item>Изм. данных</item>
+        <item>Отпр. MMS</item>
+        <item>Чтение MMS</item>
+        <item>Созд. MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Короткая</item>
+        <item>Средний</item>
+        <item>Долгий</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Никогда</item>
+        <item>Только содерж. DRM</item>
+        <item>Всегда</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Не исп. проверку HDCP</item>
+        <item>Проверка HDCP только для содерж. DRM</item>
+        <item>Всегда исп. проверку HDCP</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Анимация выкл.</item>
+        <item>Скорость аним. 0,5x</item>
+        <item>Скорость аним. 1x</item>
+        <item>Скорость аним. 1,5x</item>
+        <item>Скорость аним. 2x</item>
+        <item>Скорость аним. 5x</item>
+        <item>Скорость аним. 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Анимация выкл.</item>
+        <item>Скорость аним. 0,5x</item>
+        <item>Скорость аним. 1x</item>
+        <item>Скорость аним. 1,5x</item>
+        <item>Скорость аним. 2x</item>
+        <item>Скорость аним. 5x</item>
+        <item>Скорость аним. 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Анимация выкл.</item>
+        <item>Скорость аним. 0,5x</item>
+        <item>Скорость аним. 1x</item>
+        <item>Скорость аним. 1,5x</item>
+        <item>Скорость аним. 2x</item>
+        <item>Скорость аним. 5x</item>
+        <item>Скорость аним. 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Нет</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi и 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Нет</item>
+        <item>Logcat</item>
+        <item>Systrace (графика)</item>
+        <item>Стек выз. на glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Выкл.</item>
+        <item>Рис. непрямоуг. обл. обрезки синим</item>
+        <item>Выдел. протест. команды рис. зеленым</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Выкл.</item>
+        <item>Показать как гистограмму</item>
+        <item>Показать как линейный график</item>
+        <item>Запуск dumpsys gfxinfo в adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Станд.</item>
+        <item>Нет</item>
+        <item>Макс. 1 процесс</item>
+        <item>Макс. 2 процесса</item>
+        <item>Макс. 3 процесса</item>
+        <item>Макс. 4 процесса</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>VPN PPTP</item>
+        <item>VPN L2TP/IPSec с общими ключами</item>
+        <item>VPN L2TP/IPSec с сертификатами</item>
+        <item>VPN IPSec с общими ключами и аутентификацией Xauth</item>
+        <item>VPN IPSec с сертификатами и аутентифик. Xauth</item>
+        <item>VPN IPSec с сертификатами и гибридной аутентифик.</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Отключено</item>
+        <item>Открытие VPN</item>
+        <item>Подключение</item>
+        <item>Подключено</item>
+        <item>Тайм-аут</item>
+        <item>Неудачно</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Спраш.</item>
+        <item>Никогда</item>
+        <item>Всегда</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 секунд</item>
+        <item>1 минута</item>
+        <item>5 минут</item>
+        <item>15 минут</item>
+        <item>1 час</item>
+        <item>2 часа</item>
+        <item>Всегда вкл.</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Только 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Выкл.</item>
+        <item>Только национальные</item>
+        <item>Международные</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

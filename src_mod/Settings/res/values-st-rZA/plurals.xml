@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Jwale o mehatong e %1$d hore o be mohlahisi</item>
+        <item quantity="one">Jwale o mohatong o %1$d hore o be mohlahisi</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Phasewete ya hao e tlameha ho ba le diletere tse bonyane %d</item>
+        <item quantity="one">Phasewete ya hao e tlameha ho ba letere e 1</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Phasewete ya hao e hloka bonyanye ditlhaku tse %d tse nyane</item>
+        <item quantity="one">Phasewete ya hao e tlameha ho ba le tlhaku e bonyane 1 e nyane</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Phasewete ya hao e tlameha ho ba le diletere tse bonyane %d tse kgolo</item>
+        <item quantity="one">Phasewete ya hao e tlameha ho ba le tlhaku e bonyane 1 e kgolo</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Phasewete ya hao e tlameha ho ba le ditlhaku tse bonyane %d</item>
+        <item quantity="one">Phasewete e tlameha ho ba bonyane palo e 1</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Phasewete ya hao e tlameha ho ba le ditlhaku tse bonyane %d</item>
+        <item quantity="one">Phasewete ya hao e tlameha ho ba le tlhaku e bonyane 1 e kgethehileng</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Phasewete ya hao e hloka bonyane tlhaku tse %dtse seng diletere</item>
+        <item quantity="one">Phasewete ya hao ha e lokele ho ba diletere kaofela</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">Ditshebediso tse %d di ka bala ditsebiso</item>
+        <item quantity="one">Tshebediso ya %d e ka bala ditsebiso</item>
+    </plurals>
+</resources>

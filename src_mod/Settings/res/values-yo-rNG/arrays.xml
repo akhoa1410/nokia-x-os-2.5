@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>Ìṣj-àáy 15</item>
+        <item>Ìṣj-àáy 30</item>
+        <item>Ìṣẹ́jú 1</item>
+        <item>Ìṣẹ́jú 2</item>
+        <item>Ìṣẹ́jú 5</item>
+        <item>Ìṣẹ́jú 10</item>
+        <item>Ìṣẹ́jú 30</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Lẹ́sẹ̀kẹsẹ̀</item>
+        <item>Ìṣẹ́jú-àáyá 5</item>
+        <item>Ìṣj-àáy 15</item>
+        <item>Ìṣj-àáy 30</item>
+        <item>Ìṣẹ́jú 1</item>
+        <item>Ìṣẹ́jú 2</item>
+        <item>Ìṣẹ́jú 5</item>
+        <item>Ìṣẹ́jú 10</item>
+        <item>Ìṣẹ́jú 30</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Kéker</item>
+        <item>Déédé</item>
+        <item>Nlá</item>
+        <item>Nlá gidi</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Fífalẹ̀ gan-an</item>
+        <item>Falẹ̀</item>
+        <item>Déédé</item>
+        <item>Yára</item>
+        <item>Yíyára síwájú síi</item>
+        <item>Yíyára gan-an</item>
+        <item>Ṣe kánkán</item>
+        <item>Ṣe kánkán gidi</item>
+        <item>Yíyára jùlọ</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Nwá</item>
+        <item>Nso pọ̀</item>
+        <item>Nbuwọ́lù wọlé</item>
+        <item>Nwá adirẹsi IP</item>
+        <item>Ti so pọ̀</item>
+        <item>Ti dúró fún ìgbà díẹ̀</item>
+        <item>Ngé àsopọ̀</item>
+        <item>Ti yọkúrò ni ìsopọ̀</item>
+        <item>Kò yọrí sí rere</item>
+        <item>Ti dènà</item>
+        <item>Àsopọ̀ búburú</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Nwá</item>
+        <item>Ńsopọ̀ mọ́ %1$s…</item>
+        <item>Ńbl lti wl sí %1$s…</item>
+        <item>Nwá adirẹsi IP láti %1$s…</item>
+        <item>Ti sopọ̀ mọ́ %1$s</item>
+        <item>Ti dúró fún ìgbà díẹ̀</item>
+        <item>Ńgé àsopọ̀ láti %1$s…</item>
+        <item>Ti yọkúrò ni ìsopọ̀</item>
+        <item>Kò yọrí sí rere</item>
+        <item>Ti dènà</item>
+        <item>Àsopọ̀ búburú</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Ti so pọ̀</item>
+        <item>Ti pèwá</item>
+        <item>Kò yọrí sí rere</item>
+        <item>Wà</item>
+        <item>Kò sí nítòsí</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>Ìṣẹ́jú 2</item>
+        <item>Ìṣẹ́jú 5</item>
+        <item>Wákàtí 1</item>
+        <item>Láíláí</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Àìdr</item>
+        <item>Ìfrd</item>
+        <item>Dára</item>
+        <item>Dídára gidi</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Nígbà gbogbo</item>
+        <item>Bí ó bá ngba agbára nìkan</item>
+        <item>Láíláí máṣe (ṣàfikún data lílò)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Nígbà gbogbo</item>
+        <item>Bí ó bá ngba agbára nìkan</item>
+        <item>Láíláí</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Àìfọw</item>
+        <item>5 GHz nìkan</item>
+        <item>2.4 GHz nìkan</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Iye àkókò ìmúlò</item>
+        <item>Òhùnkà bíbẹ̀rẹ̀</item>
+        <item>Ork ohèlò</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Òfo</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Òfo</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Lójúkan</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Òfo</item>
+        <item>Àfọwọ́yí</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Pípa</item>
+        <item>Ìtanj</item>
+        <item>Gbọ̀n</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Òfo</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP tb CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Àìṣàpèjúwe</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Ìrántí fóònù</item>
+        <item>Káàdì ìránt</item>
+        <item>Jẹ́ kí ẹ̀rọ yàn án</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Ti gbly</item>
+        <item>Ti fòdá</item>
+        <item>Bèèrè nígbà gbogbo</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Ipò</item>
+        <item>Ti ara ẹni</item>
+        <item>Fífiránṣẹ</item>
+        <item>Fóònù</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>ṣàwárí ipò rẹ tó súnmọ́ jùlọ</item>
+        <item>ipò ní pàtó</item>
+        <item>GPS</item>
+        <item>gbọ̀n</item>
+        <item>awọn olùbásọ̀rọ̀ tí a ti kà</item>
+        <item>ṣàtúnkọ awọn olùbásọ̀rọ̀</item>
+        <item>Ka àkọsíl ìpè</item>
+        <item>Ṣàtúnkọ ìpè àìpẹ́</item>
+        <item>ka kàlẹ́ndà</item>
+        <item>yí awọn kálẹ́ndà ati ìṣẹ̀lẹ̀ padà</item>
+        <item>Wá nẹtiwọki Wi-Fi</item>
+        <item>ìwífúnni</item>
+        <item>àwákiri sẹẹli</item>
+        <item>fóònù ìpè</item>
+        <item>ka awọn ìfọ̀rọ̀ránṣẹ</item>
+        <item>kọ ìfọ̀rọ̀ránṣẹ</item>
+        <item>gba awọn ìfọ̀rọ̀ránṣẹ wọlé</item>
+        <item>gba awọn ìfiránṣẹ pàjáwìrì wọlé</item>
+        <item>gba MMS wọlé</item>
+        <item>gba títari WAP wọlé</item>
+        <item>fi awọn ìfọ̀rọ̀ránṣẹ ránṣẹ</item>
+        <item>ka ICC SMS</item>
+        <item>kọ ICC SMS</item>
+        <item>ṣàtúnṣe awọn ètò</item>
+        <item>yàá sí òké</item>
+        <item>awọn ìwífúnni wíwọlé</item>
+        <item>Kamẹra</item>
+        <item>gba ohùn sílẹ̀</item>
+        <item>mú ohùn ṣiṣẹ́</item>
+        <item>ka àtẹ àdàkọ</item>
+        <item>ṣàtúnkọ àtẹ àdàkọ</item>
+        <item>yí awọn nẹtiwọki Wi-Fi padà</item>
+        <item>yí awọn ètò Bluetooth padà</item>
+        <item>àyípadà data</item>
+        <item>fi MMS ránṣẹ</item>
+        <item>ka MMS</item>
+        <item>kọ MMs</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Ipò</item>
+        <item>Ipò</item>
+        <item>Ipò</item>
+        <item>Gbọ̀n</item>
+        <item>Ka àwn olbsrọ</item>
+        <item>Ṣàtnkọ olùbsr</item>
+        <item>Ka ìpè àìpẹ́</item>
+        <item>Ṣàtúnkọ ìpè àìpẹ́</item>
+        <item>Ka kàlẹ́ndà</item>
+        <item>Ṣàtk kàlẹ́ndà</item>
+        <item>Ipò</item>
+        <item>Fi ìwífúnni ránṣẹ</item>
+        <item>Ipò</item>
+        <item>Fóònù ìpè</item>
+        <item>Ka ọ̀rọ̀ ìfiránṣẹ́</item>
+        <item>Kọ́ ọ̀rọ̀ ìfiránṣẹ́</item>
+        <item>Gba àkọránṣẹ wọlé</item>
+        <item>Gba àkọránṣẹ wọlé</item>
+        <item>Gba MMS wọl</item>
+        <item>Gba àkọránṣẹ wọlé</item>
+        <item>Rán SMS</item>
+        <item>Ka ọ̀rọ̀ ìfiránṣẹ́</item>
+        <item>Kọ́ ọ̀rọ̀ ìfiránṣẹ́</item>
+        <item>Ṣàtúnṣe ètò</item>
+        <item>Yà sí òké</item>
+        <item>Ìwífúnni fún ìwọlé</item>
+        <item>Kamẹra</item>
+        <item>Gba ohùn sílẹ̀</item>
+        <item>Mú ohùn ṣṣ</item>
+        <item>Ka àtẹ àdàkọ</item>
+        <item>Ṣàtk àtẹ àdàkọ</item>
+        <item>Àyípad Wi-Fi</item>
+        <item>Àyípad Bluetooth</item>
+        <item>Àyípad data</item>
+        <item>Rán MMS</item>
+        <item>Ka MMS</item>
+        <item>Ṣẹ̀dá MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Kúkúrú</item>
+        <item>Níwọ̀nba</item>
+        <item>Gígùn</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Láíláí</item>
+        <item>Fún àkóónú DRM nìkan</item>
+        <item>Nígbà gbogbo</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Máṣe lo àyẹ̀wò HDCP</item>
+        <item>Lo àyẹ̀wò HDCP fún àkóónú DRM nìkan</item>
+        <item>Lo àyẹ̀wò HDCP nígbàgbogbo</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Ohun ìdánilárayá ní pípa</item>
+        <item>Ìdíwọn ohun ìdánilárayá .5x</item>
+        <item>Ìdíwọn ohun ìdánilárayá 1x</item>
+        <item>Ìdíwọn ohun ìdánilárayá 1.5x</item>
+        <item>Ìdíwọn ohun ìdánilárayá 2x</item>
+        <item>Ìdíwọn ohun ìdánilárayá 5x</item>
+        <item>Ìdíwọn ohun ìdánilárayá 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Ohun ìdánilárayá ní pípa</item>
+        <item>Ìdíwọn ohun ìdánilárayá .5x</item>
+        <item>Ìdíwọn ohun ìdánilárayá 1x</item>
+        <item>Ìdíwọn ohun ìdánilárayá 1.5x</item>
+        <item>Ìdíwọn ohun ìdánilárayá 2x</item>
+        <item>Ìdíwọn ohun ìdánilárayá 5x</item>
+        <item>Ìdíwọn ohun ìdánilárayá 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Ohun ìdánilárayá ní pípa</item>
+        <item>Ìdíwọn ohun ìdánilárayá .5x</item>
+        <item>Ìdíwọn ohun ìdánilárayá 1x</item>
+        <item>Ìdíwọn ohun ìdánilárayá 1.5x</item>
+        <item>Ìdíwọn ohun ìdánilárayá 2x</item>
+        <item>Ìdíwọn ohun ìdánilárayá 5x</item>
+        <item>Ìdíwọn ohun ìdánilárayá 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Òfo</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi ati 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Òfo</item>
+        <item>Logcat</item>
+        <item>Systrace (àwòràn)</item>
+        <item>Òkìtì ìpè wà ní glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Pípa</item>
+        <item>Fàwọ̀ bulu ya àyè àgkr àìṣeonígmẹrn</item>
+        <item>Fi àwọ ewé kun ìpàṣẹ àwrn tí a dánw</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Pípa</item>
+        <item>Fihàn bíi àwòrán afìyàtọ̀hàn</item>
+        <item>Fihàn bíi àwòrán ìwọ̀n onílà</item>
+        <item>Mú dumpsys gfxinfo in adb shell ṣiṣẹ́</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Déédé</item>
+        <item>Òfo</item>
+        <item>Ó pọ̀ jù, ìlànà 1</item>
+        <item>Ó pọ̀ jù, ìlànà 2</item>
+        <item>Ó pọ̀ jù, ìlànà 3</item>
+        <item>Ó pọ̀ jù, ìlànà 4</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN pẹ̀lú awọn kọ́kọ́rọ́ tí a ti ṣàjọpín</item>
+        <item>L2TP/IPSec VPN pẹ̀lú awọn ìwé-ẹ̀rí</item>
+        <item>IPSec VPN pẹ̀lú kọ́kọ́rọ́ àpíntẹ́lẹ̀ ati ìmúdánilójú Xauth</item>
+        <item>IPSec VPN pẹ̀lú ìwé-ẹ̀rí ati ìmúdánilójú Xauth</item>
+        <item>IPSec VPN pẹ̀lú ìwé-ẹ̀rí ati ìmúdánilójú àdàpọ̀</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Ti yọkúrò ni ìsopọ̀</item>
+        <item>Nṣí VPN</item>
+        <item>Nso pọ̀</item>
+        <item>Ti so pọ̀</item>
+        <item>Àkókò-to</item>
+        <item>Kò yọrí sí rere</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Bèèrè</item>
+        <item>Láíláí</item>
+        <item>Nígbà gbogbo</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>Ìṣj-àáy 15</item>
+        <item>Ìṣẹ́jú 1</item>
+        <item>Ìṣẹ́jú 5</item>
+        <item>Ìṣẹ́jú 15</item>
+        <item>Wákàtí 1</item>
+        <item>Wákàtí 2</item>
+        <item>Ni títàn nígbà gbogbo</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>3G nìkan</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Pípa</item>
+        <item>Ti orílẹ̀-èdè nìkan</item>
+        <item>Ti òkèèrè</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

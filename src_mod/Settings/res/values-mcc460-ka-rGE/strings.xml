@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">უსადენო ეკრანების მოსაძებნად ჩართეთ WLAN</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN პარამეტრები</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN-ის ჩართვა</string>
+    <string name="wifi_stopping">WLAN-ის გამორთვა</string>
+    <string name="wifi_poor_network_detection_summary">არ გამოიყენოთ WLAN ქსელი, თუ მას არ აქვს კარგი ინტერნეტ-კავშირი</string>
+    <string name="wifi_scan_always_available_summary">ჰქონდეს პროგრამებს ქსელების ძებნის ნება, მაშინაც კი, როცა WLAN გამორთულია</string>
+    <string name="wifi_scan_notify_text_location_on">ლოკაციის სიზუსტის გაუმჯობესებისა და სხვა მიზნებისთვის, ზოგიერთმა პროგრამამ შეიძლება მოძებნოს ახლომდებარე ქსელები, მაშინაც კი, როცა WLAN გამორთულია. თუ არ გსურთ, რომ ასე მოხდეს, აირჩიეთ: გაფართოებული > ძებნის შესაძლებლობა მუდამ იყოს.</string>
+    <string name="wifi_scan_notify_text_location_off">პროგრამებმა შეიძლება მოძებნოს ახლო ქსელები, თუ WLAN გამორთულია. თუ ეს არ გსურთ, გახსენით „გაფართოებული“.</string>
+    <string name="wifi_setting_sleep_policy_title">ჩართული დატოვეთ WLAN ძილის დროს</string>
+    <string name="wifi_suspend_optimizations_summary">დაზოგეთ ენერგია, როცა დაკავშირებულია WLAN</string>
+    <string name="wifi_access_points">WLAN ქსელები</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">დაუკავშირდით WLAN-ს</string>
+    <string name="wifi_empty_list_wifi_off">ჩართეთ WLAN და ნახეთ ხელმისაწვდომი ქსელები</string>
+    <string name="wifi_empty_list_wifi_on">WLAN ქსელების ძებნა…</string>
+    <string name="wifi_empty_list_user_restricted">თქვენ არ გაქვთ WLAN ქსელების შესწორების ნებართვა.</string>
+    <string name="wifi_wps_onstart_pbc">დააჭირეთ WLAN-ის დაცული პარამეტრების ღილაკს როუტერზე. შესაძლოა, მისი სახელი იყოს WPS, ან შეიცავდეს ამ სიმბოლოებს:</string>
+    <string name="wifi_wps_onstart_pin">შეიყვანეთ PIN %1$s თქვენს WLAN როუტერში. დაინსტალირებას ორ წუთამდე სჭირდება.</string>
+    <string name="wifi_wps_connected">დაკავშირებულია WLAN ქსელთან %s</string>
+    <string name="wifi_scan_always_turnon_message">"სიზუსტის გაუმჯობესების მიზნით, %1$s-ს სურს მოძებნოს თქვენი ლოკაცია, მაშინაც კი, თუ არ ხართ დაკავშირებული WLAN-თან.
+
+მოძებნოს?"</string>
+    <string name="wifi_skipped_message">შესაძლოა, WLAN კავშირის გარეშე ტელეფონის დაყენებამ გამოიწვიოს მნიშვნელოვანი ხარჯები</string>
+    <string name="wifi_setting_frequency_band_title">WLAN სიხშირის დიაპაზონი</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">არ დაკავშირდეს %1$s WLAN Direct-ის გამოყენებით?</string>
+    <string name="wifi_tether_checkbox_text">პორტატული WLAN ცხელი წერტილი</string>
+    <string name="wifi_tether_configure_ap_text">WLAN ცხელი წერტილის დაყენება</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s პორტატული WLAN ცხელი წერტილი</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN ცხელი წერტილი</string>
+    <string name="status_wifi_mac_address">WLAN MAC მისამართი</string>
+    <string name="location_network_based">WLAN და მობილური ქსელი</string>
+    <string name="location_neighborhood_level">ნებას აძლევს პროგრამას, გამოიყენოს WLAN და ქსელით პოზიციონირების სერვისი, რომლის მომწოდებელია HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN ჩართულია</string>
+    <string name="battery_desc_wifi">WLAN-ის მიერ დახარჯული ენერგია</string>
+    <string name="battery_sugg_wifi">გამორთეთ WLAN, როცა არ იყენებთ, ან როცა ქსელი მიუწვდომელია</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">დაამარქაფეთ მონაცემები, WLAN პაროლები და სხვა პარამეტრები გარე სერვერებზე</string>
+    <string name="backup_erase_dialog_message">შეწყდეს WLAN პაროლების, სანიშნეების, სხვა პარამეტრებისა და პროგრამის მონაცემების დამარქაფება და წაიშალოს ყველა ასლი გარე სერვერებზე?</string>
+    <string name="wifi_setup_title">WLAN-ის დაყენება</string>
+    <string name="wifi_setup_eap_not_supported">დაყენების დროს ვერ შეარჩევთ EAP WLAN კავშირის კონფიგურაციას. დაყენების შემდეგ, ამისათვის გახსენით პარამეტრები > უსადენო &amp; ქსელები.</string>
+    <string name="wifi_setup_description_connected">შეეხეთ „შემდეგ“-ს და განაგრძეთ, ან „უკან“-ს და დაუკავშირდით სხვა WLAN ქსელს</string>
+    <string name="data_usage_menu_show_wifi">გამოჩნდეს WLAN-ის გამოყენების მონაცემები</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">თუ შეზღუდავ ფონურ მობილურ მონაცემებს, ზოგიერთი პროგრამა და სერვისი არ იმუშავებს WLAN ქსელთან დაკავშირების გარეშე.</string>
+    <string name="data_usage_restrict_background_multiuser">"თუ შეზღუდავთ ფონურ მობილურ მონაცემებს, ზოგიერთი პროგრამა და სერვისი არ იმუშავებს WLAN ქსელთან დაკავშირების გარეშე.
+
+ეს პარამეტრი მოქმედებს ყველა მომხმარებელზე."</string>
+    <string name="data_usage_metered_body">აირჩიეთ WLAN ქსელები, რომლებიც წარმოადგენს მობილურ ცხელ წერტილებს. შესაძლოა, ფონზე გაშვებული პროგრამებისთვის შეიზღუდოს ამ ქსელების გამოყენება და შეიძლება მიიღოთ შეტყობინება, სანამ პროგრამა ამგვარი დაკავშირებით ჩამოტვირთავს დიდ ფაილებს.</string>
+    <string name="data_usage_metered_wifi">WLAN ქსელები</string>
+    <string name="data_usage_metered_wifi_disabled">მობილური ცხელი წერტილის ჩასართავად ჩართეთ WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN და მობილური</string>
+    <string name="restriction_wifi_config_summary">დართეთ ცვლილებების შეტანის ნება WLAN-ისა და მობილურის პარამეტრებში</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN-ის გამოყენების დამალვა</string>
+    <string name="data_usage_menu_show_wifi_show">გამოჩნდეს WLAN-ის გამოყენების მონაცემები</string>
+    <string name="mobile_data_switch_summary">დაუკავშირდი ინტერნეტს რომელიმე SIM-ით, როდესაც WLAN არ არის</string>
+</resources>

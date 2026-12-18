@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">მხოლოდ %1$d ნაბიჯი დაგრჩათ და დეველოპერი გახდებით</item>
+        <item quantity="one">მხოლოდ %1$d ნაბიჯი დაგრჩათ და დეველოპერი გახდებით</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">პაროლი უნდა შეიცავდეს მინიმუმ %d ასოს</item>
+        <item quantity="one">პაროლი უნდა შეიცავდეს მინიმუმ 1 სიმბოლოს</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">პაროლში უნდა იყო დაბალი რეგისტრის მინიმუმ %d სიმბოლო</item>
+        <item quantity="one">პაროლში უნდა იყო დაბალი რეგისტრის მინიმუმ 1 სიმბოლო</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">პაროლი უნდა შეიცავდეს მინიმუმ %d ასომთავრულს</item>
+        <item quantity="one">პაროლი უნდა შეიცავდეს მინიმუმ 1 ასომთავრულს</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">პაროლი უნდა შეიცავდეს მინიმუმ %d ციფრს</item>
+        <item quantity="one">პაროლი უნდა შეიცავდეს მინიმუმ 1 ციფრს</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">პაროლი უნდა შეიცავდეს მინიმუმ %d სპეციალურ სიმბოლოს</item>
+        <item quantity="one">პაროლი უნდა შეიცავდეს მინიმუმ 1 სპეციალურ სიმბოლოს</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">პაროლი უნდა შეიცავდეს ასოებისგან განსხვავებულ მინიმუმ %d სიმბოლოს</item>
+        <item quantity="one">პაროლი არ უნდა იყოს მხოლოდ ასოები</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d პროგრამა კითხულობს შეტყობინებას</item>
+        <item quantity="one">%d წაიკითხავს შეტყობინებებს</item>
+    </plurals>
+</resources>

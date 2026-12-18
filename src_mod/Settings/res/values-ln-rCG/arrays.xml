@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>15 seconde</item>
+        <item>30 seconde</item>
+        <item>1 minute</item>
+        <item>2 minute</item>
+        <item>5 minute</item>
+        <item>10 minute</item>
+        <item>30 minute</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Immédiatement</item>
+        <item>5 seconde</item>
+        <item>15 seconde</item>
+        <item>30 seconde</item>
+        <item>1 minute</item>
+        <item>2 minute</item>
+        <item>5 minute</item>
+        <item>10 minute</item>
+        <item>30 minute</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Moke</item>
+        <item>Normal</item>
+        <item>Monene</item>
+        <item>Monene mingi</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Malembe penza</item>
+        <item>Malembe</item>
+        <item>Normal</item>
+        <item>Noki</item>
+        <item>Noki koleka</item>
+        <item>Noki mingi</item>
+        <item>Mbango</item>
+        <item>Mbango mingi</item>
+        <item>Koleka noki</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Ezo luka</item>
+        <item>Ezo connecté</item>
+        <item>Ezo logué</item>
+        <item>Ezo luka adresse ya IP</item>
+        <item>Connecté</item>
+        <item>Suspendu</item>
+        <item>Ezo déconnecté</item>
+        <item>Déconnecté</item>
+        <item>Succès te</item>
+        <item>Bloqué</item>
+        <item>Connex. faible</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Ezo luka</item>
+        <item>Ezo connecté %1$s…</item>
+        <item>Logué na %1$s…</item>
+        <item>Ezo luka adresse IP na %1$s…</item>
+        <item>Connecté na %1$s</item>
+        <item>Suspendu</item>
+        <item>Ezo débranché wuta %1$s…</item>
+        <item>Déconnecté</item>
+        <item>Succès te</item>
+        <item>Bloqué</item>
+        <item>Connex. faible</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Connecté</item>
+        <item>Invité</item>
+        <item>Succès te</item>
+        <item>Disponible</item>
+        <item>Libanda ya ndelo</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 minute</item>
+        <item>5 minute</item>
+        <item>1 heure</item>
+        <item>Jamais</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Faib</item>
+        <item>Jste</item>
+        <item>Malamu</item>
+        <item>Malamu</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Tango nioso</item>
+        <item>Kaka soki ezo chargé</item>
+        <item>Jam. (ematisi bosal. don.)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Tango nioso</item>
+        <item>Kaka soki ezo chargé</item>
+        <item>Jamais</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Auto</item>
+        <item>5 GHz kaka</item>
+        <item>2.4 GHz kaka</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Tango ya bosaleli</item>
+        <item>Lancé lotang</item>
+        <item>Kb. appl</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Moko te</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Moko te</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Statique</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Moko te</item>
+        <item>Na maboko</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Boma</item>
+        <item>Alrte</item>
+        <item>Vibré</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Moko te</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP to CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Eyebani te</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Mémoire ya fone</item>
+        <item>Carte ya mémoire</item>
+        <item>Tika système e décidé</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Endimami</item>
+        <item>Bosana</item>
+        <item>Tuna tango nioso</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Esika</item>
+        <item>Personel</item>
+        <item>Messagerie</item>
+        <item>Fone</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>luka esika na yo ya pene</item>
+        <item>esika ya précis</item>
+        <item>GPS</item>
+        <item>Vibré</item>
+        <item>tanga ba ctct</item>
+        <item>changé ba ctct</item>
+        <item>Tanga journal ya appel</item>
+        <item>"Changé b'appl sika"</item>
+        <item>tanga agenda</item>
+        <item>changé ba agenda pen ba événement</item>
+        <item>Luka ba réseau Wi-Fi</item>
+        <item>notification</item>
+        <item>scané cell</item>
+        <item>Appel na fone</item>
+        <item>tanga ba message ya texte</item>
+        <item>koma ba message</item>
+        <item>yamba ba message ya texte</item>
+        <item>yamba ba msg ya urgence</item>
+        <item>yamba MMS</item>
+        <item>yamba WAP push</item>
+        <item>tinda ba msg ya texte</item>
+        <item>tanga ICC SMS</item>
+        <item>koma ICC SMS</item>
+        <item>changé ba par.</item>
+        <item>Dessiné likolo</item>
+        <item>accédé ba notification</item>
+        <item>Appareil foto</item>
+        <item>enregistré audio</item>
+        <item>beta audio</item>
+        <item>tanga tableau de bord</item>
+        <item>changé clipboard</item>
+        <item>Changé ba réseau Wi-Fi</item>
+        <item>changé ba par. Bluetooth</item>
+        <item>Changement ya date</item>
+        <item>tinda MMS</item>
+        <item>tanga MMS</item>
+        <item>koma MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Esika</item>
+        <item>Esika</item>
+        <item>Esika</item>
+        <item>Vibré</item>
+        <item>Tanga ba ctct</item>
+        <item>Changé ba contacte</item>
+        <item>"Tanga b'apl sika"</item>
+        <item>"Changé b'appl sika"</item>
+        <item>Tanga agenda</item>
+        <item>Changé agenda</item>
+        <item>Esika</item>
+        <item>Tinda ba notificat</item>
+        <item>Esika</item>
+        <item>Bengo fone</item>
+        <item>Tanga ba message</item>
+        <item>Koma ba message</item>
+        <item>Yamba ba message</item>
+        <item>Yamba ba message</item>
+        <item>Yamba MMS</item>
+        <item>Yamba ba message</item>
+        <item>Tinda SMS</item>
+        <item>Tanga ba message</item>
+        <item>Koma ba message</item>
+        <item>Changé ba par</item>
+        <item>Dessiné lik</item>
+        <item>Ba notification ya accès</item>
+        <item>Appareil foto</item>
+        <item>Enregistré audio</item>
+        <item>Beta audio</item>
+        <item>Tga clipboard</item>
+        <item>Chgé clipboard</item>
+        <item>Wi-Fi changé</item>
+        <item>Changement Bluetooth</item>
+        <item>Chgt date</item>
+        <item>Tinda MMS</item>
+        <item>Tga MMS</item>
+        <item>Koma MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Mokuse</item>
+        <item>Katikati</item>
+        <item>Mol.</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Jamais</item>
+        <item>Po na contenu ya DRM</item>
+        <item>Tango nioso</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Salela vérification ya HDCP te</item>
+        <item>Salela vérification ya HDCP po na contenu ya DRM kaka</item>
+        <item>Salela vérification ya HDCP</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Animation ya kokufa</item>
+        <item>Echelle ya animation .5x</item>
+        <item>Echelle ya animation 1x</item>
+        <item>Echelle ya animation 1.5x</item>
+        <item>Echelle ya animation 2x</item>
+        <item>Echelle ya animation 5x</item>
+        <item>Echelle ya animation 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Animation ya kokufa</item>
+        <item>Echelle ya animation .5x</item>
+        <item>Echelle ya animation 1x</item>
+        <item>Echelle ya animation 1.5x</item>
+        <item>Echelle ya animation 2x</item>
+        <item>Echelle ya animation 5x</item>
+        <item>Echelle ya animation 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Animation ya kokufa</item>
+        <item>Echelle ya animation .5x</item>
+        <item>Echelle ya animation 1x</item>
+        <item>Echelle ya animation 1.5x</item>
+        <item>Echelle ya animation 2x</item>
+        <item>Echelle ya animation 5x</item>
+        <item>Echelle ya animation 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Moko te</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi pe 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Moko te</item>
+        <item>Logcat</item>
+        <item>Systrace (Graphics)</item>
+        <item>Appel ekangami na glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Boma</item>
+        <item>Déssiné ba clip non-rectangulaire na bleu</item>
+        <item>Souligné ba manette testé ya dessin na vert</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Boma</item>
+        <item>Lakisa lokola bar ya chat</item>
+        <item>Lakisa lokola graphe ya ligne</item>
+        <item>Pelisa dumpsys gfxinfo na adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Standard</item>
+        <item>Moko te</item>
+        <item>Proécédure 1 au plus</item>
+        <item>Proécédure 2 au plus</item>
+        <item>Proécédure 3 au plus</item>
+        <item>Proécédure 4 au plus</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN na ba clé pré-kokabola</item>
+        <item>L2TP/IPSec VPN na ba certificat</item>
+        <item>IPSec VPN na ba touche authentication ya Xauth</item>
+        <item>IPSec VPN na ba certificat pe authentication ya Xauth</item>
+        <item>IPSec VPN na ba certificat pe authentication ya hybrid</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Déconnecté</item>
+        <item>Ezo fongola VPN</item>
+        <item>Ezo connecté</item>
+        <item>Connecté</item>
+        <item>Temp-mort</item>
+        <item>Succès te</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Tuna</item>
+        <item>Jamais</item>
+        <item>Tango nioso</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 seconde</item>
+        <item>1 minute</item>
+        <item>5 minute</item>
+        <item>15 minute</item>
+        <item>1 heure</item>
+        <item>2 heure</item>
+        <item>Kopela tango nioso</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>3G kaka</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Boma</item>
+        <item>National kaka</item>
+        <item>International</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

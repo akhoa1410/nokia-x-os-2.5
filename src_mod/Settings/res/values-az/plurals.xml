@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Siz indi tərtibatçı olmağın %1$d astanasındasınız</item>
+        <item quantity="one">Siz indi tərtibatçı olmağın %1$d astanasındasınız</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Parolunuz ən azı %d hərf olmalıdır</item>
+        <item quantity="one">Parolunuz ən azı 1 hərf ehtiva etməlidir</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Parolunuz ən azı %d kiçik hərfi ehtiva etməlidir</item>
+        <item quantity="one">Parolunuz ən azı 1 kiçik hərfdən ibarət olmalıdır</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Parolunuz ən azı %d böyük hərfdən ibarət olmalıdır</item>
+        <item quantity="one">Parolunuz ən azı 1 böyük hərfdən ibarət olmalıdır</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Parolunuz ən azı %d rəqəmdən ib-t olmalıdır</item>
+        <item quantity="one">Parolunuz ən azı 1 rəqəm ehtiva etməlidir</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Parolunuz ən azı %d xüsusi simvola malik olmalıdır</item>
+        <item quantity="one">Parolunuz ən azı 1 xüsusi simvolu ehtiva etməlidir</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Parolunuz ən azı hərf olmayan %d simvoldan ibarət olmalıdır</item>
+        <item quantity="one">Parolunuz bütün hərfləri ehtiva edə bilməz</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d proqram bild-ri oxuya bilər</item>
+        <item quantity="one">%d proq-ı bild-ri oxuya bilər</item>
+    </plurals>
+</resources>

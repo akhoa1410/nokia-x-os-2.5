@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>15 վայրկյան</item>
+        <item>30 վայրկյան</item>
+        <item>1 րոպե</item>
+        <item>2 րոպե</item>
+        <item>5 րոպե</item>
+        <item>10 րոպե</item>
+        <item>30 րոպե</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Անմիջապես</item>
+        <item>5 վյրկ.</item>
+        <item>15 վայրկյան</item>
+        <item>30 վայրկյան</item>
+        <item>1 րոպե</item>
+        <item>2 րոպե</item>
+        <item>5 րոպե</item>
+        <item>10 րոպե</item>
+        <item>30 րոպե</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Փոքր</item>
+        <item>Միջին</item>
+        <item>Մեծ</item>
+        <item>Շատ մեծ</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Շատ դանդաղ</item>
+        <item>Դանդաղ</item>
+        <item>Միջին</item>
+        <item>Արագ</item>
+        <item>Ավելի արագ</item>
+        <item>Շատ արագ</item>
+        <item>Սրընթաց</item>
+        <item>Շատ սրընթաց</item>
+        <item>Ամենաարագ</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Որոնում է</item>
+        <item>Միացվում է</item>
+        <item>Մտնում է</item>
+        <item>Փնտրում է IP հասցե</item>
+        <item>Միացված է</item>
+        <item>Հետաձգված</item>
+        <item>Անջատվում է</item>
+        <item>Անջատված</item>
+        <item>Չհաջողվեց</item>
+        <item>Արգլփկծ</item>
+        <item>Թույլ միացում</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Որոնում է</item>
+        <item>Միանում է %1$s-ին…</item>
+        <item>Մտնում է %1$s…</item>
+        <item>Փնտրում է IP հասցե %1$s…-ից</item>
+        <item>Միացել է %1$s-ին</item>
+        <item>Հետաձգված</item>
+        <item>Անջատվում է %1$s-ից…</item>
+        <item>Անջատված</item>
+        <item>Չհաջողվեց</item>
+        <item>Արգլփկծ</item>
+        <item>Թույլ միացում</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Միացված է</item>
+        <item>Հրվիրվծ</item>
+        <item>Չհաջողվեց</item>
+        <item>Մատչելի</item>
+        <item>Տրյթից դուրս</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 րոպե</item>
+        <item>5 րոպե</item>
+        <item>1 ժամ</item>
+        <item>Երբեք</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Վատ</item>
+        <item>Բավարար</item>
+        <item>Լավ</item>
+        <item>Գերազանց</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Միշտ</item>
+        <item>Միայն լիցքավորելու ժամանակ</item>
+        <item>Երբեք (ավլց. է տվյլ. օգտ.)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Միշտ</item>
+        <item>Միայն լիցքավորելու ժամանակ</item>
+        <item>Երբեք</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Ինքնաբար</item>
+        <item>Միայն 5 GHz</item>
+        <item>Միայն 2.4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Օգտագործման ժամանակ</item>
+        <item>Գրծրկ. քանակ</item>
+        <item>Ծրգ. անուն</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Ոչ մի</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Ոչ մի</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Ստատիկ</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Ոչ մի</item>
+        <item>Ձեռքով</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Անջ</item>
+        <item>Զգշցմ</item>
+        <item>Թրթռալ</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Ոչ մի</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP կամ CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Չնշված</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Հեռախոսի հիշողություն</item>
+        <item>Հիշաքարտ</item>
+        <item>Թող համակարգը որոշի</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Թյլտրվծ</item>
+        <item>Անտեսվծ</item>
+        <item>Միշտ հրցնլ</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Տեղավայր</item>
+        <item>Անձնական</item>
+        <item>Հաղորդագրում</item>
+        <item>Հեռախոս</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>գտեք ձեր մոտավոր տեղավայրը</item>
+        <item>ճշգրիտ տեղավայր</item>
+        <item>GPS</item>
+        <item>թրթռալ</item>
+        <item>կարդալ կոնտակտները</item>
+        <item>խմբագրել կոնտակտները</item>
+        <item>Կարդալ կանչերի մատյանը</item>
+        <item>Խմբագրել վերջին կանչերը</item>
+        <item>կարդալ օրացույցը</item>
+        <item>փոխել օրացույցներն ու իրադարձությունները</item>
+        <item>Որոնել Wi-Fi ցանցեր</item>
+        <item>ծանուցում</item>
+        <item>բջջային տեսածրում</item>
+        <item>բջջային հեռախոս</item>
+        <item>կարդալ տեքստային հաղորդագրություններ</item>
+        <item>գրել տեքստային հաղորդագրություններ</item>
+        <item>ստանալ տեքստային հաղորդագրություններ</item>
+        <item>Արտակարգ իրավիճակի մասին հաղորդագրությունների ստացում</item>
+        <item>ստանալ MMS</item>
+        <item>ստանալ WAP push</item>
+        <item>ուղարկել տեքստային հաղորդագրություններ</item>
+        <item>կարդալ ICC SMS</item>
+        <item>գրել ICC SMS</item>
+        <item>խմբագրել պարամետրերը</item>
+        <item>գծել վերևում</item>
+        <item>ծանուցումների մուտք</item>
+        <item>Խցիկ</item>
+        <item>Ձայնագրել</item>
+        <item>նվագարկել ձայնը</item>
+        <item>կարդալ սեղմատախտակը</item>
+        <item>խմբագրել սեղմատախտակը</item>
+        <item>Փոխել Wi-Fi ցանցերը</item>
+        <item>փոխել Bluetooth-ի պարամետրերը</item>
+        <item>տվյալների փոփոխում</item>
+        <item>ուղարկել MMS</item>
+        <item>կարդալ MMS</item>
+        <item>գրել MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Տեղավայր</item>
+        <item>Տեղավայր</item>
+        <item>Տեղավայր</item>
+        <item>Թրթռալ</item>
+        <item>Կրդլ կնտկտներ</item>
+        <item>Խմբագրել կոնտակտները</item>
+        <item>Կարդալ վերջին կանչերը</item>
+        <item>Խմբագրել վերջին կանչերը</item>
+        <item>Կրդլ օրացույց</item>
+        <item>Խմբագրել օրացույցը</item>
+        <item>Տեղավայր</item>
+        <item>Ուղարկել ծանցմնր</item>
+        <item>Տեղավայր</item>
+        <item>Զանգ հռխս</item>
+        <item>Կարդալ տեքստային հաղորդագրություններ</item>
+        <item>Գրել տեքստային հաղորդագրություններ</item>
+        <item>Ստանալ տեքստային հաղորդագրություններ</item>
+        <item>Ստանալ տեքստային հաղորդագրություններ</item>
+        <item>Ստանալ MMS</item>
+        <item>Ստանալ տեքստային հաղորդագրություններ</item>
+        <item>Ուղարկել SMS</item>
+        <item>Կարդալ տեքստային հաղորդագրություններ</item>
+        <item>Գրել տեքստային հաղորդագրություններ</item>
+        <item>Խմբագրել պրմտ</item>
+        <item>Գծել վերևում</item>
+        <item>Ծանուցումների մուտք</item>
+        <item>Խցիկ</item>
+        <item>Ձայնագրել ձայնային ֆայլ</item>
+        <item>Նվագարկել ձայն</item>
+        <item>Կրդլ սեղմտխտկ</item>
+        <item>Խմբագրել սեղմատախտակը</item>
+        <item>Փոխել Wi-Fi</item>
+        <item>‭Bluetooth-ի փոփոխում</item>
+        <item>Տվյալների փոփոխում</item>
+        <item>Ուղարկել MMS</item>
+        <item>Կրդլ MMS</item>
+        <item>Ստեղծել MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Կարճ</item>
+        <item>Միջին</item>
+        <item>Երկար</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Երբեք</item>
+        <item>‭Միայն DRM բովանդակության համար</item>
+        <item>Միշտ</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Երբեք չօգտագործել HDCP ստուգում</item>
+        <item>Օգտագործել HDCP ստուգում միայն DRM բովանդակության համար</item>
+        <item>Միշտ օգտագործել HDCP ստուգում</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Շարժապատկերումն անջատված է</item>
+        <item>Շարժապատկերման սանդղակ .5x</item>
+        <item>Շարժապատկերման սանդղակ 1x</item>
+        <item>Շարժապատկերման սանդղակ 1.5x</item>
+        <item>Շարժապատկերման սանդղակ 2x</item>
+        <item>Շարժապատկերման սանդղակ 5x</item>
+        <item>Շարժապատկերման սանդղակ 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Շարժապատկերումն անջատված է</item>
+        <item>Շարժապատկերման սանդղակ .5x</item>
+        <item>Շարժապատկերման սանդղակ 1x</item>
+        <item>Շարժապատկերման սանդղակ 1.5x</item>
+        <item>Շարժապատկերման սանդղակ 2x</item>
+        <item>Շարժապատկերման սանդղակ 5x</item>
+        <item>Շարժապատկերման սանդղակ 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Շարժապատկերումն անջատված է</item>
+        <item>Շարժապատկերման սանդղակ .5x</item>
+        <item>Շարժապատկերման սանդղակ 1x</item>
+        <item>Շարժապատկերման սանդղակ 1.5x</item>
+        <item>Շարժապատկերման սանդղակ 2x</item>
+        <item>Շարժապատկերման սանդղակ 5x</item>
+        <item>Շարժապատկերման սանդղակ 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Ոչ մի</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi և 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Ոչ մի</item>
+        <item>Logcat</item>
+        <item>Systrace (Գրաֆիկա)</item>
+        <item>Կանչել շեղջ glGetError-ում</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Անջ</item>
+        <item>Ոչ ուղղանկյուն հատման տիրույթ գծել կապույտով</item>
+        <item>Գծագրի փորձարկված հրամանները գունանշել կանաչով</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Անջ</item>
+        <item>Ց. տալ որպես սյունակավոր տրամագիր</item>
+        <item>Ցույց տալ որպես գծային գրաֆիկ</item>
+        <item>Գործարկել dumpsys gfxinfo adb shell-ում</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Ստանդարտ</item>
+        <item>Ոչ մի</item>
+        <item>Ամենաշատը՝ 1 գործընթաց</item>
+        <item>Ամենաշատը՝ 2 գործընթաց</item>
+        <item>Ամենաշատը՝ 3 գործընթաց</item>
+        <item>Ամենաշատը՝ 4 գործընթաց</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN նախահամօգտագործված բանալիներով</item>
+        <item>L2TP/IPSec VPN վկայագրերով</item>
+        <item>IPSec VPN նախապես համօգտագործված բանալիներով և Xauth նույնականացմամբ</item>
+        <item>IPSec VPN վկայականներով և Xauth նույնականացմամբ</item>
+        <item>IPSec VPN վկայականներով և համակցված նույնականացմամբ</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Անջատված</item>
+        <item>Բացում է VPN-ը</item>
+        <item>Միացվում է</item>
+        <item>Միացված է</item>
+        <item>Պրպուրդ</item>
+        <item>Չհաջողվեց</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Հարցնել</item>
+        <item>Երբեք</item>
+        <item>Միշտ</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 վայրկյան</item>
+        <item>1 րոպե</item>
+        <item>5 րոպե</item>
+        <item>15 րոպե</item>
+        <item>1 ժամ</item>
+        <item>2 ժամ</item>
+        <item>Միշտ միացված</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Միայն 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Անջ</item>
+        <item>Միայն ներերկրային</item>
+        <item>Միջազգային</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

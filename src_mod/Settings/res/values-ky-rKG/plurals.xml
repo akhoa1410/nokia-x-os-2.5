@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Иштеп чыгуучу болуудан %1$d кадам аралыктасыз</item>
+        <item quantity="one">Иштеп чыгуучу болуудан %1$d кадам аралыктасыз</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Паролуңузда жок дегенде %d тамга болушу керек</item>
+        <item quantity="one">Паролуңузда жок дегенде 1 тамга болушу керек</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Пролуңуз, жок дегенде %d кичи тамгадан турушу керек</item>
+        <item quantity="one">Паролуңузда, жок дегенде 1 кичине тамга болушу керек</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Паролуңузда жок дегенде %d чоң тамга болушу керек</item>
+        <item quantity="one">Паролуңузда жок дегенде 1 чоң тамга болушу керек</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Паролуңузда жок дегенде %d сан болушу керек</item>
+        <item quantity="one">Паролуңузда жок дегенд 1 сан болушу керек</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Пролуңуз, жок дегенде %d өзгөчө белгиден турушу керек</item>
+        <item quantity="one">Пролуңузда, жок дегенде 1 өзгөчө белги болушу керек</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Пролуңуз, жок дегенде %d, тамга болбогон, белгиден турушу керек</item>
+        <item quantity="one">Пароль тамгалардан гана тура албайт</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d тиркеме билдирүү окуй алат</item>
+        <item quantity="one">%d тиркемеси билдирү-дү окуйт</item>
+    </plurals>
+</resources>

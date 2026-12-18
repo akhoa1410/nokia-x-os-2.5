@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>15秒</item>
+        <item>30秒</item>
+        <item>1分鐘</item>
+        <item>2分鐘</item>
+        <item>5分鐘</item>
+        <item>10分鐘</item>
+        <item>30分鐘</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>即刻</item>
+        <item>5秒</item>
+        <item>15秒</item>
+        <item>30秒</item>
+        <item>1分鐘</item>
+        <item>2分鐘</item>
+        <item>5分鐘</item>
+        <item>10分鐘</item>
+        <item>30分鐘</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>小</item>
+        <item>一般</item>
+        <item>大</item>
+        <item>非常大</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>非常慢</item>
+        <item>慢</item>
+        <item>一般</item>
+        <item>快速</item>
+        <item>稍快</item>
+        <item>非常快</item>
+        <item>迅速</item>
+        <item>非常迅速</item>
+        <item>最快</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>正在搜尋</item>
+        <item>正在連接</item>
+        <item>正在登入</item>
+        <item>正在找尋IP位址</item>
+        <item>已連接</item>
+        <item>已暫停</item>
+        <item>正在中斷連接</item>
+        <item>已中斷連接</item>
+        <item>失敗</item>
+        <item>已封鎖</item>
+        <item>品質不佳的連接</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>正在搜尋</item>
+        <item>正在連接至%1$s…</item>
+        <item>正在登入至%1$s…</item>
+        <item>正在從%1$s找尋IP位址…</item>
+        <item>已連接至%1$s</item>
+        <item>已暫停</item>
+        <item>正在從%1$s中斷連接…</item>
+        <item>已中斷連接</item>
+        <item>失敗</item>
+        <item>已封鎖</item>
+        <item>品質不佳的連接</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>已連接</item>
+        <item>已邀請</item>
+        <item>失敗</item>
+        <item>有空</item>
+        <item>超出範圍</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2分鐘</item>
+        <item>5分鐘</item>
+        <item>1小時</item>
+        <item>絕不允許</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>差</item>
+        <item>普通</item>
+        <item>好</item>
+        <item>極佳</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>總是</item>
+        <item>僅在充電時</item>
+        <item>絕不使用(增加數據使用量)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>總是</item>
+        <item>僅在充電時</item>
+        <item>絕不允許</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>自動</item>
+        <item>僅5 GHz</item>
+        <item>僅2.4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>使用時間</item>
+        <item>啟動次數</item>
+        <item>應用程式名稱</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>無</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>無</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>靜態</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>無</item>
+        <item>手動</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>關閉</item>
+        <item>警示</item>
+        <item>震動</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>無</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP或CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>未指定</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>手機記憶體</item>
+        <item>記憶卡</item>
+        <item>由系統決定</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>允許</item>
+        <item>已忽略</item>
+        <item>總是詢問</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>位置</item>
+        <item>個人</item>
+        <item>訊息</item>
+        <item>手機</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>找尋您的概略位置</item>
+        <item>確切位置</item>
+        <item>GPS</item>
+        <item>震動</item>
+        <item>讀取聯絡人</item>
+        <item>編輯聯絡人</item>
+        <item>讀取通話記錄</item>
+        <item>編輯最近通話</item>
+        <item>讀取日曆</item>
+        <item>變更日曆和活動</item>
+        <item>搜尋Wi-Fi網絡</item>
+        <item>通知</item>
+        <item>掃描基地台</item>
+        <item>撥打電話</item>
+        <item>讀取短訊</item>
+        <item>撰寫短訊</item>
+        <item>接收短訊</item>
+        <item>接收緊急訊息</item>
+        <item>接收MMS</item>
+        <item>接收WAP Push</item>
+        <item>傳送短訊</item>
+        <item>讀取ICC SMS</item>
+        <item>編寫ICC SMS</item>
+        <item>編輯設定</item>
+        <item>在頂層繪圖</item>
+        <item>接入通知</item>
+        <item>相機</item>
+        <item>錄音</item>
+        <item>播放音訊</item>
+        <item>讀取剪貼簿</item>
+        <item>編輯剪貼簿</item>
+        <item>變更Wi-Fi網絡</item>
+        <item>變更藍牙設定</item>
+        <item>資料變更</item>
+        <item>傳送MMS</item>
+        <item>閱讀MMS</item>
+        <item>編寫MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>位置</item>
+        <item>位置</item>
+        <item>位置</item>
+        <item>震動</item>
+        <item>讀取聯絡人</item>
+        <item>編輯聯絡人</item>
+        <item>讀取最近通話</item>
+        <item>編輯最近通話</item>
+        <item>讀取日曆</item>
+        <item>編輯日曆</item>
+        <item>位置</item>
+        <item>傳送通知</item>
+        <item>位置</item>
+        <item>撥打電話</item>
+        <item>讀取短訊</item>
+        <item>撰寫短訊</item>
+        <item>接收短訊</item>
+        <item>接收短訊</item>
+        <item>接收MMS</item>
+        <item>接收短訊</item>
+        <item>傳送SMS</item>
+        <item>讀取短訊</item>
+        <item>撰寫短訊</item>
+        <item>編輯設定</item>
+        <item>在頂層繪圖</item>
+        <item>接入通知</item>
+        <item>相機</item>
+        <item>錄音</item>
+        <item>播放音訊</item>
+        <item>讀取剪貼簿</item>
+        <item>編輯剪貼簿</item>
+        <item>Wi-Fi變更</item>
+        <item>藍牙變更</item>
+        <item>資料變更</item>
+        <item>傳送MMS</item>
+        <item>閱讀MMS</item>
+        <item>建立MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>短</item>
+        <item>中</item>
+        <item>長</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>絕不允許</item>
+        <item>僅用於DRM內容</item>
+        <item>總是</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>不使用HDCP檢查</item>
+        <item>僅使用HDCP檢查DRM內容</item>
+        <item>永遠使用HDCP檢查</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>動畫已關閉</item>
+        <item>動畫比例.5x</item>
+        <item>動畫比例1x</item>
+        <item>動畫比例1.5x</item>
+        <item>動畫比例2x</item>
+        <item>動畫比例5x</item>
+        <item>動畫比例10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>動畫已關閉</item>
+        <item>動畫比例.5x</item>
+        <item>動畫比例1x</item>
+        <item>動畫比例1.5x</item>
+        <item>動畫比例2x</item>
+        <item>動畫比例5x</item>
+        <item>動畫比例10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>動畫已關閉</item>
+        <item>動畫比例.5x</item>
+        <item>動畫比例1x</item>
+        <item>動畫比例1.5x</item>
+        <item>動畫比例2x</item>
+        <item>動畫比例5x</item>
+        <item>動畫比例10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>無</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi和1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>無</item>
+        <item>Logcat</item>
+        <item>Systrace(圖形)</item>
+        <item>glGetError的呼叫堆疊</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>關閉</item>
+        <item>以藍色繪製非矩形剪輯區域</item>
+        <item>以綠色標示測試過的繪圖指令</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>關閉</item>
+        <item>以長條圖顯示</item>
+        <item>以折線圖顯示</item>
+        <item>在adb shell中執行dumpsys gfxinfo</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>標準</item>
+        <item>無</item>
+        <item>最多1個處理序</item>
+        <item>最多2個處理序</item>
+        <item>最多3個處理序</item>
+        <item>最多4個處理序</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN(預先共用金鑰)</item>
+        <item>L2TP/IPSec VPN(憑證)</item>
+        <item>IPSec VPN(預先共用金鑰和Xauth驗證)</item>
+        <item>IPSec VPN(憑證和Xauth驗證)</item>
+        <item>IPSec VPN(憑證和混合驗證)</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>已中斷連接</item>
+        <item>正在開啟VPN</item>
+        <item>正在連接</item>
+        <item>已連接</item>
+        <item>逾時</item>
+        <item>失敗</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>詢問</item>
+        <item>絕不允許</item>
+        <item>總是</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15秒</item>
+        <item>1分鐘</item>
+        <item>5分鐘</item>
+        <item>15分鐘</item>
+        <item>1小時</item>
+        <item>2小時</item>
+        <item>總是開啟</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>僅3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>關閉</item>
+        <item>僅限國內</item>
+        <item>國際</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

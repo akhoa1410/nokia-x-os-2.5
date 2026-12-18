@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>Daƙiƙoƙi 15</item>
+        <item>Daƙiƙoƙi 30</item>
+        <item>Minti 1</item>
+        <item>Mintoci 2</item>
+        <item>Mintoci 5</item>
+        <item>Mintoci 10</item>
+        <item>Mintoci 30</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Nan-da-nan</item>
+        <item>Daƙiƙoƙi 5</item>
+        <item>Daƙiƙoƙi 15</item>
+        <item>Daƙiƙoƙi 30</item>
+        <item>Minti 1</item>
+        <item>Mintoci 2</item>
+        <item>Mintoci 5</item>
+        <item>Mintoci 10</item>
+        <item>Mintoci 30</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Ƙarami</item>
+        <item>Daidai</item>
+        <item>Babba</item>
+        <item>Babba sosai</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Marar sauri</item>
+        <item>A hankali</item>
+        <item>Daidai</item>
+        <item>Sauri</item>
+        <item>Mai sauri</item>
+        <item>Sauri sosai</item>
+        <item>Gaggawa</item>
+        <item>Gaggawa sosai</item>
+        <item>Mafi sauri</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Ana nema</item>
+        <item>Ana haɗi</item>
+        <item>Shiga</item>
+        <item>Ana neman adireshin IP</item>
+        <item>An haɗa</item>
+        <item>An dakatar</item>
+        <item>Ana cire haɗi</item>
+        <item>An cire haɗi</item>
+        <item>Ba a yi nasara ba</item>
+        <item>An toshe</item>
+        <item>Haɗi mara ƙarfi</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Ana nema</item>
+        <item>Ana haɗi da %1$s…</item>
+        <item>Ana shiga %1$s…</item>
+        <item>Ana neman adireshin IP daga %1$s…</item>
+        <item>An yi haɗi da %1$s</item>
+        <item>An dakatar</item>
+        <item>Ana cire haɗi daga %1$s…</item>
+        <item>An cire haɗi</item>
+        <item>Ba a yi nasara ba</item>
+        <item>An toshe</item>
+        <item>Haɗi mara ƙarfi</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>An haɗa</item>
+        <item>An gayyata</item>
+        <item>Ba a yi nasara ba</item>
+        <item>Akwai</item>
+        <item>Ba a samu</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>Mintoci 2</item>
+        <item>Mintoci 5</item>
+        <item>Awa 1</item>
+        <item>Sam</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Mara kyau</item>
+        <item>Ba laifi</item>
+        <item>Da k</item>
+        <item>Da kyau ƙwarai</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Ko yaushe</item>
+        <item>A yayin caji kawai</item>
+        <item>Sam (yana ƙara amfani da bayani)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Ko yaushe</item>
+        <item>A yayin caji kawai</item>
+        <item>Sam</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Oto</item>
+        <item>5 GHz kawai</item>
+        <item>2.4 GHz kawai</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Lokacin amfani</item>
+        <item>Ƙaddamar da ƙirge</item>
+        <item>Sunan aikace-aikace</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Ba ko ɗaya</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Ba ko ɗaya</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Tsayayye</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Ba ko ɗaya</item>
+        <item>Da hannu</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Kashe</item>
+        <item>Faɗakarwa</item>
+        <item>Jijjiga</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Ba ko ɗaya</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP ko CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Ba a fayyace ba</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Ƙwaƙwalwar ajiyar waya</item>
+        <item>Katin ƙwaƙwalwar ajiya</item>
+        <item>Bar sistem ta yanke shawara</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>An ƙyale</item>
+        <item>An manta</item>
+        <item>Tambayi ko yaushe</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Wuri</item>
+        <item>Keɓaɓɓe</item>
+        <item>Aika saƙo</item>
+        <item>Waya</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>nema kimanin wurinka</item>
+        <item>ainihin wuri</item>
+        <item>GPS</item>
+        <item>jijjiga</item>
+        <item>karanta lambobin tuntuɓa</item>
+        <item>gyara lambobin tuntuɓa</item>
+        <item>Karanta jerin kira</item>
+        <item>Gyara kiran baya-baya</item>
+        <item>karanta kalanda</item>
+        <item>canza kalandoji da abubuwan aukuwa</item>
+        <item>Nema cibiyoyin sadarwar Wi-Fi</item>
+        <item>sanarwa</item>
+        <item>sikan na sel</item>
+        <item>kira waya</item>
+        <item>karanta rubutattun saƙonni</item>
+        <item>rubuta rubutattun saƙonni</item>
+        <item>karɓi rubutattun saƙonni</item>
+        <item>karɓi saƙonnin gaggawa</item>
+        <item>karɓi MMS</item>
+        <item>karɓi WAP na turawa</item>
+        <item>aika rubutattun saƙonni</item>
+        <item>karanta ICC SMS</item>
+        <item>rubuta ICC SMS</item>
+        <item>gyara saituna</item>
+        <item>zana a sama</item>
+        <item>sami dama ga sanarwa</item>
+        <item>Kyamara</item>
+        <item>yi rikodin magana</item>
+        <item>kunna magana</item>
+        <item>karanta kilibodi</item>
+        <item>gyara kilibodi</item>
+        <item>canza cibiyoyin sadarwar Wi-Fi</item>
+        <item>canza saitunan Bluetooth</item>
+        <item>canza bayanai</item>
+        <item>aika MMS</item>
+        <item>karanta MMS</item>
+        <item>rubuta MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Wuri</item>
+        <item>Wuri</item>
+        <item>Wuri</item>
+        <item>Jijjiga</item>
+        <item>Karanta lambar tuntuɓa</item>
+        <item>Gyara lambar tuntuɓa</item>
+        <item>Karanta kiran baya-baya</item>
+        <item>Gyara kiran baya-baya</item>
+        <item>Karanta kalanda</item>
+        <item>Gyara kalanda</item>
+        <item>Wuri</item>
+        <item>Aika sanarwa</item>
+        <item>Wuri</item>
+        <item>Kira waya</item>
+        <item>Karanta saƙonnin rubutu</item>
+        <item>Rubuta saƙonnin rubutu</item>
+        <item>Karɓi saƙonnin rubutu</item>
+        <item>Karɓi saƙonnin rubutu</item>
+        <item>Karɓi MMS</item>
+        <item>Karɓi saƙonnin rubutu</item>
+        <item>Aika SMS</item>
+        <item>Karanta saƙonnin rubutu</item>
+        <item>Rubuta saƙonnin rubutu</item>
+        <item>Gyara saituna</item>
+        <item>Zana a sama</item>
+        <item>Sami dama ga sanarwa</item>
+        <item>Kyamara</item>
+        <item>Yi rikodin bidiyo</item>
+        <item>Kunna magana</item>
+        <item>Karanta kilibodi</item>
+        <item>Gyara kilibodi</item>
+        <item>Canja Wi-Fi</item>
+        <item>Canza Bluetooth</item>
+        <item>Canza bayanai</item>
+        <item>Aika MMS</item>
+        <item>Karanta MMS</item>
+        <item>Ƙirƙiri MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Gajere</item>
+        <item>Matsakaici</item>
+        <item>Dogo</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Sam</item>
+        <item>Kawi ga abun cikin DRM</item>
+        <item>Ko yaushe</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Kada a taɓa amfani da bincika HDCP</item>
+        <item>Yi amfani da binciken HDCP ga abun cikin DRM kawai</item>
+        <item>A yi amfani da bincika HDCP ko yaushe</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Motsi na kashe</item>
+        <item>Ma´aunin motsi .5x</item>
+        <item>Ma´aunin motsi 1x</item>
+        <item>Ma´aunin motsi 1.5x</item>
+        <item>Ma´aunin motsi 2x</item>
+        <item>Ma´aunin motsi 5x</item>
+        <item>Ma´aunin motsi 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Motsi na kashe</item>
+        <item>Ma´aunin motsi .5x</item>
+        <item>Ma´aunin motsi 1x</item>
+        <item>Ma´aunin motsi 1.5x</item>
+        <item>Ma´aunin motsi 2x</item>
+        <item>Ma´aunin motsi 5x</item>
+        <item>Ma´aunin motsi 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Motsi na kashe</item>
+        <item>Ma´aunin motsi .5x</item>
+        <item>Ma´aunin motsi 1x</item>
+        <item>Ma´aunin motsi 1.5x</item>
+        <item>Ma´aunin motsi 2x</item>
+        <item>Ma´aunin motsi 5x</item>
+        <item>Ma´aunin motsi 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Ba ko ɗaya</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi da 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Ba ko ɗaya</item>
+        <item>Logcat</item>
+        <item>Systrace (Zane-zane)</item>
+        <item>Shirya kira a kan glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Kashe</item>
+        <item>Zana kilif na yanki marar-kusurwa uku ba cikin shuɗi</item>
+        <item>Haskaka umurnan zane da aka gwda da kore</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Kashe</item>
+        <item>Nuna a zaman jadawali</item>
+        <item>Nuna a zaman zanen layi</item>
+        <item>Kunna dumpsys gfxinfo a cikin adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Daidaitacce</item>
+        <item>Ba ko ɗaya</item>
+        <item>A aƙalla hanyoyi 1</item>
+        <item>A aƙalla hanyoyi 2</item>
+        <item>A aƙalla hanyoyi 3</item>
+        <item>A aƙalla hanyoyi 4</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN tare da maɓallan fara rabawa</item>
+        <item>L2TP/IPSec VPN tare shahadodi</item>
+        <item>IPSec VPN tare da lambobin fara rabawa da kuma gaskata Xauth</item>
+        <item>IPSec VPN tare da shahada da kuma gaskatawar Xauth</item>
+        <item>IPSec VPN tare da shahada da kuma gaskatawar hybrid</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>An cire haɗi</item>
+        <item>Ana buɗe VPN</item>
+        <item>Ana haɗi</item>
+        <item>An haɗa</item>
+        <item>Lokacin ƙarewa</item>
+        <item>Ba a yi nasara ba</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Tambayi</item>
+        <item>Sam</item>
+        <item>Ko yaushe</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>Daƙiƙoƙi 15</item>
+        <item>Minti 1</item>
+        <item>Mintoci 5</item>
+        <item>Mintoci 15</item>
+        <item>Awa 1</item>
+        <item>Awowi 2</item>
+        <item>Koyaushe kunne</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>3G kawai</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Kashe</item>
+        <item>Na ƙasa kawai</item>
+        <item>Na ƙasar waje</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

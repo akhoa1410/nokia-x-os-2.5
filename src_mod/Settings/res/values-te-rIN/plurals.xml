@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">మీరిప్పుడు డెవెలపర్ అవడానికి %1$d దశల దూరంలో ఉన్నారు</item>
+        <item quantity="one">మీరిప్పుడు డెవెలపర్ అవడానికి %1$d దశ దూరంలో ఉన్నారు</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">మీ పాస్‌వర్డ్‌లో కనీసం %d అక్షరాలు ఉండాలి</item>
+        <item quantity="one">మీ పాస్‌వర్డ్‌లో కనీసం 1 అక్షరం ఉండాలి</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">మీ పాస్‌వర్డ‌లో కనీసం %d లోవర్ కేస్ అక్షరాలు తప్పక ఉండాలి</item>
+        <item quantity="one">మీ పాస్‌వర్డ్‌లో కనీసం 1 లోవర్ కేస్ అక్షరం తప్పక ఉండాలి</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">మీ పాస్‌వర్డ్‌లో కనీసం %d పెద్ద అక్షరాలు ఉండాలి</item>
+        <item quantity="one">మీ పాస్‌వర్డ్‌లో కనీసం 1 పెద్ద అక్షరం ఉండాలి</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">మీ పాస్‌వర్డ్‌లో కనీసం %d సంఖ్యలు తప్పక ఉండాలి</item>
+        <item quantity="one">మీ పాస్‌వర్డ్‌లో 1 సంఖ్య తప్పక ఉండాలి</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">మీ పాస్‌వర్డ్‌లో కనీసం %d ప్రత్యేక అక్షరాలు తప్పక ఉండాలి</item>
+        <item quantity="one">మీ పాస్‌వర్డ్‌లో కనీసం 1 ప్రత్యేక అక్షరం తప్పక ఉండాలి</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">మీ పాస్‌వర్డ్‌లో కనీసం %d అక్షరాలు కాని క్యారెక్టర్లు తప్పక ఉండాలి</item>
+        <item quantity="one">మీ పాస్‌వర్డ్‌లో అన్ని అక్షరాలు ఉండకూడదు</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d అప్లికేషన్లు నోటిఫికేషన్లను చదవగలవు</item>
+        <item quantity="one">%d అప్లికేషన్ నోటిఫికషన్ చదవగలదు</item>
+    </plurals>
+</resources>

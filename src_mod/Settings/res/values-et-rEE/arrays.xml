@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>15 sekundit</item>
+        <item>30 sekundit</item>
+        <item>1 minut</item>
+        <item>2 minutit</item>
+        <item>5 minutit</item>
+        <item>10 minutit</item>
+        <item>30 minutit</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Kohe</item>
+        <item>5 sekundit</item>
+        <item>15 sekundit</item>
+        <item>30 sekundit</item>
+        <item>1 minut</item>
+        <item>2 minutit</item>
+        <item>5 minutit</item>
+        <item>10 minutit</item>
+        <item>30 minutit</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Väike</item>
+        <item>Tavaline</item>
+        <item>Suur</item>
+        <item>Väga suur</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Väga aeglane</item>
+        <item>Aeglane</item>
+        <item>Tavaline</item>
+        <item>Kiire</item>
+        <item>Kiirem</item>
+        <item>Väga kiire</item>
+        <item>Ülikiire</item>
+        <item>Väga kiire</item>
+        <item>Kiireim</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Otsimine</item>
+        <item>Ühenduse loomine</item>
+        <item>Sisselogimine</item>
+        <item>IP-aadressi otsimine</item>
+        <item>Ühendatud</item>
+        <item>Peatatud</item>
+        <item>Ühenduse katkestamine</item>
+        <item>Katkestatud</item>
+        <item>Nurjus</item>
+        <item>Blokitud</item>
+        <item>Halb ühendus</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Otsimine</item>
+        <item>"
+ %1$s: ühendamine…"</item>
+        <item>"
+ %1$s: sisselogimine…"</item>
+        <item>IP-aadressi otsimine võrgust %1$s…</item>
+        <item>Ühendatud võrguga %1$s</item>
+        <item>Peatatud</item>
+        <item>Võrguga %1$s ühenduse katkestamine…</item>
+        <item>Katkestatud</item>
+        <item>Nurjus</item>
+        <item>Blokitud</item>
+        <item>Halb ühendus</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Ühendatud</item>
+        <item>Kutsutud</item>
+        <item>Nurjus</item>
+        <item>Saadaval</item>
+        <item>Levist väljas</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 minutit</item>
+        <item>5 minutit</item>
+        <item>1 tund</item>
+        <item>Mitte kunagi</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Halb</item>
+        <item>Rahuldav</item>
+        <item>Hea</item>
+        <item>Suurepärane</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Alati</item>
+        <item>Ainult laadimise ajal</item>
+        <item>Mitte kunagi (kasutab rohkem)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Alati</item>
+        <item>Ainult laadimise ajal</item>
+        <item>Mitte kunagi</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Auto</item>
+        <item>Ainult 5 GHz</item>
+        <item>Ainult 2,4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Kasutusaeg</item>
+        <item>Käivituskordi</item>
+        <item>Rak. nimi</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Pole</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Pole</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Staatiline</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Pole</item>
+        <item>Käsitsi</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Väljas</item>
+        <item>Häire</item>
+        <item>Värin</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Pole</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP v CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Määramata</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Telefoni mälu</item>
+        <item>Mälukaart</item>
+        <item>Luba süsteemil otsustada</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Lubatud</item>
+        <item>Eiratud</item>
+        <item>Küsi alati</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Asukoht</item>
+        <item>Isiklik</item>
+        <item>Sõnumid</item>
+        <item>Telefon</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>teie ligikaudse asukoha otsimine</item>
+        <item>täpne asukoht</item>
+        <item>GPS</item>
+        <item>värin</item>
+        <item>kontaktide lugemine</item>
+        <item>kontaktide muutmine</item>
+        <item>Kõnelogi lugemine</item>
+        <item>Viimaste kõnede muutmine</item>
+        <item>kalendri lugemine</item>
+        <item>kalendrite ja sündmuste muutmine</item>
+        <item>Wi-Fi-võrkude otsimine</item>
+        <item>teade</item>
+        <item>mobiiliotsing</item>
+        <item>telefonile helistamine</item>
+        <item>lühisõnumite lugemine</item>
+        <item>lühisõnumite kirjutamine</item>
+        <item>lühisõnumite vastuvõtmine</item>
+        <item>hädaohuteadete vastuvõtmine</item>
+        <item>MMS-i vastuvõtmine</item>
+        <item>WAP-teadete vastuvõtmine</item>
+        <item>lühisõnumite saatmine</item>
+        <item>ICC SMS-i lugemine</item>
+        <item>ICC SMS-i kirjutamine</item>
+        <item>seadete muutmine</item>
+        <item>peale joonistamine</item>
+        <item>juurdepääs teadetele</item>
+        <item>Kaamera</item>
+        <item>heli salvestamine</item>
+        <item>heli esitamine</item>
+        <item>lõikelaua lugemine</item>
+        <item>lõikelaua muutmine</item>
+        <item>Wi-Fi-võrgu vahetus</item>
+        <item>Bluetoothi seadete muutmine</item>
+        <item>andmemuudatus</item>
+        <item>MMS-i saatmine</item>
+        <item>MMS-i lugemine</item>
+        <item>MMS-i kirjutamine</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Asukoht</item>
+        <item>Asukoht</item>
+        <item>Asukoht</item>
+        <item>Värin</item>
+        <item>Kontaktide lugemine</item>
+        <item>Kontaktide muutmine</item>
+        <item>Viimaste kõnede lugemine</item>
+        <item>Viimaste kõnede muutmine</item>
+        <item>Kalendri lugemine</item>
+        <item>Kalendri muutmine</item>
+        <item>Asukoht</item>
+        <item>Teadete saatmine</item>
+        <item>Asukoht</item>
+        <item>Helista telefonile</item>
+        <item>Lühisõnumite lugemine</item>
+        <item>Lühisõnumite kirjutamine</item>
+        <item>Lühisõnumite vastuvõtmine</item>
+        <item>Lühisõnumite vastuvõtmine</item>
+        <item>MMS-i vastuvõtmine</item>
+        <item>Lühisõnumite vastuvõtmine</item>
+        <item>SMS-i saatmine</item>
+        <item>Lühisõnumite lugemine</item>
+        <item>Lühisõnumite kirjutamine</item>
+        <item>Muuda seadeid</item>
+        <item>Peale joonistamine</item>
+        <item>Juurdepääs teadetele</item>
+        <item>Kaamera</item>
+        <item>Heli salvestamine</item>
+        <item>Esita heli</item>
+        <item>Lõikelaua lugemine</item>
+        <item>Lõikelaua muutmine</item>
+        <item>Wi-Fi vahetus</item>
+        <item>BT muutmine</item>
+        <item>Andm muudat</item>
+        <item>MMS-i saatmine</item>
+        <item>MMS-i lg</item>
+        <item>Loo MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Lühike</item>
+        <item>Keskmine</item>
+        <item>Pikk</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Mitte kunagi</item>
+        <item>Ainult DRM-sisu jaoks</item>
+        <item>Alati</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>HDCP kontrollimist ei tohi kunagi kasutada</item>
+        <item>HDCP-kontrolli saate kasutada ainult DRM-kaitsega sisu jaoks</item>
+        <item>Kasutage alati HDCP kontrollimist</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Animatsioon on väljas</item>
+        <item>Animatsiooniskaala 0,5x</item>
+        <item>Animatsiooniskaala 1x</item>
+        <item>Animatsiooniskaala 1,5x</item>
+        <item>Animatsiooniskaala 2x</item>
+        <item>Animatsiooniskaala 5x</item>
+        <item>Animatsiooniskaala 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Animatsioon on väljas</item>
+        <item>Animatsiooniskaala 0,5x</item>
+        <item>Animatsiooniskaala 1x</item>
+        <item>Animatsiooniskaala 1,5x</item>
+        <item>Animatsiooniskaala 2x</item>
+        <item>Animatsiooniskaala 5x</item>
+        <item>Animatsiooniskaala 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Animatsioon on väljas</item>
+        <item>Animatsiooniskaala 0,5x</item>
+        <item>Animatsiooniskaala 1x</item>
+        <item>Animatsiooniskaala 1,5x</item>
+        <item>Animatsiooniskaala 2x</item>
+        <item>Animatsiooniskaala 5x</item>
+        <item>Animatsiooniskaala 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Pole</item>
+        <item>720 × 480 mdpi</item>
+        <item>1280 × 720 tvdpi</item>
+        <item>1920 × 1080 xhdpi</item>
+        <item>1280×720 tvdpi ja 1920×1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Pole</item>
+        <item>Logcat</item>
+        <item>Systrace (graafika)</item>
+        <item>Helistamise virn glGetErrori kohta</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Väljas</item>
+        <item>Joonista mittetäisnurkne osa sinisega</item>
+        <item>Muuda katsetatud joonistuskäsud roheliseks</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Väljas</item>
+        <item>Kuva lintdiagrammina</item>
+        <item>Kuva joondiagrammina</item>
+        <item>Käita dumpsys gfxinfo adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Tavaline</item>
+        <item>Pole</item>
+        <item>Maksimaalselt 1 protsess</item>
+        <item>Maksimaalselt 2 protsessi</item>
+        <item>Maksimaalselt 3 protsessi</item>
+        <item>Maksimaalselt 4 protsessi</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>Eelsisestatud võtmetega L2TP/IPSec-VPN</item>
+        <item>Sertifikaatidega L2TP/IPSec-VPN</item>
+        <item>Eelsisestatud võtmete ja Xauth-autentimisega IPSec VPN</item>
+        <item>Sertide ja Xauth-autentimisega IPSec VPN</item>
+        <item>Sertide ja hübriidautentimisega IPSec VPN</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Katkestatud</item>
+        <item>VPNi avamine</item>
+        <item>Ühenduse loomine</item>
+        <item>Ühendatud</item>
+        <item>Ajalõpp</item>
+        <item>Nurjus</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Küsi</item>
+        <item>Mitte kunagi</item>
+        <item>Alati</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 sekundit</item>
+        <item>1 minut</item>
+        <item>5 minutit</item>
+        <item>15 minutit</item>
+        <item>1 tund</item>
+        <item>2 tundi</item>
+        <item>Alati sees</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Ainult 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Väljas</item>
+        <item>Ainult kohalik</item>
+        <item>Rahvusvaheline</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="timezone_filters">
+        <item>อเมริกา</item>
+        <item>ยุโรป</item>
+        <item>แอฟริกา</item>
+        <item>เอเชีย</item>
+        <item>ออสเตรเลีย</item>
+        <item>แปซิฟิก</item>
+        <item>ทั้งหมด</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 วินาที</item>
+        <item>30 วินาที</item>
+        <item>1 นาที</item>
+        <item>2 นาที</item>
+        <item>5 นาที</item>
+        <item>10 นาที</item>
+        <item>30 นาที</item>
+    </string-array>
+    <string-array name="dream_timeout_entries">
+        <item>ไม่เลย</item>
+        <item>15 วินาที</item>
+        <item>30 วินาที</item>
+        <item>1 นาที</item>
+        <item>2 นาที</item>
+        <item>5 นาที</item>
+        <item>10 นาที</item>
+        <item>30 นาที</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>ทันที</item>
+        <item>5 วินาที</item>
+        <item>15 วินาที</item>
+        <item>30 วินาที</item>
+        <item>1 นาที</item>
+        <item>2 นาที</item>
+        <item>5 นาที</item>
+        <item>10 นาที</item>
+        <item>30 นาที</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>เล็ก</item>
+        <item>ปกติ</item>
+        <item>ใหญ่</item>
+        <item>ใหญ่มาก</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>ช้ามาก</item>
+        <item>ช้า</item>
+        <item>ปกติ</item>
+        <item>เร็ว</item>
+        <item>เร็วกว่า</item>
+        <item>เร็วมาก</item>
+        <item>เร็วมาก</item>
+        <item>เร็วมาก</item>
+        <item>เร็วสุด</item>
+    </string-array>
+    <string-array name="tts_pitch_entries">
+        <item>ต่ำมาก</item>
+        <item>ต่ำ</item>
+        <item>ปกติ</item>
+        <item>สูง</item>
+        <item>สูงมาก</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>กำลังค้น</item>
+        <item>กำลังต่อ</item>
+        <item>กำลังเข้าสู่ระบบ</item>
+        <item>ค้นหาที่อยู่ IP</item>
+        <item>ต่อแล้ว</item>
+        <item>หยุดชั่วคราว</item>
+        <item>ยกเลิกการต่อ</item>
+        <item>ยกเลิกการเชื่อมต่อแล้ว</item>
+        <item>ไม่สำเร็จ</item>
+        <item>บล็อค</item>
+        <item>การต่อมีปัญหา</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>กำลังค้น</item>
+        <item>กำลังต่อ %1$s…</item>
+        <item>เข้าสู่ระบบ %1$s…</item>
+        <item>ค้นหาที่อยู่ IP จาก %1$s…</item>
+        <item>เชื่อมต่อกับ %1$s แล้ว</item>
+        <item>หยุดชั่วคราว</item>
+        <item>กำลังตัดการเชื่อมต่อจาก %1$s…</item>
+        <item>ยกเลิกการเชื่อมต่อแล้ว</item>
+        <item>ไม่สำเร็จ</item>
+        <item>บล็อค</item>
+        <item>การต่อมีปัญหา</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_wps_setup">
+        <item>ปุ่มกด</item>
+        <item>PIN จากอุปกรณ์เพียร์</item>
+        <item>PIN จากอุปกรณ์นี้</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>ต่อแล้ว</item>
+        <item>เชิญแล้ว</item>
+        <item>ไม่สำเร็จ</item>
+        <item>ว่าง</item>
+        <item>เกินช่วง</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 นาที</item>
+        <item>5 นาที</item>
+        <item>1 ชั่วโมง</item>
+        <item>ห้าม</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>อ่อน</item>
+        <item>พอดี</item>
+        <item>ดี</item>
+        <item>ยอดเยี่ยม</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>ทุกครั้ง</item>
+        <item>เฉพาะเมื่อชาร์จ</item>
+        <item>ห้าม (เพิ่มการใช้ข้อมูล)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>ทุกครั้ง</item>
+        <item>เฉพาะเมื่อชาร์จ</item>
+        <item>ห้าม</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>ออโต้</item>
+        <item>5 GHz เท่านั้น</item>
+        <item>2.4 GHz เท่านั้น</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>เวลาที่ใช้งาน</item>
+        <item>จำนวนที่เรียกใช้</item>
+        <item>ชื่อแอป</item>
+    </string-array>
+    <string-array name="wifi_eap_entries">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>ไม่มี</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>ไม่มี</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>สแตติก</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>ไม่มี</item>
+        <item>กำหนดเอง</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>ปิด</item>
+        <item>เตือน</item>
+        <item>สั่น</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>ไม่มี</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP / CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>ไม่ระบุ</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>ไม่มี</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>หน่วยความจำเครื่อง</item>
+        <item>การ์ดความจำ</item>
+        <item>ให้ระบบตัดสิน</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>อนุญาต</item>
+        <item>ละเว้น</item>
+        <item>ถามเสมอ</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>ที่ตั้ง</item>
+        <item>ส่วนตัว</item>
+        <item>ข้อความ</item>
+        <item>โทรศัพท์</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>ค้นหาที่ตั้งโดยประมาณของคุณ</item>
+        <item>ที่ตั้งที่แน่นอน</item>
+        <item>GPS</item>
+        <item>สั่น</item>
+        <item>อ่านรายชื่อ</item>
+        <item>แก้ไขรายชื่อ</item>
+        <item>อ่านล็อกการโทร</item>
+        <item>แก้ไขการโทรล่าสุด</item>
+        <item>อ่านปฏิทิน</item>
+        <item>เปลี่ยนแปลงปฏิทินและเหตุการณ์</item>
+        <item>ค้นหาเครือข่าย Wi-Fi</item>
+        <item>การแจ้งเตือน</item>
+        <item>สแกนเซลล์</item>
+        <item>โทรศัพท์</item>
+        <item>อ่านข้อความตัวอักษร</item>
+        <item>เขียนข้อความตัวอักษร</item>
+        <item>รับข้อความตัวอักษร</item>
+        <item>รับข้อความฉุกเฉิน</item>
+        <item>รับ MMS</item>
+        <item>รับ WAP อัตโนมัติ</item>
+        <item>ส่งข้อความตัวอักษร</item>
+        <item>อ่าน ICC SMS</item>
+        <item>เขียน ICC SMS</item>
+        <item>แก้ไขการตั้งค่า</item>
+        <item>วาดด้านบน</item>
+        <item>เข้าถึงการแจ้งเตือน</item>
+        <item>กล้อง</item>
+        <item>บันทึกเสียง</item>
+        <item>เล่นเสียง</item>
+        <item>อ่านคลิปบอร์ด</item>
+        <item>แก้ไขคลิปบอร์ด</item>
+        <item>เปลี่ยนเครือข่าย Wi-Fi</item>
+        <item>เปลี่ยนการตั้งค่า Bluetooth</item>
+        <item>เปลี่ยนข้อมูล</item>
+        <item>ส่ง MMS</item>
+        <item>อ่าน MMS</item>
+        <item>เขียน SMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>ที่ตั้ง</item>
+        <item>ที่ตั้ง</item>
+        <item>ที่ตั้ง</item>
+        <item>สั่น</item>
+        <item>อ่านรายชื่อ</item>
+        <item>แก้ไขรายชื่อ</item>
+        <item>อ่านการโทรล่าสุด</item>
+        <item>แก้ไขการโทรล่าสุด</item>
+        <item>อ่านปฏิทิน</item>
+        <item>แก้ไขปฏิทิน</item>
+        <item>ที่ตั้ง</item>
+        <item>ส่งการแจ้งเตือน</item>
+        <item>ที่ตั้ง</item>
+        <item>โทรศัพท์</item>
+        <item>อ่านข้อความ</item>
+        <item>เขียนข้อความ</item>
+        <item>รับข้อความ</item>
+        <item>รับข้อความ</item>
+        <item>รับ MMS</item>
+        <item>รับข้อความ</item>
+        <item>ส่ง SMS</item>
+        <item>อ่านข้อความ</item>
+        <item>เขียนข้อความ</item>
+        <item>แก้การตั้งค่า</item>
+        <item>วาดด้านบน</item>
+        <item>เข้าถึงการแจ้งเตือน</item>
+        <item>กล้อง</item>
+        <item>บันทึกเสียง</item>
+        <item>เล่นเสียง</item>
+        <item>อ่านคลิปบอร์ด</item>
+        <item>แก้ไขคลิปบอร์ด</item>
+        <item>เปลี่ยน Wi-Fi</item>
+        <item>เปลี่ยนBluetooth</item>
+        <item>เปลี่ยนข้อมูล</item>
+        <item>ส่ง MMS</item>
+        <item>อ่าน MMS</item>
+        <item>เขียน MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>ปุ่มลัด</item>
+        <item>กลาง</item>
+        <item>ยาว</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>ห้าม</item>
+        <item>สำหรับเนื้อหา DRM เท่านั้น</item>
+        <item>ทุกครั้ง</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>ไม่ใช้การตรวจ HDCP</item>
+        <item>ใช้การตรวจสอบ HDCP สำหรับเนื้อหา DRM เท่านั้น</item>
+        <item>ใช้การตรวจ HDCP เสมอ</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>เปิดภาพเคลื่อนไหวอยู่</item>
+        <item>สเกลภาพเคลื่อนไหว .5x</item>
+        <item>สเกลภาพเคลื่อนไหว 1x</item>
+        <item>สเกลภาพเคลื่อนไหว 1.5x</item>
+        <item>สเกลภาพเคลื่อนไหว 2x</item>
+        <item>สเกลภาพเคลื่อนไหว 5x</item>
+        <item>สเกลภาพเคลื่อนไหว 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>เปิดภาพเคลื่อนไหวอยู่</item>
+        <item>สเกลภาพเคลื่อนไหว .5x</item>
+        <item>สเกลภาพเคลื่อนไหว 1x</item>
+        <item>สเกลภาพเคลื่อนไหว 1.5x</item>
+        <item>สเกลภาพเคลื่อนไหว 2x</item>
+        <item>สเกลภาพเคลื่อนไหว 5x</item>
+        <item>สเกลภาพเคลื่อนไหว 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>เปิดภาพเคลื่อนไหวอยู่</item>
+        <item>สเกลภาพเคลื่อนไหว .5x</item>
+        <item>สเกลภาพเคลื่อนไหว 1x</item>
+        <item>สเกลภาพเคลื่อนไหว 1.5x</item>
+        <item>สเกลภาพเคลื่อนไหว 2x</item>
+        <item>สเกลภาพเคลื่อนไหว 5x</item>
+        <item>สเกลภาพเคลื่อนไหว 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>ไม่มี</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi และ 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>ไม่มี</item>
+        <item>Logcat</item>
+        <item>Systrace (กราฟิก)</item>
+        <item>ข้อมูลการเรียกบน glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>ปิด</item>
+        <item>วาดที่คลิปที่ไม่ใช่สี่เหลี่ยมสีฟ้า</item>
+        <item>เน้นคำสั่งการวาดที่ทดสอบด้วยสีเขียว</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>ปิด</item>
+        <item>แสดงเป็นแผนภูมิแท่ง</item>
+        <item>แสดงเป็นกราฟเส้น</item>
+        <item>รัน dumpsys gfxinfo ใน adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>มาตรฐาน</item>
+        <item>ไม่มี</item>
+        <item>สูงสุด 1 ขั้นตอน</item>
+        <item>สูงสุด 2 ขั้นตอน</item>
+        <item>สูงสุด 3 ขั้นตอน</item>
+        <item>สูงสุด 4 ขั้นตอน</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN ที่มีคีย์ก่อนการใช้ร่วมกัน</item>
+        <item>L2TP/IPSec VPN ที่มีใบรับรอง</item>
+        <item>IPSec VPN พร้อมการแบ่งปันที่สำคัญล่วงหน้าและการตรวจสอบความถูกต้อง Xauth</item>
+        <item>IPSec VPN พร้อมใบรับรองและการตรวจสอบความถูกต้อง Xauth</item>
+        <item>IPSec VPN พร้อมใบรับรองและการตรวจสอบความถูกต้องแบบผสม</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>ยกเลิกการเชื่อมต่อแล้ว</item>
+        <item>กำลังเปิด VPN</item>
+        <item>กำลังต่อ</item>
+        <item>ต่อแล้ว</item>
+        <item>ดับ</item>
+        <item>ไม่สำเร็จ</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>สอบถาม</item>
+        <item>ห้าม</item>
+        <item>ทุกครั้ง</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 วินาที</item>
+        <item>1 นาที</item>
+        <item>5 นาที</item>
+        <item>15 นาที</item>
+        <item>1 ชั่วโมง</item>
+        <item>2 ชั่วโมง</item>
+        <item>เปิดไว้เสมอ</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>3G เท่านั้น</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>ปิด</item>
+        <item>ในประเทศเท่านั้น</item>
+        <item>ต่างประเทศ</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

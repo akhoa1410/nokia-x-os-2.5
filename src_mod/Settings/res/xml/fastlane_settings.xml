@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/notifications_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/main_heading" android:key="main" />
+    <com.android.settings.WrappingSwitchPreference android:persistent="false" android:title="@string/show_notifications_title" android:key="show_notifications" />
+    <Preference android:title="@string/notifications_title" android:key="notification" android:summary="@string/notifications_heading" />
+    <com.android.settings.WrappingSwitchPreference android:persistent="false" android:title="@string/show_apps_title" android:key="show_apps" />
+    <Preference android:title="@string/apps_title" android:key="apps" android:summary="@string/apps_heading" />
+</PreferenceScreen>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridView android:gravity="center" android:orientation="vertical" android:id="@id/menu_grid" android:background="@color/folder_bg" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@android:color/transparent" android:numColumns="3" android:layout_centerInParent="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

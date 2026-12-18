@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>15 segundos</item>
+        <item>30 segundos</item>
+        <item>1 minuto</item>
+        <item>2 minutos</item>
+        <item>5 minutos</item>
+        <item>10 minutos</item>
+        <item>30 minutos</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Inmediatamente</item>
+        <item>5 segundos</item>
+        <item>15 segundos</item>
+        <item>30 segundos</item>
+        <item>1 minuto</item>
+        <item>2 minutos</item>
+        <item>5 minutos</item>
+        <item>10 minutos</item>
+        <item>30 minutos</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Pequena</item>
+        <item>Normal</item>
+        <item>Grande</item>
+        <item>Moi grande</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Moi lento</item>
+        <item>Amodo</item>
+        <item>Normal</item>
+        <item>Rápido</item>
+        <item>Máis rápido</item>
+        <item>Moi rápido</item>
+        <item>Veloz</item>
+        <item>Moi veloz</item>
+        <item>Superrápido</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Buscando</item>
+        <item>Conectando</item>
+        <item>Iniciando sesión</item>
+        <item>Buscando enderezo IP</item>
+        <item>Conectado</item>
+        <item>Suspendido</item>
+        <item>Desconectando</item>
+        <item>Desconectado</item>
+        <item>Incorrecto</item>
+        <item>Bloqueado</item>
+        <item>Mala conexión</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Buscando</item>
+        <item>Conectando a %1$s…</item>
+        <item>Iniciando sesión en %1$s…</item>
+        <item>Atopando enderezo IP de %1$s…</item>
+        <item>Conectado a %1$s</item>
+        <item>Suspendido</item>
+        <item>Desconectando de %1$s…</item>
+        <item>Desconectado</item>
+        <item>Incorrecto</item>
+        <item>Bloqueado</item>
+        <item>Mala conexión</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Conectado</item>
+        <item>Invitado</item>
+        <item>Incorrecto</item>
+        <item>Dispoñible</item>
+        <item>Fóra de alcance</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 minutos</item>
+        <item>5 minutos</item>
+        <item>1 hora</item>
+        <item>Nunca</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Mala</item>
+        <item>Aceptable</item>
+        <item>Boa</item>
+        <item>Excelente</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Sempre</item>
+        <item>Só ao cargar</item>
+        <item>Nunca (aumenta o uso de datos)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Sempre</item>
+        <item>Só ao cargar</item>
+        <item>Nunca</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Auto</item>
+        <item>Só 5 GHz</item>
+        <item>Só 2,4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Tempo de uso</item>
+        <item>Iniciar conta</item>
+        <item>Nome aplicación</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Ningún</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Ningún</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Estático</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Ningún</item>
+        <item>Manual</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Desactivado</item>
+        <item>Aviso</item>
+        <item>Vibrar</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Ningún</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP ou CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Non especificado</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Memoria do teléfono</item>
+        <item>Tarxeta de memoria</item>
+        <item>Deixar que decida o sistema</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Permitido</item>
+        <item>Ignorado</item>
+        <item>Preguntar sempre</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Situación</item>
+        <item>Persoal</item>
+        <item>Mensaxes</item>
+        <item>Teléfono</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>atopar a túa situación aproximada</item>
+        <item>situación exacta</item>
+        <item>GPS</item>
+        <item>vibrar</item>
+        <item>ler contactos</item>
+        <item>editar contactos</item>
+        <item>Ler rexistro de chamadas</item>
+        <item>Editar chamadas recentes</item>
+        <item>ler calendario</item>
+        <item>cambiar calendarios e eventos</item>
+        <item>Buscar redes Wi-Fi</item>
+        <item>notificación</item>
+        <item>busca de cela</item>
+        <item>chamar ao teléfono</item>
+        <item>ler mensaxes de texto</item>
+        <item>escribir mensaxes de texto</item>
+        <item>recibir mensaxes de texto</item>
+        <item>recibir mensaxes de emerxencia</item>
+        <item>recibir MMS</item>
+        <item>recibir envío WAP</item>
+        <item>enviar mensaxes de texto</item>
+        <item>ler ICC SMS</item>
+        <item>escribir ICC SMS</item>
+        <item>editar axustes</item>
+        <item>debuxar arriba</item>
+        <item>acceder ás notificacións</item>
+        <item>Cámara</item>
+        <item>gravar audio</item>
+        <item>reproducir audio</item>
+        <item>ler portapapeis</item>
+        <item>editar portapapeis</item>
+        <item>cambiar redes Wi-Fi</item>
+        <item>cambiar axustes Bluetooth</item>
+        <item>cambio de datos</item>
+        <item>enviar MMS</item>
+        <item>ler MMS</item>
+        <item>escribir MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Situación</item>
+        <item>Situación</item>
+        <item>Situación</item>
+        <item>Vibrar</item>
+        <item>Ler contactos</item>
+        <item>Editar contactos</item>
+        <item>Ler chamadas recentes</item>
+        <item>Editar chamadas recentes</item>
+        <item>Ler calendario</item>
+        <item>Editar calendario</item>
+        <item>Situación</item>
+        <item>Enviar notificacións</item>
+        <item>Situación</item>
+        <item>Chamada de teléfono</item>
+        <item>Ler mensaxes de texto</item>
+        <item>Escribir mensaxe de texto</item>
+        <item>Recibir mensaxes de texto</item>
+        <item>Recibir mensaxes de texto</item>
+        <item>Recibir MMS</item>
+        <item>Recibir mensaxes de texto</item>
+        <item>Enviar SMS</item>
+        <item>Ler mensaxes de texto</item>
+        <item>Escribir mensaxe de texto</item>
+        <item>Editar axustes</item>
+        <item>Debuxar arriba</item>
+        <item>Acceder ás notificacións</item>
+        <item>Cámara</item>
+        <item>Gravar audio</item>
+        <item>Reproducir audio</item>
+        <item>Ler portapapeis</item>
+        <item>Editar portapapeis</item>
+        <item>Cambio Wi-Fi</item>
+        <item>Cambio Bluetooth</item>
+        <item>Cambiar datos</item>
+        <item>Enviar MMS</item>
+        <item>Ler MMS</item>
+        <item>Crear MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Curto</item>
+        <item>Medio</item>
+        <item>Longos</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Nunca</item>
+        <item>Só para contido DRM</item>
+        <item>Sempre</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Nunca usar comprobación HDCP</item>
+        <item>Usar comprobación HDCP só para contido DRM</item>
+        <item>Sempre usar comprobación HDCP</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Animación desactivada</item>
+        <item>Escala de animación 0,5x</item>
+        <item>Escala de animación 1x</item>
+        <item>Escala de animación 1,5x</item>
+        <item>Escala de animación 2x</item>
+        <item>Escala de animación 5x</item>
+        <item>Escala de animación 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Animación desactivada</item>
+        <item>Escala de animación 0,5x</item>
+        <item>Escala de animación 1x</item>
+        <item>Escala de animación 1,5x</item>
+        <item>Escala de animación 2x</item>
+        <item>Escala de animación 5x</item>
+        <item>Escala de animación 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Animación desactivada</item>
+        <item>Escala de animación 0,5x</item>
+        <item>Escala de animación 1x</item>
+        <item>Escala de animación 1,5x</item>
+        <item>Escala de animación 2x</item>
+        <item>Escala de animación 5x</item>
+        <item>Escala de animación 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Ningún</item>
+        <item>720 x 480 mdpi</item>
+        <item>1280 x 720 tvdpi</item>
+        <item>1920 x 1080 xhdpi</item>
+        <item>1280x720 tvdpi e 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Ningún</item>
+        <item>Logcat</item>
+        <item>Systrace (gráficos)</item>
+        <item>Pila de chamada en glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Desactivado</item>
+        <item>Debuxar rexión clip non rectangular en azul</item>
+        <item>Destacar en verde comandos de debuxo de proba</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Desactivado</item>
+        <item>Amosar como gráfico de barras</item>
+        <item>Amosar como gráfico de liñas</item>
+        <item>Executar dumpsys gfxinfo shell adb</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Estándar</item>
+        <item>Ningún</item>
+        <item>1 proceso como máximo</item>
+        <item>2 procesos como máximo</item>
+        <item>3 procesos como máximo</item>
+        <item>4 procesos como máximo</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>VPN PPTP</item>
+        <item>VPN L2TP/IPSec con claves precompartidas</item>
+        <item>VPN L2TP/IPSec con certificados</item>
+        <item>VPN IPSec con claves precompartidas e autenticación Xauth</item>
+        <item>VPN IPSec con certificados e autenticación Xauth</item>
+        <item>VPN IPSec con certificados e autenticación híbrida</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Desconectado</item>
+        <item>Abrindo VPN</item>
+        <item>Conectando</item>
+        <item>Conectado</item>
+        <item>Tempo de espera</item>
+        <item>Incorrecto</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Preguntar</item>
+        <item>Nunca</item>
+        <item>Sempre</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 segundos</item>
+        <item>1 minuto</item>
+        <item>5 minutos</item>
+        <item>15 minutos</item>
+        <item>1 hora</item>
+        <item>2 horas</item>
+        <item>Sempre activa</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Só 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Desactivado</item>
+        <item>Só nacional</item>
+        <item>Internacional</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

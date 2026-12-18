@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">ৱায়াৰলেচ ডিচপ্লে বিচাৰিবলৈ WLAN-লৈ সংযোগ কৰক</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN চেটিংছ</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN অন কৰিছে</string>
+    <string name="wifi_stopping">WLAN অফ কৰিছে</string>
+    <string name="wifi_poor_network_detection_summary">কোনো ভাল ইণ্টাৰনেট সংযোগ নাথাকিলে WLAN নেটৱৰ্ক ব্যৱহাৰ নকৰিব</string>
+    <string name="wifi_scan_always_available_summary">এপ্প্‌ছক WLAN অফ থকাৰ সময়তো নেটৱৰ্ক অনুসন্ধান কৰিবৰ বাবে দিয়ক</string>
+    <string name="wifi_scan_notify_text_location_on">অৱস্থানৰ শুদ্ধতা উন্নত কৰিবলৈ আৰু অন্য উদ্দেশ্যৰ বাবে, কিছুমান এপ্পে নিকটৱৰ্তী নেটৱৰ্কসমূহৰ বাবে স্কেন কৰিব পাৰে, আনকি WLAN অফ থকাৰ সময়তো৷ আপুনি এনে হোৱাটো নিবিচাৰিলে, সদায় উপলভ্য উন্নত স্কেনিং >-লৈ যাওক৷</string>
+    <string name="wifi_scan_notify_text_location_off">WLAN অফ থাকিলেও এপ্প্‌ছে ওচৰৰ নেটৱৰ্ক বিচাৰিব পাৰে৷ যদি আপুনি এনে হোৱাটো নিবিচাৰে, তেন্তে অগ্ৰণীলৈ যাওক৷</string>
+    <string name="wifi_setting_sleep_policy_title">শুপ্ত অৱস্থাত থাকোতে WLAN অন ৰাখক</string>
+    <string name="wifi_suspend_optimizations_summary">আপুনি WLAN-লৈ সংযোজিত হওঁতে বেটাৰী সংৰক্ষণ কৰক</string>
+    <string name="wifi_access_points">WLAN নেটৱৰ্কসমূহ</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">WLAN-লৈ সংযোগ কৰক</string>
+    <string name="wifi_empty_list_wifi_off">উপলভ্য নেটৱৰ্ক চাবলৈ WLAN অন কৰক</string>
+    <string name="wifi_empty_list_wifi_on">WLAN নেটৱৰ্কৰ বাবে সন্ধান কৰি আছে…</string>
+    <string name="wifi_empty_list_user_restricted">আপোনাৰ WLAN নেটৱৰ্ক সম্পাদনা কৰিবলৈ অনুমতি নাই৷</string>
+    <string name="wifi_wps_onstart_pbc">"আপোনাৰ ৰাউটাৰত থকা WLAN সুৰক্ষিত ছেটআপ বুটামটো টিপক৷ ইয়াক WPS বুলিও কোৱা হ'ব পাৰে বা এই চিহ্নটোও থাকিব পাৰে:"</string>
+    <string name="wifi_wps_onstart_pin">"আপোনাৰ WLAN ৰাউটাৰত %1$s PIN প্ৰৱেশ কৰাওক৷ ছেটআপ সম্পূৰ্ণ হ'বলৈ দুই মিনিট লাগিব৷"</string>
+    <string name="wifi_wps_connected">"WLAN নেটৱৰ্ক %s-লৈ সংযোজিত হ'ল"</string>
+    <string name="wifi_scan_always_turnon_message">"উন্নত সঠিকতাৰ বাবে, %1$s-এ আপুনি WLAN-লৈ সংযোজিত নহ'লেও আপোনাৰ অৱস্থানৰ বাবে সন্ধান কৰিবলৈ বিচাৰে৷
+
+এইটো ঠিক হ'বনে?"</string>
+    <string name="wifi_skipped_message">আপোনাৰ ফোনক WLAN অবিহনে ছেট আপ কৰিলে বিশেষ ডাটা মাছুল আদায় কৰিব পাৰে</string>
+    <string name="wifi_setting_frequency_band_title">WLAN কম্পনাংক বেণ্ড</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">WLAN Direct ব্যৱহাৰ কৰি %1$s-ৰ সৈতে সংযোগ নকৰে নেকি?</string>
+    <string name="wifi_tether_checkbox_text">"প'ৰ্টেবল WLAN হটস্পট"</string>
+    <string name="wifi_tether_configure_ap_text">WLAN হটস্পট ছেট আপ কৰক</string>
+    <string name="wifi_tether_configure_subtext">"%1$s %2$s প'ৰ্টেবল WLAN হটস্পট"</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN হটস্পট</string>
+    <string name="status_wifi_mac_address">WLAN MAC ঠিকনা</string>
+    <string name="location_network_based">WLAN আৰু মোবাইল নেটৱৰ্ক</string>
+    <string name="location_neighborhood_level">এপ্প্‌ছক HERE-ৰে প্ৰদান কৰা WLAN আৰু নেটৱৰ্ক অৱস্থানৰত সেৱা ব্যৱহাৰ কৰিবলৈ দিয়ক৷</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN চলি আছে</string>
+    <string name="battery_desc_wifi">WLAN-ৰ দ্বাৰা ব্যৱহৃত বেটাৰী</string>
+    <string name="battery_sugg_wifi">"আপুনি এইটো ব্যৱহাৰ নকৰোতে বা নেটৱৰ্ক উপলভ্য নহ'লে WLAN অফ কৰি ৰাখক"</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">বাহ্যিক চাৰ্ভাৰলৈ এপ্প্‌ ডাটা, WLAN পাচৱৰ্ড, আৰু অন্য চেটিংছৰ বেক আপ লওক</string>
+    <string name="backup_erase_dialog_message">আপোনাৰ WLAN পাচৱৰ্ড, বুকমাৰ্ক, অন্য চেটিংছ, আৰু এপ্প্‌ ডাটা ৰখাই, বাহ্যিক চাৰ্ভাৰত থকা সকলো প্ৰতিলিপি মচিবনে?</string>
+    <string name="wifi_setup_title">WLAN ছেটআপ</string>
+    <string name="wifi_setup_eap_not_supported">আপুনি ছেটআপ কৰি থাকোতে কোনো EAP WLAN সংযোগ কনফিগাৰ কৰিব নোৱাৰে৷ ছেটআপৰ পিছত, আপুনি চেটিংছ > ৱায়াৰলেচ &amp; নেটৱৰ্কত সেইটো কৰিব পাৰিব৷</string>
+    <string name="wifi_setup_description_connected">অব্যাহত ৰাখিবলৈ, বা এটা ভিন্ন WLAN নেটৱৰ্ক সংযোগলৈ ঘূৰি যাবলৈ পৰৱৰ্তীত টেপ কৰক</string>
+    <string name="data_usage_menu_show_wifi">WLAN ডাটা ব্যৱহাৰ দেখুৱাওক</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">আপুনি পৃষ্ঠভূমিৰ মোবাইল ডাটাক প্ৰতিবন্ধিত কৰিলে, WLAN নেটৱৰ্কলৈ সংযোগ নকৰালৈকে কিছুমান এ‌প্প্‌ আৰু সেৱাই কাম নকৰিব৷</string>
+    <string name="data_usage_restrict_background_multiuser">"যদি আপুনি পৃষ্ঠভূমিৰ মোবাইল ডাটাক প্ৰতিবন্ধিত কৰে, তেন্তে আপুনি কোনো WLAN নেটৱৰ্কলৈ সংযোগ নকৰালৈকে কিছুমান এপ্প্‌ছ আৰু সেৱাই কাম নকৰিব৷
+
+এই চেটিঙে এই ফোনটোত থকা সকলো ব্যৱহাৰকাৰীকে প্ৰভাৱিত কৰে৷"</string>
+    <string name="data_usage_metered_body">মোবাইল হটস্পটৰ WLAN নেটৱৰ্ক পচন্দ কৰক৷ পৃষ্ঠভূমিত চলি থকাৰ সময়ত এই নেটৱৰ্কসমূহ ব্যৱহাৰ কৰাত এ‌প্প্‌সমূহৰ প্ৰতিবন্ধকতা থাকিব পাৰে, এ‌প্প্‌সমূহে ডাঙৰ ফাইলসমূহ ডাউনলোড কৰিবলৈ এই সংযোগ ব্যৱহাৰ কৰাৰ পূৰ্বে আপুনি এটি জাননী লাভ কৰিব পাৰে৷</string>
+    <string name="data_usage_metered_wifi">WLAN নেটৱৰ্কসমূহ</string>
+    <string name="data_usage_metered_wifi_disabled">এটা মোবাইল হটস্পট পচন্দ কৰিবলৈ, WLAN অন কৰক৷</string>
+    <string name="restriction_wifi_config_title">WLAN আৰু মোবাইল</string>
+    <string name="restriction_wifi_config_summary">WLAN আৰু মোবাইল চেটিংছলৈ সলনি কৰিবলৈ অনুমতি দিয়ক</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN-ৰ ব্যৱহাৰ লুকুৱাওক</string>
+    <string name="data_usage_menu_show_wifi_show">WLAN ডাটা ব্যৱহাৰ দেখুৱাওক</string>
+    <string name="mobile_data_switch_summary">"কোনো WLAN উপলভ্য নহ'লে আপোনাৰ চিমসমূহৰ যিকোনো এখন ব্যৱহাৰ কৰি অনলাইন হওক"</string>
+</resources>

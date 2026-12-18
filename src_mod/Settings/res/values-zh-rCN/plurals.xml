@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">还差%1$d步，您便会成为一名开发人员</item>
+        <item quantity="one">还差%1$d步，您便会成为一名开发人员</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">密码必须至少有%d个字母</item>
+        <item quantity="one">密码必须至少有1个字母</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">密码必须至少有%d个小写字母</item>
+        <item quantity="one">密码必须至少有1个小写字母</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">密码必须至少有%d个大写字母</item>
+        <item quantity="one">密码必须至少有1个大写字母</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">密码必须至少有%d个数字</item>
+        <item quantity="one">密码必须至少有1个数字</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">密码必须至少有%d个特殊字符</item>
+        <item quantity="one">密码必须至少有1个特殊字符</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">密码必须至少有%d个非字母的字符</item>
+        <item quantity="one">密码不能全部为字母</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d应用软件可以读取通知</item>
+        <item quantity="one">%d应用软件可以读取通知</item>
+    </plurals>
+</resources>

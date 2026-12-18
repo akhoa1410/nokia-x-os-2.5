@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>15 сония</item>
+        <item>30 сония</item>
+        <item>1 дақиқа</item>
+        <item>2 дақиқа</item>
+        <item>5 дақиқа</item>
+        <item>10 дақиқа</item>
+        <item>30 дақиқа</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Дарҳол</item>
+        <item>5 сония</item>
+        <item>15 сония</item>
+        <item>30 сония</item>
+        <item>1 дақиқа</item>
+        <item>2 дақиқа</item>
+        <item>5 дақиқа</item>
+        <item>10 дақиқа</item>
+        <item>30 дақиқа</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Кичик</item>
+        <item>Нормал</item>
+        <item>Катта</item>
+        <item>Жуда катта</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Жуда секин</item>
+        <item>Секин</item>
+        <item>Нормал</item>
+        <item>Тез</item>
+        <item>Тезроқ</item>
+        <item>Жуда тез</item>
+        <item>Тез</item>
+        <item>Жуда тез</item>
+        <item>Энг тез</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Изламоқда</item>
+        <item>Уланмоқда</item>
+        <item>Кирмоқда</item>
+        <item>IP-манзил топил-да</item>
+        <item>Уланган</item>
+        <item>Тўхтатилди</item>
+        <item>Ажратилмоқда</item>
+        <item>Ажратилди</item>
+        <item>Муваффақиятсиз</item>
+        <item>Блокировка қилинган</item>
+        <item>Суст уланиш</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Изламоқда</item>
+        <item>"
+ %1$s
+ …-га уланмоқда"</item>
+        <item>"
+ %1$s
+ …-га кирмоқда"</item>
+        <item>IP-манзил %1$s…-дан топилмоқда</item>
+        <item>"
+ %1$s-га уланган"</item>
+        <item>Тўхтатилди</item>
+        <item>"
+ %1$s
+ …-дан ажратилмоқда"</item>
+        <item>Ажратилди</item>
+        <item>Муваффақиятсиз</item>
+        <item>Блокировка қилинган</item>
+        <item>Суст уланиш</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Уланган</item>
+        <item>Таклиф қилинган</item>
+        <item>Муваффақиятсиз</item>
+        <item>Мавжуд</item>
+        <item>Қамровдан ташқарида</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 дақиқа</item>
+        <item>5 дақиқа</item>
+        <item>1 соат</item>
+        <item>Ҳеч қачон</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Суст</item>
+        <item>Яхши</item>
+        <item>Яхши</item>
+        <item>Аъло</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Ҳар доим</item>
+        <item>Фақат зарядлаш пайтида</item>
+        <item>Ҳеч қачон (маъл. фой. ош.)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Ҳар доим</item>
+        <item>Фақат зарядлаш пайтида</item>
+        <item>Ҳеч қачон</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Авто</item>
+        <item>Фақат 5 ГГц</item>
+        <item>Фақат 2,4 ГГц</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Фойдаланиш вақти</item>
+        <item>Бошл. ҳисоб.</item>
+        <item>Даст. номи</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Йўқ</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Йўқ</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Турғун</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Йўқ</item>
+        <item>Қўлда</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Ўчириш</item>
+        <item>Сигнал</item>
+        <item>Тебраниш</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Йўқ</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP ё CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Аниқланмаган</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Телефон хотираси</item>
+        <item>Хотира картаси</item>
+        <item>Тизимга ҳал қилишга имкон беринг</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Рухсат берилган</item>
+        <item>Рад эт-н</item>
+        <item>Доим сўраш</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Ўрнашган жой</item>
+        <item>Шахсий</item>
+        <item>Хабарлар хизмати</item>
+        <item>Телефон</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>тахминий ўрнашган жойни топиш</item>
+        <item>аниқ ўрнашган жой</item>
+        <item>GPS</item>
+        <item>тебраниш</item>
+        <item>контактларни ўқиш</item>
+        <item>контактл. таҳр-ш</item>
+        <item>Қўнғироқ журналини ўқиш</item>
+        <item>Охирги қўнғироқни таҳрирлаш</item>
+        <item>тақвимни ўқиш</item>
+        <item>тақвимлар ва ҳодисаларни ўзгартиринг</item>
+        <item>Wi-Fi тармоқларини излаш</item>
+        <item>хабарнома</item>
+        <item>уяларни сканерлаш</item>
+        <item>телефонга қўнғироқ</item>
+        <item>матнли хабарларни ўқиш</item>
+        <item>матнли хабарларни ёзиш</item>
+        <item>матнли хабарларни қабул қилиш</item>
+        <item>фавқулодда хабарларини қаб. қил.</item>
+        <item>MMS қабул қилиш</item>
+        <item>WAP push-ни қаб. қилиш</item>
+        <item>матнли хабарлар юбориш</item>
+        <item>ICC SMS ўқиш</item>
+        <item>ICC SMS ёзиш</item>
+        <item>созлашни таҳрирлаш</item>
+        <item>юқорида чизиш</item>
+        <item>хабарномаларга кириш</item>
+        <item>Камера</item>
+        <item>аудиони ёзиш</item>
+        <item>аудиони иж. эт.</item>
+        <item>алмашиш буферини ўқиш</item>
+        <item>алмашиш буф. таҳ.</item>
+        <item>Wi-Fi тармоқларини ўзгартириш</item>
+        <item>Bluetooth созлашини ўзгартириш</item>
+        <item>маълумот ўзгариши</item>
+        <item>MMS юбориш</item>
+        <item>MMS ўқиш</item>
+        <item>MMS ёзиш</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Ўрнашган жой</item>
+        <item>Ўрнашган жой</item>
+        <item>Ўрнашган жой</item>
+        <item>Тебраниш</item>
+        <item>Контактларни ўқиш</item>
+        <item>Контактларни таҳрирлаш</item>
+        <item>Охирги қўнғироқларни ўқиш</item>
+        <item>Охирги қўнғироқни таҳрирлаш</item>
+        <item>Тақвимни ўқиш</item>
+        <item>Тақвимни таҳрирлаш</item>
+        <item>Ўрнашган жой</item>
+        <item>Хабарномал-ни юб-ш</item>
+        <item>Ўрнашган жой</item>
+        <item>Телефонга қўнғироқ қилиш</item>
+        <item>Матнли хабарларни ўқиш</item>
+        <item>Матнли хабарларни ёзиш</item>
+        <item>Матнли хабарларни қабул қилиш</item>
+        <item>Матнли хабарларни қабул қилиш</item>
+        <item>MMS қабул қилиш</item>
+        <item>Матнли хабарларни қабул қилиш</item>
+        <item>SMS юб-ш</item>
+        <item>Матнли хабарларни ўқиш</item>
+        <item>Матнли хабарларни ёзиш</item>
+        <item>Созлашни таҳрирлаш</item>
+        <item>Юқорида чизиш</item>
+        <item>Хабарномаларга кириш</item>
+        <item>Камера</item>
+        <item>Аудиони ёзиш</item>
+        <item>Аудиони ижро этиш</item>
+        <item>Алмашиш буферини ўқиш</item>
+        <item>Алмашиш буферини таҳрирлаш</item>
+        <item>Wi-Fi ўзгариши</item>
+        <item>Bluetooth ўзг-ш</item>
+        <item>Маълумот ўзгариши</item>
+        <item>MMS юб-ш</item>
+        <item>MMS ўқиш</item>
+        <item>MMS яратиш</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Қисқа</item>
+        <item>Ўртача</item>
+        <item>Узун</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Ҳеч қачон</item>
+        <item>Фақат DRM таркиби учун</item>
+        <item>Ҳар доим</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>HDCP текшируви ҳеч қачон бажарилмасин</item>
+        <item>Фақат DRM таркиби учун HDCP текширувидан фойдаланиш</item>
+        <item>Доим HDCP текширувидан фойдаланилсин</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Анимация ўчирилган</item>
+        <item>Анимация кўрсаткичи .5x</item>
+        <item>Анимация кўрсаткичи 1x</item>
+        <item>Анимация кўрсаткичи 1.5x</item>
+        <item>Анимация кўрсаткичи 2x</item>
+        <item>Анимация кўрсаткичи 5x</item>
+        <item>Анимация кўрсаткичи 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Анимация ўчирилган</item>
+        <item>Анимация кўрсаткичи .5x</item>
+        <item>Анимация кўрсаткичи 1x</item>
+        <item>Анимация кўрсаткичи 1.5x</item>
+        <item>Анимация кўрсаткичи 2x</item>
+        <item>Анимация кўрсаткичи 5x</item>
+        <item>Анимация кўрсаткичи 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Анимация ўчирилган</item>
+        <item>Анимация кўрсаткичи .5x</item>
+        <item>Анимация кўрсаткичи 1x</item>
+        <item>Анимация кўрсаткичи 1.5x</item>
+        <item>Анимация кўрсаткичи 2x</item>
+        <item>Анимация кўрсаткичи 5x</item>
+        <item>Анимация кўрсаткичи 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Йўқ</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi ва 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Йўқ</item>
+        <item>Logcat</item>
+        <item>Systrace (Графика)</item>
+        <item>glGetError-да пакетга қўнғ-қ қилиш</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Ўчириш</item>
+        <item>Тўғри бурчакли бўлмаган клип майдонини кўкда чизинг</item>
+        <item>Яшил рангда синовдан ўтган чизма буйруқларини белгилаш</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Ўчириш</item>
+        <item>Гистограмма сифатида кўрсатиш</item>
+        <item>Жадвал графикаси сифатида кўрсатиш</item>
+        <item>Adb shell-да dumpsys gfxinfo-ни ишлатиш</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Стандарт</item>
+        <item>Йўқ</item>
+        <item>Кўпи билан 1 жараён</item>
+        <item>Кўпи билан 2 жараён</item>
+        <item>Кўпи билан 3 жараён</item>
+        <item>Кўпи билан 4 жараён</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>Дастлаб алмашилган калитлар билан L2TP/IPSec VPN</item>
+        <item>Сертификатлар билан L2TP/IPSec VPN</item>
+        <item>IPSec VPN дастлаб алмашилган калитлар билан ва Xauth ҳақиқийликни текшириш</item>
+        <item>IPSec VPN сертификатли ва Xauth ҳақиқийликни текшириш</item>
+        <item>IPSec VPN сертификатли ва гибрид ҳақиқийликни текшириш</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Ажратилди</item>
+        <item>VPN очилмоқда</item>
+        <item>Уланмоқда</item>
+        <item>Уланган</item>
+        <item>Кечиктириш</item>
+        <item>Муваффақиятсиз</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Сўраш</item>
+        <item>Ҳеч қачон</item>
+        <item>Ҳар доим</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 сония</item>
+        <item>1 дақиқа</item>
+        <item>5 дақиқа</item>
+        <item>15 дақиқа</item>
+        <item>1 соат</item>
+        <item>2 соат</item>
+        <item>Ҳар доим ёқилган</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>фақат 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Ўчириш</item>
+        <item>Фақат миллий</item>
+        <item>Халқаро</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

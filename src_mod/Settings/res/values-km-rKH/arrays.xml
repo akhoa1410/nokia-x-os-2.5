@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>15 វិនាទី</item>
+        <item>30 វិនាទី</item>
+        <item>1 នាទី</item>
+        <item>2 នាទី</item>
+        <item>5 នាទី</item>
+        <item>10 នាទី</item>
+        <item>30 នាទី</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>ភ្លាម</item>
+        <item>5 វិនាទី</item>
+        <item>15 វិនាទី</item>
+        <item>30 វិនាទី</item>
+        <item>1 នាទី</item>
+        <item>2 នាទី</item>
+        <item>5 នាទី</item>
+        <item>10 នាទី</item>
+        <item>30 នាទី</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>តូច</item>
+        <item>ធម្មតា</item>
+        <item>ធំ</item>
+        <item>ធំខ្លាំង</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>យឺតណាស់</item>
+        <item>យឺត</item>
+        <item>ធម្មតា</item>
+        <item>លឿន</item>
+        <item>លឿនជាង</item>
+        <item>លឿនណាស់</item>
+        <item>រហ័ស</item>
+        <item>រហ័សណាស់</item>
+        <item>លឿនបំផុត</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>កំពុងរក</item>
+        <item>កំពុងភ្ជាប់</item>
+        <item>កំពុងចូល</item>
+        <item>រក​អាសយដ្ឋាន IP</item>
+        <item>បានភ្ជាប់</item>
+        <item>បាន​ផ្អាក</item>
+        <item>កំពុងផ្ដាច់</item>
+        <item>បាន​ផ្ដាច់</item>
+        <item>មិនបាន​ជោគជ័យ</item>
+        <item>បានរារាំង</item>
+        <item>ការភ្ជាប់​ខ្សោយ</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>កំពុងរក</item>
+        <item>កំពុងភ្ជាប់ទៅ៖ %1$s…</item>
+        <item>កំពុងចុះឈ្មោះចូល %1$s…</item>
+        <item>រក​អាសយដ្ឋាន IPពី %1$s…</item>
+        <item>បានតភ្ជាប់ទៅ %1$s</item>
+        <item>បាន​ផ្អាក</item>
+        <item>កំពុងផ្តាច់ពី %1$s…</item>
+        <item>បាន​ផ្ដាច់</item>
+        <item>មិនបាន​ជោគជ័យ</item>
+        <item>បានរារាំង</item>
+        <item>ការភ្ជាប់​ខ្សោយ</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>បានភ្ជាប់</item>
+        <item>អញ្ជើញ</item>
+        <item>មិនបាន​ជោគជ័យ</item>
+        <item>មាន</item>
+        <item>ក្រៅជួរ</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 នាទី</item>
+        <item>5 នាទី</item>
+        <item>1 ម៉ោង</item>
+        <item>ហាម</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>ខ្សោយ</item>
+        <item>ល្មម</item>
+        <item>ល្អ</item>
+        <item>ល្អណាស់</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>ជានិច្ច</item>
+        <item>ពេល​កំពុង​បញ្ចូល​ថ្ម​ប៉ុណ្ណោះ</item>
+        <item>ហាម (បង្កើនការប្រើទិន្ន.)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>ជានិច្ច</item>
+        <item>ពេល​កំពុង​បញ្ចូល​ថ្ម​ប៉ុណ្ណោះ</item>
+        <item>ហាម</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>ស្វ័យ</item>
+        <item>តែ 5 GHz</item>
+        <item>តែ 2.4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>ម៉ោង​ប្រើប្រាស់</item>
+        <item>ចាប់ផ្ដើមរាប់</item>
+        <item>ឈ្មោះកម្ម.</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>គ្មាន</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>គ្មាន</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>ឋិតិវន្ត</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>គ្មាន</item>
+        <item>ដោយដៃ</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>បិទ</item>
+        <item>ជូនដំ</item>
+        <item>ញ័រ</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>គ្មាន</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP ឬ CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>មិនបញ្ជាក់</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>អង្គចង.​ទូរ.</item>
+        <item>កាតអង្គចងចាំ</item>
+        <item>ឲ្យ​ប្រព័ន្ធ​សម្រេច</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>អនុញ្ញាត</item>
+        <item>មិនអើពើ</item>
+        <item>សួរជានិច្ច</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>ទីកន្លែង</item>
+        <item>ផ្ទាល់ខ្លួន</item>
+        <item>កម្មវិធីសារ</item>
+        <item>ទូរស័ព្ទ</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>រក​ទីកន្លែង​ប្រហែល​របស់​អ្នក</item>
+        <item>ទីកន្លែង​ពិតប្រាកដ</item>
+        <item>GPS</item>
+        <item>ញ័រ</item>
+        <item>អាន​ទំនាក់ទំនង</item>
+        <item>កែទំនាក់ទំនង</item>
+        <item>អានបញ្ជីហៅ</item>
+        <item>កែការហៅថ្មីៗ</item>
+        <item>អាន​ប្រតិទិន</item>
+        <item>ប្តូរ​ប្រតិទិន​និង​ព្រឹត្តិការណ៍</item>
+        <item>ស្វែងរក​បណ្តាញ Wi-Fi</item>
+        <item>ការជូនដំណឹង</item>
+        <item>ស្កេន​ចល័ត</item>
+        <item>ហៅ​ទូរស័ព្ទ</item>
+        <item>អាន​សារ​អត្ថបទ</item>
+        <item>សរសេរ​សារ​អត្ថបទ</item>
+        <item>ទទួល​សារ​អត្ថបទ</item>
+        <item>ទទួល​សារ​អាសន្ន</item>
+        <item>ទទួល MMS</item>
+        <item>ទទួលការរុញ WAP</item>
+        <item>ផ្ញើ​សារអត្ថបទ</item>
+        <item>អាន ICC SMS</item>
+        <item>សរសេរ ICC SMS</item>
+        <item>កែការ​កំណត់</item>
+        <item>គូសខាងលើ</item>
+        <item>ការ​ជូនដំណឹង​ចូល​ប្រើ</item>
+        <item>ម៉ាស៊ីនថត</item>
+        <item>ថត​អូឌីយ៉ូ</item>
+        <item>ចាក់​អូឌីយ៉ូ</item>
+        <item>អាន​ផ្ទាំងឃ្លីប</item>
+        <item>កែ​ផ្ទាំង​ឃ្លីប</item>
+        <item>ប្ដូរ​បណ្ដាញ Wi-Fi</item>
+        <item>ប្ដូរ​ការ​កំណត់ Bluetooth</item>
+        <item>ការប្ដូរ​ទិន្នន័យ</item>
+        <item>ផ្ញើ MMS</item>
+        <item>អាន MMS</item>
+        <item>សរសេរ MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>ទីកន្លែង</item>
+        <item>ទីកន្លែង</item>
+        <item>ទីកន្លែង</item>
+        <item>ញ័រ</item>
+        <item>អានទំនាក់ទំនង</item>
+        <item>កែទំនាក់ទំនង</item>
+        <item>អាន​ការហៅថ្មីៗ</item>
+        <item>កែការហៅថ្មីៗ</item>
+        <item>អាន​ប្រតិទិន</item>
+        <item>កែប្រតិទិន</item>
+        <item>ទីកន្លែង</item>
+        <item>ផ្ញើការជូនដំណឹង</item>
+        <item>ទីកន្លែង</item>
+        <item>ហៅទូរស័ព្ទ</item>
+        <item>អាន​សារ​អត្ថបទ</item>
+        <item>សរសេរសារ​អត្ថបទ</item>
+        <item>ទទួលសារ​អត្ថបទ</item>
+        <item>ទទួលសារ​អត្ថបទ</item>
+        <item>ទទួល MMS</item>
+        <item>ទទួលសារ​អត្ថបទ</item>
+        <item>ផ្ញើ SMS</item>
+        <item>អាន​សារ​អត្ថបទ</item>
+        <item>សរសេរសារ​អត្ថបទ</item>
+        <item>កែការ​កំណត់</item>
+        <item>គូសខាងលើ</item>
+        <item>ចូលប្រើ​ការជូនដំណឹង</item>
+        <item>ម៉ាស៊ីនថត</item>
+        <item>ថត​អូឌីយ៉ូ</item>
+        <item>ចាក់អូឌី.</item>
+        <item>អានផ្ទាំងឃ្លីប</item>
+        <item>កែផ្ទាំងឃ្លីប</item>
+        <item>ប្ដូរ Wi-Fi</item>
+        <item>ប្ដូរ Bluetooth</item>
+        <item>ប្ដូរទិន្ន.</item>
+        <item>ផ្ញើ MMS</item>
+        <item>អាន MMS</item>
+        <item>បង្កើត MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>ខ្លី</item>
+        <item>មធ្យម</item>
+        <item>វែង</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>ហាម</item>
+        <item>សម្រាប់តែមាតិកា DRM</item>
+        <item>ជានិច្ច</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>ហាមប្រើ​ការពិនិត្យ HDCP</item>
+        <item>ប្រើការឆែក HDCP សម្រាប់​មាតិកា DRM ប៉ុណ្ណោះ</item>
+        <item>តែងប្រើ​ការពិនិត្យ HDCP</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>បានបិទ​ជីវចល</item>
+        <item>ជីវចល​កម្រិត .5x</item>
+        <item>កម្រិតជីវចល 1x</item>
+        <item>ជីវចល​កម្រិត 1.5x</item>
+        <item>ជីវចល​កម្រិត 2x</item>
+        <item>ជីវចល​កម្រិត 5x</item>
+        <item>កម្រិតជីវចល 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>បានបិទ​ជីវចល</item>
+        <item>ជីវចល​កម្រិត .5x</item>
+        <item>កម្រិតជីវចល 1x</item>
+        <item>ជីវចល​កម្រិត 1.5x</item>
+        <item>ជីវចល​កម្រិត 2x</item>
+        <item>ជីវចល​កម្រិត 5x</item>
+        <item>កម្រិតជីវចល 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>បានបិទ​ជីវចល</item>
+        <item>ជីវចល​កម្រិត .5x</item>
+        <item>កម្រិតជីវចល 1x</item>
+        <item>ជីវចល​កម្រិត 1.5x</item>
+        <item>ជីវចល​កម្រិត 2x</item>
+        <item>ជីវចល​កម្រិត 5x</item>
+        <item>កម្រិតជីវចល 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>គ្មាន</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi និង 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>គ្មាន</item>
+        <item>Logcat</item>
+        <item>Systrace (ក្រាហ្វិក)</item>
+        <item>ការហៅកត់នៅលើ glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>បិទ</item>
+        <item>គូរតំបន់ឃ្លីប​មិនចតុកោណ​ពណ៌ខៀវ</item>
+        <item>រំលេចបញ្ជាគូបានតេស្តរួចពណ៌បៃតង</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>បិទ</item>
+        <item>បង្ហាញ​ជា​តារាង​របា</item>
+        <item>បង្ហាញ​ជា​ក្រាហ្វិក​បន្ទាត់</item>
+        <item>ដំណើរការ dumpsys gfxinfo នៅ​ក្នុង adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>ស្ដង់ដារ</item>
+        <item>គ្មាន</item>
+        <item>យ៉ាងច្រើនដំណើរការ 1</item>
+        <item>យ៉ាងច្រើន​ដំណើរការ 2</item>
+        <item>យ៉ាងច្រើន​ដំណើរការ 3</item>
+        <item>យ៉ាងច្រើន​ដំណើរការ 4</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN ជាមួយគ្រាប់ចុច​ចែករំលែក​ជាមុន</item>
+        <item>L2TP/IPSec VPN ជាមួយវិញ្ញាបនបត្រ</item>
+        <item>IPSec VPN ជាមួយ​គ្រាប់ចុចដែល​ចែករំលែកជាមុន និង​ការផ្ទៀងផ្ទាត់ Xauth</item>
+        <item>IPSec VPN ជាមួយ​លិខិតបញ្ជាក់​និងការបញ្ជាក់ Xauth</item>
+        <item>IPSec VPN ជាមួយ​លិខិតបញ្ជាក់​និងការបញ្ជាក់​កូនកាត់</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>បាន​ផ្ដាច់</item>
+        <item>កំពុងបើក VPN</item>
+        <item>កំពុងភ្ជាប់</item>
+        <item>បានភ្ជាប់</item>
+        <item>អស់ម៉ោង</item>
+        <item>មិនបាន​ជោគជ័យ</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>សួរ</item>
+        <item>ហាម</item>
+        <item>ជានិច្ច</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 វិនាទី</item>
+        <item>1 នាទី</item>
+        <item>5 នាទី</item>
+        <item>15 នាទី</item>
+        <item>1 ម៉ោង</item>
+        <item>2 ម៉ោង</item>
+        <item>តែងតែបើក</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>តែ 3G ប៉ុណ្ណោះ</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>បិទ</item>
+        <item>ជាតិ​ប៉ុណ្ណោះ</item>
+        <item>អន្តរជាតិ</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

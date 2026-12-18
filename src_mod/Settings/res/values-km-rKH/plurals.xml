@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">ឥឡូវនេះអ្នក​នៅសល់ %1$d ជំហាន​ប៉ុណ្ណោះ​នឹង​ក្លាយ​ជា​អ្នកអភិវឌ្ឍន៍</item>
+        <item quantity="one">ឥឡូវនេះអ្នក​នៅសល់ %1$d ជំហាន​ប៉ុណ្ណោះ​នឹង​ក្លាយ​ជា​អ្នកអភិវឌ្ឍន៍</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">ពាក្យសម្ងាត់ត្រូវ​មានយ៉ាងតិច %d តួអក្សរ</item>
+        <item quantity="one">ពាក្យសម្ងាត់ត្រូវ​មានយ៉ាងតិច 1 តួអក្សរ</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">ពាក្យសម្ងាត់អ្នក​ត្រូវតែមាន​យ៉ាងតិច​អក្សរតូច %d តួ</item>
+        <item quantity="one">ពាក្យសម្ងាត់អ្នកត្រូវតែមាន​យ៉ាងតិច​អក្សរតូច 1 តួ</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">ពាក្យសម្ងាត់ត្រូវ​មានយ៉ាងតិច %d តួអក្សរធំ</item>
+        <item quantity="one">ពាក្យសម្ងាត់ត្រូវ​មានយ៉ាងតិច 1 តួអក្សរធំ</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">ពាក្យសម្ងាត់ត្រូវ​មានយ៉ាងតិច %d លេខ</item>
+        <item quantity="one">ពាក្យសម្ងាត់ត្រូវ​មានយ៉ាងតិច 1 លេខ</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">ពាក្យសម្ងាត់អ្នកត្រូវតែមាន​យ៉ាងតិច %d តួអក្សរពិសេស</item>
+        <item quantity="one">ពាក្យសម្ងាត់អ្នកត្រូវតែមាន​យ៉ាងតិច 1 តួអក្សរពិសេស</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">ពាក្យសម្ងាត់អ្នក​ត្រូវតែមាន​យ៉ាងតិច %d អក្សរពិសេស​ដែលមិនមែនជាលេខ</item>
+        <item quantity="one">ពាក្យសម្ងាត់មិនអាចជា​អក្សរទាំងអស់ទេ</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d កម្មវិធីអាចអាន​ការជូនដំណឹង</item>
+        <item quantity="one">%d កម្មវិធីអាចអានការជូនដំណឹង</item>
+    </plurals>
+</resources>

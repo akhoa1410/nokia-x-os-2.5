@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Yanzu sauranka mataki %1$d na zama wani mai samarwa</item>
+        <item quantity="one">Yanzu sauranka mataki %1$d na zama wani mai samarwa</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Dole ne kalmar sirri taka ta ƙunshi aƙalla harafi %d</item>
+        <item quantity="one">Dole ne kalmar sirri taka ta ƙunshi harafi 1</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Dole ne kalmar sirri taka ta ƙunshi aƙalla ƙananan haruffa %d</item>
+        <item quantity="one">Dole ne kalmar sirri taka ta ƙunshi aƙalla ƙaramin harafi 1</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Dole ne kalmar sirri taka ta ƙunshi aƙalla haruffa %d</item>
+        <item quantity="one">Dole ne kalmar sirri taka ta ƙunshi aƙalla babban harafi 1</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Dole ne kalmar sirri taka ta ƙunshi aƙalla lamba %d</item>
+        <item quantity="one">Dole ne kalmar sirri taka ta ƙunshi aƙalla lamba 1</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Dole ne kalmar sirri taka ta ƙunshi haruffa na musamman %d</item>
+        <item quantity="one">Dole ne kalmar sirri taka ta ƙunshi aƙalla harafi na musamman guda 1</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Dole ne kalmar sirri taka ta sami aƙalla baƙaƙe %d da ba haruffa ba</item>
+        <item quantity="one">Kalmar sirri taka ba za ta zama duk harafi ba</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">Aikace-aikace %d za su iya karanta sanarwa</item>
+        <item quantity="one">Aikace-aikacen %d zai iya karanta sanarwa</item>
+    </plurals>
+</resources>

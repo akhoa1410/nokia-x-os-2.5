@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/content_box" android:layout_width="@dimen/cell_size_folder" android:layout_height="@dimen/cell_size_folder" android:layout_marginBottom="@dimen/folder_item_margin_bottom"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/icon_bg" android:layout_width="@dimen/app_list_icon" android:layout_height="@dimen/app_list_icon" android:layout_marginTop="@dimen/folder_app_icon_margin_top" android:layout_marginBottom="@dimen/folder_app_icon_margin_bottom">
+        <ImageView android:id="@id/app_icon" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerInside" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/icon_normal" android:layout_width="@dimen/app_icon_normal" android:layout_height="@dimen/app_icon_normal" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <TextView android:textSize="@dimen/font_regular" android:textStyle="normal" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/label" android:padding="0.0px" android:layout_width="@dimen/folder_app_label_width" android:layout_height="wrap_content" android:singleLine="true" />
+</LinearLayout>

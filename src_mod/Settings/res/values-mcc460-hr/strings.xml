@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Spoji na WLAN za traženje bežičnih zaslona</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Postavke WLAN-a</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Uključivanje WLAN-a</string>
+    <string name="wifi_stopping">Isključivanje WLAN-a</string>
+    <string name="wifi_poor_network_detection_summary">Ne upotrebljavaj WLAN mrežu ako nema dobru internetsku vezu</string>
+    <string name="wifi_scan_always_available_summary">Dopusti aplikacijama da traže mreže čak i kad je WLAN isključen</string>
+    <string name="wifi_scan_notify_text_location_on">Da bi se povećala točnost određivanja lokacije i za druge svrhe, neke aplikacije mogu tražiti obližnje mreže, čak i ako je WLAN isključen. Ako to ne želite, idite na Napredno > Pretraživanje uvijek dostupno.</string>
+    <string name="wifi_scan_notify_text_location_off">Aplikacije mogu tražiti obližnje mreže, čak i ako je WLAN isključen. Ako to ne želite, idite na Napredno.</string>
+    <string name="wifi_setting_sleep_policy_title">Ostavi WLAN uključen u načinu spavanja</string>
+    <string name="wifi_suspend_optimizations_summary">Ušteda baterije dok ste spojeni na WLAN</string>
+    <string name="wifi_access_points">WLAN mreže</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Spajanje na WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Uključite WLAN za pregled dostupnih mreža</string>
+    <string name="wifi_empty_list_wifi_on">Traženje WLAN mreža…</string>
+    <string name="wifi_empty_list_user_restricted">Nemate dopuštenje za uređivanje WLAN mreže.</string>
+    <string name="wifi_wps_onstart_pbc">Pritisnite gumb WLAN Protected Setup na usmjerivaču. Može se zvati WPS ili sadržavati ovaj simbol:</string>
+    <string name="wifi_wps_onstart_pin">Unesite PIN %1$s na WLAN usmjerivaču. Postavljanje može trajati i do dvije minute.</string>
+    <string name="wifi_wps_connected">Spojen na WLAN mrežu %s</string>
+    <string name="wifi_scan_always_turnon_message">"Za bolju točnost aplikacija %1$s želi tražiti vašu lokaciju, čak i kad niste spojeni s WLAN mrežom.
+
+Je li to u redu?"</string>
+    <string name="wifi_skipped_message">Postavljanje telefona bez WLAN veze može dovesti do znatnih podatkovnih troškova</string>
+    <string name="wifi_setting_frequency_band_title">WLAN frekvencijski pojas</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Ne povezivati s %1$s pomoću usluge WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Prenosivi WLAN hotspot</string>
+    <string name="wifi_tether_configure_ap_text">Postavi WLAN hotspot</string>
+    <string name="wifi_tether_configure_subtext">Prenosivi WLAN hotspot: %1$s %2$s</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN hotspot</string>
+    <string name="status_wifi_mac_address">WLAN MAC adresa</string>
+    <string name="location_network_based">WLAN i mobilna mreža</string>
+    <string name="location_neighborhood_level">Dopusti aplikacijama da upotrebljavaju WLAN i mrežnu uslugu određivanja položaja koju pruža HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">Rad WLAN-a</string>
+    <string name="battery_desc_wifi">Bateriju upotrebljava WLAN</string>
+    <string name="battery_sugg_wifi">Isključite WLAN kad ga ne koristite ili kad mreža nije dostupna</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Stvorite pričuvne kopije aplikacijskih podataka, zaporki za WLAN i ostalih postavki na vanjske poslužitelje</string>
+    <string name="backup_erase_dialog_message">Želite prekinuti stvaranje pričuvnih kopija zaporki za WLAN, oznaka, ostalih postavki i aplikacijskih podataka te izbrisati sve kopije na vanjskim poslužiteljima?</string>
+    <string name="wifi_setup_title">Postavljanje WLAN-a</string>
+    <string name="wifi_setup_eap_not_supported">Ne možete konfigurirati EAP WLAN vezu tijekom postavljanja. Nakon njega to možete napraviti pod Postavke > Bežične i ostale mreže.</string>
+    <string name="wifi_setup_description_connected">Dodirnite Dalje za nastavak ili Natrag za spajanje na drugu WLAN mrežu</string>
+    <string name="data_usage_menu_show_wifi">Prikaži upotrebu WLAN podataka</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Ograničite li pozadinske mobilne podatke, neke aplikacije i usluge neće raditi ako niste spojeni na WLAN mrežu.</string>
+    <string name="data_usage_restrict_background_multiuser">"Ograničite li pozadinske mobilne podatke, neke aplikacije i usluge neće raditi ako niste spojeni na WLAN mrežu.
+
+Ova postavka utječe na sve korisnike telefona."</string>
+    <string name="data_usage_metered_body">Odaberite WLAN mreže koje su mobilni hotspoti. Aplikacijama može biti ograničena upotreba tih mreža kad rade u pozadini i možete dobiti obavijest prije nego što aplikacije upotrijebe te veze za preuzimanje velikih datoteka.</string>
+    <string name="data_usage_metered_wifi">WLAN mreže</string>
+    <string name="data_usage_metered_wifi_disabled">Za odabir mobilnog hotspota uključite WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN i mobilni podaci</string>
+    <string name="restriction_wifi_config_summary">Dopusti promjene WLAN i mobilnih postavki</string>
+    <string name="data_usage_menu_show_wifi_hide">Sakrij WLAN upotrebu</string>
+    <string name="data_usage_menu_show_wifi_show">Prikaži upotrebu WLAN podataka</string>
+    <string name="mobile_data_switch_summary">Spoji se na mrežu pomoću jedne od SIM kartica kad WLAN nije dostupan</string>
+</resources>

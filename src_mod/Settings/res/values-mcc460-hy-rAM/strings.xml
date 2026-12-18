@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Միանալ WLAN-ին` անլար ցուցասարքեր գտնելու համար</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN պարամետրեր</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN-ը միացվում է</string>
+    <string name="wifi_stopping">WLAN-ն անջատվում է</string>
+    <string name="wifi_poor_network_detection_summary">Չօգտագործել WLAN ցանց, եթե այն լավ ինտերնետ միացում չունի</string>
+    <string name="wifi_scan_always_available_summary">Ծրագրերին թույլ տալ որոնել ցանցեր, անգամ երբ WLAN-ը անջատված է:</string>
+    <string name="wifi_scan_notify_text_location_on">Տեղորոշման ճշգրտությունը բարելավելու և այլ նպատակներով հնարավոր է, որ որոշ ծրագրեր տեսածրեն մոտակա ցանցերի առկայությունը, նույնիսկ երբ WLAN-ն անջատված է: Եթե համաձայն չեք դրան, գնացեք Ընդլայնված > Տեսածրումը միշտ մատչելի է:</string>
+    <string name="wifi_scan_notify_text_location_off">Ծրագրերը կարող են փնտրել մոտակա ցանցեր, անգամ երբ WLAN-ը անջատված է: Եթե համաձայն չեք դրան, գնացեք Ընդլայնված:</string>
+    <string name="wifi_setting_sleep_policy_title">WLAN-ը միացված պահել հերթապահ ռեժիմի ժամանակ</string>
+    <string name="wifi_suspend_optimizations_summary">Խնայել մարտկոցը, երբ միացած եք WLAN-ին</string>
+    <string name="wifi_access_points">WLAN ցանցեր</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Միանալ WLAN-ին</string>
+    <string name="wifi_empty_list_wifi_off">Միացրեք WLAN-ը մատչելի ցանցերը տեսնելու համար</string>
+    <string name="wifi_empty_list_wifi_on">Որոնվում են WLAN ցանցեր…</string>
+    <string name="wifi_empty_list_user_restricted">Դուք WLAN ցանցը խմբագրելու թույլտվություն չունեք:</string>
+    <string name="wifi_wps_onstart_pbc">Ձեր երթուղավորիչի վրա սեղմեք «WLAN-ի պաշտպանված նախադրում» Այն կարող է կոչվել WPS կամ պարունակել այս սիմվոլը՝</string>
+    <string name="wifi_wps_onstart_pin">Մուտքագրեք %1$s PIN-ը Ձեր WLAN երթուղավորիչի վրա: Նախադրումն ավարտելու համար կարող է պահանջվել մինչև երկու րոպե:</string>
+    <string name="wifi_wps_connected">Միացված է WLAN ցանցին՝ %s</string>
+    <string name="wifi_scan_always_turnon_message">"Ավելի ճշգրիտ տվյալների համար %1$s-ը ցանկանում է որոնել ձեր տեղավայրը, նույնիսկ երբ միացած չեք WLAN-ին.
+
+թույլատրե՞լ:"</string>
+    <string name="wifi_skipped_message">Ձեր հեռախոսը առանց WLAN միացման նախադրելը կարող է առաջացնել էական տվյալների վճարներ</string>
+    <string name="wifi_setting_frequency_band_title">WLAN հաճախությունների շերտ</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Չմիանա՞լ %1$s-ին WLAN Direct-ի միջոցով:</string>
+    <string name="wifi_tether_checkbox_text">Դյուրակիր WLAN թեժ կետ</string>
+    <string name="wifi_tether_configure_ap_text">Նախադրել WLAN թեժ կետ</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s դյուրակիր WLAN թեժ կետ</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN թեժ կետ</string>
+    <string name="status_wifi_mac_address">WLAN MAC հասցե</string>
+    <string name="location_network_based">WLAN և շարժական կապի ցանց</string>
+    <string name="location_neighborhood_level">Ծրագրերին թույլ տալ օգտագործել WLAN և ցանցային դիրքորոշման ծառայությունը` տրամադրված HERE-ի կողմից:</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN-ը գործում է</string>
+    <string name="battery_desc_wifi">WLAN-ի կողմից օգտագործվող մարտկոցը</string>
+    <string name="battery_sugg_wifi">Անջատեք WLAN-ը, երբ այն չեք օգտագործում, կամ երբ ցանցը մատչելի չէ</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Ծրագրային տվյալները, WLAN նշանաբառերը և այլ պարամետրեր կրկնօրինակել արտաքին սերվերներում</string>
+    <string name="backup_erase_dialog_message">Կանգնեցնե՞լ Ձեր WLAN նշանաբառերի, էջանիշերի, այլ պարամետրերի և ծրագրային տվյալների կրկնօրինակումը, ինչպես նաև՝ ջնջե՞լ արտաքին սերվերներում առկա բոլոր պատճենները:</string>
+    <string name="wifi_setup_title">WLAN-ի նախադրում</string>
+    <string name="wifi_setup_eap_not_supported">Դուք չեք կարող EAP WLAN միացում կազմաձևել նախադրման ընթացքում: Կարող եք դա անել նախադրումից հետո՝ գնալով Պարամետրեր > Անլար կապ և ցանցեր:</string>
+    <string name="wifi_setup_description_connected">Թակեք «Հաջորդ»՝ շարունակելու, կամ «Հետ»՝ ուրիշ WLAN ցանցի միանալու համար</string>
+    <string name="data_usage_menu_show_wifi">Ցույց տալ WLAN տվյալների օգտագործումը</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Եթե սահմանափակեք ետին պլանի շարժական տվյալները, որոշ ծրագրեր և ծառայություններ կաշխատեն միայն, եթե միացած լինեք WLAN ցանցի:</string>
+    <string name="data_usage_restrict_background_multiuser">"Ֆոնային շարժական տվյալները սահմանափակելու դեպքում որոշ ծրագրեր և ծառայություններ չեն աշխատի, եթե WLAN ցանցի միացված չլինեք:
+
+Այս դրվածքը վերաբերում է այս հեռախոսի բոլոր օգտագործողներին:"</string>
+    <string name="data_usage_metered_body">Ընտրեք WLAN ցանցեր, որոնք շարժական թեժ կետեր են: Այս ցանցերի օգտագործումը կարող է սահմանափակվել ծրագրերի համար, երբ դրանք գործում են ետին պլանում, և Դուք գուցե ծանուցում ստանաք, նախքան ծրագրերը կօգտագործեն այդ միացումները մեծ ֆայլեր ներլցնելու համար:</string>
+    <string name="data_usage_metered_wifi">WLAN ցանցեր</string>
+    <string name="data_usage_metered_wifi_disabled">Շարժական թեժ կետ ընտրելու համար միացրեք WLAN-ը:</string>
+    <string name="restriction_wifi_config_title">WLAN և շարժական սարք</string>
+    <string name="restriction_wifi_config_summary">Թույլատրել փոփոխություններ WLAN և շարժական պարամետրերում</string>
+    <string name="data_usage_menu_show_wifi_hide">Թաքցնել WLAN-ի տվյալների օգտագործումը</string>
+    <string name="data_usage_menu_show_wifi_show">Ցույց տալ WLAN տվյալների օգտագործումը</string>
+    <string name="mobile_data_switch_summary">Մտնել ինտերնետ SIM քարտերից մեկի միջոցով, երբ WLAN-ը մատչելի չէ</string>
+</resources>

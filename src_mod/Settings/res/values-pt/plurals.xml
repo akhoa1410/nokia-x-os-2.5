@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Você está agora %1$d a passos de se tornar um desenvolvedor</item>
+        <item quantity="one">Você está agora %1$d a um passo de se tornar um desenvolvedor</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Sua senha deve conter ao menos %d letras</item>
+        <item quantity="one">Sua senha deve conter ao menos 1 letra</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Sua senha deve ter ao menos %d letras minúsculas</item>
+        <item quantity="one">Sua senha deve ter pelo menos 1 letra minúscula</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Sua senha deve ter ao menos %d letras maiúsculas</item>
+        <item quantity="one">A senha deve conter ao menos 1 letra maiúscula</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Sua senha deve conter ao menos %d números</item>
+        <item quantity="one">Sua senha deve conter ao menos 1 número</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Sua senha deve ter ao menos %d caracteres especiais</item>
+        <item quantity="one">Sua senha deve ter ao menos 1 caractere especial</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Sua senha deve ter ao menos %d caracteres que não letras</item>
+        <item quantity="one">Sua senha não pode ter só letras</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">Aplicativos %d podem ler notificações</item>
+        <item quantity="one">Aplicativo %d não pode ler notificações</item>
+    </plurals>
+</resources>

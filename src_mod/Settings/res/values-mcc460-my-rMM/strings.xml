@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">ဝိုင္ယာလက္ဒစ္ပေလးမ်ားကို႐ွာရန္ WLAN ကိုခ်ိတ္ပါ</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN ဆက္တင္မ်ား</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLANကိုဖြင့္ထားပါ</string>
+    <string name="wifi_stopping">WLAN ပိတ္ထားသည္</string>
+    <string name="wifi_poor_network_detection_summary">အင္တာနက္ဆက္သြယ္ေရးမေကာင္းလွ်င္WLANကြန္ရက္ကိုမသုံးပါနဲ႔</string>
+    <string name="wifi_scan_always_available_summary">WLANပိတ္ထားရင္ေတာင္ အသုံးခ်ပ႐ိုဂရမ္သည္ ကြန္ရက္မ်ားကို ႐ွာပါေစ။</string>
+    <string name="wifi_scan_notify_text_location_on">WLAN ပိတ္ထားရင္ေတာင္မွ တည္ေနရာမွန္ကန္မႈတိုးတက္ရန္ႏွင့္အျခားေသာကိစၥမ်ားအတြက္ apps အခ်ိဳ႕ကို အနီးအနားကြန္ရက္ မ်ား တြင္စစ္ေဆးမည္။ ၄င္းကိုမလုပ္ခ်င္ လွ်င္ အဆင့္ျမင့္ေသာ> ႐ွာေဖြျခင္းကို အၿမဲတမ္းရႏိုင္ေအာင္ လုပ္ထား ပါ။</string>
+    <string name="wifi_scan_notify_text_location_off">အပ္သည္အနီးတြင္႐ွိေနေသာကြန္ရက္မ်ားကို WLAN ပိတ္ထားစၪ္တြင္ပင္႐ွာေဖြမည္။ ထိုသို႔မျဖစ္လိုပါကအဆင့္ျမင့္ထဲသို႔သြားပါ.</string>
+    <string name="wifi_setting_sleep_policy_title">အိပ္ေနစၪ္WLANကိုဖြင့္ထားပါ</string>
+    <string name="wifi_suspend_optimizations_summary">WLAN ႏွင့္ခ်ိတ္မိေနစၪ္တြင္ဘက္ထရီကိုထိန္းသိမ္းပါ။</string>
+    <string name="wifi_access_points">WLANကြန္ရက္မ်ား</string>
+    <string name="wifi_menu_p2p">WLAN တိုက္႐ိုက္</string>
+    <string name="wifi_menu_connect">WLANကိုဆက္သြယ္ပါ</string>
+    <string name="wifi_empty_list_wifi_off">ရႏိုင္ေသာကြန္ရက္ဆက္သြယ္ျခင္းမ်ားကို ၾကည့္ရန္ WLANကို ဖြင့္ထားပါ။</string>
+    <string name="wifi_empty_list_wifi_on">WLANကြန္ရက္မ်ား႐ွာျခင္း…</string>
+    <string name="wifi_empty_list_user_restricted">WLANကိုအခ်က္အလက္ဆက္တင္မ်ား ျပင္ဆင္ရန္ သင့္ကိုခြင့္မႁပုပါ။</string>
+    <string name="wifi_wps_onstart_pbc">သင့္ေရာက္တာ႐ွိWLAN ကာကြယ္ထားေသာသတ္မွတ္ခလုတ္ကို ႏွိပ္ပါ။၄င္းကို WPSလို႔ေခၚမည္ (သို႔) ၄င္းတြင္သေကၤတပါ၀င္သည္:</string>
+    <string name="wifi_wps_onstart_pin">PIN %1$s သင့္WLAN ေရာက္တာတြင္ထည့္ပါ။ သတ္မွတ္ခ်ထားျခင္းသည္ ၿပီးရန္ႏွစ္မိနစ္အခ်ိန္ယူႏိုင္သည္။</string>
+    <string name="wifi_wps_connected">WLAN ကြန္ရက္ကိုဆက္သြယ္ခဲ့သည္ %s</string>
+    <string name="wifi_scan_always_turnon_message">"တိက်မႈပိုေကာင္းရန္အတြက္ %1$s သည္ WLANကိုမဆက္သြယ္ထားရင္လည္း သင့္တည္ေနရာကို႐ွာခ်င္သည္။
+
+၄င္းသည္အဆင္ေျပလား?"</string>
+    <string name="wifi_skipped_message">WLAN မ႐ွိဘဲသင့္ဖုန္းကိုျပင္ဆင္ပါကေဒတာခမ်ားစြာက်ႏိုင္သည္။</string>
+    <string name="wifi_setting_frequency_band_title">WLAN ဖရီကြမ္စီႏႈန္းအစု</string>
+    <string name="wifi_p2p_settings_title">WLAN တိုက္႐ိုက္</string>
+    <string name="wifi_p2p_cancel_connect_message">မဆက္သြယ္ပါႏွင့္ %1$s WLAN တိုက္႐ိုက္ကိုသုံးၿပီး?</string>
+    <string name="wifi_tether_checkbox_text">ေျပာင္းႏိုင္ေသာ WLAN ေဟာ့စေပါ့</string>
+    <string name="wifi_tether_configure_ap_text">WLAN ေဟာ့စေပါ့သတ္မွတ္ပါ</string>
+    <string name="wifi_tether_configure_subtext">%1$s%2$s ေျပာင္းႏိုင္ေသာ WLAN ေဟာ့စေပါ့</string>
+    <string name="wifi_tether_configure_ssid_default">WLANဆက္သြယ္ရန္ အိုင္ဒီ</string>
+    <string name="status_wifi_mac_address">WLAN MAC လိပ္စာ</string>
+    <string name="location_network_based">WLAN ႏွင့္မိုဘိုင္းကြန္ရက္</string>
+    <string name="location_neighborhood_level">HERE မွေထာက္ပံ့ေပးေသာ WLAN ႏွင့္ကြန္ရက္တည္ေနရာဝန္ေဆာင္မႈကိုအပ္ကိုသုံးခြင့္ေပးသည္။</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN အလုပ္လုပ္ေနတုန္း</string>
+    <string name="battery_desc_wifi">WLAN မွသုံးေသာဘက္ထရီ</string>
+    <string name="battery_sugg_wifi">သင္သည္ကြန္ရက္ကိုမသုံးလွ်င္(သို႔)ကြန္ရက္သည္မရႏိုင္လွ်င္ WLAN ကိုပိတ္ထားပါ။</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">အသုံးခ်ပ႐ိုဂရမ္အခ်က္မ်ား၊ WLAN စကားဝွက္မ်ားႏွင့္အျခားဆက္တင္မ်ားကိုျပင္ပဆာဗာမ်ား တြင္သိမ္းထားပါ။</string>
+    <string name="backup_erase_dialog_message">သင့္WLAN စကားဝွက္မ်ား၊အမွတ္အသားမ်ား၊ အျခားဆက္တင္မ်ားႏွင့္အသုံးခ်ပ႐ိုဂရမ္အခ်က္မ်ားသိမ္းျခင္းကိုရပ္ပါ ၿပီးေတာ့ျပင္ပဆာဗာမ်ား႐ွိမိတၲဴမ်ားကိုဖ်က္ပါ</string>
+    <string name="wifi_setup_title">WLAN သတ္မွတ္ခ်က္</string>
+    <string name="wifi_setup_eap_not_supported">သင္သည္ EAP WLANဆက္သြယ္ျခင္းကို သတ္မွတ္ေနခ်ိန္တြင္မတပ္ဆင္ႏိုင္ပါ။သတ္မွတ္ၿပီးေနာက္ သင္သည္၄င္းကိုဆက္တင္မ်ားတြင္လုပ္ႏိုင္သည္။ > ႄကိုးမဲ့ &amp; ကြန္ရက္မ်ား</string>
+    <string name="wifi_setup_description_connected">ဆက္လက္ရန္ Nextကိုထိပါ(သို႔) မတူညီေသာWLANကြန္ရက္ကို ဆက္သြယ္ရန္ ေနာက္သို႔သြားပါ</string>
+    <string name="data_usage_menu_show_wifi">WLAN အခ်က္အသုံးႁပုျခင္းကိုျပပါ</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">"ေနာက္ခံမိုဘိုင္းေဒတာကိုကန္႔သက္ထား
+ပါကအခ်ိဳ႕အပ္မ်ားႏွင့္
+ဝန္ေဆာင္မႈမ်ားသည္
+WLANကြန္ရက္သို႔မခ်ိတ္မခ်င္း
+အလုပ္လုပ္မည္မဟုတ္ပါ။"</string>
+    <string name="data_usage_restrict_background_multiuser">"သင္သည္ေနာက္ခံမိုဘိုင္းအခ်က္မ်ားကိုကန္႔သတ္ထားလွ်င္ အသုံးခ်ပ႐ိုဂရမ္အခ်ိဳ႕ႏွင့္၀န္ေဆာင္မႈမ်ားသည္ WLANကြန္ရက္ကိုမဆက္သြယ္ဘဲအလုပ္လုပ္မည္မဟုတ္ပါ။
+
+၄င္းဆက္တင္သည္ဒီဖုန္းကိုသုံးေသာသုံးသူအားလုံးကိုထိေရာက္ေစသည္။"</string>
+    <string name="data_usage_metered_body">မိုဘိုင္းေဟာ့စေပါ့မ်ားျဖစ္ေသာ WLANကြန္ရက္မ်ားကို ေ႐ြးပါ။ အသုံးခ်ပ႐ိုဂရမ္မ်ားသည္ ေနာက္ခံတြင္အလုပ္လုပ္ေန လွ်င္ ၄င္းကြန္ရက္မ်ားကိုသုံးျခင္းကိုတားျမစ္ထားၿပီး ဖိုင္ႀကီးမ်ားကို ေဒါင္းလုပ္လုပ္ရန္ ၄င္းဆက္သြယ္ေရးမ်ားကို အသုံးခ်ပ႐ို ဂရမ္ မွမသုံးခင္ သင္သည္သတိေပးခ်က္ကိုရ လိမ့္မည္။</string>
+    <string name="data_usage_metered_wifi">WLANကြန္ရက္မ်ား</string>
+    <string name="data_usage_metered_wifi_disabled">မိုဘိုင္းေဟာ့စေပါ့ကိုေ႐ြးရန္ WLAN ကိုဖြင့္ထားပါ။</string>
+    <string name="restriction_wifi_config_title">WLAN ႏွင့္မိုဘိုင္း</string>
+    <string name="restriction_wifi_config_summary">WLANႏွင့္မိုဘိုင္းဆက္တင္မ်ားကိုေျပာင္းလဲျခင္းမ်ားခြင့္ႁပု ပါ။</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN သုံးမႈကိုဝွတ္ထားပါ</string>
+    <string name="data_usage_menu_show_wifi_show">WLAN အခ်က္အသုံးႁပုျခင္းကိုျပပါ</string>
+    <string name="mobile_data_switch_summary">WLAN မ႐ွိေသာအခါတြင္သင့္ SIMs ကိုသုံးၿပီးအြန္လိုင္းသို႔သြားပါ။</string>
+</resources>

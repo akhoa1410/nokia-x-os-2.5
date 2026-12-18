@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Одоо та хөгжүүлэгч болоход %1$d алхам ойртлоо</item>
+        <item quantity="one">Одоо та хөгжүүлэгч болоход %1$d алхам ойртлоо</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Таны нууц үг багадаа %d үсэгтэй байна</item>
+        <item quantity="one">Таны нууц үг багадаа 1 үсэгтэй байна</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Таны нууц үг багадаа %d жижиг үсэгтэй байна</item>
+        <item quantity="one">Таны нууц үг багадаа 1 жижиг үсэгтэй байна</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Таны нууц үг багадаа %d том үсэгтэй байна</item>
+        <item quantity="one">Таны нууц үг багадаа 1 том үсэгтэй байна</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Таны нууц үг багадаа %d тоотой байна</item>
+        <item quantity="one">Таны нууц үг багадаа 1 тоотой байна</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Таны нууц үг багадаа %d тусгай тэмдэгттэй байна</item>
+        <item quantity="one">Таны нууц үг багадаа 1 тусгай тэмдэгттэй байна</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Таны нууц үг багадаа %d үсэг биш тэмдэгттэй байна</item>
+        <item quantity="one">Таны нууц үг бүгд үсэг биш байна</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d програм сануулга уншиж чадна</item>
+        <item quantity="one">%d пр сануулга уншиж чадна</item>
+    </plurals>
+</resources>

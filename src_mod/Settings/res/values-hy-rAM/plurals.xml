@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Դուք այժմ մշակող լինելուց %1$d քայլ եք հեռու</item>
+        <item quantity="one">Դուք այժմ մշակող լինելուց %1$d քայլ եք հեռու:</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Նշանաբառը պետք է ունենա առնվազն %d տառ</item>
+        <item quantity="one">Նշանաբառը պետք է ունենա առնվազն 1 տառ</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Ձեր նշանաբառը պետք է ունենա առնվազն %d փոքրատառ</item>
+        <item quantity="one">Ձեր նշանաբառը պետք է ունենա առնվազն 1 փոքրատառ</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Նշանաբառը պետք է ունենա առնվազն %d մեծատառ</item>
+        <item quantity="one">Նշանաբառը պետք է ունենա առնվազն 1 մեծատառ</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Նշանաբառը պետք է ունենա առնվազն %d թիվ</item>
+        <item quantity="one">Նշանաբառը պետք է ունենա առնվազն 1 թիվ</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Նշանաբառը պետք է ունենա առնվազն %d հատուկ նիշ</item>
+        <item quantity="one">Նշանաբառը պետք է ունենա առնվազն 1 հատուկ նիշ</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Նշանաբառը պետք է ունենա տառերից տարբեր առնվազն %d նիշ</item>
+        <item quantity="one">Նշանաբառ չի կարող միայն տառեր լինել</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d ծրագիր կարող է կարդալ ծանուցումները</item>
+        <item quantity="one">%d ծրագիր կարող է կարդալ ծանուցումները</item>
+    </plurals>
+</resources>

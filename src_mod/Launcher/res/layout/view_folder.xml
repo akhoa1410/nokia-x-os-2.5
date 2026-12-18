@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/screen_padding"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:custom="http://schemas.android.com/apk/res/com.nokia.homescreen">
+    <com.nokia.homescreen.views.CustomScrollView android:id="@id/scrollbar" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.nokia.homescreen.apps_menu.MenuGridView android:layout_gravity="center_horizontal" android:id="@id/menu_grid" android:paddingBottom="@dimen/screen_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:numColumns="4" android:minHeight="@dimen/home_min_height" custom:cellSize="@dimen/cell_size" />
+        </LinearLayout>
+    </com.nokia.homescreen.views.CustomScrollView>
+</LinearLayout>

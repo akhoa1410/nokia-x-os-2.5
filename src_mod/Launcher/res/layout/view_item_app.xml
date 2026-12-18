@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/content_box" android:layout_width="@dimen/cell_size" android:layout_height="@dimen/cell_size">
+        <TextView android:textSize="@dimen/font_tile_calendar_date_normal" android:textStyle="bold" android:textColor="@color/calendar_tile_text_c" android:gravity="center_horizontal" android:layout_gravity="fill" android:id="@id/counter" android:visibility="gone" android:layout_width="@dimen/app_counter_w" android:layout_height="wrap_content" android:layout_marginTop="@dimen/app_counter_y" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+        <FrameLayout android:id="@id/selector_frame" android:background="@drawable/selector" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:id="@id/icon_normal" android:layout_width="@dimen/app_icon_normal" android:layout_height="@dimen/app_icon_normal" android:scaleType="centerInside" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="@dimen/app_label_font_size" android:textStyle="normal" android:id="@id/label" android:padding="0.0px" android:visibility="gone" android:layout_width="@dimen/app_label_width_large" android:layout_height="wrap_content" android:layout_marginTop="@dimen/app_label_offset_y_large" android:singleLine="true" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:textAlignment="center" />
+        <TextView android:textSize="@dimen/app_label_font_size" android:textStyle="normal" android:id="@id/full_tile_label" android:padding="0.0px" android:visibility="gone" android:layout_width="@dimen/app_label_width_large" android:layout_height="wrap_content" android:layout_marginTop="@dimen/full_tile_label_margin" android:layout_marginBottom="@dimen/full_tile_label_margin" android:singleLine="false" android:layout_centerHorizontal="true" android:layout_centerVertical="true" android:textAlignment="center" />
+        <View android:id="@id/tile_dim_view" android:background="@color/edit_mode_dim" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <View android:id="@id/unavailable_dim_view" android:background="@color/unavailable_dim" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </RelativeLayout>
+    <ViewStub android:id="@id/buttons_stub" android:layout="@layout/view_item_app_buttons" android:inflatedId="@id/button_box" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</FrameLayout>

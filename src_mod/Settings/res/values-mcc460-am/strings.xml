@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">ከWLAN ጋር በመገናኘት ገመድ አልባ ማሳያዎችን ይፈልጉ</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">የWLAN መቼቶች</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLANን ማብራት</string>
+    <string name="wifi_stopping">WLANን በማጥፋት ላይ</string>
+    <string name="wifi_poor_network_detection_summary">ጥሩ የኢንተርኔት ግንኙነት እስኪኖር ድረስ የWLAN ኔትወርክ አይጠቀሙ፡፡</string>
+    <string name="wifi_scan_always_available_summary">WLAN ጠፍቶ እያለም አፕሊኬሽኖች ኔትወርክ ይፈልጉ</string>
+    <string name="wifi_scan_notify_text_location_on">የቦታን ትክክለኛነት ለማሻሻል እና ለሌሎች አላማዎች WLAN ባይበራም እንኳን አንዳንድ አፕሊኬሽኖች በቅርብ ያሉ ኔትወርኮችን ሊፈትሹ ይችላሉ፡፡ ይህ እንዲሆን ካልፈለጉ ይሂዱ ወደ አድቫንስድ > ሁልጊዜ መፈተሽ ወይም ስካኒንግ ይቻላል፡፡</string>
+    <string name="wifi_scan_notify_text_location_off">መተግበሪያዎች WLAN ሳይበራ እንኳ በቅርብ ያሉ አውታረ መረቦችን ሊያፈላልጉ ይችላሉ። ይህ እንዲሆን ካልፈለጉ ወደ በለጸገው ቅንጅት ይሂዱ።</string>
+    <string name="wifi_setting_sleep_policy_title">በእንቅልፍ ወቅት WLAN ይብራ</string>
+    <string name="wifi_suspend_optimizations_summary">ከWLAN ጋር ሲገናኙ የባትሪውን እድሜ ይቆጥቡ</string>
+    <string name="wifi_access_points">የWLAN ኔትወርኮች</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">ከWLAN ጋር አገናኝ</string>
+    <string name="wifi_empty_list_wifi_off">ያሉትን ኔትወርኮች ለማየት WLAN ያብሩ</string>
+    <string name="wifi_empty_list_wifi_on">የWLAN ኔትወርኮችን በመፈለግ ላይ…</string>
+    <string name="wifi_empty_list_user_restricted">የWLAN ኔትወርክ ለማስተካከል ፈቃድ የለዎትም</string>
+    <string name="wifi_wps_onstart_pbc">በራውተርዎ ላይ ያለውን WLAN Protected Setup ቁልፍ ይጫኑ፡፡ የሚከተለውን ሊባል ይችላል WPS ወይም ይህንን ምልክት ሊይዝ ይችላል፡-</string>
+    <string name="wifi_wps_onstart_pin">PIN ያስገቡ በ %1$s WLAN ራውተርዎ ላይ፡፡ እንደገና የማስጀመሩ ሂደት እስከ ሁለት ደቂቃ ሊወስድ ይችላል፡፡</string>
+    <string name="wifi_wps_connected">ከWLAN ኔትወርክ ጋር ተገናኝቷል %s</string>
+    <string name="wifi_scan_always_turnon_message">"ለተሻለ ትክክለኛነት %1$s ቦታዎን ፈልጎ ማግኘት ይፈልጋል፤ የWLAN ግንኙነት ባይኖርም፡፡
+
+ይሁን?"</string>
+    <string name="wifi_skipped_message">ከፍተኛ የውሂብ ክፍያን ሊጠየቁ ስለሚችሉ ስልክዎ WLAN የሌለበትን ግንኙነት እንዲጠቀም ያቀናብሩ</string>
+    <string name="wifi_setting_frequency_band_title">የWLAN ፍሪኩዌንሲ ባንድ</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">WLAN Directን በመጠቀም ከ%1$s</string>
+    <string name="wifi_tether_checkbox_text">ሊጓጓዝ የሚችል የWLAN ሆትስፖት</string>
+    <string name="wifi_tether_configure_ap_text">የWLAN ግንኙነት እንዲኖር ማስተካከል</string>
+    <string name="wifi_tether_configure_subtext">%1$s%2$s ሊጓጓዝ የሚችል የWLAN ሆትስፖት</string>
+    <string name="wifi_tether_configure_ssid_default">የWLAN ሆትስፖት</string>
+    <string name="status_wifi_mac_address">የWLAN MAC አድራሻ</string>
+    <string name="location_network_based">የWLAN እና የሞባይል ኔትወርክ</string>
+    <string name="location_neighborhood_level">መተግበሪያዎች በHERE በቀረበው WLAN እና የኔትወርክ የቦታ አቀማመጥ አገልግሎት እንዲጠቀሙ ያድርጉ።</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN በመስራት ላይ</string>
+    <string name="battery_desc_wifi">በWLAN መጠቀም የተሻለ ነው</string>
+    <string name="battery_sugg_wifi">የማይጠቀሙበት ከሆነ ወይም ኔትወርክ በማይገኝበት ጊዜ WLANን ያጥፉ፡፡</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">የአፕሊኬሽን መረጃ፣ የWLAN የይለፍ ቃሎችና ሌሎች መቼቶች ውጪያዊ ሰርቨሮች ላይ ይያዙ</string>
+    <string name="backup_erase_dialog_message">የWLAN የይለፍ ቃሎችዎ፣ ቡክማርኮችዎ፣ ሌሎች መቼቶችዎ እንዲሁም የአፕሊኬሽን መረጃዎችዎ በመጠባበቂያ ቅጂነት መያዛቸው ይቅር እንዲሁም ውጪያዊ ሰርቨሮች ላይ የሚገኙ ቅጂዎች በሙሉ ይጥፉ?</string>
+    <string name="wifi_setup_title">WLANን ማስጀመር</string>
+    <string name="wifi_setup_eap_not_supported">በሴትአፕ ወቅት የEAP WLAN ግንኙነትን እንደ አዲስ ማስተካከል አይችሉም፡፡ ከሴትአፕ በኋላ ይህንን በመቼቶች ውስጥ ማድረግ ይችላሉ > ገመድ አልባ &amp; ኔትወርኮች፡፡</string>
+    <string name="wifi_setup_description_connected">ለመቀጠል ቀጥል የሚለውን ይጫኑ ወይም ወደ ከሌላ የWLAN ኔትወርክ ጋር ለመገናኘት ተመለስ የሚለውን ይጫኑ፡፡</string>
+    <string name="data_usage_menu_show_wifi">የWLAN ውህብ አጠቃቀም ይታይ</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">ከጀርባ የሚከናወን ውሂብ ላይ ገደብ ከጣሉ ከWLAN አውታረ መረብ ጋር ካልተገናኙ በስተቀር አንዳንድ መተግበሪያዎችና አገልግሎቶች ላይሰሩ ይችላሉ።</string>
+    <string name="data_usage_restrict_background_multiuser">"ከጀርባ የሚሰራ የሞባይል ውህብ ካገዱ አንዳንድ አፕሊኬሽኖች እና አገልግሎቶች የWLAN ግንኙነት ከሌለዎ ላይሰሩ ይችላሉ፡፡
+
+ይህ መቼት ሁሉንም የዚህን ስልክ ተጠቃሚዎች ይነካል፡፡"</string>
+    <string name="data_usage_metered_body">የሞባይል ግንኙነት የሚገኝባቸውን የWLAN ኔትወርኮች ይምረጡ፡፡ አፕሊኬሽኖች ከጀርባ ሲሰሩ እነዚህን ኔትወርኮች እንዳይጠቀሙ ሊታገዱ የሚችሉ ሲሆን አፕሊኬሽኖች እነዚህን ኔትወርኮች ተጠቅመው ትልልቅ ፋይሎችን ከማውረዳቸው በፊት ማሳወቂያ ሊላክልዎ ይችል ይሆናል፡፡</string>
+    <string name="data_usage_metered_wifi">የWLAN ኔትወርኮች</string>
+    <string name="data_usage_metered_wifi_disabled">የሞባይል ግንኙነት ለማግኘት WLANን ያብሩ፡፡</string>
+    <string name="restriction_wifi_config_title">WLAN እና ሞባይል</string>
+    <string name="restriction_wifi_config_summary">የWLAN እና የሞባይል መቼቶች ላይ ለውጥን መፍቀድ</string>
+    <string name="data_usage_menu_show_wifi_hide">የWLAN አጠቃቀምን ደብቅ</string>
+    <string name="data_usage_menu_show_wifi_show">የWLAN ውህብ አጠቃቀም ይታይ</string>
+    <string name="mobile_data_switch_summary">WLAN በማይገኝበት ግዜ ከሲሞችህ አንዱን በመጠቀም መስመር ላይ ሁን</string>
+</resources>

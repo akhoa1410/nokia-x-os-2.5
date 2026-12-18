@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Juhtmeta ekraanide leidmiseks looge WLAN-ühendus</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN-i seaded</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN-i sisselülitus</string>
+    <string name="wifi_stopping">WLAN-i väljalülitamine</string>
+    <string name="wifi_poor_network_detection_summary">Ära kasuta WLAN-võrku halva Interneti-ühenduse korral</string>
+    <string name="wifi_scan_always_available_summary">Luba rakendustel võrke otsida ka siis, kui WLAN on väljas</string>
+    <string name="wifi_scan_notify_text_location_on">Asukoha täpsuse parandamiseks ja muudel eesmärkidel võivad mõned rakendused lähedusest võrke otsida ka siis, kui WLAN on väljas. Kui te seda ei soovi, valige Täpsem > Otsimine on alati saadaval.</string>
+    <string name="wifi_scan_notify_text_location_off">Rakendused võivad lähedusest võrke otsida ka siis, kui WLAN on väljas. Kui te seda ei soovi, valige Täpsem.</string>
+    <string name="wifi_setting_sleep_policy_title">Jäta WLAN puhkerežiimis tööle</string>
+    <string name="wifi_suspend_optimizations_summary">Säästa WLAN-ühenduse korral akut</string>
+    <string name="wifi_access_points">WLAN-võrgud</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Ühenda WLAN-iga</string>
+    <string name="wifi_empty_list_wifi_off">Saadaval võrkude vaatamiseks lülitage WLAN sisse</string>
+    <string name="wifi_empty_list_wifi_on">WLAN-võrkude otsimine…</string>
+    <string name="wifi_empty_list_user_restricted">Teil pole WLAN-võrgu muutmise õigust.</string>
+    <string name="wifi_wps_onstart_pbc">Vajutage marsruuteri WLAN Protected Setupi nuppu. Selle nimi võib olla WPS või sellel võib olla järgmine tähis:</string>
+    <string name="wifi_wps_onstart_pin">Sisestage PIN %1$s WLAN-ruuterisse. Seadistamisele võib kuluda kuni kaks minutit.</string>
+    <string name="wifi_wps_connected">Ühendatud WLAN-võrguga %s</string>
+    <string name="wifi_scan_always_turnon_message">"Suurema täpsuse huvides soovib %1$s otsida teie asukohta ka siis, kui teil pole WLAN-ühendust.
+
+Kas see on OK?"</string>
+    <string name="wifi_skipped_message">Telefoni häälestamine WLAN-ühenduseta võib kaasa tuua märkimisväärsed andmesidetasud</string>
+    <string name="wifi_setting_frequency_band_title">WLAN-i sagedusriba</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Kas te ei soovi WLAN Directi abil seadmega %1$s ühendust luua?</string>
+    <string name="wifi_tether_checkbox_text">Kantav WLAN-i pääsupunkt</string>
+    <string name="wifi_tether_configure_ap_text">Seadista WLAN-i pääsupunkt</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s kantav WLAN-i pääsupunkt</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN-i pääsupunkt</string>
+    <string name="status_wifi_mac_address">WLAN MAC-aadress</string>
+    <string name="location_network_based">WLAN ja mobiilvõrguühendus</string>
+    <string name="location_neighborhood_level">Luba rakendustel kasutada WLAN-i ja võrgupõhise positsioonimise teenust, mida pakub HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN töötab</string>
+    <string name="battery_desc_wifi">WLAN-i akukasutus</string>
+    <string name="battery_sugg_wifi">Lülitage WLAN välja, kui te seda ei kasuta või kui võrk pole saadaval</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Rakenduse andmete varundamine, WLAN-i paroolid ja muud välisserverite seaded</string>
+    <string name="backup_erase_dialog_message">Kas soovite lõpetada WLAN-paroolide, järjehoidjate, muude seadete ja rakenduse andmete varundamise ning kustutada välisserveritest kõik koopiad?</string>
+    <string name="wifi_setup_title">WLAN-i häälestus</string>
+    <string name="wifi_setup_eap_not_supported">EAP WLAN-ühendust ei saa häälestamisel konfigureerida. Pärast häälestamist valige selleks Seaded > Traadita side ja võrgud.</string>
+    <string name="wifi_setup_description_connected">Jätkamiseks puudutage nuppu Edasi, mõne muu WLAN-võrguga ühenduse loomiseks nuppu Tagasi</string>
+    <string name="data_usage_menu_show_wifi">Kuva WLAN-i andmekasutus</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Kui piirate mobiilside taustandmeid, töötavad mõned rakendused ja teenused ainult WLAN-võrguga ühenduse korral.</string>
+    <string name="data_usage_restrict_background_multiuser">"Kui piirate taustal töötavat mobiilandmesidet, töötavad mõned rakendused ja teenused ainult WLAN-võrgus.
+
+Seade mõjutab kõiki selle telefoni kasutajaid."</string>
+    <string name="data_usage_metered_body">Valige WLAN-võrgud, mis on mobiilsidelevialaks. Taustal töötavad rakendused ei pruugi saada neid võrke kasutada ning te võite saada teate, enne kui rakendused hakkavad neid ühendusi mahukate failide allalaadimiseks kasutama.</string>
+    <string name="data_usage_metered_wifi">WLAN-võrgud</string>
+    <string name="data_usage_metered_wifi_disabled">Mobiilse pääsupunkti valimiseks lülitage WLAN sisse.</string>
+    <string name="restriction_wifi_config_title">WLAN ja mobiilandmeside</string>
+    <string name="restriction_wifi_config_summary">Luba WLAN ja mobiilandmeside seadete muutmine</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN-kasutuse peitmine</string>
+    <string name="data_usage_menu_show_wifi_show">Kuva WLAN-i andmekasutus</string>
+    <string name="mobile_data_switch_summary">Kui WLAN-võrku pole, saate Internetti kasutada ühe SIM-i kaudu</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">"You're now %1$d steps away from being a developer"</item>
+        <item quantity="one">"You're now %1$d step away from being a developer"</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Your password must have at least %d letters</item>
+        <item quantity="one">Your password must have at least 1 letter</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Your password must have at least %d lower case letters</item>
+        <item quantity="one">Your password must have at least 1 lower case letter</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Your password must have at least %d capital letters</item>
+        <item quantity="one">Your password must have at least 1 capital letter</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Your password must have at least %d numbers</item>
+        <item quantity="one">Your password must have at least 1 number</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Your password must have at least %d special characters</item>
+        <item quantity="one">Your password must have at least 1 special character</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">"Your password must have at least %d characters that aren't letters"</item>
+        <item quantity="one">Your password cannot be all letters</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d apps can read notifications</item>
+        <item quantity="one">%d app can read notifications</item>
+    </plurals>
+</resources>

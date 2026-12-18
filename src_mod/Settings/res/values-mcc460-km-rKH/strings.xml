@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">ភ្ជាប់​ទៅ WLAN ដើម្បី​រក​ការបង្ហាញ​ឥតខ្សែ</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">ការ​កំណត់ WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">កំពុង​បើក WLAN</string>
+    <string name="wifi_stopping">កំពុងបិទ WLAN</string>
+    <string name="wifi_poor_network_detection_summary">ហាម​ប្រើបណ្តាញ WLAN លុះត្រាតែ​ការភ្ជាប់អ៊ីនធឺណិតល្អ</string>
+    <string name="wifi_scan_always_available_summary">ឲ្យ​កម្មវិធី​ស្វែងរក​បណ្ដាញ ទោះបី​ពេល WLAN បិទ​ក៏​ដោយ</string>
+    <string name="wifi_scan_notify_text_location_on">ដើម្បី​កែលម្អ​ភាព​ត្រឹម​ត្រូវ​នៃ​ទីតាំង និង​សម្រាប់​គោលបំណង​ផ្សេងទៀត កម្មវិធី​មួយ​ចំនួន​អាច​ស្កែនរកបណ្ដាញ​ដែល​នៅ​ជិត ទោះ​ជា​បិទ WLAN ក៏​ដោយ។ បើ​អ្នក​មិន​ចង់​ឲ្យ​កើត​ឡើង​ដូច្នេះទេ សូមទៅ ជាន់ខ្ពស់ > ការស្កែន​តែង​មានប្រើ។</string>
+    <string name="wifi_scan_notify_text_location_off">កម្មវិធី​អាច​រក​បណ្ដាញ​ដែល​នៅ​ជិត ទោះបីជា ពេល WLAN បិទ​ក៏ដោយ។ បើ​អ្នក​មិន​ចង់​ឲ្យ​វា​កើត​ឡើង ចូលទៅ​កម្រិត​ខ្ពស់។</string>
+    <string name="wifi_setting_sleep_policy_title">រក្សាការបើក WLAN នៅ​ពេលដេក</string>
+    <string name="wifi_suspend_optimizations_summary">សន្សំ​ថ្ម​ពេល​អ្នក​ភ្ជាប់ WLAN</string>
+    <string name="wifi_access_points">បណ្តាញ WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">ភ្ជាប់​ទៅ WLAN</string>
+    <string name="wifi_empty_list_wifi_off">បើក WLAN ដើម្បី​មើល​បណ្ដាញ​ដែល​មាន</string>
+    <string name="wifi_empty_list_wifi_on">កំពុង​ស្វែង​រក​បណ្តាញ WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">អ្នក​មិន​មាន​ការ​អនុញ្ញាត​កែ​បណ្ដាញ WLAN បាន​ទេ</string>
+    <string name="wifi_wps_onstart_pbc">ចុចប៊ូតុង​រៀបចំការពារ WLAN នៅ​លើ​រ៉ោតធឺ។ វាអាចត្រូវបាន​ហៅថា WPS ឬមាន​និមិត្តសញ្ញា​នេះ៖</string>
+    <string name="wifi_wps_onstart_pin">បញ្ចូល PIN %1$s លើរោធឺ WLAN របស់​អ្នក។ ការដំឡើង​អាច​ចំណាយ​ពេលដល់​ពីរនាទី​ទើបចប់។</string>
+    <string name="wifi_wps_connected">បានភ្ជាប់ទៅបណ្ដាញ WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"សម្រាប់​ភាពត្រឹមត្រូវ​កាន់តែ​ប្រសើរ %1$s ចង់​ស្វែងរក​ទីតាំង​របស់​អ្នក ទោះ​ពេល​អ្នក​មិន​ភ្ជាប់ WLAN។
+
+នេះគឺ OK?"</string>
+    <string name="wifi_skipped_message">កំពុងរៀបចំ​ទូរស័ព្ទ​របស់​អ្នក​ដោយ​គ្មាន​ការ​ភ្ជាប់ WLAN អាច​នាំឲ្យ​មាន​ការ​គិតថ្លៃ​ទិន្នន័យ​ច្រើន</string>
+    <string name="wifi_setting_frequency_band_title">បង់ប្រេកង់ WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">កុំភ្ជាប់​ជាមួយ %1$s ដោយ​ប្រើ WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">ចំណុចភ្ជាប់ WLAN ចល័ត</string>
+    <string name="wifi_tether_configure_ap_text">រៀប​ចំណុច​ភ្ជាប់ WLAN</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s។ ចំណុចភ្ជាប់ WLAN ចល័ត</string>
+    <string name="wifi_tether_configure_ssid_default">ចំណុច​ភ្ជាប់ WLAN</string>
+    <string name="status_wifi_mac_address">អាសយដ្ឋាន WLAN MAC</string>
+    <string name="location_network_based">WLAN និងបណ្ដាញ​ចល័ត</string>
+    <string name="location_neighborhood_level">ឲ្យ​កម្មវិធី​ប្រើ WLAN និង​សេវា​កំណត់​ទីតាំង​បណ្ដាញ​ដែល​បាន​ផ្ដល់​ដោយ HERE។</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">កំពុង​ដំណើរការ WLAN</string>
+    <string name="battery_desc_wifi">ថ្ម​បាន​ប្រើ​ដោយ WLAN</string>
+    <string name="battery_sugg_wifi">បិទ WLAN នៅពេល​អ្នកមិនប្រើ ឬនៅពេល​មិនមានបណ្តាញ</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">បម្រុង​ទុក​ទិន្នន័យ​កម្មវិធី ពាក្យ​សម្ងាត់ WLAN និង​ការ​កំណត់​ផ្សេង​ទៀត​សម្រាប់​មាស៊ីន​បម្រើ​ខាង​ក្រៅ</string>
+    <string name="backup_erase_dialog_message">ឈប់​បម្រុង​ទុក​ពាក្យ​សម្ងាត់ WLAN, ទីសម្គាល់, ការ​កំណត់​ផ្សេង​ទៀត និង​ទិន្នន័យ​កម្មវិធី, ព្រមទាងលុប​ការចម្លង​នៅ​លើ​មាស៊ីន​បម្រើ​ខាង​ក្រៅ​ទាំង​អស់?</string>
+    <string name="wifi_setup_title">ការរៀបចំ WLAN</string>
+    <string name="wifi_setup_eap_not_supported">អ្នកមិនអាច​កំណត់រចនា​សម្ព័ន្ធ​ការភ្ជាប់ EAP WLAN ទេ ក្នុងពេល​រៀបចំ។ ក្រោយរៀបចំ អ្នកធ្វើដូច្នោះបាន​នៅក្នុង​ការកំណត់​របស់​បណ្ដាញ > Wireless &amp;។</string>
+    <string name="wifi_setup_description_connected">ប៉ះ បន្ទាប់ ដើម្បីបន្ត ឬ ថយក្រោម ដើម្បី​ភ្ជាប់បណ្ដាញ WLAN ផ្សេង</string>
+    <string name="data_usage_menu_show_wifi">បង្ហាញ​ការប្រើ​ទិន្នន័យ WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">បើ​អ្នក​រឹតត្បិត​ទិន្នន័យ​ចល័ត​ផ្ទៃ​ខាងក្រោយ កម្មវិធី និង​សេវា​ខ្លះ​នឹង​មិន​ដំណើរការ​ទេ លុះត្រាតែ​អ្នក​បាន​ភ្ជាប់​បណ្ដាញ WLAN។</string>
+    <string name="data_usage_restrict_background_multiuser">"បើអ្នក​រឹតត្បិត​ទិន្នន័យ​ចល័ត​ខាងក្រោយ នោះកម្មវិធី​និងសេវាខ្លះ​នឹង​មិនធ្វើការទេ លើកលែងតែ​អ្នកភ្ជាប់​បណ្ដាញ WLAN។ 
+
+ការកំណត់នេះ​ប៉ះពាល់រាល់អ្នកប្រើ​ទូរស័ព្ទនេះ។"</string>
+    <string name="data_usage_metered_body">ជ្រើសបណ្ដាញ WLAN ដែលជាចំណុចភ្ជាប់​ចល័ត។ កម្មវិធី​អាចត្រូវ​បាន​រឹតត្បិត​ពីការប្រើបណ្ដាញ​ទាំងនេះ​ពេលពួកគេ​កំពុង​ដំណើរការ​ក្នុងផ្ទៃខាង​ក្រោយ ហើយអ្នកប្រហែល​នឹង​ទទួលបាន​ការជូនដំណឹង​មុនកម្មវិធី​ប្រើ​ការភ្ជាប់ទាំងនេះ​ដើម្បីទាញយក​ហ្វាលធំៗ។</string>
+    <string name="data_usage_metered_wifi">បណ្តាញ WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">ដើម្បី​ជ្រើសរើស​ចំណុចភ្ជាប់​ចល័ត សូមបើក WLAN។</string>
+    <string name="restriction_wifi_config_title">WLAN និង​ចល័ត</string>
+    <string name="restriction_wifi_config_summary">អនុញ្ញាត​ឲ្យប្តូរ WLAN និង​ការកំណត់​ចល័ត</string>
+    <string name="data_usage_menu_show_wifi_hide">លាក់​ការប្រើ WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">បង្ហាញ​ការប្រើ​ទិន្នន័យ WLAN</string>
+    <string name="mobile_data_switch_summary">ចូល​បណ្ដាញ​ដោយ​ប្រើ​ស៊ីម​មួយ​ក្នុង​ចំណោម​ស៊ីម​របស់​អ្នក​ពេល​មិន​មាន WLAN</string>
+</resources>

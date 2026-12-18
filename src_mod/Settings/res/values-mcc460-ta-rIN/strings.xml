@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">வயர்லெஸ் திரைகளைக் கண்டுபிடிக்க, WLAN-க்கு இணை</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN அமைப்புகள்</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN-ஐ இயக்குகிறது</string>
+    <string name="wifi_stopping">WLAN-ஐ அணைக்கிறது</string>
+    <string name="wifi_poor_network_detection_summary">நல்ல இணைய இணைப்பு உள்ள வரை WLAN நெட்வொர்க் பயன்படுத்த வேண்டாம்</string>
+    <string name="wifi_scan_always_available_summary">WLAN அணைப்பிலும் கூட, நெட்வொர்க்குகளை பயன்பாடுகள் தேட அனுமதி</string>
+    <string name="wifi_scan_notify_text_location_on">இடத் துல்லியத்தை மேம்படுத்த மற்றும் பிற தேவைகளுக்காக, WLAN அணைப்பில் இருந்தாலும் கூட, சில பயன்பாடுகள் அருகாமை நெட்வொர்க்குகளை ஸ்கேன் செய்யக்கூடும். நீங்கள் இது நடக்க வேண்டும் என்று விரும்பினால், எப்போதும் கிடைக்கும் மேம்பட்ட > ஸ்கேனிங் செல்க.</string>
+    <string name="wifi_scan_notify_text_location_off">WLAN அணைப்பிலும் கூட, பயன்பாடுகள் அருகாமை நெட்வொர்க்குகளை தேடலாம். அதனை விரும்பவில்லை எனில், மேம்பட்டது செல்க.</string>
+    <string name="wifi_setting_sleep_policy_title">உறக்கத்தின் போது WLAN-ஐ இயக்கத்தில் வை</string>
+    <string name="wifi_suspend_optimizations_summary">WLAN இணைப்பில் உள்ள போது பேட்டரியைச் சேமி</string>
+    <string name="wifi_access_points">WLAN நெட்வொர்க்குகள்</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">WLAN-க்கு இணை</string>
+    <string name="wifi_empty_list_wifi_off">நெட்வொர்க்கள் கிடைக்கும் போது WLAN-ஐ இயக்கு</string>
+    <string name="wifi_empty_list_wifi_on">WLAN நெட்வொர்க் தேடுதலில்…</string>
+    <string name="wifi_empty_list_user_restricted">உங்களுக்கு WLAN நெட்வொர்க்கை திருத்த அனுமதி இல்லை.</string>
+    <string name="wifi_wps_onstart_pbc">உங்கள் ரூட்டரில் WLAN பாதுகாக்கப்பட்ட அமைவு பொத்தானை அழுத்தவும். இது WPS எனப்படும் அல்லது இந்த சின்னமாக இருக்கும்:</string>
+    <string name="wifi_wps_onstart_pin">உங்கள் WLAN ரூட்டரில் PIN %1$s-ஐ உள்ளிடுக. அமைப்பு முடிக்க இரண்டு நிமிடங்கள் வரை ஆகலாம்.</string>
+    <string name="wifi_wps_connected">WLAN நெட்வொர்க் %s -க்கு இணைக்கப்பட்டது</string>
+    <string name="wifi_scan_always_turnon_message">"சிறந்த துல்லியத்திற்காக, %1$s ஆனது உங்களின் இடத்தை தேட விளைகிறது, நீங்கள் WLAN இணைப்பில் இல்லாத போதும் கூட.
+
+சரியா?"</string>
+    <string name="wifi_skipped_message">WLAN இணைப்பு இல்லாமல் உங்கள் ஃபோனை அமைப்பது கணிசமான தரவு கட்டணத்திற்கு வழிவகுக்கும்</string>
+    <string name="wifi_setting_frequency_band_title">WLAN அதிர்வெண் பட்டை</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">WLAN Direct பயன்படுத்தி %1$s உடன் இணக்க வேண்டாமா?</string>
+    <string name="wifi_tether_checkbox_text">கையடக்க WLAN ஹாட்ஸ்பாட்</string>
+    <string name="wifi_tether_configure_ap_text">WLAN ஹாட்ஸ்பாட் அமை</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s கையடக்க WLAN ஹாட்ஸ்பாட்</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN ஹாட்ஸ்பாட்</string>
+    <string name="status_wifi_mac_address">WLAN MAC முகவரி</string>
+    <string name="location_network_based">WLAN மற்றும் மொபைல் நெட்வொர்க்</string>
+    <string name="location_neighborhood_level">பயன்பாடுகளை, WLAN மற்றும் HERE வழங்கிய நெட்வொர்க் நிலை சேவையைப் பயன்படுத்த அனுமதிக்கிறது.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN இயக்கத்தில்</string>
+    <string name="battery_desc_wifi">WLAN ஆல் பேட்டரி பயன்படுத்தப்பட்டது</string>
+    <string name="battery_sugg_wifi">பயன்படுத்தாத அல்லது நெட்வொர்க் கிடைக்காத போது WLAN-ஐ அணைக்கவும்</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">பயன்பாடு தரவு, WLAN கடவுச்சொற்கள் மற்றும் பிற அமைப்புகளைத் வெளிப்புற சர்வர்களில் பேக்அப் செய்யவும்</string>
+    <string name="backup_erase_dialog_message">உங்கள் WLAN கடவுச்சொற்கள், புக்மார்க்குகள், பிற அமைப்புகள் மற்றும் பயன்பாடு தரவு பேக்அப்பை நிறுத்தி, கூடுதலாக வெளிப்புற சர்வர்களில் உள்ள அனைத்து பிரதிகளையும் அழிக்கவா?</string>
+    <string name="wifi_setup_title">WLAN அமைவு</string>
+    <string name="wifi_setup_eap_not_supported">அமைவின் போது EAP WLAN இணைப்பை கட்டமைக்க முடியாது. அமைவிற்கு பின், அமைப்புகள் > வயர்லெஸ் &amp; நெட்வொர்க்குகள் என்பதில் செய்யலாம்.</string>
+    <string name="wifi_setup_description_connected">தொடர அடுத்து, அல்லது வேறு WLAN நெட்வொர்க்கில் இணைக்க பின்செல் தட்டவும்</string>
+    <string name="data_usage_menu_show_wifi">WLAN தரவு பயன்பாட்டைக் காட்டு</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">பின்னணி மொபைல் டேட்டாவை கட்டுபடுத்தினால், WLAN நெட்வொர்க்கில் இணையும் வரை, சில பயன்பாடுகள், சேவைகள் வேலை செய்யாது.</string>
+    <string name="data_usage_restrict_background_multiuser">"பின்னணி மொபைல் டேட்டாவை கட்டுப்படுத்தினால், WLAN நெட்வொர்க்கில் இணைக்கப்படும் வரை, சில பயன்பாடுகள் மற்றும் சேவைகள் வேலை செய்யாது.
+
+இந்த அமைப்பானது இந்த ஃபோனின் அனைத்து பயனர்களையும் பாதிக்கிறது."</string>
+    <string name="data_usage_metered_body">மொபைல் ஹாட்ஸ்பாட்களான WLAN நெட்வொர்க்குகளைத் தேர்க. பயன்பாடுகள் பின்னணியில் இயங்கும் போது இந்த நெட்வொர்க்குகளைப் பயன்படுத்த கட்டுப்படுத்தப்பட்டிருக்கும் மற்றும் பயன்பாடுகள் பெரிய கோப்புகளை பதிவிறக்கும் முன், இந்த இணைப்புகளைப் பயன்படுத்த ஒரு அறிவிப்பை பெறலாம்.</string>
+    <string name="data_usage_metered_wifi">WLAN நெட்வொர்க்குகள்</string>
+    <string name="data_usage_metered_wifi_disabled">மொபைல் ஹாட்ஸ்பாட் தேர்வு செய்ய, WLAN-ஐ இயக்கு.</string>
+    <string name="restriction_wifi_config_title">WLAN மற்றும் மொபைல்</string>
+    <string name="restriction_wifi_config_summary">WLAN மற்றும் மொபைல் அமைப்புகளில் மாற்றங்களை அனுமதி</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN பயன்படுத்தலை மறை</string>
+    <string name="data_usage_menu_show_wifi_show">WLAN தரவு பயன்பாட்டைக் காட்டு</string>
+    <string name="mobile_data_switch_summary">WLAN கிடைக்காத போது சிம்களில் ஒன்றை பயன்படுத்தி இணையம் செல்</string>
+</resources>

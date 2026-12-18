@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">התחבר ל-WLAN כדי למצוא תצוגות אלחוטיות</string>
+    <string name="wifi_settings">‏WLAN</string>
+    <string name="wifi_settings_category">הגדרות WLAN</string>
+    <string name="wifi_settings_title">‏WLAN</string>
+    <string name="wifi_setup_wizard_title">‏WLAN</string>
+    <string name="wifi_starting">מפעיל WLAN</string>
+    <string name="wifi_stopping">מכבה WLAN</string>
+    <string name="wifi_poor_network_detection_summary">אל תשתמש ברשת WLAN אלא אם כן חיבור האינטרנט שלה טוב</string>
+    <string name="wifi_scan_always_available_summary">אפשר ליישומים לחפש רשתות, גם כאשר WLAN כבוי</string>
+    <string name="wifi_scan_notify_text_location_on">"כדי לשפר את דיוק המיקום ולמטרות אחרות, חלק מהיישומים עשויים לסרוק אחר רשתות קרובות, גם כאשר WLAN כבוי. אם אינך רוצה שזה יקרה, עבור אל 'מתקדם' > 'סריקה תמיד זמינה'."</string>
+    <string name="wifi_scan_notify_text_location_off">"יישומים עשויים לחפש רשתות קרובות, גם כאשר WLAN כבוי. אם אינך רוצה שזה יקרה, עבור אל 'מתקדם'."</string>
+    <string name="wifi_setting_sleep_policy_title">השאר את WLAN מופעל במהלך שינה</string>
+    <string name="wifi_suspend_optimizations_summary">חסוך בסוללה כשאתה מחובר ל-WLAN</string>
+    <string name="wifi_access_points">רשתות WLAN</string>
+    <string name="wifi_menu_p2p">‏WLAN Direct</string>
+    <string name="wifi_menu_connect">התחבר אל WLAN</string>
+    <string name="wifi_empty_list_wifi_off">הפעל WLAN כדי לראות את הרשתות הזמינות</string>
+    <string name="wifi_empty_list_wifi_on">מחפש רשתות WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">אין לך הרשאה לעריכת רשת ה-WLAN.</string>
+    <string name="wifi_wps_onstart_pbc">לחץ על הלחצן WLAN Protected Setup בנתב. ייתכן שהוא נקרא WPS או כולל סמל זה:</string>
+    <string name="wifi_wps_onstart_pin">הזן את ה-PIN %1$s בנתב ה-WLAN שלך. השלמת ההגדרה יכולה להימשך עד שתי דקות.</string>
+    <string name="wifi_wps_connected">מחובר לרשת WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"לקבלת דיוק טוב יותר, %1$s רוצה לחפש את המיקום שלך, גם כשאינך מחובר ל-WLAN.
+
+האם זה בסדר?"</string>
+    <string name="wifi_skipped_message">הגדרת הטלפון שלך ללא חיבור WLAN עשויה להוביל לחיובים ניכרים עבור נתונים</string>
+    <string name="wifi_setting_frequency_band_title">רצועת תדרי WLAN</string>
+    <string name="wifi_p2p_settings_title">‏WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">לא להתחבר ל-%1$s באמצעות WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">נקודה חמה ניידת של WLAN</string>
+    <string name="wifi_tether_configure_ap_text">הגדר נקודה חמה של WLAN</string>
+    <string name="wifi_tether_configure_subtext">‏%1$s %2$s נקודה חמה ניידת של WLAN</string>
+    <string name="wifi_tether_configure_ssid_default">נקודה חמה של WLAN</string>
+    <string name="status_wifi_mac_address">כתובת WLAN MAC</string>
+    <string name="location_network_based">‏WLAN ורשת ניידת</string>
+    <string name="location_neighborhood_level">אפשר ליישומים להשתמש ב-WLAN ובשירות מיקום רשת שמסופקים על-ידי HERE.</string>
+    <string name="battery_stats_wifi_running_label">‏WLAN</string>
+    <string name="power_wifi">‏WLAN</string>
+    <string name="usage_type_wifi_running">‏WLAN פועל</string>
+    <string name="battery_desc_wifi">סוללה בשימוש על-ידי WLAN</string>
+    <string name="battery_sugg_wifi">בטל WLAN כשאינך משתמש בו או כאשר רשת אינה זמינה</string>
+    <string name="gadget_wifi">‏WLAN</string>
+    <string name="backup_data_summary">גבה נתוני יישום, סיסמאות WLAN והגדרות אחרות לשרתים חיצוניים</string>
+    <string name="backup_erase_dialog_message">להפסיק את הגיבוי של סיסמאות WLAN, סימניות, הגדרות אחרות ונתוני יישום, ולמחוק את כל העותקים בשרתים חיצוניים?</string>
+    <string name="wifi_setup_title">הגדרת WLAN</string>
+    <string name="wifi_setup_eap_not_supported">"לא ניתן לקבוע תצורת חיבור EAP WLAN במהלך ההגדרה. לאחר ההגדרה, ניתן לבצע זאת דרך 'הגדרות' > 'אלחוט ורשתות'."</string>
+    <string name="wifi_setup_description_connected">"הקש על 'הבא' כדי להמשיך או על 'חזרה' כדי להתחבר לרשת WLAN אחרת"</string>
+    <string name="data_usage_menu_show_wifi">הצג שימוש בנתונים של WLAN</string>
+    <string name="data_usage_tab_wifi">‏WLAN</string>
+    <string name="data_usage_restrict_background">אם תגביל נתונים לנייד ברקע, חלק מהיישומים והשירותים לא יפעלו אלא אם כן תתחבר לרשת WLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"אם תגביל נתונים לנייד ברקע, חלק מהיישומים והשירותים לא יפעלו אלא אם כן תתחבר לרשת WLAN.
+
+הגדרה זו משפיעה על כל המשתמשים בטלפון זה."</string>
+    <string name="data_usage_metered_body">בחר את רשתות ה-WLAN שהן נקודות חמות ניידות. ייתכן שיישומים לא יוכלו להשתמש ברשתות אלה כאשר יפעלו ברקע, ותקבל התראה לפני שהיישומים ישתמשו בחיבורים אלה להורדת קבצים גדולים.</string>
+    <string name="data_usage_metered_wifi">רשתות WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">כדי לבחור נקודה חמה ניידת, הפעל WLAN.</string>
+    <string name="restriction_wifi_config_title">‏WLAN וסלולרי</string>
+    <string name="restriction_wifi_config_summary">אפשר שינויים ב-WLAN והגדרות ניידות</string>
+    <string name="data_usage_menu_show_wifi_hide">הסתר שימוש ב-WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">הצג שימוש בנתונים של WLAN</string>
+    <string name="mobile_data_switch_summary">התחבר לאינטרנט באמצעות אחד מכרטיסי ה-SIM שלך כאשר אין רשת WLAN זמינה</string>
+</resources>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">විරැහැන් තිර සොයා ගැනීමට WLAN වෙත සම්බන්ධ කර.</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN සැකසුම්</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN ඔන් කිරීම</string>
+    <string name="wifi_stopping">WLAN ඕෆ් කිරීම</string>
+    <string name="wifi_poor_network_detection_summary">හොඳ අන්තර්ජාල සම්බන්ධතාවයක් නැත්නම් WLAN ජාලය භාවිතා නොකරන්න</string>
+    <string name="wifi_scan_always_available_summary">WLAN ඕෆ් විට පවා, යෙදුමට ඔබේ ජාල සෙවීමට ඉඩ දෙන්න</string>
+    <string name="wifi_scan_notify_text_location_on">අනෙකුත් අරමුණු සඳහා පිහිටීම් නිරවද්‍යතාව වැඩිදියුණු කිරීමට, සමහර යෙදුම් WLAN ඕෆ් විට පවා යෙදුම් මඟින් ආසන්න ජාල පරීක්ෂා කෙරෙනු ඇත. මෙය සිදු වීමට අවශ්‍ය නැත්නම්, හැම විට තිබෙන උසස් > සෙවීම් වෙත යන්න.</string>
+    <string name="wifi_scan_notify_text_location_off">WLAN ඕෆ් විට පවා යෙදුම් මඟින් ආසන්න ජාල පරීක්ෂා කෙරෙනු ඇත. මෙය සිදු වීමට අවශ්‍ය නැත්නම්, උසස් වෙත යන්න.</string>
+    <string name="wifi_setting_sleep_policy_title">නින්ද අතරතුර WLAN ඔන් ලෙස තබන්න</string>
+    <string name="wifi_suspend_optimizations_summary">ඔබ WLAN වෙත සම්බන්ධ වී ඇති විට බැටරිය පෙන්වන්න</string>
+    <string name="wifi_access_points">WLAN ජාල</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">WLAN වෙත සම්බන්ධ වන්න</string>
+    <string name="wifi_empty_list_wifi_off">තිබෙන ජාල බැලීමට WLAN ඔන් කරන්න</string>
+    <string name="wifi_empty_list_wifi_on">WLAN ජාල සොයමින්…</string>
+    <string name="wifi_empty_list_user_restricted">WLAN ජාලය වෙනස් කිරීමට ඔබට අවසර නැත</string>
+    <string name="wifi_wps_onstart_pbc">ඔබේ රවුටරයේ WLAN ආරක්ෂිත සැකසුම් බොත්තම ඔබන්න. එය WPS ලෙස හැඳන්වීමට හෝ මෙම සංකේතය අඩංගු වීමට ඉඩ ඇත:</string>
+    <string name="wifi_wps_onstart_pin">WLAN රවුටරයෙහි ඔබේ PIN %1$s ඇතුල් කරන්න. සම්පුර්ණ වීමට සැකසුමට විනාඩි දෙකක් දක්වා කාලයක් ගත විය හැකිය.</string>
+    <string name="wifi_wps_connected">WLAN ජාලය වෙත සම්බන්ධ විය %s</string>
+    <string name="wifi_scan_always_turnon_message">"ඉහළ නිරවද්‍යතාවයක් සඳහා, ඔබ WLAN වෙත සම්බන්ධ වී නොමැති විට පවා, ඔබේ පිහිටීම සෙවීමට %1$s හට අවශ්‍යය.
+
+ඊට කමක් නැතිද?"</string>
+    <string name="wifi_skipped_message">WLAN සම්බන්ධතාවක් නොමැතිව ඔබේ දුරකථනය සැකසීම සැලකිය යුතු දත්ත ගාස්තු සඳහා හේතු වනු ඇත</string>
+    <string name="wifi_setting_frequency_band_title">WLAN සංඛ්‍යාත පරාසය</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">WLAN Direct භාවිතා කර %1$s හා සම්බන්ධ නොවන්න?</string>
+    <string name="wifi_tether_checkbox_text">සැහැල්ලු WLAN හොට්ස්පොට්</string>
+    <string name="wifi_tether_configure_ap_text">WLAN හොට්ස්පොට් සාදන්න</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s සැහැල්ලු WLAN හොට්ස්පොට්</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN හොට්ස්පොට්</string>
+    <string name="status_wifi_mac_address">WLAN MAC ලිපිනය</string>
+    <string name="location_network_based">WLAN සහ ජංගම ජාල</string>
+    <string name="location_neighborhood_level">HERE විසින් සපයන ලද WLAN සහ ජාල ස්ථානගත කිරීමේ සේවාව භාවිතා කිරීමට යෙදුමට ඉඩ දෙන්න.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN ක්‍රියාත්මකයි</string>
+    <string name="battery_desc_wifi">WLAN භාවිතා කළ බැටරිය</string>
+    <string name="battery_sugg_wifi">ඔබ භාවිතා නොකරන විට හෝ ජාලයක් නොමැති විට WLAN ඕෆ් කරන්න</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">යෙදුම් දත්ත, WLAN, රහස්වචන, සහ වෙනත් පිටතට යන සර්වර පසුතලවල අමතර පිටපත් තබා ගන්න</string>
+    <string name="backup_erase_dialog_message">ඔබේ WLAN රහස්වචන, පිටු සළකුණු, අනෙකුත් පසුතල, සහ යෙදුම් දත්තවල අමතර පිටපත් ලබා ගැනීමෙන් වැළකෙන්නද, එසේම බාහිර සර්වර වෙත යන සියලු පිටපත් මකන්නද?</string>
+    <string name="wifi_setup_title">WLAN සැකැස්ම</string>
+    <string name="wifi_setup_eap_not_supported">සැකැස්ම අතරතුර EAP WLAN සම්බන්ධතාව වින්‍යාස කිරීමට අපට නොහැක. සැකැස්මෙන් පසුව, ඔබට එය පසුතල විරැහන් ජාලයේ සිදු කළ හැකිය විරැහන් > ජාලයේ සිදු කළ හැකිය.</string>
+    <string name="wifi_setup_description_connected">ඉදිරියට යාමට ඊළඟ, හෝ වෙනත් WLAN ජාලයකට සම්බන්ධ වීමට ආපසු තට්ටු කරන්න</string>
+    <string name="data_usage_menu_show_wifi">WLAN දත්ත භාවිතය පෙන්වන්න</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">ඔබ පසුබිම් ජංගම දත්ත සීමා කළහොත්, ඔබ WLAN ජාලයකට සම්බන්ධ වුවහොත් හැර, සමහර යෙදුම් සහ සේවා ක්‍රියා නොකරනු ඇත.</string>
+    <string name="data_usage_restrict_background_multiuser">"ඔබ පසුබිම් ජංගම දත්ත සීමා කළහොත්, ඔබ WLAN ජාලයකට සම්බන්ධ වුවහොත් හැර, සමහර යෙදුම් සහ සේවා ක්‍රියා නොකරනු ඇත.
+
+මෙම පසුතල මෙම දුරකථනයේ සියලු භාවිතකරුවන්ට අදාළ වනු ඇත."</string>
+    <string name="data_usage_metered_body">ජංගම හොට්ස්පොට් වන WLAN ජාල තෝරන්න. මෙම ජාල පසුබිමේ ධාවනය වන විට ඒවා භාවිතා වීම යෙදුම් මඟින් වළක්වනු ඇති අතර, මෙම සබඳතා විශාල ගොනු බාගැනීමට යෙදුම් මඟින් මේ සම්බන්ධතා භාවිතා කිරීමට පෙර ඔබට දැනුම්දීමක් ලැබෙනු ඇත.</string>
+    <string name="data_usage_metered_wifi">WLAN ජාල</string>
+    <string name="data_usage_metered_wifi_disabled">ජංගම හොට්ස්පොට් එකක් තේරීමට, WLAN ඔන් කරන්න.</string>
+    <string name="restriction_wifi_config_title">WLAN සහ ජංගම</string>
+    <string name="restriction_wifi_config_summary">WLAN සහ ජංගම පසුතලවලට වෙනස් කිරීමට ඉඩදෙන්න</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN සඟවන්න</string>
+    <string name="data_usage_menu_show_wifi_show">WLAN දත්ත භාවිතය පෙන්වන්න</string>
+    <string name="mobile_data_switch_summary">ඔබේ එක් SIMs භාවිතා කරමින් WLAN නැති විට ජාලයට පිවිසෙන්න</string>
+</resources>

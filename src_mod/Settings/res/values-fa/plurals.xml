@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">اکنون شما %1$d گام تا برنامه نویسی فاصله دارید</item>
+        <item quantity="one">اکنون شما %1$d گام تا برنامه نویسی فاصله دارید</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">رمز ورود شما باید حداقل 1 %d داشته باشد</item>
+        <item quantity="one">رمز ورود شما باید حداقل 1 حرف داشته باشد</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">رمز ورود شما باید حداقل %d حرف کوچک داشته باشد</item>
+        <item quantity="one">رمز ورود شما باید حداقل 1 حرف کوچک داشته باشد</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">رمز ورود شما باید حداقل %d حرف بزرگ داشته باشد</item>
+        <item quantity="one">رمز ورود شما باید حداقل 1 حرف بزرگ داشته باشد</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">رمز ورود شما باید حداقل %d عدد داشته باشد</item>
+        <item quantity="one">رمز ورود شما باید حداقل 1 عدد داشته باشد</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">رمز ورود شما باید دارای حداقل %d نویسه خاص باشد</item>
+        <item quantity="one">رمز ورود شما باید دارای حداقل 1 نویسه خاص باشد</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">رمز ورود شما باید دارای %d نویسه غیر حرف باشد</item>
+        <item quantity="one">رمز ورود نباید فقط حروف باشد</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d برنامه اعلان ها را میخوانند</item>
+        <item quantity="one">برنامه %d اعلانها را میخواند</item>
+    </plurals>
+</resources>

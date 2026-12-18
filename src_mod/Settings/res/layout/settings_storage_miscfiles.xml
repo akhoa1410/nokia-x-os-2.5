@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.settings.deviceinfo.FileItemInfoLayout android:gravity="center_vertical" android:id="@id/misc_item" android:focusable="true" android:layout_width="fill_parent" android:layout_height="?android:listPreferredItemHeight" android:paddingStart="16.0dip" android:paddingEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="?android:textAppearanceMedium" android:id="@id/misc_filename" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_alignParentStart="true" />
+    <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="@color/detail_color" android:id="@id/misc_filesize" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/misc_filename" />
+    <CheckBox android:id="@id/misc_checkbox" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="fitCenter" android:paddingStart="16.0dip" android:layout_toEndOf="@id/misc_filename" />
+</com.android.settings.deviceinfo.FileItemInfoLayout>

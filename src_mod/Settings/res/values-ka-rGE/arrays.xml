@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>15 წამი</item>
+        <item>30 წამი</item>
+        <item>1 წუთი</item>
+        <item>2 წუთი</item>
+        <item>5 წუთი</item>
+        <item>10 წუთი</item>
+        <item>30 წუთი</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>იმწამსვე</item>
+        <item>5 წამი</item>
+        <item>15 წამი</item>
+        <item>30 წამი</item>
+        <item>1 წუთი</item>
+        <item>2 წუთი</item>
+        <item>5 წუთი</item>
+        <item>10 წუთი</item>
+        <item>30 წუთი</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>მცირე</item>
+        <item>ჩვეულებრივი</item>
+        <item>დიდი</item>
+        <item>ძალიან დიდი</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>ძალიან ნელი</item>
+        <item>ნელი</item>
+        <item>ჩვეულებრივი</item>
+        <item>სწრაფი</item>
+        <item>უფრო სწრაფი</item>
+        <item>ძალიან სწრაფი</item>
+        <item>ჩქარი</item>
+        <item>ძალიან ჩქარი</item>
+        <item>უსწრაფესი</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>ძიება</item>
+        <item>უკავშირდება</item>
+        <item>შედიხართ</item>
+        <item>IPმისამართის ძებნა</item>
+        <item>დაკავშირებულია</item>
+        <item>შეჩერებული</item>
+        <item>კავშირი წყდება</item>
+        <item>გათიშული</item>
+        <item>ვერ შესრულდა</item>
+        <item>დაიბლოკა</item>
+        <item>კავშირი სუსტია</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>ძიება</item>
+        <item>უკავშირდება %1$s…</item>
+        <item>შედის: %1$s…</item>
+        <item>IP მისამართის ძებნა ადგილიდან %1$s…</item>
+        <item>დაკავშირდა %1$s</item>
+        <item>შეჩერებული</item>
+        <item>ითიშება %1$s…</item>
+        <item>გათიშული</item>
+        <item>ვერ შესრულდა</item>
+        <item>დაიბლოკა</item>
+        <item>კავშირი სუსტია</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>დაკავშირებულია</item>
+        <item>მოწვეული</item>
+        <item>ვერ შესრულდა</item>
+        <item>ხელმისაწვდომი</item>
+        <item>ფარგლებს გარეთ</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 წუთი</item>
+        <item>5 წუთი</item>
+        <item>1 სთ</item>
+        <item>არასდროს</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>ცუდი</item>
+        <item>საკმარისი</item>
+        <item>კარგია</item>
+        <item>ბრწყინვალე</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>ყოველთვის</item>
+        <item>მხოლოდ მაშინ, როცა იმუხტება</item>
+        <item>არასდროს (ზრდის გამოყენ.)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>ყოველთვის</item>
+        <item>მხოლოდ მაშინ, როცა იმუხტება</item>
+        <item>არასდროს</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>ავტო</item>
+        <item>მხოლოდ 5 გეგაჰერცი</item>
+        <item>მხოლოდ 2,4 გეგაჰერცი</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>გამოყენების დრო</item>
+        <item>დაიწყე თვლა</item>
+        <item>პროგრამა</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>არცერთი</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>არცერთი</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>სტატიკური</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>არცერთი</item>
+        <item>ხელით</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>გამორთვა</item>
+        <item>სიგნალი</item>
+        <item>ვიბრაცია</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>არცერთი</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP ან CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>დაუზუსტებელი</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>ტელეფონის მეხსიერება</item>
+        <item>მეხსიერების ბარათი</item>
+        <item>გადაწყვიტოს სისტემამ</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>შეიძლება</item>
+        <item>დაიგნორებული</item>
+        <item>იკითხოს</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>ლოკაცია</item>
+        <item>პირადი</item>
+        <item>მიმოწერა</item>
+        <item>ტელეფონი</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>თქვენი დაახლოებითი ლოკაციის ძებნა</item>
+        <item>ზუსტი ლოკაცია</item>
+        <item>GPS</item>
+        <item>ვიბრაცია</item>
+        <item>კონტაქტების წაკითხვა</item>
+        <item>კონტაქტების შესწორება</item>
+        <item>ზარების წაკითხვა</item>
+        <item>ზარების შესწორება</item>
+        <item>კალენდრის წაკითხვა</item>
+        <item>კალენდრებისა და მოვლენების შეცვლა</item>
+        <item>Wi-Fi ქსელების ძებნა</item>
+        <item>შეტყობინება</item>
+        <item>ფიჭური ქსელის ძებნა</item>
+        <item>ზარი ტელეფონზე</item>
+        <item>ტექსტური შეტყობინებების წაკითხვა</item>
+        <item>ტექსტური შეტყობინებების შედგენა</item>
+        <item>ტექსტური შეტყობინებების მიღება</item>
+        <item>საგანგებო შეტყობინებების მიღება</item>
+        <item>MMS-ის მიღება</item>
+        <item>WAP push-ის მიღება</item>
+        <item>ტექსტური შეტყობინებების გაგზავნა</item>
+        <item>წაიკითხე ICC SMS</item>
+        <item>ჩაწერე ICC SMS</item>
+        <item>პარამეტრების შესწორება</item>
+        <item>თავში გადაწევა</item>
+        <item>შეტყობინებებზე წვდომა</item>
+        <item>კამერა</item>
+        <item>აუდიოს ჩაწერა</item>
+        <item>აუდიოს დაკვრა</item>
+        <item>ბუფერის წაკითხვა</item>
+        <item>ბუფერის შესწორება</item>
+        <item>Wi-Fi ქსელების შეცვლა</item>
+        <item>Bluetooth პარამეტრების შეცვლა</item>
+        <item>მონაცემთა შეცვლა</item>
+        <item>MMS-ის გაგზავნა</item>
+        <item>MMS-ის წაკითხვა</item>
+        <item>MMS-ის დაწერა</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>ლოკაცია</item>
+        <item>ლოკაცია</item>
+        <item>ლოკაცია</item>
+        <item>ვიბრაცია</item>
+        <item>კონტაქტები</item>
+        <item>შესწორება</item>
+        <item>ბოლო ზარები</item>
+        <item>ზარების შესწორება</item>
+        <item>იხილეთ კალენდარი</item>
+        <item>კალენდრის შესწორება</item>
+        <item>ლოკაცია</item>
+        <item>შეტყობინებები</item>
+        <item>ლოკაცია</item>
+        <item>ზარი ტელეფონზე</item>
+        <item>წაიკითხე SMS-ები</item>
+        <item>დაწერე SMS-ები</item>
+        <item>SMS-ების მიღება</item>
+        <item>SMS-ების მიღება</item>
+        <item>მიიღე MMS</item>
+        <item>SMS-ების მიღება</item>
+        <item>გაგზავნე SMS</item>
+        <item>წაიკითხე SMS-ები</item>
+        <item>დაწერე SMS-ები</item>
+        <item>პარამეტრების შეცვლა</item>
+        <item>ზემოთ მოხაზვა</item>
+        <item>გახსენი შეტყობინებები</item>
+        <item>კამერა</item>
+        <item>აუდიოს ჩაწერა</item>
+        <item>აუდიოს ჩართვა</item>
+        <item>ბუფერში წაკითხვა</item>
+        <item>ბუფერის შესწორება</item>
+        <item>Wi-Fi შეცვლა</item>
+        <item>Bluetooth შეცვლა</item>
+        <item>შეცვლა</item>
+        <item>გაგზავნე MMS</item>
+        <item>წაიკითხეთ MMS</item>
+        <item>შექმენი MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>მოკლე</item>
+        <item>საშუალო</item>
+        <item>გრძელი</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>არასდროს</item>
+        <item>მხოლოდ DRM მასალისთვის</item>
+        <item>ყოველთვის</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>არასდროს გამოიყენო HDCP შემოწმება</item>
+        <item>გამოიყენე HDCP შემოწმება მხოლოდ DRM მასალისთვის</item>
+        <item>მუდამ გამოიყენე HDCP შემოწმება</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>ანიმაცია გამორთულია</item>
+        <item>ანიმაციის სკალა .5x</item>
+        <item>ანიმაციის სკალა 1x</item>
+        <item>ანიმაციის სკალა 1.5x</item>
+        <item>ანიმაციის სკალა 2x</item>
+        <item>ანიმაციის სკალა 5x</item>
+        <item>ანიმაციის სკალა 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>ანიმაცია გამორთულია</item>
+        <item>ანიმაციის სკალა .5x</item>
+        <item>ანიმაციის სკალა 1x</item>
+        <item>ანიმაციის სკალა 1.5x</item>
+        <item>ანიმაციის სკალა 2x</item>
+        <item>ანიმაციის სკალა 5x</item>
+        <item>ანიმაციის სკალა 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>ანიმაცია გამორთულია</item>
+        <item>ანიმაციის სკალა .5x</item>
+        <item>ანიმაციის სკალა 1x</item>
+        <item>ანიმაციის სკალა 1.5x</item>
+        <item>ანიმაციის სკალა 2x</item>
+        <item>ანიმაციის სკალა 5x</item>
+        <item>ანიმაციის სკალა 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>არცერთი</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi და 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>არცერთი</item>
+        <item>Logcat</item>
+        <item>Systrace (გრაფიკა)</item>
+        <item>ზარი გაიჭედა glGetError-ზე</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>გამორთვა</item>
+        <item>არა-მართკუთხა კლიპის მოხაზვა ლურჯად</item>
+        <item>გაამწვანე შემოწმებული გრაფიკული ბრძანებები</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>გამორთვა</item>
+        <item>სვეტებიანი დიაგრამით ჩვენება</item>
+        <item>ხაზოვანი დიაგრამით ჩვენება</item>
+        <item>adb shell-ში გაუშვი dumpsys gfxinfo</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>სტანდარტი</item>
+        <item>არცერთი</item>
+        <item>მაქსიმუმ 1 პროცესი</item>
+        <item>მაქსიმუმ 2 პროცესი</item>
+        <item>მაქსიმუმ 3 პროცესი</item>
+        <item>მაქსიმუმ 4 პროცესი</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN წინასწარ გაზიარებული კოდით</item>
+        <item>L2TP/IPSec VPN სერტიფიკატებით</item>
+        <item>IPSec VPN წინასწარ გაზიარებული კოდებით და Xauth ავტორიზაცია</item>
+        <item>IPSec VPN სერტიფიკატებით და Xauth ავტორიზაცია</item>
+        <item>IPSec VPN სერტიფიკატებით და ჰიბრიდული ავტორიზაცია</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>გათიშული</item>
+        <item>იხსნება VPN</item>
+        <item>უკავშირდება</item>
+        <item>დაკავშირებულია</item>
+        <item>დაყოვნება</item>
+        <item>ვერ შესრულდა</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>მკითხე</item>
+        <item>არასდროს</item>
+        <item>ყოველთვის</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 წამი</item>
+        <item>1 წუთი</item>
+        <item>5 წუთი</item>
+        <item>15 წუთი</item>
+        <item>1 სთ</item>
+        <item>2 საათი</item>
+        <item>მუდამ ჩართული</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>მხოლოდ 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>გამორთვა</item>
+        <item>მხოლოდ ნაციონალური</item>
+        <item>საერთაშორისო</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

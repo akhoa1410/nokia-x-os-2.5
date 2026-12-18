@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">आता डेवलपर होण्यापासून आपण केवळ %1$d स्टेप्स दूर आहात</item>
+        <item quantity="one">आता डेवलपर होण्यापासून आपण केवळ एक %1$d स्टेप दूर आहात</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">आप. संकेतशब्दामध्ये किमान %d अक्षरे असावेत</item>
+        <item quantity="one">आपल्या संकेतशब्दामध्ये किमान 1 अक्षर असायला हवे</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">आपल्या संकेतशब्दा. किमान %d लोअर केस अक्षरे असायला हवी</item>
+        <item quantity="one">आप. संकेतशब्दा. किमान 1 लोअर केस अक्षर अस. आवश्यक आ.</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">आपल्या संकेतशब्दा. किमान %d कॅपिटल अक्षरे असा. हवीत</item>
+        <item quantity="one">आपल्या संकेतशब्दामध्ये किमान 1 कॅपिटल अक्षर असावे</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">आप. संकेतशब्दामध्ये किमान %d क्रमांक असावेत</item>
+        <item quantity="one">आप. संकेतशब्दाम. किमान 1 क्रमांक असा. हवे</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">आपल्या संकेतशब्दा. किमान %d विशेष वर्ण अस. आवश्यक आहे</item>
+        <item quantity="one">आपल्या संकेतशब्दामध्ये किमान 1 विशेष वर्ण असावे</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">आपल्या संकेतशब्दामध्ये किमान %d वर्ण असणे आवश्यक आहे जी अक्षरे नाहीत</item>
+        <item quantity="one">आप. संकेतशब्द.ये सर्व अक्षरे नसावीत</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d अनुप्र. अधिसूचना वाचू शकतील</item>
+        <item quantity="one">%d अनुप्रयोग अधिसूचना वाचू शकतील</item>
+    </plurals>
+</resources>

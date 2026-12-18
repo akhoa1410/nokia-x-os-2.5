@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>15 сония</item>
+        <item>30 сония</item>
+        <item>1 дақиқа</item>
+        <item>2 дақиқа</item>
+        <item>5 дақиқа</item>
+        <item>10 дақиқа</item>
+        <item>30 дақиқа</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Фавран</item>
+        <item>5 сония</item>
+        <item>15 сония</item>
+        <item>30 сония</item>
+        <item>1 дақиқа</item>
+        <item>2 дақиқа</item>
+        <item>5 дақиқа</item>
+        <item>10 дақиқа</item>
+        <item>30 дақиқа</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Хурд</item>
+        <item>Оддӣ</item>
+        <item>Калон</item>
+        <item>Хеле калон</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Хеле суст</item>
+        <item>Суст</item>
+        <item>Оддӣ</item>
+        <item>Тез</item>
+        <item>Тезтар</item>
+        <item>Хеле тез</item>
+        <item>Зуд</item>
+        <item>Хеле тез</item>
+        <item>Тезтар</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Ҷустуҷӯ</item>
+        <item>Пайваст</item>
+        <item>Воридшавӣ</item>
+        <item>Ёфтани суроғаи IP</item>
+        <item>Пайваст шуд</item>
+        <item>Таваққуфшуда</item>
+        <item>Қатъи пайваст</item>
+        <item>Пайваст қатъ шуд</item>
+        <item>Бемуваффақият</item>
+        <item>Манъш</item>
+        <item>Пайвасти суст</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Ҷустуҷӯ</item>
+        <item>Пайвасткунӣ ба %1$s…</item>
+        <item>Воридшавӣ ба %1$s…</item>
+        <item>Ёфтани суроғаи IP аз %1$s…</item>
+        <item>Ба %1$s пайваст шуд</item>
+        <item>Таваққуфшуда</item>
+        <item>Қатъи пайваст аз %1$s…</item>
+        <item>Пайваст қатъ шуд</item>
+        <item>Бемуваффақият</item>
+        <item>Манъш</item>
+        <item>Пайвасти суст</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Пайваст шуд</item>
+        <item>Даъвтшд</item>
+        <item>Бемуваффақият</item>
+        <item>Дастрас</item>
+        <item>Аз ҳад берун</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 дақиқа</item>
+        <item>5 дақиқа</item>
+        <item>1 соат</item>
+        <item>Ҳеҷ гоҳ</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Бад</item>
+        <item>Паст</item>
+        <item>Хуб</item>
+        <item>Бисёр хуб</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Ҳамеша</item>
+        <item>Танҳо ҳангоми барқгирӣ</item>
+        <item>Ҳаргиз (истф мъл меафзояд)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Ҳамеша</item>
+        <item>Танҳо ҳангоми барқгирӣ</item>
+        <item>Ҳеҷ гоҳ</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Худкор</item>
+        <item>Танҳо 5 ГҲтс</item>
+        <item>Танҳо 2,4 ГҲтс</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Вақти истифода</item>
+        <item>Оғози шумор</item>
+        <item>Номи брн</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Ҳеҷ</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Ҳеҷ</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Собит</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Ҳеҷ</item>
+        <item>Дастӣ</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Хмш</item>
+        <item>Огоҳӣ</item>
+        <item>Ларзиш</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Ҳеҷ</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP ё CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Номуайян</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Хотираи телефон</item>
+        <item>Корти хотира</item>
+        <item>Система қарор медиҳад</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Иҷозшд</item>
+        <item>Радшуда</item>
+        <item>Доимо пурс</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Макон</item>
+        <item>Шахсӣ</item>
+        <item>Паёмнависӣ</item>
+        <item>Телефон</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>ёфтани макони тахминии худ</item>
+        <item>макони дақиқ</item>
+        <item>GPS</item>
+        <item>ларзиш</item>
+        <item>хониши алоқаҳо</item>
+        <item>таҳрир кардани алоқаҳо</item>
+        <item>Хнд қайди знг</item>
+        <item>Таҳрир кардани зангҳои охирин</item>
+        <item>хондани тақвим</item>
+        <item>тағйир додани тақвимҳо ва рӯйдодҳо</item>
+        <item>Ҷустуҷӯи шабакаҳои Wi-Fi</item>
+        <item>огоҳӣ</item>
+        <item>ҷустуҷӯи катак</item>
+        <item>занги телефон</item>
+        <item>хондани паёмҳои матнӣ</item>
+        <item>навиштани паёми матнӣ</item>
+        <item>қабули паёмҳои матнӣ</item>
+        <item>қабули паёмҳои таъҷилӣ</item>
+        <item>қабули MMS</item>
+        <item>қабули WAP push</item>
+        <item>ирсоли паёмҳои матнӣ</item>
+        <item>хониши ICC SMS</item>
+        <item>навишти ICC SMS</item>
+        <item>таҳрири танзимот</item>
+        <item>дар боло кашед</item>
+        <item>огоҳиҳои дастрасӣ</item>
+        <item>Камера</item>
+        <item>сабт кардани аудио</item>
+        <item>пахши аудио</item>
+        <item>хониши ҳофизаи муваққатӣ</item>
+        <item>таҳрир кардани ҳофизаи муваққатӣ</item>
+        <item>ивази шабакаҳои Wi-Fi</item>
+        <item>тағйири танзимоти Bluetooth</item>
+        <item>тағйири маълумот</item>
+        <item>ирсоли MMS</item>
+        <item>хондани MMS</item>
+        <item>навишти MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Макон</item>
+        <item>Макон</item>
+        <item>Макон</item>
+        <item>Ларзиш</item>
+        <item>Хондани тамосҳо</item>
+        <item>Таҳрир кардани тамосҳо</item>
+        <item>Хондани зангҳои охирин</item>
+        <item>Таҳрир кардани зангҳои охирин</item>
+        <item>Хондан тақвим</item>
+        <item>Таҳрир кардани тақвим</item>
+        <item>Макон</item>
+        <item>Ирсоли огоҳиҳо</item>
+        <item>Макон</item>
+        <item>Занги тел</item>
+        <item>Хондани паёмҳои матнӣ</item>
+        <item>Навиштани паёмҳои матнӣ</item>
+        <item>Қабули паёмҳои матнӣ</item>
+        <item>Қабули паёмҳои матнӣ</item>
+        <item>Қабули MMS</item>
+        <item>Қабули паёмҳои матнӣ</item>
+        <item>Ирсоли SMS</item>
+        <item>Хондани паёмҳои матнӣ</item>
+        <item>Навиштани паёмҳои матнӣ</item>
+        <item>Таҳрир кардани танзимот</item>
+        <item>Боло кашед</item>
+        <item>Огоҳиҳои дастрасӣ</item>
+        <item>Камера</item>
+        <item>Сабт кардани аудио</item>
+        <item>Пахш кардани аудио</item>
+        <item>Хондани ҳофизаи муваққатӣ</item>
+        <item>Таҳрир кардани ҳофизаи муваққатӣ</item>
+        <item>Ивази Wi-Fi</item>
+        <item>Ивази Bluetooth</item>
+        <item>Ивази маъл</item>
+        <item>Ирсоли MMS</item>
+        <item>Хнд MMS</item>
+        <item>Эҷоди MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Кӯтоҳ</item>
+        <item>Расона</item>
+        <item>Дрз</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Ҳеҷ гоҳ</item>
+        <item>Танҳо барои мӯҳтавои DRM</item>
+        <item>Ҳамеша</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Ҳаргиз насанҷидани HDCP</item>
+        <item>Истифодаи санҷиши HDCP танҳо барои мӯҳтавои DRM</item>
+        <item>Ҳамеша санҷидани HDCP</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Аниматсия хомӯш аст</item>
+        <item>Миқёси аниматсия .5x</item>
+        <item>Миқёси аниматсия 1x</item>
+        <item>Миқёси аниматсия 1.5x</item>
+        <item>Миқёси аниматсия 2x</item>
+        <item>Миқёси аниматсия 5x</item>
+        <item>Миқёси аниматсия 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Аниматсия хомӯш аст</item>
+        <item>Миқёси аниматсия .5x</item>
+        <item>Миқёси аниматсия 1x</item>
+        <item>Миқёси аниматсия 1.5x</item>
+        <item>Миқёси аниматсия 2x</item>
+        <item>Миқёси аниматсия 5x</item>
+        <item>Миқёси аниматсия 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Аниматсия хомӯш аст</item>
+        <item>Миқёси аниматсия .5x</item>
+        <item>Миқёси аниматсия 1x</item>
+        <item>Миқёси аниматсия 1.5x</item>
+        <item>Миқёси аниматсия 2x</item>
+        <item>Миқёси аниматсия 5x</item>
+        <item>Миқёси аниматсия 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Ҳеҷ</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi ва 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Ҳеҷ</item>
+        <item>Logcat</item>
+        <item>Systrace (Графика)</item>
+        <item>Занг дар glGetError қатъ шуд</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Хмш</item>
+        <item>Ноҳияи клп ғайриросткунҷа дар кабуд</item>
+        <item>Ҷудкн фрмнҳ нақши санҷида бо сабз</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Хмш</item>
+        <item>Намоиш додан ҳамчун диаграммаи сутунӣ</item>
+        <item>Намоиш додан ҳамчун диаграммаи хаттӣ</item>
+        <item>Иҷро кардани dumpsys gfxinfo дар adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Стандартӣ</item>
+        <item>Ҳеҷ</item>
+        <item>Танҳо то 1 раванд</item>
+        <item>Танҳо то 2 раванд</item>
+        <item>Танҳо то 3 раванд</item>
+        <item>Танҳо то 4 раванд</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN бо калидҳои мубодилашудаи пешакӣ</item>
+        <item>L2TP/IPSec VPN бо гувоҳиномаҳо</item>
+        <item>IPSec VPN бо тугмаҳои мубодилашуда ва муайянкунии Xauth</item>
+        <item>IPSec VPN бо гувоҳиномаҳо ва муайянкунии Xauth</item>
+        <item>IPSec VPN бо гувоҳиномаҳо ва муайянкунии дурага</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Пайваст қатъ шуд</item>
+        <item>Кушодани VPN</item>
+        <item>Пайваст</item>
+        <item>Пайваст шуд</item>
+        <item>Поёни вақт</item>
+        <item>Бемуваффақият</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Пурсидан</item>
+        <item>Ҳеҷ гоҳ</item>
+        <item>Ҳамеша</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 сония</item>
+        <item>1 дақиқа</item>
+        <item>5 дақиқа</item>
+        <item>15 дақиқа</item>
+        <item>1 соат</item>
+        <item>2 соат</item>
+        <item>Ҳамеша фаъол</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Танҳо 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Хмш</item>
+        <item>Танҳо миллӣ</item>
+        <item>Байналхалқӣ</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Jikọọ na WLAN iji chọta ngosipụta ikuku</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Ntọala WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Na-agbanwu WLAN</string>
+    <string name="wifi_stopping">Na-agbanyụ WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Ejina netwọk WLAN belụsọ na ọ nwere njikọ ịntanetị dị mma</string>
+    <string name="wifi_scan_always_available_summary">Na ahapụ ngwa chọgharịa netwọk, ọbụlagodi mgbe agbanyụrụ WLAN</string>
+    <string name="wifi_scan_notify_text_location_on">Iji melite ndaba ọnọdụ yana maka ebumnuche ndị ọzọ, ụfọdụ ngwa nwere ike ịchọ netwọk ndị dị nso, ọbụlagodi mgbe agbanyụrụ WLAN. Ọ bụrụ na ị chọghị ka a mee, gaa na Dị elu > Nchọgharị na-adị oge niile.</string>
+    <string name="wifi_scan_notify_text_location_off">Ngwa nwere ike ịchọ netwọk ndị dị nso, ọbụlagodi mgbe agbanyụrụ WLAN. Ọ bụrụ na ị chọghị ka nke a mee, gaa na Dị elu.</string>
+    <string name="wifi_setting_sleep_policy_title">"Dowe WLAN na mgbanwu n'oge ụra"</string>
+    <string name="wifi_suspend_optimizations_summary">Chekwaa batrị mgbe i jikọrọ na WLAN</string>
+    <string name="wifi_access_points">Netwọk WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Jikọọ na WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Gbanwuo WLAN iji hụ netwọk ndị dị</string>
+    <string name="wifi_empty_list_wifi_on">Na-achọgharị netwọk WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">Ị nweghị ikikere iji dezie netwọk WLAN.</string>
+    <string name="wifi_wps_onstart_pbc">Pịa bọtịnụ Ntọlite WLAN Ekpuchidoro na rawụta gị. Enwere ike ịkpọ ya WPS ma ọ bụ nwee akara a:</string>
+    <string name="wifi_wps_onstart_pin">Tinye PIN %1$s na rawụta WLAN gị. Ntọlite ahụ nwere ike iwe ruo nkeji abụọ iji mezuo.</string>
+    <string name="wifi_wps_connected">Ejikọrọ na netwọk WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"Maka ndaba ka mma, %1$s chọrọ ịchọgharị ọnọdụ gị, ọbụlagodi mgbe i jikọghị na WLAN.
+
+Ọ dị mma?"</string>
+    <string name="wifi_skipped_message">Ịtọlite ekwentị gị na-enweghị njikọ WLAN nwere ike ibute ụgwọ data dị ọnụ</string>
+    <string name="wifi_setting_frequency_band_title">Band frikwensi WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Ejikọkwana na %1$s site na iji WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Ebe njikọ WLAN</string>
+    <string name="wifi_tether_configure_ap_text">Tọlite ebe njikọ WLAN</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s ebe njikọ WLAN</string>
+    <string name="wifi_tether_configure_ssid_default">Ebe njikọ WLAN</string>
+    <string name="status_wifi_mac_address">Adreesị WLAN MAC</string>
+    <string name="location_network_based">WLAN na netwọk mkpanaka</string>
+    <string name="location_neighborhood_level">Hapụ ngwa iji WLAN yana ọrụ ọnọdụ netwọk nke HERE wetara.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN na-arụ ọrụ</string>
+    <string name="battery_desc_wifi">Batrị WLAN jiri</string>
+    <string name="battery_sugg_wifi">Gbanyụọ WLAN mgbe ị naghị eji ya ma ọ bụ mgbe netwọk adịghị</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Mepụta ndabere data ngwa, paswọọdụ WLAN, na ntọala ndị ọzọ na sava dị na mpụga</string>
+    <string name="backup_erase_dialog_message">Kwụsị ịmepụta ndabere paswọọdụ WLAN gị, bukumakị, ntọala ndị ọzọ, na data ngwa, gụnyere hichapụ nnomi niile dị na sava dị na mpụga?</string>
+    <string name="wifi_setup_title">Ntọlite WLAN</string>
+    <string name="wifi_setup_eap_not_supported">"Ị nweghị ike ịhazi njikọ EAP WLAN n'oge ntọlite na-aga. Ka emechara ntọlite, ị nwere ike ịme nke ahụ na Ntọala > Netwọk &amp; ikuku."</string>
+    <string name="wifi_setup_description_connected">"Pịa Osote iji gaa n'ihu, ma ọ bụ Azụ maka ijikọ na netwọk WLAN ọzọ"</string>
+    <string name="data_usage_menu_show_wifi">Gosi ojiji data WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Ọ bụrụ na ị machie data mkpanaka okirikiri, ụfọdụ ngwa na ọrụ agaghị arụ ọrụ belụsọ na i jikọrọ na netwọk WLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"Ọ bụrụ na ị machie data mkpanaka okirikiri, ụfọdụ ngwa na ọrụ agaghị arụ ọrụ belụsọ na i jikọrọ na netwọk WLAN.
+
+Ntọala a na-emetụta ndị ọrụ niile na ekwentị a."</string>
+    <string name="data_usage_metered_body">"Họrọ netwọk WLAN ndị bụ ebe njikọta. Enwere ike ịmachi ngwa na iji netwọk ndị a mgbe ha na-arụ ọrụ n'okirikiri, ị nwere ike ịnweta amamọkwa tupu ngwa ga-eji njikọ ndị a iji budata faịlụ ndị buru ibu."</string>
+    <string name="data_usage_metered_wifi">Netwọk WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Iji họrọ ebe njikọ mkpanaka, gbanwuo WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN na mkpanaka</string>
+    <string name="restriction_wifi_config_summary">Hapụ mgbanwe na WLAN yana ntọala mkpanaka</string>
+    <string name="data_usage_menu_show_wifi_hide">Zoo ojiji WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">Gosi ojiji data WLAN</string>
+    <string name="mobile_data_switch_summary">"Gaa n'ịntanetị site na iji otu n'ime SIM gị mgbe enweghị WLAN dị"</string>
+</resources>

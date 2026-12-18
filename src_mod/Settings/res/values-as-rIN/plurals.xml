@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">"আপুনি ডেভেল'পাৰ হোৱাৰ পৰা %1$d পদক্ষেপ আঁতৰত"</item>
+        <item quantity="one">"আপুনি ডেভেল'পাৰ হোৱাৰ পৰা %1$d পদক্ষেপ আঁতৰত"</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">আপোনাৰ পাচৱৰ্ডত অতিকমেও %d টা আখৰ থাকিবই লাগিব</item>
+        <item quantity="one">আপোনাৰ পাচৱৰ্ডত কমেও 1 টা বৰ্ণ থাকিবই লাগিব</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">আপোনাৰ পাচৱৰ্ডত কমেও %d টা সৰুফলাৰ বৰ্ণ থাকিবই লাগিব</item>
+        <item quantity="one">আপোনাৰ পাচৱৰ্ডত অতিকমেও 1টা সৰুফলাৰ বৰ্ণ থাকিবই লাগিব</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">আপোনাৰ পাচৱৰ্ডত অতিকমেও %d টা বৰফলা বৰ্ণ থাকিবই লাগিব</item>
+        <item quantity="one">আপোনাৰ পাচৱৰ্ডত অতিকমেও 1 টা বৰফলা বৰ্ণ থাকিবই লাগিব</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">আপোনাৰ পাচৱৰ্ডত অতিকমেও %d টা সংখ্যা থাকিবই লাগিব</item>
+        <item quantity="one">আপোনাৰ পাচৱৰ্ড কমেও 1 টা সংখ্যা থাকিবই লাগিব</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">আপোনাৰ পাচৱৰ্ডত অতিকমেও %d টা বিশেষ বৰ্ণ থাকিব লাগিব</item>
+        <item quantity="one">আপোনাৰ পাচৱৰ্ডত অতিকমেও 1 টা বিশেষ বৰ্ণ থাকিব লাগিব</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">আপোনাৰ পাচৱৰ্ডত আখৰ নোহোৱাকৈ অতিকমেও %d টা বৰ্ণ থাকিব লাগিব</item>
+        <item quantity="one">"আপোনাৰ পাচৱৰ্ডটোত সকলো বৰ্ণ হ'ব নোৱাৰে"</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d এপ্প্‌ছে জাননী পঢ়িব পাৰে</item>
+        <item quantity="one">%d এপ্পে জাননীসমূহ পঢ়িব পাৰে</item>
+    </plurals>
+</resources>

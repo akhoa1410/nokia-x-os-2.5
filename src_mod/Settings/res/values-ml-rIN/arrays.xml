@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>15 സെക്കന്‍റ്</item>
+        <item>30 സെക്കന്‍റ്</item>
+        <item>1 മിനിറ്റ്</item>
+        <item>2 മിനിറ്റ്</item>
+        <item>5 മിനിറ്റ്</item>
+        <item>10 മിനിറ്റ്</item>
+        <item>30 മിനിറ്റ്</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>ഉടനെ</item>
+        <item>5 സെ.</item>
+        <item>15 സെക്കന്‍റ്</item>
+        <item>30 സെക്കന്‍റ്</item>
+        <item>1 മിനിറ്റ്</item>
+        <item>2 മിനിറ്റ്</item>
+        <item>5 മിനിറ്റ്</item>
+        <item>10 മിനിറ്റ്</item>
+        <item>30 മിനിറ്റ്</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>ചെറുത്</item>
+        <item>സാധാരണം</item>
+        <item>വലുത്</item>
+        <item>വളരെ വലുത്</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>വളരെ പതുക്കെ</item>
+        <item>സാവധാ</item>
+        <item>സാധാരണം</item>
+        <item>വേഗത്തില്‍</item>
+        <item>അതിവേഗം</item>
+        <item>വളരെ വേഗത്തില്‍</item>
+        <item>ദ്രുതമായി</item>
+        <item>വളരെ ദ്രുതമായി</item>
+        <item>ഏറ്റവും വേഗത്തില്‍</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>തിരയുന്നു</item>
+        <item>ബന്ധിപ്പിക്കുന്നു</item>
+        <item>സൈന്‍ ഇന്‍ ചെയ്യുന്നു</item>
+        <item>IP വിലാസം കണ്ടെത്തുന്നു</item>
+        <item>ബന്ധിപ്പിച്ചു</item>
+        <item>സസ്പെന്‍.</item>
+        <item>വിച്ഛേദിക്കുന്നു</item>
+        <item>വിച്ഛേദിച്ചു</item>
+        <item>പരാജയം</item>
+        <item>തടയപ്പെട്ടു</item>
+        <item>മോശം കണക്ഷന്‍</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>തിരയുന്നു</item>
+        <item>ഇതിലേക്ക് ബന്ധിപ്പിക്കുന്നു %1$s…</item>
+        <item>"
+ %1$s
+ … ലേക്ക് സൈന്‍ ഇന്‍ ചെയ്യുന്നു"</item>
+        <item>%1$s…-ല്‍ നിന്ന് IP വിലാസം കണ്ടെത്തുന്നു</item>
+        <item>"
+ %1$s ലേക്ക് ബന്ധിപ്പിച്ചു"</item>
+        <item>സസ്പെന്‍.</item>
+        <item>നിന്നും വിച്ഛേദിക്കുക %1$s…</item>
+        <item>വിച്ഛേദിച്ചു</item>
+        <item>പരാജയം</item>
+        <item>തടയപ്പെട്ടു</item>
+        <item>മോശം കണക്ഷന്‍</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>ബന്ധിപ്പിച്ചു</item>
+        <item>ക്ഷണിച്ചു</item>
+        <item>പരാജയം</item>
+        <item>ലഭ്യമായ</item>
+        <item>പരിധിക്ക് പുറത്ത്</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 മിനിറ്റ്</item>
+        <item>5 മിനിറ്റ്</item>
+        <item>1 മണിക്കൂർ</item>
+        <item>ഒരിക്കലും അരുത്</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>മോശം</item>
+        <item>തൃപ്തികരം</item>
+        <item>നല്ലത്</item>
+        <item>മികച്ചത്</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>എപ്പോഴും</item>
+        <item>ചാര്‍ജുചെയ്യുമ്പോള്‍ മാത്രം</item>
+        <item>ഒരിക്കലുമില്ല (ഡാറ്റ ഉപയോഗം വര്‍ദ്ധിപ്പിക്കുക)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>എപ്പോഴും</item>
+        <item>ചാര്‍ജുചെയ്യുമ്പോള്‍ മാത്രം</item>
+        <item>ഒരിക്കലും അരുത്</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>ഓട്ടോ</item>
+        <item>5 GHz മാത്രം</item>
+        <item>2.4 GHz മാത്രം</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>ഉപയോഗ സമയം</item>
+        <item>എണ്ണല്‍ സമാരംഭിക്കുക</item>
+        <item>ആപ്പ് പേര്</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>ഒന്നുമില്ല</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>ഒന്നുമില്ല</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>സ്റ്റാറ്റിക്ക്</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>ഒന്നുമില്ല</item>
+        <item>കരകൃതമായത്</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>ഓഫ്</item>
+        <item>സൂചന</item>
+        <item>വിറയ്ക്കുക</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>ഒന്നുമില്ല</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP അ. CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>വ്യക്തമാക്കിയിട്ടില്ല</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>ഫോണ്‍ മെമ്മറി</item>
+        <item>മെമ്മറി കാര്‍ഡ്</item>
+        <item>സിസ്റ്റം തീരുമാനിക്കാൻ അനുവദിക്കുക</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>അനുവദിച്ചു</item>
+        <item>അവഗണിച്ചു</item>
+        <item>എപ്പോഴും ചോദിക്കുക</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>സ്ഥാനം</item>
+        <item>വ്യക്തിഗതം</item>
+        <item>സന്ദേശം അയയ്ക്കല്‍</item>
+        <item>ഫോണ്‍</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>നിങ്ങളുടെ ഏകദേശ സ്ഥാനം കണ്ടെത്തുക</item>
+        <item>കൃത്യമായ സ്ഥാനം</item>
+        <item>GPS</item>
+        <item>വൈബ്രേറ്റ്</item>
+        <item>കോണ്ടാക്ടുകള്‍ വായിക്കുക</item>
+        <item>സമ്പര്‍ക്കങ്ങള്‍ ചിട്ടപ്പെടുത്തുക</item>
+        <item>കോള്‍ ലോഗ് വായിക്കുക</item>
+        <item>സമീപകാല കോളുകള്‍ ചിട്ടപ്പെടുത്തുക</item>
+        <item>കലണ്ടര്‍ നോക്കുക</item>
+        <item>കലണ്ടറുകളും ഇവന്‍റുകളും മാറ്റുക</item>
+        <item>Wi-Fi നെറ്റ്‌വര്‍ക്കുകള്‍ക്കായി തിരയുക</item>
+        <item>അറിയിപ്പുകൾ</item>
+        <item>സെല്‍ സ്കാന്‍</item>
+        <item>ഫോണ്‍ വിളിക്കുക</item>
+        <item>പദ സന്ദേശങ്ങള്‍ വായിക്കുക</item>
+        <item>പദ സന്ദേശങ്ങള്‍ എഴുതുക</item>
+        <item>പദ സന്ദേശങ്ങള്‍ സ്വീകരിക്കുക</item>
+        <item>അടിയന്തര സന്ദേശങ്ങള്‍ സ്വീകരിക്കുക</item>
+        <item>MMS സ്വീകരിക്കുക</item>
+        <item>WAP പുഷ് സ്വീകരിക്കുക</item>
+        <item>പദ സന്ദേശങ്ങള്‍ അയയ്ക്കുക</item>
+        <item>ICC SMS വായിക്കുക</item>
+        <item>ICC SMS എഴുതുക</item>
+        <item>ക്രമീകരണങ്ങള്‍ ചിട്ടപ്പെടുത്തല്‍</item>
+        <item>മുകളില്‍ വരയ്ക്കുക</item>
+        <item>സംബന്ധിച്ച് അറിയിപ്പുകള്‍</item>
+        <item>ക്യാമറ</item>
+        <item>ഓഡിയോ റെക്കോര്‍ഡുചെയ്യുക</item>
+        <item>ഓഡിയോ പ്ലേ ചെയ്യുക</item>
+        <item>ക്ലിപ്പ്‌ബോര്‍ഡ് വായിക്കുക</item>
+        <item>ക്ലിപ്ബോര്‍ഡ് ചിട്ടപ്പെടുത്തല്‍</item>
+        <item>Wi-Fi നെറ്റ്‌വര്‍ക്കുകള്‍ മാറ്റുക</item>
+        <item>Bluetooth ക്രമീകരണം മാറ്റുക</item>
+        <item>ഡാറ്റ മാറ്റം</item>
+        <item>MMS അയയ്ക്കുക</item>
+        <item>MMS വായിക്കുക</item>
+        <item>MMS എഴുതുക</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>സ്ഥാനം</item>
+        <item>സ്ഥാനം</item>
+        <item>സ്ഥാനം</item>
+        <item>വിറയ്ക്കുക</item>
+        <item>കോണ്ടാക്ടുകള്‍ വായിക്കുക</item>
+        <item>സമ്പര്‍ക്കങ്ങള്‍ ചിട്ടപ്പെടുത്തുക</item>
+        <item>സമീപകാല കോളുകള്‍ വായിക്കുക</item>
+        <item>സമീപകാല കോളുകള്‍ ചിട്ടപ്പെടുത്തുക</item>
+        <item>കലണ്ടര്‍ നോക്കുക</item>
+        <item>കലണ്ടര്‍ ചിട്ടപ്പെടുത്തുക</item>
+        <item>സ്ഥാനം</item>
+        <item>അറിയിപ്പുകള്‍ അയയ്ക്കുക</item>
+        <item>സ്ഥാനം</item>
+        <item>ഫോണ്‍ വിളിക്കുക</item>
+        <item>പദ സന്ദേശങ്ങള്‍ വായിക്കുക</item>
+        <item>പദ സന്ദേശങ്ങള്‍ എഴുതുക</item>
+        <item>പദ സന്ദേശങ്ങള്‍ സ്വീകരിക്കുക</item>
+        <item>പദ സന്ദേശങ്ങള്‍ സ്വീകരിക്കുക</item>
+        <item>MMS സ്വീകരിക്കുക</item>
+        <item>പദ സന്ദേശങ്ങള്‍ സ്വീകരിക്കുക</item>
+        <item>SMS അയയ്ക്കുക</item>
+        <item>പദ സന്ദേശങ്ങള്‍ വായിക്കുക</item>
+        <item>പദ സന്ദേശങ്ങള്‍ എഴുതുക</item>
+        <item>ക്രമീ. ചിട്ട.</item>
+        <item>മുകളില്‍ വരയ്ക്കുക</item>
+        <item>സംബന്ധിച്ച് അറിയിപ്പുകള്‍</item>
+        <item>ക്യാമറ</item>
+        <item>ഓഡിയോ റെക്കോര്‍ഡുചെയ്യുക</item>
+        <item>ഓഡിയോ പ്ലേ ചെയ്യുക</item>
+        <item>ക്ലിപ്പ്‌ബോര്‍ഡ് വായിക്കുക</item>
+        <item>ക്ലിപ്ബോര്‍ഡ് ചിട്ടപ്പെടുത്തല്‍</item>
+        <item>Wi-Fi മാറ്റുക</item>
+        <item>Bluetooth മാറ്റം</item>
+        <item>ഡാറ്റ മാറ്റം</item>
+        <item>MMS അയയ്ക്കുക</item>
+        <item>MMS വായിക്കുക</item>
+        <item>MMS രചിക്കൂ</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>ചുരുക്കം</item>
+        <item>ഇടത്തരം</item>
+        <item>നീണ്ടത്</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>ഒരിക്കലും അരുത്</item>
+        <item>DRM ഉള്ളടക്കത്തിനായി മാത്രം</item>
+        <item>എപ്പോഴും</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>ഒരിക്കലും HDCP പരിശോധന ഉപയോഗിക്കരുത്</item>
+        <item>DRM ഉള്ളടക്കത്തിന് മാത്രം HDCP പരിശോധന നടത്തുക</item>
+        <item>എപ്പോഴും HDCP പരിശോധന ഉപയോഗിക്കുക</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>അനിമേഷന്‍ ഓഫ്</item>
+        <item>അനിമേഷന്‍ സ്കെയില്‍ .5x</item>
+        <item>അനിമേഷന്‍ സ്കെയില്‍ 1x</item>
+        <item>അനിമേഷന്‍ സ്കെയില്‍ 1.5x</item>
+        <item>അനിമേഷന്‍ സ്കെയില്‍ 2x</item>
+        <item>അനിമേഷന്‍ സ്കെയില്‍ 5x</item>
+        <item>അനിമേഷന്‍ സ്കെയില്‍ 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>അനിമേഷന്‍ ഓഫ്</item>
+        <item>അനിമേഷന്‍ സ്കെയില്‍ .5x</item>
+        <item>അനിമേഷന്‍ സ്കെയില്‍ 1x</item>
+        <item>അനിമേഷന്‍ സ്കെയില്‍ 1.5x</item>
+        <item>അനിമേഷന്‍ സ്കെയില്‍ 2x</item>
+        <item>അനിമേഷന്‍ സ്കെയില്‍ 5x</item>
+        <item>അനിമേഷന്‍ സ്കെയില്‍ 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>അനിമേഷന്‍ ഓഫ്</item>
+        <item>അനിമേഷന്‍ സ്കെയില്‍ .5x</item>
+        <item>അനിമേഷന്‍ സ്കെയില്‍ 1x</item>
+        <item>അനിമേഷന്‍ സ്കെയില്‍ 1.5x</item>
+        <item>അനിമേഷന്‍ സ്കെയില്‍ 2x</item>
+        <item>അനിമേഷന്‍ സ്കെയില്‍ 5x</item>
+        <item>അനിമേഷന്‍ സ്കെയില്‍ 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>ഒന്നുമില്ല</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi കൂടാതെ 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>ഒന്നുമില്ല</item>
+        <item>Logcat</item>
+        <item>Systrace (ഗ്രാഫിക്സ്)</item>
+        <item>glGetError-ലെ സ്റ്റാക്കില്‍ വിളിക്കുക</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>ഓഫ്</item>
+        <item>നീലയിലുള്ള ചതുരാകൃതിയിലല്ലാത്ത ക്ലിപ്പ് ഭാഗത്ത് വരയ്ക്കുക</item>
+        <item>ടെസ്റ്റുചെയ്ത ഡ്രോവിംഗ് കമാന്‍ഡുകള്‍ പച്ചയില്‍ പ്രമുഖമാക്കുക</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>ഓഫ്</item>
+        <item>ബാർ ചാർട്ടായി കാണിക്കുക</item>
+        <item>ലൈൻ ഗ്രാഫായി കാണിക്കുക</item>
+        <item>adb shell-ൽ dumpsys gfxinfo പ്രവർത്തിപ്പിക്കുക</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>സ്റ്റാന്‍ഡേര്‍ഡ്</item>
+        <item>ഒന്നുമില്ല</item>
+        <item>പരമാവധി 1 പ്രവര്‍ത്തനം</item>
+        <item>കൂടിവന്നാല്‍ 2 പ്രക്രിയകള്‍</item>
+        <item>കൂടിവന്നാല്‍ 3 പ്രക്രിയകള്‍</item>
+        <item>കൂടിവന്നാല്‍ 4 പ്രക്രിയകള്‍</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>മുന്‍‌കൂര്‍ പങ്കിട്ട കീകളുമൊത്തുള്ള L2TP/IPSec VPN</item>
+        <item>സര്‍ട്ടിഫിക്കറ്റുകളുമൊത്തുള്ള L2TP/IPSec VPN</item>
+        <item>നേരത്തെ പങ്കുവച്ച കീകളുമൊത്തുള്ള IPSec VPN-യും Xauth ആധികാരികമാക്കലും</item>
+        <item>സര്‍ട്ടിഫിക്കറ്റുകളും Xauth ആധികാരികമാക്കലും ഉപയോഗിച്ചുള്ള IPSec VPN</item>
+        <item>സര്‍ട്ടിഫിക്കറ്റുകളും ഹൈബ്രിഡ് ആധികാരികമാക്കലും ഉപയോഗിച്ചുള്ള IPSec VPN</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>വിച്ഛേദിച്ചു</item>
+        <item>ഓപ്പണിംഗ് VPN</item>
+        <item>ബന്ധിപ്പിക്കുന്നു</item>
+        <item>ബന്ധിപ്പിച്ചു</item>
+        <item>ടൈംഔട്ട്</item>
+        <item>പരാജയം</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>ചോദിക്കുക</item>
+        <item>ഒരിക്കലും അരുത്</item>
+        <item>എപ്പോഴും</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 സെക്കന്‍റ്</item>
+        <item>1 മിനിറ്റ്</item>
+        <item>5 മിനിറ്റ്</item>
+        <item>15 മിനിറ്റ്</item>
+        <item>1 മണിക്കൂർ</item>
+        <item>2 മണിക്കൂര്‍</item>
+        <item>എപ്പോഴും ഓണ്‍</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>3G മാത്രം</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>ഓഫ്</item>
+        <item>ദേശീയം മാത്രം</item>
+        <item>അന്തര്‍ദ്ദേശീയം</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

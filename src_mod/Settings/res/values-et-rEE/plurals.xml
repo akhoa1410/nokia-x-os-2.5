@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Olete nüüd arendajaks saamisest %1$d toimingu kaugusel</item>
+        <item quantity="one">Olete nüüd arendajaks saamisest %1$d toimingu kaugusel</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Paroolis peab olema vähemalt %d tähte</item>
+        <item quantity="one">Parool peab koosnema vähem ühest tähest</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Parool peab sisaldama vähemalt %d väiketähte</item>
+        <item quantity="one">Parool peab sisaldama vähemalt ühte väiketähte</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Parool peab sisaldama vähemalt %d suurtähte</item>
+        <item quantity="one">Parool peab koosnema vähemalt ühest suurtähest</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Parool peab koosnema vähemalt %d numbrist</item>
+        <item quantity="one">Parool peab koosnema vähem ühest numbrist</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Parool peab sisaldama vähemalt %d erimärki</item>
+        <item quantity="one">Parool peab sisaldama vähemalt 1 erimärki</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Parool peab sisaldama vähemalt %d märki, mis pole tähed</item>
+        <item quantity="one">Paroolis ei tohi olla ainult tähed</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d rakendust saab teateid lugeda</item>
+        <item quantity="one">%d rakendus saab lugeda teateid</item>
+    </plurals>
+</resources>

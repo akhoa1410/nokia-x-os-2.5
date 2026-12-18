@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">वायरलेस प्रदर्शन खोजने हेतु WLAN से कनेक्ट करें</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN सेटिंग्स</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN चालू हो रहा है</string>
+    <string name="wifi_stopping">WLAN बंद हो रहा है</string>
+    <string name="wifi_poor_network_detection_summary">अच्छा इंटरनेट कनेक्शन होने तक WLAN नेटवर्क का उपयोग न करें</string>
+    <string name="wifi_scan_always_available_summary">WLAN बंद होने पर भी एप्लिकेशन को नेटवर्क खोजने की अनुमति दें</string>
+    <string name="wifi_scan_notify_text_location_on">स्थान सटीकता सुधारने और अन्य उद्देश्यों के लिए, WLAN बंद होने के बावजूद कुछ एप्स नज़दीकी नेटवर्क के लिए स्कैन कर सकते हैं। यदि आप ऐसा नहीं होने देना चाहते, तो उन्नत पर जाएँ > स्कैनिंग हमेशा उपलब्ध है।</string>
+    <string name="wifi_scan_notify_text_location_off">WLAN बंद होने के बावजूद, एप्स नज़दीकी नेटवर्क की खोज कर सकते हैं। यदि आप ऐसा नहीं होने देना चाहते, तो उन्नत पर जाएँ।</string>
+    <string name="wifi_setting_sleep_policy_title">स्लीप के दौरान WLAN चालू रखें</string>
+    <string name="wifi_suspend_optimizations_summary">WLAN से कनेक्ट होने पर बैटरी बचाएँ</string>
+    <string name="wifi_access_points">WLAN नेटवर्क</string>
+    <string name="wifi_menu_p2p">WLAN डायरेक्ट</string>
+    <string name="wifi_menu_connect">WLAN से कनेक्ट करें</string>
+    <string name="wifi_empty_list_wifi_off">उपलब्ध नेटवर्क देखने के लिए WLAN चालू करें</string>
+    <string name="wifi_empty_list_wifi_on">WLAN नेटवर्क की खोज कर रहा है…</string>
+    <string name="wifi_empty_list_user_restricted">आपके पास WLAN नेटवर्क को संपादित करने की अनुमति नहीं है।</string>
+    <string name="wifi_wps_onstart_pbc">अपने राउटर पर WLAN सुरक्षित सेटअप बटन दबाएँ। इसे WPS कहा जा सकता है या इसमें यह प्रतीक हो सकता है:</string>
+    <string name="wifi_wps_onstart_pin">अपने WLAN राउटर पर PIN %1$s डालें। सेटअप पूरा होने में दो मिनट तक लग सकते हैं।</string>
+    <string name="wifi_wps_connected">WLAN नेटवर्क %s से कनेक्टेड</string>
+    <string name="wifi_scan_always_turnon_message">"बेहतर सटीकता के लिए, %1$s आपके स्थान की खोज करना चाहता है, उस समय भी, जब आप WLAN से कनेक्टेड नहीं हैं।
+
+क्या यह ठीक है?"</string>
+    <string name="wifi_skipped_message">WLAN कनेक्शन के बिना अपना फ़ोन सेट अप करने से व्यापक डेटा शुल्क लग सकते हैं</string>
+    <string name="wifi_setting_frequency_band_title">WLAN फ़्रीक्वेंसी बैंड</string>
+    <string name="wifi_p2p_settings_title">WLAN डायरेक्ट</string>
+    <string name="wifi_p2p_cancel_connect_message">WLAN Direct का उपयोग करके %1$s से कनेक्ट न करें?</string>
+    <string name="wifi_tether_checkbox_text">पोर्टेबल WLAN हॉटस्पॉट</string>
+    <string name="wifi_tether_configure_ap_text">WLAN हॉटस्पॉट सेटअप करें</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s पोर्टेबल WLAN हॉटस्पॉट</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN हॉटस्पॉट</string>
+    <string name="status_wifi_mac_address">WLAN MAC पता</string>
+    <string name="location_network_based">WLAN और मोबाइल नेटवर्क</string>
+    <string name="location_neighborhood_level">एप्स को WLAN और HERE द्वारा प्रदान की गई नेटवर्क स्थिति निर्धारण सेवा का उपयोग करने दें।</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN चल रहा है</string>
+    <string name="battery_desc_wifi">बैटरी WLAN द्वारा उपयोग की गई</string>
+    <string name="battery_sugg_wifi">WLAN का उपयोग न होने पर या नेटवर्क उपलब्ध न होने पर उसे बंद कर दें</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">एप्स डेटा, WLAN पासवर्ड और अन्य सेटिंग्स का बाहरी सर्वर पर बैक अप लें</string>
+    <string name="backup_erase_dialog_message">आपके WLAN पासवर्ड, बुकमार्क्स, अन्य सेटिंग्स और एप्स डेटा का बैक अप लेना बंद करें तथा बाहरी सर्वर पर मौजूद सभी कॉपियाँ मिटाएँ?</string>
+    <string name="wifi_setup_title">WLAN सेटअप</string>
+    <string name="wifi_setup_eap_not_supported">आप सेटअप के दौरान EAP WLAN कनेक्शन कॉन्फ़िगर नहीं कर सकते। सेटअप के बाद, आप सेटिंग्स > वायरलेस &amp; नेटवर्क में ऐसा कर सकते हैं।</string>
+    <string name="wifi_setup_description_connected">जारी रखने हेतु अगला पर, या किसी भिन्न WLAN नेटवर्क से कनेक्ट करने हेतु पीछे पर टैप करें</string>
+    <string name="data_usage_menu_show_wifi">WLAN डेटा उपयोग दिखाएँ</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">पृष्ठभूमि मोबाइल डेटा प्रतिबंधित करने पर, किसी WLAN नेटवर्क से कनेक्ट हुए बिना कुछ एप्स और सेवाएँ काम नहीं करेंगी।</string>
+    <string name="data_usage_restrict_background_multiuser">"यदि आप पृष्ठभूमि मोबाइल डेटा प्रतिबंधित कर देते हैं, तो संभव है कि किसी WLAN नेटवर्क से कनेक्ट होने तक कुछ एप्स और सेवाएँ काम न करें।
+
+यह सेटिंग इस फ़ोन के सभी उपयोगकर्ताओं को प्रभावित करती है।"</string>
+    <string name="data_usage_metered_body">वे WLAN नेटवर्क चुनें, जो मोबाइल हॉटस्पॉट हैं। इन नेटवर्क का उपयोग करने पर पृष्ठभूमि में चलने वाले एप्स प्रतिबंधित हो सकते हैं और बड़ी फ़ाइलें डाउनलोड करने हेतु एप्स द्वारा इन कनेक्शन का उपयोग करने से पहले आपको सूचना मिल सकती है।</string>
+    <string name="data_usage_metered_wifi">WLAN नेटवर्क</string>
+    <string name="data_usage_metered_wifi_disabled">मोबाइल हॉटस्पॉट चुनने हेतु, WLAN चालू करें।</string>
+    <string name="restriction_wifi_config_title">WLAN और मोबाइल</string>
+    <string name="restriction_wifi_config_summary">WLAN और मोबाइल सेटिंग्स के परिवर्तनों की अनुमति दें</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN उपयोग छिपाएँ</string>
+    <string name="data_usage_menu_show_wifi_show">WLAN डेटा उपयोग दिखाएँ</string>
+    <string name="mobile_data_switch_summary">WLAN उपलब्ध नहीं होने पर, अपने किसी SIMs उपयोग करके ऑनलाइन हों</string>
+</resources>

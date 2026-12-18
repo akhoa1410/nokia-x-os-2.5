@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">برای یافتن نمایشگرهای بی سیم به WLAN متصل شوید</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">تنظیمات WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">روشن کردن WLAN</string>
+    <string name="wifi_stopping">خاموش کردن WLAN</string>
+    <string name="wifi_poor_network_detection_summary">از شبکه WLAN استفاده نکنید مگر اینکه اتصال اینترنت خوبی داشته باشید</string>
+    <string name="wifi_scan_always_available_summary">اجازه دهید برنامه ها شبکه ها را جستجو کنند، حتی وقتی WLAN خاموش است</string>
+    <string name="wifi_scan_notify_text_location_on">برای افزایش دقت مکان و سایر اهداف، برنامه ها ممکن است حتی هنگامی که WLAN خاموش است، برای شبکه های نزدیک جستجو کنند. اگر نمی خواهید چنین اتفاقی روی دهد، به > پیشرفته بروید. اسکن کردن همیشه موجود است.</string>
+    <string name="wifi_scan_notify_text_location_off">برنامه ها ممکن است حتی هنگامی که WLAN خاموش است، شبکه های نزدیک را جستجو کنند. اگر نمی خواهید این کار انجام شود به تنظیمات پیشرفته بروید.</string>
+    <string name="wifi_setting_sleep_policy_title">روشن نگه داشتن WLAN در زمان خواب</string>
+    <string name="wifi_suspend_optimizations_summary">ذخیره باتری هنگامی که به WLAN وصل هستید</string>
+    <string name="wifi_access_points">شبکه های WLAN</string>
+    <string name="wifi_menu_p2p">فهرست راهنمای WLAN</string>
+    <string name="wifi_menu_connect">اتصال به WLAN</string>
+    <string name="wifi_empty_list_wifi_off">جهت مشاهده شبکه های موجود، WLAN را روشن کنید</string>
+    <string name="wifi_empty_list_wifi_on">در حال جستجوی شبکه های WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">شما اجازه ویرایش شبکه WLAN را ندارید.</string>
+    <string name="wifi_wps_onstart_pbc">دکمه تنظیم WLAN محافظت شده را در روترتان فشار دهید. ممکن است این دکمه WPS نامیده شود یا شامل این نماد باشد:</string>
+    <string name="wifi_wps_onstart_pin">‏PIN %1$s را روی روتر WLAN خود وارد کنید. راه اندازی ممکن است حداکثر دو دقیقه طول بکشد.</string>
+    <string name="wifi_wps_connected">به شبکه WLAN وصل شد %s</string>
+    <string name="wifi_scan_always_turnon_message">"برای دقت بیشتر، %1$s می خواهد که مکان شما را حتی اگر به شبکه WLAN وصل نیستید، جستجو کند.
+
+اشکالی ندارد؟"</string>
+    <string name="wifi_skipped_message">راه اندازی تلفنتان بدون اتصال WLAN می تواند به هزینه های زیاد داده منجر شود</string>
+    <string name="wifi_setting_frequency_band_title">باند فرکانسی WLAN</string>
+    <string name="wifi_p2p_settings_title">فهرست راهنمای WLAN</string>
+    <string name="wifi_p2p_cancel_connect_message">از طریق WLAN Direct با %1$s متصل نشود؟</string>
+    <string name="wifi_tether_checkbox_text">نقطه دسترسی قابل حمل WLAN</string>
+    <string name="wifi_tether_configure_ap_text">تنظیم نقطه دسترسی WLAN</string>
+    <string name="wifi_tether_configure_subtext">‏%1$s %2$s نقطه دسترسی قابل حمل WLAN</string>
+    <string name="wifi_tether_configure_ssid_default">دسترسی WLAN</string>
+    <string name="status_wifi_mac_address">آدرس WLAN MAC</string>
+    <string name="location_network_based">‏WLAN و شبكه تلفن همراه</string>
+    <string name="location_neighborhood_level">به برنامه ها اجازه می دهد از WLAN و سرویس مکان یابی شبکه ارائه شده توسط HERE استفاده کنند.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">‏WLAN در حال اجرا</string>
+    <string name="battery_desc_wifi">باتری مصرفی توسط WLAN</string>
+    <string name="battery_sugg_wifi">هنگام عدم استفاده از WLAN یا وقتی شبکه در دسترس نیست، آن را خاموش کنید</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">از داده برنامه، رمزهای ورود WLAN و سایر تنظیمات در سرورهای خارجی نسخه پشتیبان تهیه کنید</string>
+    <string name="backup_erase_dialog_message">تهیه نسخه پشتیبان از رمزهای ورود WLAN، نشانه ها و سایر تنظیمات و داده برنامه متوقف شود و همچنین همه کوکی های موجود در سرورهای خارجی پاک شوند؟</string>
+    <string name="wifi_setup_title">تنظیم WLAN</string>
+    <string name="wifi_setup_eap_not_supported">پیکربندی اتصال WLAN EAP در طول تنظیم ممکن نیست. پس از تنظیم، می توانید در تنظیمات از شبکه های > بی سیم &amp; این کار را انجام دهید.</string>
+    <string name="wifi_setup_description_connected">برای ادامه روی بعدی ضربه بزنید، یا برای اتصال به یک شبکه WLAN دیگر روی برگشت ضربه بزنید</string>
+    <string name="data_usage_menu_show_wifi">نمایش مصرف داده WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">اگر داده های تلفن همراه تصویر زمینه محدود شود، برخی برنامه ها وسرویسها کار نمیکند مگر اینکه به شبکه WLAN وصل شوید.</string>
+    <string name="data_usage_restrict_background_multiuser">"اگر داده های تلفن همراه تصوير زمينه محدود شود، برخی برنامه ها وسرويس ها كار نمی كند مگر اينكه به شبكه WLAN وصل شوید.
+
+اين تنظيمات بر همه كاربران تأثير می گذارد."</string>
+    <string name="data_usage_metered_body">شکه های WLAN که نقطه های دسترسی تلفن همراه هستند انتخاب کنید. برنامه هایی که درحال اجرا در پس زمینه هستند ممکن است در استفاده ازاین شبکه ها محدود شوند، و شاید قبل از استفاده از این اتصالات جهت دانلود فایلهای بزرگ، اعلان دریافت کنید.‬</string>
+    <string name="data_usage_metered_wifi">شبکه های WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">جهت انتخاب یک نقطه دسترسی تلفن همراه، WLAN را روشن کنید.</string>
+    <string name="restriction_wifi_config_title">‏WLAN و تلفن همراه</string>
+    <string name="restriction_wifi_config_summary">اجازه تغییر در WLAN و تنظیمات تلفن همراه</string>
+    <string name="data_usage_menu_show_wifi_hide">پنهان کردن استفاده از WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">نمایش مصرف داده WLAN</string>
+    <string name="mobile_data_switch_summary">هنگامیکه WLAN در دسترس نیست از طریق یکی از سیم کارتهای خود آنلاین شوید</string>
+</resources>

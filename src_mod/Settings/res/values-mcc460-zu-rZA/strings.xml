@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Xhuma ku-WLAN ukuthola imibukiso e-wireless</string>
+    <string name="wifi_settings">I-WLAN</string>
+    <string name="wifi_settings_category">Amasethingi e-WLAN</string>
+    <string name="wifi_settings_title">I-WLAN</string>
+    <string name="wifi_setup_wizard_title">I-WLAN</string>
+    <string name="wifi_starting">Ivula i-WLAN</string>
+    <string name="wifi_stopping">Ichisha i-WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Ungasebenzisi inethiwekhi ye-WLAN uma ungenaxhumano lwe-intanethi oluhle</string>
+    <string name="wifi_scan_always_available_summary">Izinhlelo zicinga amanethiwekhi, ngisho i-WLAN ivaliwe</string>
+    <string name="wifi_scan_notify_text_location_on">Ukuthuthukisa ukunemba kwendawo nangenxa yezinye izinhloso, izinhlelo ezithile zingase ziskene amanethiwekhi aseduze, ngisho noma i-WLAN icishiwe. Uma ungafuni ukuthi lokhu kwenzeke, yiya koKuthukile > Ukuskena kutholakale njalo.</string>
+    <string name="wifi_scan_notify_text_location_off">Izinhlelo zingafuna amanethiwekhi eduze, ngisho ivaliwe i-WLAN. Uma ungafuni kwenzeke, yiya koKuthuthukile.</string>
+    <string name="wifi_setting_sleep_policy_title">Gcina i-WLAN ivuliwe ngesikhathi ilele</string>
+    <string name="wifi_suspend_optimizations_summary">Yonga ibhethri uma uxhume ku-WLAN</string>
+    <string name="wifi_access_points">Amaneth. e-WLAN</string>
+    <string name="wifi_menu_p2p">I-WLAN Direct</string>
+    <string name="wifi_menu_connect">Xhuma ku-WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Vula i-WLAN ukubona amanethiwekhi akhona</string>
+    <string name="wifi_empty_list_wifi_on">Icinga amanethiwekhi e-WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">Awunamvume yokuhlela inethiwekhi ye-WLAN.</string>
+    <string name="wifi_wps_onstart_pbc">Cindezela inkinobho ye-WLAN Protected Setup ku-router yakho. Ingase ibizwe i-WPS noma ibe nalolu phawu:</string>
+    <string name="wifi_wps_onstart_pin">Faka i-PIN %1$s ku-router ye-WLAN. Ukuhlela kungathatha imizuzu emibili ukukuqeda.</string>
+    <string name="wifi_wps_connected">Ixhunywe kunethiwekhi ye-WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"Ukushaya emhlolweni, i-%1$s ifuna ukucinga indawo okuyo, ngisho noma ungaxhumile ku-WLAN.
+
+Kulungile?"</string>
+    <string name="wifi_skipped_message">Ukuhlela ifoni ngaphandle kwe-WLAN kungaba nezindleko eziphakeme zedatha</string>
+    <string name="wifi_setting_frequency_band_title">Ibhendi yefrikhwensi ye-WLAN</string>
+    <string name="wifi_p2p_settings_title">I-WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Ungaxhumani ne-%1$s usebenzisa i-WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">I-hospot ephathekayo ye-WLAN</string>
+    <string name="wifi_tether_configure_ap_text">Hlela i-hotspot ye-WLAN</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s i-hotspot ephathekayo ye-WLAN</string>
+    <string name="wifi_tether_configure_ssid_default">I-WLAN hotspot</string>
+    <string name="status_wifi_mac_address">Ikheli le-WLAN MAC</string>
+    <string name="location_network_based">I-WLAN nenethiwekhi yeselula</string>
+    <string name="location_neighborhood_level">Izinhlelo zisebenzise i-WLAN nesevisi yenethiwekhi evela ku-HERE.</string>
+    <string name="battery_stats_wifi_running_label">I-WLAN</string>
+    <string name="power_wifi">I-WLAN</string>
+    <string name="usage_type_wifi_running">I-WLAN ivuliwe</string>
+    <string name="battery_desc_wifi">Ibhethri elisetsh. yi-WLAN</string>
+    <string name="battery_sugg_wifi">Cisha i-WLAN uma ungayisebenzisi noma uma inethiwekhi ingatholakali</string>
+    <string name="gadget_wifi">I-WLAN</string>
+    <string name="backup_data_summary">Yenza i-backup yolwazi, amaphasiwedi e-WLAN, namanye amasethingi amaseva angaphandle</string>
+    <string name="backup_erase_dialog_message">Mina ama-backup e-WLAN, amabhukumakhi, amanye amasethingi, nolwazi lohlelo, bese usula wonke amakhophi akumaseva angaphandle?</string>
+    <string name="wifi_setup_title">Ukuhlelwa kwe-WLAN</string>
+    <string name="wifi_setup_eap_not_supported">Awukwazi ukuhlela uxhumano lwe-EAP WLAN uma ihlela. Ngemva kokuhlela, ungenza lokhu kumaSethingi> I-wireless &amp; amanethiwekhi.</string>
+    <string name="wifi_setup_description_connected">Thepha Okulandelayo ukuqhubeka noma Emuva ukuxhuma kunethiwekhi ye-WLAN ehlukile</string>
+    <string name="data_usage_menu_show_wifi">Bonisa idatha ye-WLAN</string>
+    <string name="data_usage_tab_wifi">I-WLAN</string>
+    <string name="data_usage_restrict_background">Uma uvimba idatha yeselula engemuva, ezinye izinhlelo namasevisi ngeke kusebenze uma ungaxh. kunethiwekhi ye-WLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"Uma uvimba idatha yeselula engemuva, ezinye izinhlelo namasevisi ngeke kusebenze uma ungaxhumanga kunethiwekhi ye-WLAN.
+
+Kuthinta abasebenzisi bale foni."</string>
+    <string name="data_usage_metered_body">Khetha amanethiwekhi e-WLAN angama-hotspot. Izinhlelo zinganqanda ukusetshenziswa kwala manethiwekhi uma esebenza ngemuva, futhi ungathola isaziso ngaphambi kokuba izinhlelo zilande amafayela amakhulu ngalolu xhumano.</string>
+    <string name="data_usage_metered_wifi">Amanethiwekhi e-WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Ukukhetha i-hotspot yeselula, vula i-WLAN.</string>
+    <string name="restriction_wifi_config_title">I-WLAN neselula</string>
+    <string name="restriction_wifi_config_summary">Vumela ushintsho ku-WLAN namasethingi eselula</string>
+    <string name="data_usage_menu_show_wifi_hide">Fihla ukuseb. kwe-WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">Bonisa idatha ye-WLAN</string>
+    <string name="mobile_data_switch_summary">Vula i-intanethi ngenye i-SIM uma kungena-WLAN</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/multi_sim_settings_title"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:settings="http://schemas.android.com/apk/res/com.android.settings">
+    <PreferenceCategory android:persistent="false" android:title="@string/voice_and_message_title" android:key="voice_and_message_settings">
+        <com.android.settings.multisimsettings.WrappingMultiSwitchPreference android:title="@string/always_ask_title" android:key="always_ask_key" />
+        <com.android.settings.WrappingPreference android:key="always_ask_summary" style="preferenceInformationStyle" />
+        <com.android.settings.multisimsettings.MultiSimSwitchPreference android:layout="@layout/custom_switch" android:title="switcher" android:key="switch_sim_key" />
+    </PreferenceCategory>
+    <PreferenceCategory android:persistent="false" android:title="@string/set_sim_offline_title" android:key="set_sim_offline">
+        <com.android.settings.multisimsettings.MultiSimEnablerPreference android:title="@string/sim_enabler_title_sim1" android:key="sim_one_enabler_key" />
+        <com.android.settings.multisimsettings.MultiSimEnablerPreference android:title="@string/sim_enabler_title_sim2" android:key="sim_two_enabler_key" />
+    </PreferenceCategory>
+</PreferenceScreen>

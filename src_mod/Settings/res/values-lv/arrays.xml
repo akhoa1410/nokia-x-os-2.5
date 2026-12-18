@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="timezone_filters">
+        <item>Amerika</item>
+        <item>Eiropa</item>
+        <item>Āfrika</item>
+        <item>Āzija</item>
+        <item>Austrālija</item>
+        <item>Klusais okeāns</item>
+        <item>Visas</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 sekundes</item>
+        <item>30 sekundes</item>
+        <item>1 minūte</item>
+        <item>2 minūtes</item>
+        <item>5 minūtes</item>
+        <item>10 minūtes</item>
+        <item>30 minūtes</item>
+    </string-array>
+    <string-array name="dream_timeout_entries">
+        <item>Nekad</item>
+        <item>15 sekundes</item>
+        <item>30 sekundes</item>
+        <item>1 minūte</item>
+        <item>2 minūtes</item>
+        <item>5 minūtes</item>
+        <item>10 minūtes</item>
+        <item>30 minūtes</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Uzreiz</item>
+        <item>5 sek.</item>
+        <item>15 sekundes</item>
+        <item>30 sekundes</item>
+        <item>1 minūte</item>
+        <item>2 minūtes</item>
+        <item>5 minūtes</item>
+        <item>10 minūtes</item>
+        <item>30 minūtes</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Mazs</item>
+        <item>Parasts</item>
+        <item>Liels</item>
+        <item>Ļoti liels</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Ļoti lēni</item>
+        <item>Lēni</item>
+        <item>Parasts</item>
+        <item>Ātri</item>
+        <item>Ātrāk</item>
+        <item>Ļoti ātri</item>
+        <item>Strauji</item>
+        <item>Ļoti strauji</item>
+        <item>Visātrākais</item>
+    </string-array>
+    <string-array name="tts_pitch_entries">
+        <item>Ļoti zems</item>
+        <item>Zema</item>
+        <item>Normāls</item>
+        <item>Augsta</item>
+        <item>Ļoti augsts</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Meklē</item>
+        <item>Savieno</item>
+        <item>Pierakstās</item>
+        <item>Meklē IP adresi</item>
+        <item>Savienots</item>
+        <item>Atlikts</item>
+        <item>Atvieno</item>
+        <item>Atvienots</item>
+        <item>Nesekmīgi</item>
+        <item>Bloķēts</item>
+        <item>Slikts savien.</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Meklē</item>
+        <item>Savienojas ar %1$s…</item>
+        <item>Pierakstās: %1$s…</item>
+        <item>Meklē IP adresi: %1$s…</item>
+        <item>Savienots ar %1$s</item>
+        <item>Atlikts</item>
+        <item>Atvienojas no %1$s…</item>
+        <item>Atvienots</item>
+        <item>Nesekmīgi</item>
+        <item>Bloķēts</item>
+        <item>Slikts savien.</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_wps_setup">
+        <item>Spiedpoga</item>
+        <item>Vienādranga ierīces PIN kods</item>
+        <item>Šīs ierīces PIN kods</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Savienots</item>
+        <item>Uzaicināts</item>
+        <item>Nesekmīgi</item>
+        <item>Pieejams</item>
+        <item>Ārpus diapazona</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 minūtes</item>
+        <item>5 minūtes</item>
+        <item>1 st.</item>
+        <item>Nekad</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Vājš</item>
+        <item>Diezgan labs</item>
+        <item>Labs</item>
+        <item>Izcils</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Vienmēr</item>
+        <item>Tikai uzlādes laikā</item>
+        <item>Nekad (lielāks datu liet.)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Vienmēr</item>
+        <item>Tikai uzlādes laikā</item>
+        <item>Nekad</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Automātiski</item>
+        <item>Tikai 5 GHz</item>
+        <item>Tikai 2,4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Lietošanas laiks</item>
+        <item>Palaiš. sk.</item>
+        <item>Pr. nos.</item>
+    </string-array>
+    <string-array name="wifi_eap_entries">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>Parole</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Nav</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Nav</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Statiski</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Nav</item>
+        <item>Man.</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Izslēgt</item>
+        <item>Brīdinājums</item>
+        <item>Vibrēt</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Nav</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP vai CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Nav norādīts</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>None</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Tālruņa atmiņa</item>
+        <item>Atmiņas karte</item>
+        <item>Nosaka sistēma</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Atļauta</item>
+        <item>Ignorēts</item>
+        <item>Vienmēr jautāt</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Atrašanās vieta</item>
+        <item>Pers.</item>
+        <item>Ziņapmaiņa</item>
+        <item>Tālrunis</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>atrast aptuvenu atrašanās vietu</item>
+        <item>precīza atr. vieta</item>
+        <item>GPS</item>
+        <item>vibrēt</item>
+        <item>lasīt kontaktus</item>
+        <item>red. kontaktus</item>
+        <item>Lasīt zvanu žurnālu</item>
+        <item>Rediģēt nesenos zvanus</item>
+        <item>lasīt kalendāru</item>
+        <item>mainīt kalendārus un notikumus</item>
+        <item>Meklē Wi-Fi tīklus</item>
+        <item>paziņojums</item>
+        <item>šūnas sk.</item>
+        <item>zvanīt uz tālruni</item>
+        <item>lasīt īsziņas</item>
+        <item>rakstīt īsziņas</item>
+        <item>saņemt īsziņas</item>
+        <item>saņemt ārkārtas ziņas</item>
+        <item>saņemt MMS</item>
+        <item>saņemt WAP stūm.</item>
+        <item>sūtīt īsziņas</item>
+        <item>lasīt ICC SMS</item>
+        <item>rakstīt ICC SMS</item>
+        <item>rediģēt uzst.</item>
+        <item>zīmēt virsū</item>
+        <item>piekļūt paziņojumiem</item>
+        <item>Kamera</item>
+        <item>ierakstīt audio</item>
+        <item>atskaņot audio</item>
+        <item>lasīt starpliktuvi</item>
+        <item>red. starpliktuvi</item>
+        <item>mainīt Wi-Fi tīklus</item>
+        <item>mainīt Bluetooth uzstādījumus</item>
+        <item>datu maiņa</item>
+        <item>sūtīt MMS</item>
+        <item>lasīt MMS</item>
+        <item>rakstīt MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Atrašanās vieta</item>
+        <item>Atrašanās vieta</item>
+        <item>Atrašanās vieta</item>
+        <item>Vibrēt</item>
+        <item>Lasīt kontaktus</item>
+        <item>Rediģēt kontaktus</item>
+        <item>Lasīt nesenos zvanus</item>
+        <item>Rediģēt nesenos zvanus</item>
+        <item>Lasīt kalendāru</item>
+        <item>Rediģēt kalendāru</item>
+        <item>Atrašanās vieta</item>
+        <item>Sūtīt paziņojumus</item>
+        <item>Atrašanās vieta</item>
+        <item>Zvanīt uz tālruņa numuru</item>
+        <item>Lasīt īsziņas</item>
+        <item>Rakstīt īsziņas</item>
+        <item>Saņemt īsziņas</item>
+        <item>Saņemt īsziņas</item>
+        <item>Saņemt MMS</item>
+        <item>Saņemt īsziņas</item>
+        <item>Sūtīt SMS</item>
+        <item>Lasīt īsziņas</item>
+        <item>Rakstīt īsziņas</item>
+        <item>Rediģēt uzstādījumus</item>
+        <item>Zīmēt virsū</item>
+        <item>Piekļūt paziņojumiem</item>
+        <item>Kamera</item>
+        <item>Ierakstīt audio</item>
+        <item>Atskaņot audio</item>
+        <item>Lasīt starpliktuvi</item>
+        <item>Rediģēt starpliktuvi</item>
+        <item>Wi-Fi maiņa</item>
+        <item>Bluetooth maiņa</item>
+        <item>Datu maiņa</item>
+        <item>Sūtīt MMS</item>
+        <item>Lasīt MMS</item>
+        <item>Izveidot MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Īss</item>
+        <item>Vidējs</item>
+        <item>Garš</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Nekad</item>
+        <item>Tikai DRM saturam</item>
+        <item>Vienmēr</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Nekad neizmantot HDCP pārbaudi</item>
+        <item>Izmantot HDCP pārbaudi tikai DRM saturam</item>
+        <item>Vienmēr izmantot HDCP pārbaudi</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Animācija ir izsl.</item>
+        <item>Animācijas mērogs: 0.5x</item>
+        <item>Animācijas mērogs: 1x</item>
+        <item>Animācijas mērogs: 1,5x</item>
+        <item>Animācijas mērogs: 2x</item>
+        <item>Animācijas mērogs: 5x</item>
+        <item>Animācijas mērogs: 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Animācija ir izsl.</item>
+        <item>Animācijas mērogs: 0.5x</item>
+        <item>Animācijas mērogs: 1x</item>
+        <item>Animācijas mērogs: 1,5x</item>
+        <item>Animācijas mērogs: 2x</item>
+        <item>Animācijas mērogs: 5x</item>
+        <item>Animācijas mērogs: 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Animācija ir izsl.</item>
+        <item>Animācijas mērogs: 0.5x</item>
+        <item>Animācijas mērogs: 1x</item>
+        <item>Animācijas mērogs: 1,5x</item>
+        <item>Animācijas mērogs: 2x</item>
+        <item>Animācijas mērogs: 5x</item>
+        <item>Animācijas mērogs: 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Nav</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi un 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Nav</item>
+        <item>Logcat</item>
+        <item>Systrace (grafikas)</item>
+        <item>Zvanīt stekam uz glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Izslēgt</item>
+        <item>Zīmēt izgriezumu, kas nav taisnstūrveida, zilu</item>
+        <item>Izcelt pārbaudītās zīmēšanas komandas zaļas</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Izslēgt</item>
+        <item>Rādīt kā joslu diagrammu</item>
+        <item>Rādīt kā līniju grafiku</item>
+        <item>Palaist dumpsys gfxinfo adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Standarta</item>
+        <item>Nav</item>
+        <item>Ne vairāk par 1 procesu</item>
+        <item>Ne vairāk par 2 procesiem</item>
+        <item>Ne vairāk par 3 procesiem</item>
+        <item>Ne vairāk par 4 procesiem</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN ar sākotnēji kopīgotām atslēgām</item>
+        <item>L2TP/IPSec VPN ar sertifikātiem</item>
+        <item>IPSec VPN ar sākotnēji kopīgotām atslēgām un Xauth autentifikāciju</item>
+        <item>IPSec VPN ar sertifikātiem un Xauth autentifikāciju</item>
+        <item>IPSec VPN ar sertifikātiem un hibrīdu autentifikāciju</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Atvienots</item>
+        <item>Atver VPN</item>
+        <item>Savieno</item>
+        <item>Savienots</item>
+        <item>Taimauts</item>
+        <item>Nesekmīgi</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Jautāt</item>
+        <item>Nekad</item>
+        <item>Vienmēr</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 sekundes</item>
+        <item>1 minūte</item>
+        <item>5 minūtes</item>
+        <item>15 minūtes</item>
+        <item>1 st.</item>
+        <item>2 stundas</item>
+        <item>Vienmēr ieslēgts</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Tikai 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Izslēgt</item>
+        <item>Tikai valsts</item>
+        <item>Starptautiski</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

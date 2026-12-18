@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="timezone_filters">
+        <item>Amerika</item>
+        <item>Europa</item>
+        <item>Afrika</item>
+        <item>Azië</item>
+        <item>Australië</item>
+        <item>Stille Oceaan</item>
+        <item>Alles</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 seconden</item>
+        <item>30 seconden</item>
+        <item>1 minuut</item>
+        <item>2 minuten</item>
+        <item>5 minuten</item>
+        <item>10 minuten</item>
+        <item>30 minuten</item>
+    </string-array>
+    <string-array name="dream_timeout_entries">
+        <item>Nooit</item>
+        <item>15 seconden</item>
+        <item>30 seconden</item>
+        <item>1 minuut</item>
+        <item>2 minuten</item>
+        <item>5 minuten</item>
+        <item>10 minuten</item>
+        <item>30 minuten</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Onmiddellijk</item>
+        <item>5 seconden</item>
+        <item>15 seconden</item>
+        <item>30 seconden</item>
+        <item>1 minuut</item>
+        <item>2 minuten</item>
+        <item>5 minuten</item>
+        <item>10 minuten</item>
+        <item>30 minuten</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Klein</item>
+        <item>Normaal</item>
+        <item>Groot</item>
+        <item>Erg groot</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Erg traag</item>
+        <item>Traag</item>
+        <item>Normaal</item>
+        <item>Snel</item>
+        <item>Sneller</item>
+        <item>Erg snel</item>
+        <item>Snel</item>
+        <item>Erg snel</item>
+        <item>Snelste</item>
+    </string-array>
+    <string-array name="tts_pitch_entries">
+        <item>Zeer laag</item>
+        <item>Laag</item>
+        <item>Normaal</item>
+        <item>Hoog</item>
+        <item>Zeer hoog</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Zoeken</item>
+        <item>Verbinden</item>
+        <item>Aanmelden</item>
+        <item>IP-adres zoeken</item>
+        <item>Verbonden</item>
+        <item>Opgeschort</item>
+        <item>Verbind. verbreken</item>
+        <item>Verb. verbroken</item>
+        <item>Mislukt</item>
+        <item>Geblokk.</item>
+        <item>Slechte verbinding</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Zoeken</item>
+        <item>Verbinden met %1$s…</item>
+        <item>Aanmelden bij %1$s…</item>
+        <item>IP-adres zoeken van %1$s…</item>
+        <item>Verbonden met %1$s</item>
+        <item>Opgeschort</item>
+        <item>Verbinding verbreken met %1$s…</item>
+        <item>Verb. verbroken</item>
+        <item>Mislukt</item>
+        <item>Geblokk.</item>
+        <item>Slechte verbinding</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_wps_setup">
+        <item>Knop indrukken</item>
+        <item>Pincode van peerapparaat</item>
+        <item>Pin van dit apparaat</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Verbonden</item>
+        <item>Uitgenodigd</item>
+        <item>Mislukt</item>
+        <item>Beschikbaar</item>
+        <item>Buiten bereik</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 minuten</item>
+        <item>5 minuten</item>
+        <item>1 uur</item>
+        <item>Nooit</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Arm</item>
+        <item>Redlk</item>
+        <item>Goed</item>
+        <item>Uitstekend</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Altijd</item>
+        <item>Alleen tijdens het opladen</item>
+        <item>Nooit (verhoogt dataverbruik)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Altijd</item>
+        <item>Alleen tijdens het opladen</item>
+        <item>Nooit</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Autom.</item>
+        <item>Alleen 5 GHz</item>
+        <item>Alleen 2,4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Gebruikstijd</item>
+        <item>Opstartteller</item>
+        <item>Appnaam</item>
+    </string-array>
+    <string-array name="wifi_eap_entries">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Geen</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Geen</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Statisch</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Geen</item>
+        <item>Handmatig</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Uit</item>
+        <item>Signaal</item>
+        <item>Trillen</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Geen</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP of CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Onbekend</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>Geen</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Telefoongeheugen</item>
+        <item>Geheugenkaart</item>
+        <item>Laat het systeem beslissen</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Toegestaan</item>
+        <item>Genegrd</item>
+        <item>Altijd vragen</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Locatie</item>
+        <item>Persoonlijk</item>
+        <item>Berichten</item>
+        <item>Telefoon</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>zoek uw globale locatie</item>
+        <item>exacte locatie</item>
+        <item>GPS</item>
+        <item>trillen</item>
+        <item>lees contacten</item>
+        <item>bewerk contacten</item>
+        <item>Oproeplogb. lezen</item>
+        <item>Rec. oproepen bewerken</item>
+        <item>lees agenda</item>
+        <item>"wijzig agenda's en gebeurtenissen"</item>
+        <item>Naar Wi-Fi netwrkn zoeken</item>
+        <item>melding</item>
+        <item>mobiele scan</item>
+        <item>bel telefoon</item>
+        <item>"SMS'en lezen"</item>
+        <item>"schrijf SMS'en"</item>
+        <item>"SMS'en ontvangen"</item>
+        <item>ontvang noodwaarschuwingen</item>
+        <item>ontvang MMS</item>
+        <item>ontvang WAP push</item>
+        <item>"verzend SMS'en"</item>
+        <item>lees ICC SMS</item>
+        <item>schrijf ICC SMS</item>
+        <item>bewerk inst.</item>
+        <item>teken boven</item>
+        <item>open meldingen</item>
+        <item>Camera</item>
+        <item>neem audio op</item>
+        <item>speel audio af</item>
+        <item>lees klembord</item>
+        <item>bewerk klembord</item>
+        <item>wijzig Wi-Fi-netwerken</item>
+        <item>wijzig Bluetooth-instellingen</item>
+        <item>datawijziging</item>
+        <item>verzend MMS</item>
+        <item>lees MMS</item>
+        <item>schrijf MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Locatie</item>
+        <item>Locatie</item>
+        <item>Locatie</item>
+        <item>Trillen</item>
+        <item>Lees contacten</item>
+        <item>Bewerk contacten</item>
+        <item>Recent oproepen lezen</item>
+        <item>Rec. oproepen bewerken</item>
+        <item>Lees agenda</item>
+        <item>Bewerk agenda</item>
+        <item>Locatie</item>
+        <item>Meldingen verzenden</item>
+        <item>Locatie</item>
+        <item>Bel telefoon</item>
+        <item>"SMS'en lezen"</item>
+        <item>"SMS'en schrijven"</item>
+        <item>"SMS'en ontvangen"</item>
+        <item>"SMS'en ontvangen"</item>
+        <item>Ontvang MMS</item>
+        <item>"SMS'en ontvangen"</item>
+        <item>SMS verzenden</item>
+        <item>"SMS'en lezen"</item>
+        <item>"SMS'en schrijven"</item>
+        <item>Bewerk instell.</item>
+        <item>Teken boven</item>
+        <item>Toegangsmeldingen</item>
+        <item>Camera</item>
+        <item>Neem audio op</item>
+        <item>Speel audio</item>
+        <item>Lees klembord</item>
+        <item>Bewerk klembord</item>
+        <item>Wi-Fi-wijziging</item>
+        <item>Bluetooth-wijziging</item>
+        <item>Data-wzging</item>
+        <item>Verzend MMS</item>
+        <item>Lees MMS</item>
+        <item>Maak MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Kort</item>
+        <item>Medium</item>
+        <item>Lang</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Nooit</item>
+        <item>Alleen voor DRM-inhoud</item>
+        <item>Altijd</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Gebruik nooit HDCP-controle</item>
+        <item>Gebruik HDCP-controle alleen voor DRM-inhoud</item>
+        <item>Gebruik altijd HDCP-controle</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Animatie is uitgeschak.</item>
+        <item>Animatieschaal .5x</item>
+        <item>Animatieschaal 1x</item>
+        <item>Animatieschaal 1.5x</item>
+        <item>Animatieschaal 2x</item>
+        <item>Animatieschaal 5x</item>
+        <item>Animatieschaal 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Animatie is uitgeschak.</item>
+        <item>Animatieschaal .5x</item>
+        <item>Animatieschaal 1x</item>
+        <item>Animatieschaal 1.5x</item>
+        <item>Animatieschaal 2x</item>
+        <item>Animatieschaal 5x</item>
+        <item>Animatieschaal 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Animatie is uitgeschak.</item>
+        <item>Animatieschaal .5x</item>
+        <item>Animatieschaal 1x</item>
+        <item>Animatieschaal 1.5x</item>
+        <item>Animatieschaal 2x</item>
+        <item>Animatieschaal 5x</item>
+        <item>Animatieschaal 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Geen</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi en 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Geen</item>
+        <item>Logcat</item>
+        <item>Systrace (grafisch)</item>
+        <item>Call stack op glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Uit</item>
+        <item>Trek niet-rechthoekige clipregio in blauw</item>
+        <item>Markeer de geteste tekeningopdrachten in groen</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Uit</item>
+        <item>Toon als balkdiagram</item>
+        <item>Toon als lijngrafiek</item>
+        <item>Voer dumpsys gfxinfo in adb shell uit</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Standaard</item>
+        <item>Geen</item>
+        <item>Maximaal 1 proces</item>
+        <item>Maximaal 2 processen</item>
+        <item>Maximaal 3 processen</item>
+        <item>Maximaal 4 processen</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN met vooraf gedeelde toetsen</item>
+        <item>L2TP/IPSec VPN met certificaten</item>
+        <item>IPSec VPN met vooraf gedeelde toetsen en Xauth-authenticatie</item>
+        <item>IPSec VPN met certificaten en Xauth-authenticatie</item>
+        <item>IPSec VPN met certificaten en hybride authenticatie</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Verb. verbroken</item>
+        <item>VPN openen</item>
+        <item>Verbinden</item>
+        <item>Verbonden</item>
+        <item>Time-out</item>
+        <item>Mislukt</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Vragen</item>
+        <item>Nooit</item>
+        <item>Altijd</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 seconden</item>
+        <item>1 minuut</item>
+        <item>5 minuten</item>
+        <item>15 minuten</item>
+        <item>1 uur</item>
+        <item>2 uur</item>
+        <item>Altijd aan</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Alleen 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Uit</item>
+        <item>Alleen nationaal</item>
+        <item>Internationaal</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

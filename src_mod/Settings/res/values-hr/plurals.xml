@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Sad ste %1$d koraka od toga da budete razvojni inženjer</item>
+        <item quantity="one">Sad ste %1$d korak od toga da budete razvojni inženjer</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Zaporka mora imati najmanje %d slova</item>
+        <item quantity="one">Zaporka mora imati bar 1 slovo</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Zaporka mora imati bar ovoliko malih slova: %d</item>
+        <item quantity="one">Zaporka mora imati bar 1 malo slovo</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Zaporka mora imati najmanje %d velikih slova</item>
+        <item quantity="one">Zaporka mora imati najmanje 1 veliko slovo</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Zaporka mora imati najmanje %d brojeva</item>
+        <item quantity="one">Zaporka mora imati bar 1 broj</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Zaporka mora imati barem ovoliko posebnih znakova: %d</item>
+        <item quantity="one">Zaporka mora imati najmanje 1 poseban znak</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Zaporka mora imati najmanje %d znakova koji nisu slova</item>
+        <item quantity="one">Zaporka ne može imati samo slova</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">Ovoliko aplikacija može čitati obavijesti: %d</item>
+        <item quantity="one">%d aplikacija može čitati obavijesti</item>
+    </plurals>
+</resources>

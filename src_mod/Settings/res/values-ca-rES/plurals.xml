@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Et falten %1$d passos per ser un desenvolupador</item>
+        <item quantity="one">Et falta %1$d pas per ser un desenvolupador</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">La contrasenya ha de tenir com a mínim %d lletres</item>
+        <item quantity="one">La contrasenya ha de tenir com a mínim 1 lletra</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">La contrasenya ha de tenir com a mínim %d lletra en minúscula</item>
+        <item quantity="one">La contrasenya ha de tenir com a mínim 1 lletra en minúscula</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">La contrasenya ha de tenir com a mínim %d lletres en majúscula</item>
+        <item quantity="one">La contrasenya ha de tenir com a mínim 1 lletra en majúscula</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">La contrasenya ha de tenir com a mín. %d números</item>
+        <item quantity="one">La contrasenya ha de tenir com a mínim 1 número</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">La contrasenya ha de tenir %d caràcter especial com a mínim</item>
+        <item quantity="one">La contrasenya ha de tenir 1 caràcter especial com a mínim</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">La contrasenya ha de tenir %d caràcters que no siguin lletres</item>
+        <item quantity="one">La contrasenya no pot tenir només lletres</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d aplicacions poden llegir notificacions</item>
+        <item quantity="one">"L'aplicació %d pot llegir notificacions"</item>
+    </plurals>
+</resources>

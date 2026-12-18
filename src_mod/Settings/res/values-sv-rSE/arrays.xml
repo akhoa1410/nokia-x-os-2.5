@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>15 sekunder</item>
+        <item>30 sekunder</item>
+        <item>1 minut</item>
+        <item>2 minuter</item>
+        <item>5 minuter</item>
+        <item>10 minuter</item>
+        <item>30 minuter</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Omedelbart</item>
+        <item>5 sekunder</item>
+        <item>15 sekunder</item>
+        <item>30 sekunder</item>
+        <item>1 minut</item>
+        <item>2 minuter</item>
+        <item>5 minuter</item>
+        <item>10 minuter</item>
+        <item>30 minuter</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Liten</item>
+        <item>Normal</item>
+        <item>Stor</item>
+        <item>Mycket stor</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Mycket långsamt</item>
+        <item>Långsam</item>
+        <item>Normal</item>
+        <item>Snabb</item>
+        <item>Snabbare</item>
+        <item>Mycket snabbt</item>
+        <item>Kvickt</item>
+        <item>Mycket kvickt</item>
+        <item>Snabbast</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Söker</item>
+        <item>Ansluter</item>
+        <item>Loggar in</item>
+        <item>Söker IP-adress</item>
+        <item>Ansluten</item>
+        <item>Inaktiverad</item>
+        <item>Kopplar från</item>
+        <item>Bortkopplad</item>
+        <item>Misslyckades</item>
+        <item>Blockerad</item>
+        <item>Dålig anslutning</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Söker</item>
+        <item>Ansluter till %1$s…</item>
+        <item>Loggar in på %1$s…</item>
+        <item>Söker IP-adress från %1$s…</item>
+        <item>Ansluten till %1$s</item>
+        <item>Inaktiverad</item>
+        <item>Kopplar från %1$s…</item>
+        <item>Bortkopplad</item>
+        <item>Misslyckades</item>
+        <item>Blockerad</item>
+        <item>Dålig anslutning</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Ansluten</item>
+        <item>Inbjuden</item>
+        <item>Misslyckades</item>
+        <item>Tillgänglig</item>
+        <item>Utanför int</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 minuter</item>
+        <item>5 minuter</item>
+        <item>1 timme</item>
+        <item>Aldrig</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Dålig</item>
+        <item>Godtagbar</item>
+        <item>Bra</item>
+        <item>Utmärkt</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Alltid</item>
+        <item>Endast vid laddning</item>
+        <item>Aldrig (ger ökad dataanvändning)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Alltid</item>
+        <item>Endast vid laddning</item>
+        <item>Aldrig</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Auto</item>
+        <item>Endast 5 GHz</item>
+        <item>Endast 2,4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Användningstid</item>
+        <item>Antal starter</item>
+        <item>Appnamn</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Inga</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Inga</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Statisk</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Inga</item>
+        <item>Manuell</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Av</item>
+        <item>Varning</item>
+        <item>Vibrera</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Inga</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP el CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Ospec</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Telefonminne</item>
+        <item>Minneskort</item>
+        <item>Låt systemet bestämma</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Tillåt</item>
+        <item>Ignorerad</item>
+        <item>Fråga alltid</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Position</item>
+        <item>Personligt</item>
+        <item>Meddelanden</item>
+        <item>Telefon</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>hitta din ungefärliga position</item>
+        <item>exakt position</item>
+        <item>GPS</item>
+        <item>vibrera</item>
+        <item>läs kontakter</item>
+        <item>redigera kontakter</item>
+        <item>Läs samtalslogg</item>
+        <item>Redigera senaste samtal</item>
+        <item>läs kalender</item>
+        <item>ändra kalendrar och händelser</item>
+        <item>Sök efter Wi-Fi-nätverk</item>
+        <item>meddelande</item>
+        <item>cellskanning</item>
+        <item>ring telefon</item>
+        <item>läs SMS</item>
+        <item>skriv SMS</item>
+        <item>ta emot sms</item>
+        <item>ta emot nödmeddelanden</item>
+        <item>ta emot MMS</item>
+        <item>ta emot WAP-push</item>
+        <item>skicka sms</item>
+        <item>läs ICC SMS</item>
+        <item>skriv ICC SMS</item>
+        <item>redigera inställningar</item>
+        <item>rita överst</item>
+        <item>öppna meddelanden</item>
+        <item>Kamera</item>
+        <item>spela in ljud</item>
+        <item>spela upp ljud</item>
+        <item>läs in Urklipp</item>
+        <item>redigera Urklipp</item>
+        <item>byta Wi-Fi-nätverk</item>
+        <item>ändra Bluetoothinställningar</item>
+        <item>dataförändring</item>
+        <item>sänd MMS</item>
+        <item>läs MMS</item>
+        <item>skriv MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Position</item>
+        <item>Position</item>
+        <item>Position</item>
+        <item>Vibrera</item>
+        <item>Läs kontakter</item>
+        <item>Redigera kontakter</item>
+        <item>Läs senaste samtal</item>
+        <item>Redigera senaste samtal</item>
+        <item>Läs kalender</item>
+        <item>Red kalender</item>
+        <item>Position</item>
+        <item>Skicka meddelanden</item>
+        <item>Position</item>
+        <item>Ring tel</item>
+        <item>Läs SMS</item>
+        <item>Skriv SMS</item>
+        <item>Ta emot sms</item>
+        <item>Ta emot sms</item>
+        <item>Ta emot MMS</item>
+        <item>Ta emot sms</item>
+        <item>Sänd SMS</item>
+        <item>Läs SMS</item>
+        <item>Skriv SMS</item>
+        <item>Redigera inställningar</item>
+        <item>Rita överst</item>
+        <item>Öppna meddelanden</item>
+        <item>Kamera</item>
+        <item>Spela in ljud</item>
+        <item>Spela ljud</item>
+        <item>Läs in Urklipp</item>
+        <item>Red Urklipp</item>
+        <item>Wi-Fi-ändring</item>
+        <item>Bluetoothändring</item>
+        <item>Ändra data</item>
+        <item>Sänd MMS</item>
+        <item>Läs MMS</item>
+        <item>Skapa MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Kort</item>
+        <item>Medium</item>
+        <item>Lång</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Aldrig</item>
+        <item>Endast för DRM-innehåll</item>
+        <item>Alltid</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Använd aldrig HDCP-kontroll</item>
+        <item>Använd endast HDCP-kontroll för DRM-innehåll</item>
+        <item>Använd alltid HDCP-kontroll</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Animering är av</item>
+        <item>Animeringsskala 0,5×</item>
+        <item>Animeringsskala 1×</item>
+        <item>Animeringsskala 1,5×</item>
+        <item>Animeringsskala 2×</item>
+        <item>Animeringsskala 5×</item>
+        <item>Animeringsskala 10×</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Animering är av</item>
+        <item>Animeringsskala 0,5×</item>
+        <item>Animeringsskala 1×</item>
+        <item>Animeringsskala 1,5×</item>
+        <item>Animeringsskala 2×</item>
+        <item>Animeringsskala 5×</item>
+        <item>Animeringsskala 10×</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Animering är av</item>
+        <item>Animeringsskala 0,5×</item>
+        <item>Animeringsskala 1×</item>
+        <item>Animeringsskala 1,5×</item>
+        <item>Animeringsskala 2×</item>
+        <item>Animeringsskala 5×</item>
+        <item>Animeringsskala 10×</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Inga</item>
+        <item>720 × 480 mdpi</item>
+        <item>1280×720 tvdpi</item>
+        <item>1920×1080 xhdpi</item>
+        <item>1280×720 tvdpi och 1920×1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Inga</item>
+        <item>Logcat</item>
+        <item>Systrace (grafik)</item>
+        <item>Anropa stacken vid glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Av</item>
+        <item>Rita icke-rektangulärt urklipp i blått</item>
+        <item>Mark testade ritkommandon i grönt</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Av</item>
+        <item>Visa som stapeldiagram</item>
+        <item>Visa som linjediagram</item>
+        <item>Kör dumpsys gfxinfo i adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Standard</item>
+        <item>Inga</item>
+        <item>Högst 1 process</item>
+        <item>Högst 2 processer</item>
+        <item>Högst 3 processer</item>
+        <item>Högst 4 processer</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN med i förväg delade nycklar</item>
+        <item>L2TP/IPSec VPN med certifikat</item>
+        <item>IPSec VPN med i förväg delade nycklar och Xauth-autentisering</item>
+        <item>IPSec VPN med certifikat och Xauth-autentisering</item>
+        <item>IPSec VPN med certifikat och hybridautentisering</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Bortkopplad</item>
+        <item>Öppnar VPN</item>
+        <item>Ansluter</item>
+        <item>Ansluten</item>
+        <item>Timeout</item>
+        <item>Misslyckades</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Fråga</item>
+        <item>Aldrig</item>
+        <item>Alltid</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 sekunder</item>
+        <item>1 minut</item>
+        <item>5 minuter</item>
+        <item>15 minuter</item>
+        <item>1 timme</item>
+        <item>2 timmar</item>
+        <item>Alltid på</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Endast 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Av</item>
+        <item>Endast nationell</item>
+        <item>Internationell</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

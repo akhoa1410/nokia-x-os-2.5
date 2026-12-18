@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">വയര്‍ലസ് ഡിസ്പ്ലേകള്‍ കണ്ടെത്താന്‍ WLAN-യില്‍ ബന്ധിപ്പിക്കുക</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN ക്രമീകരണങ്ങള്‍</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN ഓണാക്കുന്നു</string>
+    <string name="wifi_stopping">WLAN ഓഫാക്കുന്നു</string>
+    <string name="wifi_poor_network_detection_summary">ഒരു മികച്ച ഇന്‍റര്‍നെറ്റ് കണക്ഷന്‍ ഇല്ലെങ്കില്‍ WLAN നെറ്റ്‌വര്‍ക്ക് ഉപയോഗിക്കരുത്</string>
+    <string name="wifi_scan_always_available_summary">WLAN ഓഫായിരിക്കുമ്പോളും നെറ്റ്‌വര്‍ക്കുകള്‍ക്കായി തിരയാന്‍ ആപ്പുകളെ അനുവദിക്കുക</string>
+    <string name="wifi_scan_notify_text_location_on">സ്ഥാന കൃത്യത മെച്ചപ്പെടുത്താനും മറ്റ് ഉദ്ദേശ്യങ്ങൾക്കുമായി, WLAN ഓഫായിരിക്കുമ്പോൾ കൂടിയും സമീപ നെറ്റ്‌വർക്കുകൾക്കായി ചില ആപ്പുകൾ സ്കാൻ ചെയ്തേക്കാം. ഇത് സംഭവിക്കാൻ താൽപ്പര്യപ്പെടുന്നില്ലെങ്കിൽ, എല്ലായ്പ്പോഴും ലഭ്യമായ നൂതന > സ്കാനിംഗിലേക്ക് പോവുക.</string>
+    <string name="wifi_scan_notify_text_location_off">WLAN ഓഫായിരിക്കുമ്പോള്‍ കൂടി അടുത്തുള്ള നെറ്റ്‌വര്‍ക്കുകള്‍ക്കായി ആപ്പുകള്‍ നോക്കിയേക്കാം. ഇത് സംഭവിക്കേണ്ടെങ്കില്‍, നൂതനം എന്നതിലേക്ക് പോവുക.</string>
+    <string name="wifi_setting_sleep_policy_title">നിഷ്ക്രിയ വേളയില്‍ WLAN ഓണാക്കി സൂക്ഷിക്കുക</string>
+    <string name="wifi_suspend_optimizations_summary">WLAN-ല്‍ ബന്ധിപ്പിക്കുമ്പോള്‍ ബാറ്ററി ലാഭിക്കുക</string>
+    <string name="wifi_access_points">WLAN നെറ്റ്‍വര്‍ക്കുകള്‍</string>
+    <string name="wifi_menu_p2p">WLAN ഡയറക്റ്റ്</string>
+    <string name="wifi_menu_connect">WLAN-ല്‍ ബന്ധിപ്പിക്കുക</string>
+    <string name="wifi_empty_list_wifi_off">ലഭ്യമായ നെറ്റ്‌വര്‍ക്കുകള്‍ കാണാന്‍ WLAN ഓണാക്കുക</string>
+    <string name="wifi_empty_list_wifi_on">WLAN നെറ്റ്‌വർക്കുകള്‍ക്കായി തിരയുന്നു…</string>
+    <string name="wifi_empty_list_user_restricted">WLAN നെറ്റ്‌വര്‍ക്ക് ചിട്ടപ്പെടുത്താന്‍ നിങ്ങള്‍ക്ക് അനുമതിയില്ല.</string>
+    <string name="wifi_wps_onstart_pbc">നിങ്ങളുടെ റൂട്ടറില്‍ WLAN പരിരക്ഷിത സെറ്റപ്പ് ബട്ടണ്‍ അമര്‍ത്തുക. ഇത് WPS എന്ന് അറിയപ്പെടാം അല്ലെങ്കില്‍ ഈ ചിഹ്നം അടങ്ങിയേക്കാം:</string>
+    <string name="wifi_wps_onstart_pin">നിങ്ങളുടെ %1$s WLAN റൂട്ടറില്‍ PIN നല്‍കുക. സെറ്റപ്പ് പൂര്‍ത്തിയാകാന്‍ രണ്ട് മിനിറ്റ് വരെ എടുക്കും.</string>
+    <string name="wifi_wps_connected">WLAN നെറ്റ്‌വർക്ക് %s-ൽ ബന്ധിപ്പിച്ചു</string>
+    <string name="wifi_scan_always_turnon_message">"ബാറ്ററി കൃത്യതയ്ക്കായി, %1$s WLAN ൽ ബന്ധിപ്പിക്കാത്തപ്പോൾ കൂടിയും നിങ്ങളുടെ സ്ഥാനം തിരയാൻ താൽപ്പര്യപ്പെടുന്നു.
+
+ഇത് ശരിയാണോ?"</string>
+    <string name="wifi_skipped_message">ഒരു WLAN കണക്ഷന്‍ കൂടാതെയുള്ള ഫോണ്‍ ക്രമീകരിക്കല്‍ ഉയര്‍ന്ന ഡാറ്റ നിരക്കുകളിലേക്ക് നയിക്കാം</string>
+    <string name="wifi_setting_frequency_band_title">WLAN ഫ്രീക്വന്‍സി ബാന്‍ഡ്</string>
+    <string name="wifi_p2p_settings_title">WLAN ഡയറക്റ്റ്</string>
+    <string name="wifi_p2p_cancel_connect_message">WLAN ഡയറക്റ്റ് ഉപയോഗിച്ച് %1$s-മായി ബന്ധിപ്പിക്കേണ്ടെ?</string>
+    <string name="wifi_tether_checkbox_text">പോര്‍ട്ടബിള്‍ WLAN ഹോട്ട്‌സ്പോട്ട്</string>
+    <string name="wifi_tether_configure_ap_text">WLAN സജ്ജീകരിക്കുക</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s പോര്‍ട്ടബിള്‍ WLAN ഹോട്ട്‌സ്പോട്ട്</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN ഹോട്ട്സ്പോട്ട്</string>
+    <string name="status_wifi_mac_address">WLAN MAC വിലാസം</string>
+    <string name="location_network_based">WLAN യും മൊബൈല്‍ നെറ്റ്‌വര്‍ക്കും</string>
+    <string name="location_neighborhood_level">WLAN -യും HERE നല്‍കുന്ന നെറ്റ്‌വര്‍ക്ക് സ്ഥാന സേവനവും ഉപയോഗിക്കാന്‍ ആപ്പുകളെ അനുവദിക്കുക</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN പ്രവര്‍ത്തിക്കുന്നത്:</string>
+    <string name="battery_desc_wifi">WLAN വഴി ഉപയോഗിച്ച ബാറ്ററി</string>
+    <string name="battery_sugg_wifi">ഉപയോഗിക്കാത്തപ്പോള്‍ അല്ലെങ്കില്‍ നെറ്റ്‌വര്‍ക്ക് ലഭ്യമല്ലാത്തപ്പോള്‍ WLAN ഓഫാക്കുക</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">ആപ്പ് ഡാറ്റ, WLAN രഹസ്യകോഡുകൾ, മറ്റ് ക്രമീകരണങ്ങൾ എന്നിവ ബാഹ്യ സെർവറുകളിലേക്ക് ബാക്കപ്പെടുക്കുക</string>
+    <string name="backup_erase_dialog_message">WLAN രഹസ്യവാക്കുകൾ, ബുക്ക്‌മാർക്കുകൾ, മറ്റ് ക്രമീകരണങ്ങൾ, ആപ്പ് ഡാറ്റ എന്നിവയുടെ ബാക്കപ്പ് നിർത്തുകയും ഒപ്പം ബാഹ്യ സെർവറുകളിലെ എല്ലാ പകർപ്പുകളും മായ്ക്കുകയും ചെയ്യണോ?</string>
+    <string name="wifi_setup_title">WLAN സജ്ജീകരിക്കുക</string>
+    <string name="wifi_setup_eap_not_supported">സെറ്റപ്പ് വേളയിൽ EAP WLAN കണക്ഷൻ കോൺഫിഗർ ചെയ്യാനാകില്ല. സെറ്റപ്പിനു ശേഷം, ക്രമീകരണങ്ങൾ > വയർലസും നെറ്റ്‌വർക്കുകളും എന്നതിൽ അത് ചെയ്യാനാകും.</string>
+    <string name="wifi_setup_description_connected">തുടരുന്നതിന് അടുത്തത് അല്ലെങ്കില്‍ ഒരു വ്യത്യസ്ത WLAN നെറ്റ്‌വര്‍ക്കില്‍ ബന്ധിക്കാന്‍ പിന്നിലേക്ക് ടാപ്പുചെയ്യുക</string>
+    <string name="data_usage_menu_show_wifi">WLAN ഡാറ്റ ഉപയോഗം കാണിക്കുക</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">പശ്ചാത്തല മൊബൈല്‍ ഡാറ്റ വിലക്കുകയും, ഒരു WLAN നെറ്റ്‌വ. ബന്ധിപ്പിക്കാതെയുമിരുന്നാല്‍ ചില ആപ്പ്സും സേവനങ്ങളും പ്രവര്‍ത്തിക്കുകയില്ല.</string>
+    <string name="data_usage_restrict_background_multiuser">"പശ്ചാത്തല മൊബൈല്‍ ഡാറ്റ നിങ്ങള്‍ വിലക്കുകയാണെങ്കില്‍, ഒരു WLAN നെറ്റ്‌വര്‍ക്കില്‍ ബന്ധിപ്പിക്കാത്ത പക്ഷം ചില ആപ്പ്സും സേവനങ്ങളും പ്രവര്‍ത്തിക്കില്ല.
+
+ഈ ക്രമീകരണം ഈ ഫോണിലെ എല്ലാ ഉപയോക്താക്കളെയും ബാധിക്കും."</string>
+    <string name="data_usage_metered_body">മൊബൈല്‍ ഹോട്ട്സ്പോട്ടുകളായ WLAN നെറ്റ്‍വര്‍ക്കു. തെരഞ്ഞെ. പശ്ചാത്ത. പ്രവര്‍ത്തി. ആപ്പു. ഈ നെറ്റ്‍വര്‍ക്കു. നിയന്ത്രിക്കപ്പെ. വലിയ ഫയലു. ഡൗ. ചെയ്യു. ആപ്പു. ഈ കണക്ഷ. ഉപയോഗി. മു. നിങ്ങ. അറി. ലഭി.</string>
+    <string name="data_usage_metered_wifi">WLAN നെറ്റ്‍വര്‍ക്കുകള്‍</string>
+    <string name="data_usage_metered_wifi_disabled">ഒരു മൊബൈല്‍ ഹോട്ട്സ്പോട്ട് തെരഞ്ഞെടുക്കാം, WLAN ഓണാക്കുക.</string>
+    <string name="restriction_wifi_config_title">WLAN-യും മൊബൈലും</string>
+    <string name="restriction_wifi_config_summary">WLAN-യിലും മൊബൈല്‍ ക്രമീകരണങ്ങളിലും മാറ്റങ്ങള്‍ അനുവദിക്കുക</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN ഉപയോഗം മറയ്ക്കുക</string>
+    <string name="data_usage_menu_show_wifi_show">WLAN ഡാറ്റ ഉപയോഗം കാണിക്കുക</string>
+    <string name="mobile_data_switch_summary">WLAN ഇല്ലാത്ത. നിങ്ങളുടെ സിമ്മുക. ഒന്ന് ഉപയോ. ഓണ്‍ലൈനില്‍ പോവുക</string>
+</resources>

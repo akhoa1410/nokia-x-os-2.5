@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Simsiz displeýleri tapmak üçin WLAN-a birigiň</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN sazlamlary</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN açylýar</string>
+    <string name="wifi_stopping">WLAN ýapylýar</string>
+    <string name="wifi_poor_network_detection_summary">Gowy internet birikmesi ýok bolsa, WLAN toruny ulanmaň</string>
+    <string name="wifi_scan_always_available_summary">Goýmalaryň, WLAN ýapyk bolsa-da, torlary gözlemegine rugsat berýär</string>
+    <string name="wifi_scan_notify_text_location_on">Ýerleşiş takyklygyny gowulandyrmak we başga maksatlar üçin, WLAN bolsa-da, käbir goýmalar golaýdaky torlary gözläp biler. Eger muny islemeseňiz, Giňişleýin > Gözlemek hemişe elýeterli menýusyna baryň.</string>
+    <string name="wifi_scan_notify_text_location_off">WLAN ýapyk bolsa-da, goýmalar golaýdan ulgam gözläp bilýär. Muny islemeseňiz, Giňişleýin-e gidiň.</string>
+    <string name="wifi_setting_sleep_policy_title">Uky wagtynda WLAN-y açyk sakla</string>
+    <string name="wifi_suspend_optimizations_summary">WLAN-a birigeňde zarýady tygşytla</string>
+    <string name="wifi_access_points">WLAN torlary</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">WLAN-a birik</string>
+    <string name="wifi_empty_list_wifi_off">Elýeterli torlary görmek üçin WLAN-y aç</string>
+    <string name="wifi_empty_list_wifi_on">WLAN torlary gözlenilýär…</string>
+    <string name="wifi_empty_list_user_restricted">WLAN toruny üýtgetmäge rugsadyň ýok.</string>
+    <string name="wifi_wps_onstart_pbc">Ugurlaýjyda WLAN goragly gurnaw düwmesine basyň. Onuň ady WPS bolup biler ýa-da içinde şu nyşan bardyr:</string>
+    <string name="wifi_wps_onstart_pin">WLAN ugurlaýjyňyzda PIN-i %1$s giriziň. Gurnaw üçin iki minut çemesi wagt gerek bolar.</string>
+    <string name="wifi_wps_connected">%s WLAN toruna birikdi</string>
+    <string name="wifi_scan_always_turnon_message">"Has gowy takyklyk üçin, %1$s siziň ýeriňizi WLAN-a birikmedik wagtyňyz hem gözlemek isleýär.
+
+Siz razymy?"</string>
+    <string name="wifi_skipped_message">Telefonyňy WLAN-syz gurnasaň ep-esli maglumat çykdajysy bolup biler</string>
+    <string name="wifi_setting_frequency_band_title">WLAN ýygylyk zolagy</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">WLAN Direct arkaly %1$s bilen birikmeýärmi?</string>
+    <string name="wifi_tether_checkbox_text">Göçme WLAN gyzgyn nokady</string>
+    <string name="wifi_tether_configure_ap_text">WLAN gyzgyn nokadyny belle</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s göçme WLAN gyzgyn nokady</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN gyzgyn nokady</string>
+    <string name="status_wifi_mac_address">WLAN MAC salgysy</string>
+    <string name="location_network_based">WLAN we ykjam tor</string>
+    <string name="location_neighborhood_level">Goýmalaryň HERE tarapyndan üpjün edilýän WLAN-y we tor orunlamasyny ulanmagyna rugsat berýär.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN işläp dur</string>
+    <string name="battery_desc_wifi">WLAN tarapyndan ulanylan batareýa</string>
+    <string name="battery_sugg_wifi">Ulanmaýan wagtyňyz ýa-da tor elýetersiz wagty WLAN-y ýapyň</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Goýma maglumatyny, WLAN parollaryny we beýleki sazlamalary daşarky serwerlere ätiýaçlaň</string>
+    <string name="backup_erase_dialog_message">Özüňize degişli WLAN parollaryny, bellikleri, beýleki sazlamalary ätiýaçlamagy duruzmalymy we daşarky serwerlerdäki ähli nusgalaryny ýoklamalymy?</string>
+    <string name="wifi_setup_title">WLAN gurnawy</string>
+    <string name="wifi_setup_eap_not_supported">Gurnaw wagty EAP WLAN birikmesini düzüp bolmaýar. Ony gurnawdan soň düzüp bolýar: Sazlamalar>Simsiz &amp; torlar.</string>
+    <string name="wifi_setup_description_connected">Dowam üçin Indiki, başga WLAN toruna birikmek üçin Yza düwmesine basyň</string>
+    <string name="data_usage_menu_show_wifi">WLAN maglumat ulanyşyny görkez</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Fondaky öýjükli maglumaty ýapsaňyz, käbir goýmalar we hyzmatlar WLAN toruna birikmeseňiz işlemez.</string>
+    <string name="data_usage_restrict_background_multiuser">"Fondaky öýjükli maglumaty ýapsaňyz, käbir goýmalar we hyzmatlar WLAN toruna birikmeseňiz işlemez.
+
+Bu sazlaýjy şu telefondaky ähli ulanyjylara täsir edýär."</string>
+    <string name="data_usage_metered_body">Ykjam gyzgyn nokat WLAN torlaryny saýlaň. Fonda işleýän goýmalaryň ol torlary ulanmagy çäklendirilen bolmagy mümkin, goýmalar şol birikmeler arkaly uly faýllary göçürip aljak bolanda size-de habarnama gelip biler.</string>
+    <string name="data_usage_metered_wifi">WLAN torlary</string>
+    <string name="data_usage_metered_wifi_disabled">Ykjam gyzgyn nokat saýlamak üçin, WLAN-y açyň.</string>
+    <string name="restriction_wifi_config_title">WLAN we ykjam</string>
+    <string name="restriction_wifi_config_summary">WLAN-da we ykjam sazlamalarda üýtgetmelere rugsat ber</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN ulanylyşyny gizle</string>
+    <string name="data_usage_menu_show_wifi_show">WLAN maglumat ulanyşyny görkez</string>
+    <string name="mobile_data_switch_summary">WLAN elýeterli däl wagty, bir SIM kartaňyz bilen onlaýn boluň</string>
+</resources>

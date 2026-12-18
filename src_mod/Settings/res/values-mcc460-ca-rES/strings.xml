@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">"Connecta't a la WLAN per trobar pantalles sense fils"</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Configuració WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">"S'està activant la WLAN"</string>
+    <string name="wifi_stopping">Desactivant la WLAN</string>
+    <string name="wifi_poor_network_detection_summary">No utilitzis cap xarxa WLAN tret que tingui una bona connexió a Internet</string>
+    <string name="wifi_scan_always_available_summary">Deixa que aplic. cerquin xarxes, encara que WLAN estigui desact.</string>
+    <string name="wifi_scan_notify_text_location_on">Per millorar la precisió de la ubicació i per a altres finalitats, algunes aplicacions poden cercar xarxes properes, fins i tot quan la WLAN està desconnectada. Si no vols que això passi, vés a Avançada > Cerca sempre disponible.</string>
+    <string name="wifi_scan_notify_text_location_off">Pot ser que les aplicacions cerquin xarxes properes encara que la WLAN estigui desact. Si no vols que passi això, vés a Config. avançada.</string>
+    <string name="wifi_setting_sleep_policy_title">Mantén la WLAN activada quan la pantalla es desactivi</string>
+    <string name="wifi_suspend_optimizations_summary">Estalvia bateria quan estiguis connectat a la WLAN</string>
+    <string name="wifi_access_points">Xarxes WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">"Connecta't a la WLAN"</string>
+    <string name="wifi_empty_list_wifi_off">Activa la WLAN per veure les xarxes disponibles</string>
+    <string name="wifi_empty_list_wifi_on">"S'estan cercant xarxes WLAN…"</string>
+    <string name="wifi_empty_list_user_restricted">No tens permís per editar la xarxa WLAN.</string>
+    <string name="wifi_wps_onstart_pbc">"Prem el botó WLAN Protected Setup del encaminador. Pot ser que s'anomeni WPS o que contingui aquest símbol:"</string>
+    <string name="wifi_wps_onstart_pin">Escriu el PIN %1$s al teu encaminador WLAN. La configuració pot trigar fins a dos minuts.</string>
+    <string name="wifi_wps_connected">Connectat a la xarxa WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"Per millorar la precisió, %1$s vol cercar la teva ubicació encara que no estiguis connectat a la WLAN.
+
+Hi estàs d'acord?"</string>
+    <string name="wifi_skipped_message">Configurar el telèfon sense connexió WLAN pot comportar càrrecs de dades importants</string>
+    <string name="wifi_setting_frequency_band_title">Banda de freqüència WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">No connectis amb %1$s mitjançant WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Zona WLAN portàtil</string>
+    <string name="wifi_tether_configure_ap_text">Configura la zona WLAN</string>
+    <string name="wifi_tether_configure_subtext">Zona WLAN portàtil %1$s %2$s</string>
+    <string name="wifi_tether_configure_ssid_default">Zona WLAN</string>
+    <string name="status_wifi_mac_address">Adreça MAC WLAN</string>
+    <string name="location_network_based">Xarxa mòbil i WLAN</string>
+    <string name="location_neighborhood_level">Deixa que les apl. utilitzin el servei de posicion. de la xarxa i WLAN proporc. per HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN en execució</string>
+    <string name="battery_desc_wifi">Bateria usada per WLAN</string>
+    <string name="battery_sugg_wifi">"Desactiva la WLAN quan no l'utilitzis o quan no hi hagi cap xarxa disponible"</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">"Fes còpia de seguretat de dades d'aplicacions, contrasenyes de WLAN i altres configuracions als servidors externs"</string>
+    <string name="backup_erase_dialog_message">"Vols deixar de fer còpies de seguretat de les contrasenyes de WLAN, de les adreces d'interès, d'altres configuracions i de les dades d'aplicacions, a més d'esborrar totes les còpies del servidors externs?"</string>
+    <string name="wifi_setup_title">Configuració de WLAN</string>
+    <string name="wifi_setup_eap_not_supported">"No pots configurar connexions WLAN EAP durant la configuració. Podràs fer-ho quan s'acabi de configurar a Configuració > Xarxes i xarxes sense fils."</string>
+    <string name="wifi_setup_description_connected">Toca Següent per continuar o Enrere per connectar-te a una altra xarxa WLAN</string>
+    <string name="data_usage_menu_show_wifi">Mostra ús de dades de WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Si restringeixes les dades de mòbil en segon pla, pot ser que algunes aplicacions i serveis no func. si no estàs conn. a una xarxa WLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"Si restringeixes les dades de mòbil en segon pla, algunes aplicacions i serveis no funcionaran si no estàs connectat a la xarxa WLAN.
+
+Aquesta configuració afecta a tots els usuaris d'aquest telèfon."</string>
+    <string name="data_usage_metered_body">"Selecciona xarxes WLAN que siguin zones mòbils. Es pot restringir l'ús d'aquestes xarxes quan funcionen en segon pla i rebre una notificació abans que les aplicacions que utilitzen aquestes connexions descarreguin fitxers grans."</string>
+    <string name="data_usage_metered_wifi">Xarxes WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Per seleccionar una zona mòbil, activa la WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN i mòbil</string>
+    <string name="restriction_wifi_config_summary">Permet canvis a la configuració de WLAN i de dades mòbils</string>
+    <string name="data_usage_menu_show_wifi_hide">"Amaga l'ús de WLAN"</string>
+    <string name="data_usage_menu_show_wifi_show">Mostra ús de dades de WLAN</string>
+    <string name="mobile_data_switch_summary">"Connecta't mitjançant una de les targetes SIM quan no hi hagi WLAN disponibles"</string>
+</resources>

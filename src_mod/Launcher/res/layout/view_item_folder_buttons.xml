@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="0.0px" android:layout_height="0.0px"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="bottom|left|center" android:id="@id/button_size" android:visibility="gone" android:layout_width="@dimen/app_button_area_size" android:layout_height="@dimen/app_button_area_size">
+        <ImageView android:layout_gravity="bottom|left|center" android:id="@id/button_size_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/myspace_large_btn" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="top|right|center" android:id="@id/button_close" android:visibility="gone" android:layout_width="@dimen/app_button_area_size" android:layout_height="@dimen/app_button_area_size">
+        <ImageView android:layout_gravity="top|right|center" android:id="@id/button_close_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/myspace_delete_btn" />
+    </FrameLayout>
+</FrameLayout>

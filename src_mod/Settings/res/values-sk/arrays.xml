@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="timezone_filters">
+        <item>Amerika</item>
+        <item>Európa</item>
+        <item>Afrika</item>
+        <item>Ázia</item>
+        <item>Austrália</item>
+        <item>Tichomorie</item>
+        <item>Všetko</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 sekúnd</item>
+        <item>30 sekúnd</item>
+        <item>1 min</item>
+        <item>2 min</item>
+        <item>5 min</item>
+        <item>10 min</item>
+        <item>30 min</item>
+    </string-array>
+    <string-array name="dream_timeout_entries">
+        <item>Nikdy</item>
+        <item>15 sekúnd</item>
+        <item>30 sekúnd</item>
+        <item>1 minúta</item>
+        <item>2 minúty</item>
+        <item>5 minút</item>
+        <item>10 minút</item>
+        <item>30 minút</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Ihneď</item>
+        <item>5 s</item>
+        <item>15 sekúnd</item>
+        <item>30 sekúnd</item>
+        <item>1 min</item>
+        <item>2 min</item>
+        <item>5 min</item>
+        <item>10 min</item>
+        <item>30 min</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Malé</item>
+        <item>Normálne</item>
+        <item>Veľké</item>
+        <item>Veľmi veľký</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Veľmi pomalé</item>
+        <item>Pomaly</item>
+        <item>Normálne</item>
+        <item>Rýchlo</item>
+        <item>Rýchlejšie</item>
+        <item>Veľmi rýchlo</item>
+        <item>Rýchlo</item>
+        <item>Veľmi rýchlo</item>
+        <item>Najrýchlejšie</item>
+    </string-array>
+    <string-array name="tts_pitch_entries">
+        <item>Veľmi nízka</item>
+        <item>Nízka</item>
+        <item>Normálna</item>
+        <item>Vysoká</item>
+        <item>Veľmi vysoká</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Hľadá</item>
+        <item>Pripája sa</item>
+        <item>Prihlasuje sa</item>
+        <item>Hľadá sa adresa IP</item>
+        <item>Pripojené</item>
+        <item>Pozastavená</item>
+        <item>Odpája sa</item>
+        <item>Odpojená</item>
+        <item>Neúspešné</item>
+        <item>Blokované</item>
+        <item>Slabé spojenie</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Hľadá</item>
+        <item>Pripája sa k sieti %1$s…</item>
+        <item>Prihlasuje sa k sieti %1$s…</item>
+        <item>Hľadá sa IP adresa siete %1$s…</item>
+        <item>Pripojené k sieti %1$s</item>
+        <item>Pozastavená</item>
+        <item>Odpája sa od siete %1$s…</item>
+        <item>Odpojená</item>
+        <item>Neúspešné</item>
+        <item>Blokované</item>
+        <item>Slabé spojenie</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_wps_setup">
+        <item>Stlačenie tlačidla</item>
+        <item>Kód PIN zo zdieľaného zariad.</item>
+        <item>Kód PIN zo zariadenia</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Pripojené</item>
+        <item>Pozvané</item>
+        <item>Neúspešné</item>
+        <item>Online</item>
+        <item>Mimo rozsahu</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 min</item>
+        <item>5 min</item>
+        <item>1 h</item>
+        <item>Nikdy</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Slabé</item>
+        <item>Dobrá</item>
+        <item>Dobré</item>
+        <item>Výborne</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Vždy</item>
+        <item>Iba pri nabíjaní</item>
+        <item>Nikdy (zvyšuje využitie dát)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Vždy</item>
+        <item>Iba pri nabíjaní</item>
+        <item>Nikdy</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Auto</item>
+        <item>Iba 5 GHz</item>
+        <item>Iba 2,4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Čas používania</item>
+        <item>Počet spustení</item>
+        <item>Názov aplikácie</item>
+    </string-array>
+    <string-array name="wifi_eap_entries">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Žiadne</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Žiadne</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Statické</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Žiadne</item>
+        <item>Manuálne</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Vypnuté</item>
+        <item>Hlásenie</item>
+        <item>Vibrovať</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Žiadne</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP alebo CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Neurčené</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>None</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Pamäť telefónu</item>
+        <item>Pamäťová karta</item>
+        <item>Rozhodnutie systému</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Povolené</item>
+        <item>Ignorované</item>
+        <item>Vždy žiadať</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Poloha</item>
+        <item>Osobné</item>
+        <item>Správy</item>
+        <item>Telefón</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>zistenie približnej polohy</item>
+        <item>presná poloha</item>
+        <item>GPS</item>
+        <item>vibrovanie</item>
+        <item>čítanie kontaktov</item>
+        <item>upraviť kontakty</item>
+        <item>Čítať denník hovorov</item>
+        <item>Úprava posledných hovorov</item>
+        <item>čítanie kalendára</item>
+        <item>zmena kalendárov a udalostí</item>
+        <item>Hľadať siete Wi-Fi</item>
+        <item>upozornenie</item>
+        <item>prehľadanie mobilných sietí</item>
+        <item>volanie na telefón</item>
+        <item>čítanie textových správ</item>
+        <item>písanie textových správ</item>
+        <item>príjem textových správ</item>
+        <item>prijímanie tiesňových správ</item>
+        <item>príjem správ MMS</item>
+        <item>prijímanie správ WAP push</item>
+        <item>posielanie textových správ</item>
+        <item>čítanie správ ICC SMS</item>
+        <item>písanie správ ICC SMS</item>
+        <item>úprava nastavení</item>
+        <item>nakresliť hore</item>
+        <item>prístup k hláseniam</item>
+        <item>Fotoaparát</item>
+        <item>nahrávať zvuk</item>
+        <item>prehratie zvuku</item>
+        <item>čítanie schránky</item>
+        <item>upraviť schránku</item>
+        <item>zmena sietí Wi-Fi</item>
+        <item>zmena nastavení Bluetooth</item>
+        <item>zmena dát</item>
+        <item>posielanie správ MMS</item>
+        <item>čítanie správ MMS</item>
+        <item>písanie správ MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Poloha</item>
+        <item>Poloha</item>
+        <item>Poloha</item>
+        <item>Vibrovať</item>
+        <item>Čítanie kontaktov</item>
+        <item>Upraviť kontakty</item>
+        <item>Čítať posledné hovory</item>
+        <item>Úprava posledných hovorov</item>
+        <item>Čítať kalendár</item>
+        <item>Upraviť kalendár</item>
+        <item>Poloha</item>
+        <item>Poslať hlásenia</item>
+        <item>Poloha</item>
+        <item>Volať na telefón</item>
+        <item>Čítať textové správy</item>
+        <item>Písať textové správy</item>
+        <item>Príjem textových správ</item>
+        <item>Príjem textových správ</item>
+        <item>Prijať MMS</item>
+        <item>Príjem textových správ</item>
+        <item>Poslať SMS</item>
+        <item>Čítať textové správy</item>
+        <item>Písať textové správy</item>
+        <item>Upraviť nastavenia</item>
+        <item>Nakresliť hore</item>
+        <item>Prístup k hláseniam</item>
+        <item>Fotoaparát</item>
+        <item>Nahrať zvuk</item>
+        <item>Prehrať zvuk</item>
+        <item>Čítať schránku</item>
+        <item>Upraviť schránku</item>
+        <item>Zmena Wi-Fi</item>
+        <item>Zmena Bluetooth</item>
+        <item>Zmena dát</item>
+        <item>Poslať MMS</item>
+        <item>Čítať MMS</item>
+        <item>Vytvoriť MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Krátke</item>
+        <item>Stredné</item>
+        <item>Dlhé</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Nikdy</item>
+        <item>Iba pre obsah s ochranou DRM</item>
+        <item>Vždy</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Nikdy nepoužívať HDCP kontrolu</item>
+        <item>Kontrolu HDCP použite iba pre obsah DRM</item>
+        <item>Vždy použiť kontrolu HDCP</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Animácia je vypnutá</item>
+        <item>Miera animácie .5 x</item>
+        <item>Miera animácie 1 x</item>
+        <item>Miera animácie 1,5 x</item>
+        <item>Miera animácie 2 x</item>
+        <item>Miera animácie 5 x</item>
+        <item>Miera animácie 10 x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Animácia je vypnutá</item>
+        <item>Miera animácie .5 x</item>
+        <item>Miera animácie 1 x</item>
+        <item>Miera animácie 1,5 x</item>
+        <item>Miera animácie 2 x</item>
+        <item>Miera animácie 5 x</item>
+        <item>Miera animácie 10 x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Animácia je vypnutá</item>
+        <item>Miera animácie .5 x</item>
+        <item>Miera animácie 1 x</item>
+        <item>Miera animácie 1,5 x</item>
+        <item>Miera animácie 2 x</item>
+        <item>Miera animácie 5 x</item>
+        <item>Miera animácie 10 x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Žiadne</item>
+        <item>720 x 480 mdpi</item>
+        <item>1280 x 720 tvdpi</item>
+        <item>1920 x 1080 xhdpi</item>
+        <item>1280 x 720 tvdpi a 1920 x 1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Žiadne</item>
+        <item>Logcat</item>
+        <item>Systrace (grafika)</item>
+        <item>Zásobník volaní na glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Vypnuté</item>
+        <item>Nakreslite modrou oblasť klipu v tvare inom ako obdĺžnik</item>
+        <item>Zelenou označiť testované príkazy na kreslenie</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Vypnuté</item>
+        <item>Zobraziť ako pruhový graf</item>
+        <item>Zobraziť ako čiarový graf</item>
+        <item>Spustiť dumpsys gfxinfo v adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Štandardné</item>
+        <item>Žiadne</item>
+        <item>Najviac 1 proces</item>
+        <item>Najviac 2 procesy</item>
+        <item>Najviac 3 procesy</item>
+        <item>Najviac 4 procesy</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN s vopred zdieľanými kľúčmi</item>
+        <item>L2TP/IPSec VPN s certifikátmi</item>
+        <item>IPSec VPN s vopred zdieľanými kľúčmi a autentifikáciou Xauth</item>
+        <item>IPSec VPN s certifikátmi a autentifikáciou Xauth</item>
+        <item>IPSec VPN s certifikátmi a hybridnou autentifikáciou</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Odpojená</item>
+        <item>Inicializuje sa sieť VPN</item>
+        <item>Pripája sa</item>
+        <item>Pripojené</item>
+        <item>Časový limit</item>
+        <item>Neúspešné</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Žiadať</item>
+        <item>Nikdy</item>
+        <item>Vždy</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 sekúnd</item>
+        <item>1 min</item>
+        <item>5 min</item>
+        <item>15 min</item>
+        <item>1 h</item>
+        <item>2 h</item>
+        <item>Vždy zapnuté</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Iba siete 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Vypnuté</item>
+        <item>Iba národné</item>
+        <item>Medzinárodné</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

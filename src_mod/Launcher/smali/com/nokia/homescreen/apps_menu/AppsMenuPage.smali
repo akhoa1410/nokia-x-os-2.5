@@ -528,13 +528,22 @@
 .end method
 
 .method public onResume()V
-    .locals 0
+    .locals 1
 
     .prologue
     .line 160
     invoke-super {p0}, Landroid/support/v4/app/Fragment;->onResume()V
 
+    iget-object v0, p0, Lcom/nokia/homescreen/apps_menu/AppsMenuPage;->mMenuGrid:Lcom/nokia/homescreen/apps_menu/FolderView;
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lcom/nokia/homescreen/apps_menu/AppsMenuPage;->mMenuGrid:Lcom/nokia/homescreen/apps_menu/FolderView;
+
+    invoke-virtual {v0}, Lcom/nokia/homescreen/apps_menu/FolderView;->reloadGridConfig()V
+
     .line 162
+    :cond_0
     return-void
 .end method
 

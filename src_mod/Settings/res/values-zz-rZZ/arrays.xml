@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="timezone_filters">
+        <item>Åḿęґϊċă</item>
+        <item>Єΰґόρę</item>
+        <item>Åƒґϊċă</item>
+        <item>Åšϊă</item>
+        <item>Åΰšтґăĺϊă</item>
+        <item>ρăċϊƒϊċ</item>
+        <item>Åĺĺ</item>
+    </string-array>
+    <string-array name="date_format_values">
+        <item></item>
+        <item>ḾḾ-ďď-ỳỳỳỳ</item>
+        <item>ďď-ḾḾ-ỳỳỳỳ</item>
+        <item>ỳỳỳỳ-ḾḾ-ďď</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 šęċόиďš</item>
+        <item>30 šęċόиďš</item>
+        <item>1 ḿϊиΰтę</item>
+        <item>2 ḿϊиΰтęš</item>
+        <item>5 ḿϊиΰтęš</item>
+        <item>10 ḿϊиΰтęš</item>
+        <item>30 ḿϊиΰтęš</item>
+    </string-array>
+    <string-array name="screen_timeout_values">
+        <item>15000</item>
+        <item>30000</item>
+        <item>60000</item>
+        <item>120000</item>
+        <item>300000</item>
+        <item>600000</item>
+        <item>1800000</item>
+    </string-array>
+    <string-array name="dream_timeout_entries">
+        <item>ŃęVęґ</item>
+        <item>15 šęċόиďš</item>
+        <item>30 šęċόиďš</item>
+        <item>1 ḿϊиΰтę</item>
+        <item>2 ḿϊиΰтęš</item>
+        <item>5 ḿϊиΰтęš</item>
+        <item>10 ḿϊиΰтęš</item>
+        <item>30 ḿϊиΰтęš</item>
+    </string-array>
+    <string-array name="dream_timeout_values">
+        <item>0</item>
+        <item>15000</item>
+        <item>30000</item>
+        <item>60000</item>
+        <item>120000</item>
+        <item>300000</item>
+        <item>600000</item>
+        <item>1800000</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Їḿḿęďϊăтęĺỳ</item>
+        <item>5 šęċόиďš</item>
+        <item>15 šęċόиďš</item>
+        <item>30 šęċόиďš</item>
+        <item>1 ḿϊиΰтę</item>
+        <item>2 ḿϊиΰтęš</item>
+        <item>5 ḿϊиΰтęš</item>
+        <item>10 ḿϊиΰтęš</item>
+        <item>30 ḿϊиΰтęš</item>
+    </string-array>
+    <string-array name="lock_after_timeout_values">
+        <item>0</item>
+        <item>5000</item>
+        <item>15000</item>
+        <item>30000</item>
+        <item>60000</item>
+        <item>120000</item>
+        <item>300000</item>
+        <item>600000</item>
+        <item>1800000</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Șḿăĺĺ</item>
+        <item>Ńόґḿăĺ</item>
+        <item>Łăґĝę</item>
+        <item>νęґỳ ĺăґĝę</item>
+    </string-array>
+    <string-array name="entryvalues_font_size">
+        <item>0.85</item>
+        <item>1.0</item>
+        <item>1.15</item>
+        <item>1.30</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>νęґỳ šĺόẅ</item>
+        <item>Șĺόẅ</item>
+        <item>Ńόґḿăĺ</item>
+        <item>Γăšт</item>
+        <item>Γăšтęґ</item>
+        <item>νęґỳ ƒăšт</item>
+        <item>Яăρϊď</item>
+        <item>νęґỳ ґăρϊď</item>
+        <item>Γăšтęšт</item>
+    </string-array>
+    <string-array name="tts_rate_values">
+        <item>60</item>
+        <item>80</item>
+        <item>100</item>
+        <item>150</item>
+        <item>200</item>
+        <item>250</item>
+        <item>300</item>
+        <item>350</item>
+        <item>400</item>
+    </string-array>
+    <string-array name="tts_pitch_entries">
+        <item>νęґỳ ĺόẅ</item>
+        <item>Łόẅ</item>
+        <item>Ńόґḿăĺ</item>
+        <item>Ħϊĝћ</item>
+        <item>νęґỳ ћϊĝћ</item>
+    </string-array>
+    <string-array name="tts_pitch_values">
+        <item>50</item>
+        <item>80</item>
+        <item>100</item>
+        <item>120</item>
+        <item>150</item>
+    </string-array>
+    <string-array name="tts_demo_strings">
+        <item>Ŧћϊš ϊš ăи ęхăḿρĺę όƒ šρęęċћ šỳитћęšϊš ϊи Єиĝĺϊšћ.</item>
+        <item>νόϊċϊ ΰи éċћăитϊĺĺόи ďę šỳитћèšę Vόċăĺę ęи ƒґăиçăϊš.</item>
+        <item>Đϊęš ϊšт ęϊи βęϊšρϊęĺ ƒüґ Șρґăċћšỳитћęšę ϊи Đęΰтšċћ.</item>
+        <item>qΰęšтό è ΰи ęšęḿρϊό ďϊ šϊитęšϊ Vόċăĺę ϊи ϊтăĺϊăиό.</item>
+        <item>Єšтę ęš ΰи ęĵęḿρĺό ďę šíитęšϊš ďę Vόź ęи ęšρăñόĺ.</item>
+    </string-array>
+    <string-array name="tts_demo_string_langs">
+        <item>ęиĝ</item>
+        <item>ƒґă</item>
+        <item>ďęΰ</item>
+        <item>ϊтă</item>
+        <item>šρă</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Șęăґċћϊиĝ</item>
+        <item>Ĉόииęċтϊиĝ</item>
+        <item>Șϊĝиϊиĝ ϊи</item>
+        <item>Γϊиďϊиĝ Їρ ăďďґęšš</item>
+        <item>Ĉόииęċтęď</item>
+        <item>Șΰšρęиďęď</item>
+        <item>Đϊšċόииęċтϊиĝ</item>
+        <item>Đϊšċόииęċтęď</item>
+        <item>Ũиšΰċċęššƒΰĺ</item>
+        <item>βĺόċĸęď</item>
+        <item>ρόόґ ċόииęċтϊόи</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Șęăґċћϊиĝ</item>
+        <item>Ĉόииęċтϊиĝ тό %1$s…</item>
+        <item>Șϊĝиϊиĝ ϊи тό %1$s…</item>
+        <item>Γϊиďϊиĝ Їρ ăďďґęšš ƒґόḿ %1$s…</item>
+        <item>Ĉόииęċтęď тό %1$s</item>
+        <item>Șΰšρęиďęď</item>
+        <item>Đϊšċόииęċтϊиĝ ƒґόḿ %1$s…</item>
+        <item>Đϊšċόииęċтęď</item>
+        <item>Ũиšΰċċęššƒΰĺ</item>
+        <item>βĺόċĸęď</item>
+        <item>ρόόґ ċόииęċтϊόи</item>
+    </string-array>
+    <string-array name="wifi_security">
+        <item>@string/wifi_security_none</item>
+        <item>@string/wifi_security_wep</item>
+        <item>@string/wifi_security_psk_generic</item>
+        <item>@string/wifi_security_eap</item>
+        <item>ẄÅρЇ ρȘĶ</item>
+        <item>ẄÅρЇ ĈЄЯŦ</item>
+    </string-array>
+    <string-array name="wifi_security_no_eap">
+        <item>@string/wifi_security_none</item>
+        <item>@string/wifi_security_wep</item>
+        <item>@string/wifi_security_psk_generic</item>
+        <item>ẄÅρЇ ρȘĶ</item>
+        <item>ẄÅρЇ ĈЄЯŦ</item>
+    </string-array>
+    <string-array name="wifi_ap_security">
+        <item>@string/wifi_security_none</item>
+        <item>@string/wifi_security_wpa</item>
+        <item>@string/wifi_security_wpa2</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>ρЄÅρ</item>
+        <item>ŦŁȘ</item>
+        <item>ŦŦŁȘ</item>
+        <item>ρẄĐ</item>
+        <item>ȘЇḾ</item>
+        <item>ÅĶÅ</item>
+    </string-array>
+    <string-array name="wifi_p2p_wps_setup">
+        <item>ρΰšћ τΰттόи</item>
+        <item>ρЇŃ ƒґόḿ ρęęґ ďęVϊċę</item>
+        <item>ρЇŃ ƒґόḿ тћϊš ďęVϊċę</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Ĉόииęċтęď</item>
+        <item>ЇиVϊтęď</item>
+        <item>Ũиšΰċċęššƒΰĺ</item>
+        <item>ÅVăϊĺăτĺę</item>
+        <item>Θΰт όƒ ґăиĝę</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 ḿϊиΰтęš</item>
+        <item>5 ḿϊиΰтęš</item>
+        <item>1 ћόΰґ</item>
+        <item>ŃęVęґ</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>ρόόґ</item>
+        <item>Γăϊґ</item>
+        <item>Ğόόď</item>
+        <item>Єхċęĺĺęит</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Åĺẅăỳš</item>
+        <item>Θиĺỳ ẅћęи ċћăґĝϊиĝ</item>
+        <item>ŃęVęґ (ϊиċґęăšęš ďăтă ΰšę)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Åĺẅăỳš</item>
+        <item>Θиĺỳ ẅћęи ċћăґĝϊиĝ</item>
+        <item>ŃęVęґ</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_values">
+        <item>2</item>
+        <item>1</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Åΰтό</item>
+        <item>5 ĞĦź όиĺỳ</item>
+        <item>2.4 ĞĦź όиĺỳ</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Ũšăĝę тϊḿę</item>
+        <item>Łăΰиċћ ċόΰит</item>
+        <item>Åρρ иăḿę</item>
+    </string-array>
+    <string-array name="wifi_eap_entries">
+        <item>ρЄÅρ</item>
+        <item>ŦŁȘ</item>
+        <item>ŦŦŁȘ</item>
+        <item>ρẄĐ</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Ńόиę</item>
+        <item>ḾȘĈĦÅρν2</item>
+        <item>ĞŦĈ</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Ńόиę</item>
+        <item>ρÅρ</item>
+        <item>ḾȘĈĦÅρ</item>
+        <item>ḾȘĈĦÅρν2</item>
+        <item>ĞŦĈ</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>ĐĦĈρ</item>
+        <item>Șтăтϊċ</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Ńόиę</item>
+        <item>Ḿăиΰăĺ</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Θƒƒ</item>
+        <item>Åĺęґт</item>
+        <item>νϊτґăтę</item>
+    </string-array>
+    <string-array name="emergency_tone_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="special_locale_codes">
+        <item>źћ_ĈŃ</item>
+        <item>źћ_ŦẄ</item>
+    </string-array>
+    <string-array name="special_locale_names">
+        <item>中文 (简体)</item>
+        <item>中文 (繁體)</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Ńόиę</item>
+        <item>ρÅρ</item>
+        <item>ĈĦÅρ</item>
+        <item>ρÅρ όґ ĈĦÅρ</item>
+    </string-array>
+    <string-array name="apn_auth_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>ЇρV4</item>
+        <item>ЇρV6</item>
+        <item>ЇρV4/ЇρV6</item>
+    </string-array>
+    <string-array name="apn_protocol_values">
+        <item>Їρ</item>
+        <item>Їρν6</item>
+        <item>Їρν4ν6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>ŁŦЄ</item>
+        <item>ęĦЯρĐ</item>
+        <item>Ũиšρęċϊƒϊęď</item>
+    </string-array>
+    <string-array name="bearer_values">
+        <item>14</item>
+        <item>13</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>Ńόиę</item>
+        <item>ȘρŃ</item>
+        <item>ЇḾȘЇ</item>
+        <item>ĞЇĐ</item>
+    </string-array>
+    <string-array name="mvno_type_values">
+        <item></item>
+        <item>šρи</item>
+        <item>ϊḿšϊ</item>
+        <item>ĝϊď</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>ρћόиę ḿęḿόґỳ</item>
+        <item>Ḿęḿόґỳ ċăґď</item>
+        <item>Łęт тћę šỳšтęḿ ďęċϊďę</item>
+    </string-array>
+    <string-array name="app_install_location_values">
+        <item>ďęVϊċę</item>
+        <item>šďċăґď</item>
+        <item>ăΰтό</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Åĺĺόẅęď</item>
+        <item>Їĝиόґęď</item>
+        <item>Åĺẅăỳš ăšĸ</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Łόċăтϊόи</item>
+        <item>ρęґšόиăĺ</item>
+        <item>Ḿęššăĝϊиĝ</item>
+        <item>ρћόиę</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>ƒϊиď ỳόΰґ ăρρґόхϊḿăтę ĺόċăтϊόи</item>
+        <item>ęхăċт ĺόċăтϊόи</item>
+        <item>ĞρȘ</item>
+        <item>Vϊτґăтę</item>
+        <item>ґęăď ċόитăċтš</item>
+        <item>ęďϊт ċόитăċтš</item>
+        <item>Яęăď ċăĺĺ ĺόĝ</item>
+        <item>Єďϊт ґęċęит ċăĺĺš</item>
+        <item>ґęăď ċăĺęиďăґ</item>
+        <item>ċћăиĝę ċăĺęиďăґš ăиď ęVęитš</item>
+        <item>Șęăґċћ ƒόґ Ẅϊ-Γϊ иęтẅόґĸš</item>
+        <item>иόтϊƒϊċăтϊόи</item>
+        <item>ċęĺĺ šċăи</item>
+        <item>ċăĺĺ ρћόиę</item>
+        <item>ґęăď тęхт ḿęššăĝęš</item>
+        <item>ẅґϊтę тęхт ḿęššăĝęš</item>
+        <item>ґęċęϊVę тęхт ḿęššăĝęš</item>
+        <item>ґęċęϊVę ęḿęґĝęиċỳ ḿęššăĝęš</item>
+        <item>ґęċęϊVę ḾḾȘ</item>
+        <item>ґęċęϊVę ẄÅρ ρΰšћ</item>
+        <item>šęиď тęхт ḿęššăĝęš</item>
+        <item>ґęăď ЇĈĈ ȘḾȘ</item>
+        <item>ẅґϊтę ЇĈĈ ȘḾȘ</item>
+        <item>ęďϊт šęттϊиĝš</item>
+        <item>ďґăẅ όи тόρ</item>
+        <item>ăċċęšš иόтϊƒϊċăтϊόиš</item>
+        <item>Ĉăḿęґă</item>
+        <item>ґęċόґď ăΰďϊό</item>
+        <item>ρĺăỳ ăΰďϊό</item>
+        <item>ґęăď ċĺϊρτόăґď</item>
+        <item>ęďϊт ċĺϊρτόăґď</item>
+        <item>ċћăиĝę Ẅϊ-Γϊ иęтẅόґĸš</item>
+        <item>ċћăиĝę βĺΰęтόόтћ šęттϊиĝš</item>
+        <item>ďăтă ċћăиĝę</item>
+        <item>šęиď ḾḾȘ</item>
+        <item>ґęăď ḾḾȘ</item>
+        <item>ẅґϊтę ḾḾȘ</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Łόċăтϊόи</item>
+        <item>Łόċăтϊόи</item>
+        <item>Łόċăтϊόи</item>
+        <item>νϊτґăтę</item>
+        <item>Яęăď ċόитăċтš</item>
+        <item>Єďϊт ċόитăċтš</item>
+        <item>Яęăď ґęċęит ċăĺĺš</item>
+        <item>Єďϊт ґęċęит ċăĺĺš</item>
+        <item>Яęăď ċăĺęиďăґ</item>
+        <item>Єďϊт ċăĺęиďăґ</item>
+        <item>Łόċăтϊόи</item>
+        <item>Șęиď иόтϊƒϊċăтϊόиš</item>
+        <item>Łόċăтϊόи</item>
+        <item>Ĉăĺĺ ρћόиę</item>
+        <item>Яęăď тęхт ḿęššăĝęš</item>
+        <item>Ẅґϊтę тęхт ḿęššăĝęš</item>
+        <item>ЯęċęϊVę тęхт ḿęššăĝęš</item>
+        <item>ЯęċęϊVę тęхт ḿęššăĝęš</item>
+        <item>ЯęċęϊVę ḾḾȘ</item>
+        <item>ЯęċęϊVę тęхт ḿęššăĝęš</item>
+        <item>Șęиď ȘḾȘ</item>
+        <item>Яęăď тęхт ḿęššăĝęš</item>
+        <item>Ẅґϊтę тęхт ḿęššăĝęš</item>
+        <item>Єďϊт šęттϊиĝš</item>
+        <item>Đґăẅ όи тόρ</item>
+        <item>Åċċęšš иόтϊƒϊċăтϊόиš</item>
+        <item>Ĉăḿęґă</item>
+        <item>Яęċόґď ăΰďϊό</item>
+        <item>ρĺăỳ ăΰďϊό</item>
+        <item>Яęăď ċĺϊρτόăґď</item>
+        <item>Єďϊт ċĺϊρτόăґď</item>
+        <item>Ẅϊ-Γϊ ċћăиĝę</item>
+        <item>βĺΰęтόόтћ ċћăиĝę</item>
+        <item>Đăтă ċћăиĝę</item>
+        <item>Șęиď ḾḾȘ</item>
+        <item>Яęăď ḾḾȘ</item>
+        <item>Ĉґęăтę ḾḾȘ</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Șћόґт</item>
+        <item>Ḿęďϊΰḿ</item>
+        <item>Łόиĝ</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_values">
+        <item>500</item>
+        <item>1000</item>
+        <item>1500</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>ŃęVęґ</item>
+        <item>Θиĺỳ ƒόґ ĐЯḾ ċόитęит</item>
+        <item>Åĺẅăỳš</item>
+    </string-array>
+    <string-array name="hdcp_checking_values">
+        <item>иęVęґ</item>
+        <item>ďґḿ-όиĺỳ</item>
+        <item>ăĺẅăỳš</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>ŃęVęґ ΰšę ĦĐĈρ ċћęċĸϊиĝ</item>
+        <item>Ũšę ĦĐĈρ ċћęċĸϊиĝ ƒόґ ĐЯḾ ċόитęит όиĺỳ</item>
+        <item>Åĺẅăỳš ΰšę ĦĐĈρ ċћęċĸϊиĝ</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Åиϊḿăтϊόи ϊš όƒƒ</item>
+        <item>Åиϊḿăтϊόи šċăĺę .5х</item>
+        <item>Åиϊḿăтϊόи šċăĺę 1х</item>
+        <item>Åиϊḿăтϊόи šċăĺę 1.5х</item>
+        <item>Åиϊḿăтϊόи šċăĺę 2х</item>
+        <item>Åиϊḿăтϊόи šċăĺę 5х</item>
+        <item>Åиϊḿăтϊόи šċăĺę 10х</item>
+    </string-array>
+    <string-array name="window_animation_scale_values">
+        <item>0</item>
+        <item>.5</item>
+        <item>1</item>
+        <item>1.5</item>
+        <item>2</item>
+        <item>5</item>
+        <item>10</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Åиϊḿăтϊόи ϊš όƒƒ</item>
+        <item>Åиϊḿăтϊόи šċăĺę .5х</item>
+        <item>Åиϊḿăтϊόи šċăĺę 1х</item>
+        <item>Åиϊḿăтϊόи šċăĺę 1.5х</item>
+        <item>Åиϊḿăтϊόи šċăĺę 2х</item>
+        <item>Åиϊḿăтϊόи šċăĺę 5х</item>
+        <item>Åиϊḿăтϊόи šċăĺę 10х</item>
+    </string-array>
+    <string-array name="transition_animation_scale_values">
+        <item>0</item>
+        <item>.5</item>
+        <item>1</item>
+        <item>1.5</item>
+        <item>2</item>
+        <item>5</item>
+        <item>10</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Åиϊḿăтϊόи ϊš όƒƒ</item>
+        <item>Åиϊḿăтϊόи šċăĺę .5х</item>
+        <item>Åиϊḿăтϊόи šċăĺę 1х</item>
+        <item>Åиϊḿăтϊόи šċăĺę 1.5х</item>
+        <item>Åиϊḿăтϊόи šċăĺę 2х</item>
+        <item>Åиϊḿăтϊόи šċăĺę 5х</item>
+        <item>Åиϊḿăтϊόи šċăĺę 10х</item>
+    </string-array>
+    <string-array name="animator_duration_scale_values">
+        <item>0</item>
+        <item>.5</item>
+        <item>1</item>
+        <item>1.5</item>
+        <item>2</item>
+        <item>5</item>
+        <item>10</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Ńόиę</item>
+        <item>720х480 ḿďρϊ</item>
+        <item>1280х720 тVďρϊ</item>
+        <item>1920х1080 хћďρϊ</item>
+        <item>1280х720 тVďρϊ ăиď 1920х1080 хћďρϊ</item>
+    </string-array>
+    <string-array name="overlay_display_devices_values">
+        <item></item>
+        <item>720х480/160</item>
+        <item>1280х720/213</item>
+        <item>1920х1080/320</item>
+        <item>1280х720/213;1920х1080/320</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Ńόиę</item>
+        <item>Łόĝċăт</item>
+        <item>Șỳšтґăċę (Ğґăρћϊċš)</item>
+        <item>Ĉăĺĺ šтăċĸ όи ĝĺĞęтЄґґόґ</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_values">
+        <item>0</item>
+        <item>1</item>
+        <item>šỳšтґăċę</item>
+        <item>ęґґόґ</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Θƒƒ</item>
+        <item>Đґăẅ иόи-ґęċтăиĝΰĺăґ ċĺϊρ ґęĝϊόи ϊи τĺΰę</item>
+        <item>Ħϊĝћĺϊĝћт тęšтęď ďґăẅϊиĝ ċόḿḿăиďš ϊи ĝґęęи</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_values">
+        <item>ћϊďę</item>
+        <item>ґęĝϊόи</item>
+        <item>ћϊĝћĺϊĝћт</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Θƒƒ</item>
+        <item>Șћόẅ ăš τăґ ċћăґт</item>
+        <item>Șћόẅ ăš ĺϊиę ĝґăρћ</item>
+        <item>Яΰи ďΰḿρšỳš ĝƒхϊиƒό ϊи ăďτ šћęĺĺ</item>
+    </string-array>
+    <string-array name="track_frame_time_values">
+        <item>ƒăĺšę</item>
+        <item>Vϊšΰăĺ_τăґš</item>
+        <item>Vϊšΰăĺ_ĺϊиęš</item>
+        <item>тґΰę</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Șтăиďăґď</item>
+        <item>Ńόиę</item>
+        <item>Åт ḿόšт 1 ρґόċęšš</item>
+        <item>Åт ḿόšт 2 ρґόċęššęš</item>
+        <item>Åт ḿόšт 3 ρґόċęššęš</item>
+        <item>Åт ḿόšт 4 ρґόċęššęš</item>
+    </string-array>
+    <string-array name="app_process_limit_values">
+        <item>-1</item>
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </string-array>
+    <string-array name="vpn_types">
+        <item>ρρŦρ</item>
+        <item>Ł2Ŧρ/ЇρȘęċ ρȘĶ</item>
+        <item>Ł2Ŧρ/ЇρȘęċ ЯȘÅ</item>
+        <item>ЇρȘęċ ×ăΰтћ ρȘĶ</item>
+        <item>ЇρȘęċ ×ăΰтћ ЯȘÅ</item>
+        <item>ЇρȘęċ Ħỳτґϊď ЯȘÅ</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>ρρŦρ νρŃ</item>
+        <item>Ł2Ŧρ/ЇρȘęċ νρŃ ẅϊтћ ρґę-šћăґęď ĸęỳš</item>
+        <item>Ł2Ŧρ/ЇρȘęċ νρŃ ẅϊтћ ċęґтϊƒϊċăтęš</item>
+        <item>ЇρȘęċ νρŃ ẅϊтћ ρґę-šћăґęď ĸęỳš ăиď ×ăΰтћ ăΰтћęитϊċăтϊόи</item>
+        <item>ЇρȘęċ νρŃ ẅϊтћ ċęґтϊƒϊċăтęš ăиď ×ăΰтћ ăΰтћęитϊċăтϊόи</item>
+        <item>ЇρȘęċ νρŃ ẅϊтћ ċęґтϊƒϊċăтęš ăиď ћỳτґϊď ăΰтћęитϊċăтϊόи</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Đϊšċόииęċтęď</item>
+        <item>Θρęиϊиĝ νρŃ</item>
+        <item>Ĉόииęċтϊиĝ</item>
+        <item>Ĉόииęċтęď</item>
+        <item>Ŧϊḿęόΰт</item>
+        <item>Ũиšΰċċęššƒΰĺ</item>
+    </string-array>
+    <string-array name="user_content_ratings_entries">
+        <item>Åšċęиďęď τęϊиĝ</item>
+        <item>Ħΰḿăи</item>
+        <item>Ńęăиďęґтћăĺ</item>
+        <item>Ĉћϊḿρ</item>
+        <item>Ḿόиĸęỳ</item>
+    </string-array>
+    <string-array name="user_content_ratings_values">
+        <item>5</item>
+        <item>4</item>
+        <item>3</item>
+        <item>2</item>
+        <item>1</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Åšĸ</item>
+        <item>ŃęVęґ</item>
+        <item>Åĺẅăỳš</item>
+    </string-array>
+    <string-array name="config_productNames">
+        <item>ЯḾ-1013</item>
+        <item>ЯḾ-1014</item>
+        <item>ЯḾ-1015</item>
+        <item>ЯḾ-1016</item>
+        <item>ЯḾ-1031</item>
+        <item>ЯḾ-1032</item>
+        <item>ЯḾ-1033</item>
+        <item>ЯḾ-1034</item>
+        <item>ЯḾ-1068</item>
+        <item>ЯḾ-1069</item>
+        <item>ЯḾ-1070</item>
+        <item>ЯḾ-1071</item>
+        <item>ЯḾ-1079</item>
+    </string-array>
+    <string-array name="config_maxSarIcnirp">
+        <item>0.81</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+    </string-array>
+    <string-array name="config_maxSarIndia">
+        <item>1.39</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+        <item>@string/unknown</item>
+    </string-array>
+    <string-array name="input_method_selector_titles">
+        <item>@string/input_method_selector_show_automatically_title</item>
+        <item>@string/input_method_selector_always_show_title</item>
+        <item>@string/input_method_selector_always_hide_title</item>
+    </string-array>
+    <string-array name="input_method_selector_values">
+        <item>@string/input_method_selector_show_automatically_value</item>
+        <item>@string/input_method_selector_always_show_value</item>
+        <item>@string/input_method_selector_always_hide_value</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Åΰтόḿăтϊċăĺĺỳ ċόииęċт</item>
+        <item>Ḿăиΰăĺĺỳ ċόииęċт</item>
+        <item>Åĺẅăỳš ăšĸ</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 šęċόиďš</item>
+        <item>1 ḿϊиΰтę</item>
+        <item>5 ḿϊиΰтęš</item>
+        <item>15 ḿϊиΰтęš</item>
+        <item>1 ћόΰґ</item>
+        <item>2 ћόΰґš</item>
+        <item>Åĺẅăỳš όи</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>ĞȘḾ/ẄĈĐḾÅ</item>
+        <item>3Ğ όиĺỳ</item>
+        <item>ĞȘḾ</item>
+    </string-array>
+    <string-array name="network_mode_values">
+        <item>0</item>
+        <item>2</item>
+        <item>1</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>ẄĈĐḾÅ ρґęƒęґґęď</item>
+        <item>ĞȘḾ όиĺỳ</item>
+        <item>ẄĈĐḾÅ όиĺỳ</item>
+        <item>ĞȘḾ ăΰтό (ρЯŁ)</item>
+        <item>ĈĐḾÅ ăΰтό (ρЯŁ)</item>
+        <item>ĈĐḾÅ όиĺỳ</item>
+        <item>ЄVĐό όиĺỳ</item>
+        <item>ĞȘḾ/ĈĐḾÅ ăΰтό (ρЯŁ)</item>
+        <item>ŁŦЄ/ĈĐḾÅ/ЄVĐό</item>
+        <item>ŁŦЄ/ĞȘḾ/ẄĈĐḾÅ</item>
+        <item>Ğĺότăĺ</item>
+        <item>ŁŦЄ όиĺỳ</item>
+        <item>ŁŦЄ/ẄĈĐḾÅ</item>
+        <item>Ũиĸиόẅи</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Θƒƒ</item>
+        <item>Ńăтϊόиăĺ όиĺỳ</item>
+        <item>Їитęґиăтϊόиăĺ</item>
+    </string-array>
+    <string-array name="roaming_mode_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Åΰтόḿăтϊċăĺĺỳ ċόииęċт</item>
+        <item>Ḿăиΰăĺĺỳ ċόииęċт</item>
+        <item>Åĺẅăỳš ăšĸ</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="wifi_security_only_wapi_cert_entries">
+        <item>ẄÅρЇ ĈЄЯŦ</item>
+    </string-array>
+    <string-array name="wifi_sim_slot_entries">
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="wifi_wapi_key_type">
+        <item>ẄÅρЇ ÅȘĈЇЇ</item>
+        <item>ẄÅρЇ ћęхăďęċϊḿăĺ</item>
+    </string-array>
+</resources>

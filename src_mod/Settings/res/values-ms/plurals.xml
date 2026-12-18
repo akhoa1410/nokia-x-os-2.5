@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Anda kini %1$d langkah daripada menjadi pemaju</item>
+        <item quantity="one">Anda sekarang %1$d langkah daripada menjadi pemaju</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">K/lln anda mesti ada paling kurang %d huruf</item>
+        <item quantity="one">Kata lln msti ada paling kurang 1 huruf</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Kata lln mesti ada paling kurang %d aksara huruf kecil</item>
+        <item quantity="one">Kata lln mesti ada paling kurng 1 aksara huruf kecil</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Kata lln anda msti ada plg kurang %d huruf besar</item>
+        <item quantity="one">Kata lln anda msti ada plg kurang 1 huruf besar</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Kata lluan msti ada paling kurng %d nombor</item>
+        <item quantity="one">Kata lluan msti ada paling kurng 1 nombor</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Kata laluan anda mst ada paling kurang %d aksara khas</item>
+        <item quantity="one">Kata laluan anda mst ada paling kurang 1 aksara khas</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Kata laluan anda mst ada paling kurang %d aksara bukan huruf</item>
+        <item quantity="one">Kata laluan t/boleh huruf semuanya</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d apl blh baca pemberitahuan</item>
+        <item quantity="one">%d apl boleh baca pberitahuan</item>
+    </plurals>
+</resources>

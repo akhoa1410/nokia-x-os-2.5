@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">వైర్లెస్ ప్రదర్శనలు కనుగొనడానికి, WLAN తో కనెక్ట్ చేయండి</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN సెట్టింగులు</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN ఆన్ చేస్తోంది</string>
+    <string name="wifi_stopping">WLAN ఆఫ్ చేస్తోంది</string>
+    <string name="wifi_poor_network_detection_summary">దానికి ఒక మంచి ఇంటర్నెట్ కనెక్షన్ ఉంటే గాని WLAN నెట్‌వర్క్‌ ఉపయోగించవద్దు</string>
+    <string name="wifi_scan_always_available_summary">WLAN ఆఫ్లో ఉన్నప్పుడు కూడా, అప్లికేషన్‌లను నెట్‌వర్క్‌ల కోసం వెతకనీయండి</string>
+    <string name="wifi_scan_notify_text_location_on">లొకేషన్ ఖచ్చితత్వం మరియు ఇతర ప్రయోజనాల కోసం, WLAN అఫ్లో ఉన్నా సరే, కొన్ని అప్లికేషన్లు దగ్గరలో ఉన్న నెట్‌వర్క్‌ల కోసం స్కాన్ చేయవచ్చు. మీకు ఇది జరగడం ఇష్టం లేకపోతే, అధునాతనకు వెళ్లండి > స్కానింగ్ ఎప్పుడు అందుబాటులో ఉంది.</string>
+    <string name="wifi_scan_notify_text_location_off">WLAN ఆఫ్లో ఉన్నప్పుడు కూడా అప్లికేషన్లు దగ్గరలో ఉన్న నెట్‌వర్క్ల కోసం వెతకవవచ్చు. మీకు ఇలా జరగడం ఇష్టం లేకపోతే, అధునాతనకు వెళ్లండి.</string>
+    <string name="wifi_setting_sleep_policy_title">నిద్రపోతున్నప్పుడు WLAN ఆన్లో ఉంచు</string>
+    <string name="wifi_suspend_optimizations_summary">మీరు WLAN తో కనెక్ట్ అయినప్పుడు బ్యాటరీ ఆదా చేయండి</string>
+    <string name="wifi_access_points">WLAN నెట్‌వర్క్‌లు</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">WLAN తో కనెక్ట్ చెయ్యి</string>
+    <string name="wifi_empty_list_wifi_off">అందుబాటులో ఉన్న నెట్‌వర్క్‌లు చూడడానికి WLAN ఆన్ చేయండి</string>
+    <string name="wifi_empty_list_wifi_on">WLAN నెట్‌వర్క్‌ల కోసం వెతుకుతుంది…</string>
+    <string name="wifi_empty_list_user_restricted">WLAN నెట్‌వర్క్‌ ఎడిట్ చేయడానికి మీకు అనుమతి లేదు.</string>
+    <string name="wifi_wps_onstart_pbc">మీ రౌటర్లో WLAN సురక్షిత సెటప్ నొక్కండి. అది WPS అనబడవచ్చు లేదా దానిలో ఈ చిహ్నం ఉండవచ్చు:</string>
+    <string name="wifi_wps_onstart_pin">మీ WLAN రౌటర్లో పిన్ %1$s ఎంటర్ చెయ్యండి. ఈ సెట్ అప్ పూర్తి చేయడానికి రెండు నిమిషాల వరకు పట్టవచ్చు.</string>
+    <string name="wifi_wps_connected">WLAN నెట్‌వర్క్‌తో కనెక్ట్ అయింది %s</string>
+    <string name="wifi_scan_always_turnon_message">"మరింత ఖచ్చితత్వం కోసం, %1$s మీరు WLAN కు కనెక్ట్ అయి లేకపోయినా సరే, మీ లొకేషన్ కోసం వెతకాలని అనుకుంటుంది
+
+ఇది ఫరవాలేదా?"</string>
+    <string name="wifi_skipped_message">WLAN కనెక్షన్ లేకుండా మీ ఫోన్ సెటప్ చేయడం వలన చెప్పుకోతగ్గ డాటా ఛార్జీలు అవ్వచ్చు</string>
+    <string name="wifi_setting_frequency_band_title">WLAN ఫ్రీక్వెన్సీ బ్యాండ్</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">%1$s తో WLAN Direct ఉపయోగించి కనెక్ట్ చేయవద్దా?</string>
+    <string name="wifi_tether_checkbox_text">పోర్టబుల్ WLAN హాట్‌స్పాట్</string>
+    <string name="wifi_tether_configure_ap_text">WLAN హాట్‌స్పాట్ సెట్ అప్ చెయ్యి</string>
+    <string name="wifi_tether_configure_subtext">%1$s%2$s పోర్టబుల్ WLAN హాట్‌స్పాట్‌</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN హాట్‌స్పాట్</string>
+    <string name="status_wifi_mac_address">WLAN MAC చిరునామా</string>
+    <string name="location_network_based">WLAN మరియు మొబైల్ నెట్‌వర్క్</string>
+    <string name="location_neighborhood_level">అప్లికేషన్లను HERE ద్వారా అందించబడిన WLAN మరియు నెట్‌వర్క్ స్థానం సేవను ఉపయోగించనిస్తుంది.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN అమలు అవుతోంది</string>
+    <string name="battery_desc_wifi">WLAN ఉపయోగించిన బ్యాటరీ</string>
+    <string name="battery_sugg_wifi">మీరు ఉపయోగించని సమయంలో లేక నెట్‌వర్క్‌ అందుబాటులో లేని సమయంలో WLANను ఆఫ్ చెయ్యండి</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">అప్లికేషన్ డాటా, WLAN పాస్‌వర్డ్‌లు, మరియు ఇతర సెట్టింగులను బాహ్య సర్వర్లలో బ్యాక్అప్ చెయ్యండి</string>
+    <string name="backup_erase_dialog_message">మీ WLAN పాస్‌వర్డ్‌లు, బుక్‌మార్క్‌లు, ఇతర సెట్టింగులు, మరియు అప్లికేషన్ డాటా బ్యాక్అప్ చేయడం మానివేసి, బాహ్య సర్వర్లలో ఉన్న అన్ని కాపీలను చెరపాలా?</string>
+    <string name="wifi_setup_title">WLAN సెటప్</string>
+    <string name="wifi_setup_eap_not_supported">సెటప్ సమయంలో మీరు ఒక EAP WLAN కనెక్షన్ కన్ఫిగర్ చేయలేరు. సెటప్ తరువాత, మీరు దానిని సెట్టింగులలో చేయవచ్చు > వైర్లెస్ &amp; నెట్‌వర్క్‌లు.</string>
+    <string name="wifi_setup_description_connected">కొనసాగడానికి, తరువాత, లేక మరొక WLAN నెట్‌వర్క్‌తో కనెక్ట్ చేయడానికి వెనక్కి తట్టండి</string>
+    <string name="data_usage_menu_show_wifi">WLAN డాటా వాడుక చూపించు</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">మీరు మీ నేపధ్య మొబైల్ డాటాను పరిమితం చేస్తే, కొన్ని అప్లికేషన్లు మరియు సేవలు మీరు WLAN నెట్‌వర్క్ కనెక్ట్ అయితే తప్ప పనిచేయవు.</string>
+    <string name="data_usage_restrict_background_multiuser">"మీరు నేపధ్య మొబైల్ డాటా పరిమితిస్తే, మీరు WLAN నెట్‌వర్క్‌కు కనెక్ట్ అయి ఉంటే తప్ప, కొన్ని అప్లికేషన్లు మరియు సేవలు పనిచేయవు.
+
+ఈ ఫోన్ వినియోగదారులందరిని ఇది ప్రభావితం చేస్తుంది."</string>
+    <string name="data_usage_metered_body">మొబైల్ హాట్‌స్పాట్‌లు అయిన WLAN నెట్‌వర్క్‌లు ఎంచుకోండి. నేపధ్యంలో అమలు అవుతున్నప్పుడు, అప్లికేషన్లు ఈ నెట్‌వర్క్‌ను ఉపయోగించకుండా పరిమితించబడవచ్చు, మరియు అప్లికేషన్లు ఈ కనెక్షన్లు ఉపయోగించి పెద్ద ఫైళ్లను డౌన్‌లోడ్ చేసే ముందు మీరు నోటిఫికేషన్ అందుకోవచ్చు.</string>
+    <string name="data_usage_metered_wifi">WLAN నెట్‌వర్క్‌లు</string>
+    <string name="data_usage_metered_wifi_disabled">ఒక మొబైల్ హాట్‌స్పాట్ ఎంచుకోడానికి WLAN ఆన్ చేయండి.</string>
+    <string name="restriction_wifi_config_title">WLAN మరియు మొబైల్</string>
+    <string name="restriction_wifi_config_summary">WLAN మరియు మొబైల్ సెట్టింగులలో మార్పులు అనుమతించండి</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN వాడుక దాచిపెట్టు</string>
+    <string name="data_usage_menu_show_wifi_show">WLAN డాటా వాడుక చూపించు</string>
+    <string name="mobile_data_switch_summary">WLAN అందుబాటులో లేనప్పుడు, మీ SIMలలో ఒకదానిని ఉపయోగించి ఆన్‌లైన్లోకి వెళ్లండి</string>
+</resources>

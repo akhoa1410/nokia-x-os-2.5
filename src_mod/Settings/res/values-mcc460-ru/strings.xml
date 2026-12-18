@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Подключитесь к WLAN для поиска беспр. дисплеев</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Параметры WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Включение WLAN</string>
+    <string name="wifi_stopping">Выключение WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Использовать сеть WLAN только при хорошем подключении к Интернету</string>
+    <string name="wifi_scan_always_available_summary">Разрешить поиск сетей, даже если функция WLAN выключена</string>
+    <string name="wifi_scan_notify_text_location_on">Для повышения точности местоположения и в других целях некоторые приложения могут искать сети, даже если функция WLAN выключена. Отключить эту возможность можно в меню Доп. парам. > Поиск всегда включен.</string>
+    <string name="wifi_scan_notify_text_location_off">Приложения могут искать сети, даже если функция WLAN выключена. Изменить настройку можно в меню Доп. парам..</string>
+    <string name="wifi_setting_sleep_policy_title">Не выключать WLAN во время сна</string>
+    <string name="wifi_suspend_optimizations_summary">Экономить заряд при подключении к WLAN</string>
+    <string name="wifi_access_points">Сети WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Подключ. к WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Включить WLAN для поиска доступных сетей</string>
+    <string name="wifi_empty_list_wifi_on">Поиск сетей WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">Нет разрешения на изменение сети WLAN.</string>
+    <string name="wifi_wps_onstart_pbc">Нажмите кнопку WLAN Protected Setup на маршрутизаторе. Она может называться WPS или иметь этот символ:</string>
+    <string name="wifi_wps_onstart_pin">Введите PIN %1$s на маршрутизаторе WLAN. Настройка может занять до 2 минут.</string>
+    <string name="wifi_wps_connected">Подключено к сети WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"Для повышения точности %1$s хочет выполнять поиск вашего местоположения, даже когда нет подключения WLAN.
+
+Разрешить?"</string>
+    <string name="wifi_skipped_message">Настройка телефона без подключения WLAN может привести к большим расходам на трафик</string>
+    <string name="wifi_setting_frequency_band_title">Частотный диапазон WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Не подключаться к %1$s с помощью WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Портативная точка доступа WLAN</string>
+    <string name="wifi_tether_configure_ap_text">Настроить точку доступа WLAN</string>
+    <string name="wifi_tether_configure_subtext">Портативная точка доступа WLAN %1$s %2$s</string>
+    <string name="wifi_tether_configure_ssid_default">Точка дост. WLAN</string>
+    <string name="status_wifi_mac_address">MAC-адрес WLAN</string>
+    <string name="location_network_based">WLAN и мобильная сеть</string>
+    <string name="location_neighborhood_level">Разрешает использовать WLAN и службу определения местоположения HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN работает</string>
+    <string name="battery_desc_wifi">Расход бат. сетью WLAN</string>
+    <string name="battery_sugg_wifi">Выключайте функцию WLAN, если не используете ее или сеть недоступна</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Резервное копирование данных приложений, паролей WLAN и других параметров на внешние серверы</string>
+    <string name="backup_erase_dialog_message">Остановить резервное копирование паролей WLAN, закладок, других параметров и данных приложений на внешние серверы и удалить все копии?</string>
+    <string name="wifi_setup_title">Настройка WLAN</string>
+    <string name="wifi_setup_eap_not_supported">Невозможно настроить подключение WLAN EAP во время настройки. После настройки выберите Параметры > Беспроводные сети.</string>
+    <string name="wifi_setup_description_connected">Нажмите Далее, чтобы продолжить, или Назад, чтобы подключиться к другой сети WLAN</string>
+    <string name="data_usage_menu_show_wifi">Показать трафик WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Если ограничить фоновые мобильные данные, некоторые приложения и службы будут работать только при подключении к сети WLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"Если ограничить фоновые мобильные данные, некоторые приложения и службы будут работать только при подключении к сети WLAN.
+
+Это влияет на всех пользователей телефона."</string>
+    <string name="data_usage_metered_body">Выберите сети WLAN, являющиеся мобильными точками доступа. Приложениям может быть запрещено использовать эти сети в фоновом режиме. Вы можете получать уведомления, если необходимо использовать эти подключения для загрузки больших файлов.</string>
+    <string name="data_usage_metered_wifi">Сети WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Для выбора мобильной точки доступа включите WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN и мобильная сеть</string>
+    <string name="restriction_wifi_config_summary">Разрешить изменение параметров WLAN и мобильных данных</string>
+    <string name="data_usage_menu_show_wifi_hide">Скрыть трафик WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">Показать трафик WLAN</string>
+    <string name="mobile_data_switch_summary">Подключение к Интернету через SIM при отсутствии WLAN</string>
+</resources>

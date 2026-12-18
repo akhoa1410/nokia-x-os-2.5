@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>Metsotswana e 15</item>
+        <item>Metsotswana e 30</item>
+        <item>Motsotso o 1</item>
+        <item>Metsotso e 2</item>
+        <item>Metsotso e 5</item>
+        <item>Metsotso e 10</item>
+        <item>Metsotso e 30</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Hanghang</item>
+        <item>Metsn. e 5</item>
+        <item>Metsotswana e 15</item>
+        <item>Metsotswana e 30</item>
+        <item>Motsotso o 1</item>
+        <item>Metsotso e 2</item>
+        <item>Metsotso e 5</item>
+        <item>Metsotso e 10</item>
+        <item>Metsotso e 30</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Nyane</item>
+        <item>Ya tlwaelo</item>
+        <item>Kgolo</item>
+        <item>Kgolo haholo</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Butle haholo</item>
+        <item>Butle</item>
+        <item>Ya tlwaelo</item>
+        <item>Potlaka</item>
+        <item>Potlaka ho feta</item>
+        <item>Potlako e kgolo haholo</item>
+        <item>Potlako</item>
+        <item>Potlakohadi</item>
+        <item>E potlakileng ho fetisisa</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>E a batla</item>
+        <item>E a hokela</item>
+        <item>E saen. ho kena</item>
+        <item>E fumana aterese ya IP</item>
+        <item>Hoketse</item>
+        <item>E fanyehilwe</item>
+        <item>E a hakolla</item>
+        <item>Hakolotswe</item>
+        <item>Ha e a atleha</item>
+        <item>E thibilwe</item>
+        <item>Kgokelo e mpe</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>E a batla</item>
+        <item>E hokela ho %1$s…</item>
+        <item>E saenela %1$s…</item>
+        <item>E fumana aterese ya IP ho tswa %1$s…</item>
+        <item>E hoketse ho %1$s</item>
+        <item>E fanyehilwe</item>
+        <item>E hakolla ho %1$s…</item>
+        <item>Hakolotswe</item>
+        <item>Ha e a atleha</item>
+        <item>E thibilwe</item>
+        <item>Kgokelo e mpe</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Hoketse</item>
+        <item>Menngwe</item>
+        <item>Ha e a atleha</item>
+        <item>E a fuman.</item>
+        <item>Ha e fihelelehe</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>Metsotso e 2</item>
+        <item>Metsotso e 5</item>
+        <item>Hora e 1</item>
+        <item>Ho hang</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Mpe</item>
+        <item>E lekaneng</item>
+        <item>Ntle</item>
+        <item>E tswileng matsoho</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Kamehla</item>
+        <item>Ha e tjhaja feela</item>
+        <item>Ho hang (e eketsa tshebd. ya dat.)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Kamehla</item>
+        <item>Ha e tjhaja feela</item>
+        <item>Ho hang</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>E iketsang</item>
+        <item>5 GHz feela</item>
+        <item>2.4 GHz feela</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Nako ya tshebediso</item>
+        <item>Thakgol. palo</item>
+        <item>Lebi.la tshebd.</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Haeyo</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Haeyo</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>E eme</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Haeyo</item>
+        <item>E iketsets.</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Timme</item>
+        <item>Temoso</item>
+        <item>Thothometso</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Haeyo</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP kapa CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>E sa hlaloswang</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Memori ya fono</item>
+        <item>Karete ya memori</item>
+        <item>Dumella sistimi ho etsa qeto</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>E dumelletswe</item>
+        <item>Iphapanyeditswe</item>
+        <item>Botsa kamehla</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Tulo</item>
+        <item>Ya motho</item>
+        <item>Melaetsa</item>
+        <item>Fono</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>fumana kakanyo ya tulo ya hao</item>
+        <item>tulo e nepahetseng</item>
+        <item>GPS</item>
+        <item>thothometsa</item>
+        <item>bala mabitso</item>
+        <item>edita mabitso</item>
+        <item>Bala letoto</item>
+        <item>Edita di-call tsa moraorao</item>
+        <item>bala khalendara</item>
+        <item>fefola dikhalendara le diketsahalo</item>
+        <item>Batla dinetweke tsa Wi-Fi</item>
+        <item>tsebiso</item>
+        <item>skene sa sele</item>
+        <item>letsetsa fono</item>
+        <item>bala melaetsa ya mongolo</item>
+        <item>ngola melaetsa ya mongolo</item>
+        <item>amohela melaetsa ya mongolo</item>
+        <item>amohela melaetsa ya tshohanyetso</item>
+        <item>amohela MMS</item>
+        <item>amohela push ya WAP</item>
+        <item>romela melaetsa ya mongolo</item>
+        <item>bala SMS ya ICC</item>
+        <item>Ngola ICC SMS</item>
+        <item>edita di-setting</item>
+        <item>hula hodimo</item>
+        <item>fihlella ditsebiso</item>
+        <item>Khamera</item>
+        <item>rekota modumo</item>
+        <item>bapala modumo</item>
+        <item>bala tlelipeboto</item>
+        <item>edita tlelipeboto</item>
+        <item>Fetola dinetweke tsa Wi-Fi</item>
+        <item>fetola di-setting tsa Bluetooth</item>
+        <item>phetolo ya datha</item>
+        <item>romela MMS</item>
+        <item>bala MMS</item>
+        <item>ngola MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Tulo</item>
+        <item>Tulo</item>
+        <item>Tulo</item>
+        <item>Thothometso</item>
+        <item>Bala mabitso</item>
+        <item>Edita mabitso</item>
+        <item>Bala di-call tsa moraorao</item>
+        <item>Edita di-call tsa moraorao</item>
+        <item>Bala khalenda</item>
+        <item>Edita khalendara</item>
+        <item>Tulo</item>
+        <item>Romela ditsebiso</item>
+        <item>Tulo</item>
+        <item>Letsetsa fono</item>
+        <item>Melaetsa ya mengolo e badilweng</item>
+        <item>Ngola melaetsa ya mongolo</item>
+        <item>Amohela melaetsa ya mongolo</item>
+        <item>Amohela melaetsa ya mongolo</item>
+        <item>Amohela MMS</item>
+        <item>Amohela melaetsa ya mongolo</item>
+        <item>Romela SMS</item>
+        <item>Melaetsa ya mengolo e badilweng</item>
+        <item>Ngola melaetsa ya mongolo</item>
+        <item>Edita setting</item>
+        <item>Hula hodimo</item>
+        <item>Fihlella ditsebiso</item>
+        <item>Khamera</item>
+        <item>Rekota modumo</item>
+        <item>Bapala modumo</item>
+        <item>Bala tlelipeboto</item>
+        <item>Edita tlelipeboto</item>
+        <item>Fetola Wi-Fi</item>
+        <item>Phetolo ya Bluetooth</item>
+        <item>Phetolo ya letsatsi</item>
+        <item>Romela MMS</item>
+        <item>MMS e badilweng</item>
+        <item>Etsa MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Kgutshwane</item>
+        <item>Bohareng</item>
+        <item>Telele</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Ho hang</item>
+        <item>Bakeng sa dikateng tsa DRM feela</item>
+        <item>Kamehla</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Le ka mohla o se sebedise ho hlahloba ha HDCP</item>
+        <item>Sebedisa ho hlahloba ha HDCP bakeng sa dikateng tsa DRM feela</item>
+        <item>Kamehla sebedisa ho hlahloba ha HDCP</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Tshwantshiso e timme</item>
+        <item>Sekala sa tshwantshiso .5x</item>
+        <item>Sekala sa tshwantshiso 1x</item>
+        <item>Sekala sa tshwantshiso 1.5x</item>
+        <item>Sekala sa tshwantshiso 2x</item>
+        <item>Sekala sa tshwantshiso 5x</item>
+        <item>Sekala sa tshwantshiso 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Tshwantshiso e timme</item>
+        <item>Sekala sa tshwantshiso .5x</item>
+        <item>Sekala sa tshwantshiso 1x</item>
+        <item>Sekala sa tshwantshiso 1.5x</item>
+        <item>Sekala sa tshwantshiso 2x</item>
+        <item>Sekala sa tshwantshiso 5x</item>
+        <item>Sekala sa tshwantshiso 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Tshwantshiso e timme</item>
+        <item>Sekala sa tshwantshiso .5x</item>
+        <item>Sekala sa tshwantshiso 1x</item>
+        <item>Sekala sa tshwantshiso 1.5x</item>
+        <item>Sekala sa tshwantshiso 2x</item>
+        <item>Sekala sa tshwantshiso 5x</item>
+        <item>Sekala sa tshwantshiso 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Haeyo</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi le 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Haeyo</item>
+        <item>Logcat</item>
+        <item>Systrace (Dikerafiki)</item>
+        <item>Letsetsa setaka ho glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Timme</item>
+        <item>Taka tikoloho ya tlelipi e seng rekthenkele e putswa</item>
+        <item>Hlakisa ditaelo tsa motako o lekilweng ka botala</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Timme</item>
+        <item>Bontsha e le tjhate ya mela</item>
+        <item>Bontsha e lekerafo ya laene</item>
+        <item>Lokolla dumpsys gfxinfo ho adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>E tlwaelehileng</item>
+        <item>Haeyo</item>
+        <item>Tshebetso e sa feteng 1</item>
+        <item>Ditshebetso tse sa feteng 2</item>
+        <item>Tshebetso tse sa feteng 3</item>
+        <item>Ditshebetso tse sa feteng 4</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN ka dinotlolo tse seng di arolelanwe</item>
+        <item>L2TP/IPSec VPN le disetifikeiti</item>
+        <item>IPSec VPN ka dinotlolo tse arolelanweng le netefatso ya Xauth</item>
+        <item>IPSec VPN ka disetifikeiti le netefatso ya Xauth</item>
+        <item>IPSec VPN ka disetifikeiti le netefatso ya motswako</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Hakolotswe</item>
+        <item>E bula VPN</item>
+        <item>E a hokela</item>
+        <item>Hoketse</item>
+        <item>Phelonako</item>
+        <item>Ha e a atleha</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Botsa</item>
+        <item>Ho hang</item>
+        <item>Kamehla</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>Metsotswana e 15</item>
+        <item>Motsotso o 1</item>
+        <item>Metsotso e 5</item>
+        <item>Metsotso e 15</item>
+        <item>Hora e 1</item>
+        <item>Dihora tse 2</item>
+        <item>Buletswe kamehla</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>3G feela</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Timme</item>
+        <item>Ya naheng feela</item>
+        <item>Ya matjhabeng</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingTop="@dimen/fastlane_common_margin_half" android:paddingBottom="@dimen/fastlane_common_margin_half" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/fastlane_common_margin" android:paddingEnd="@dimen/fastlane_common_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/fastlane_welcome_base" />
+</RelativeLayout>

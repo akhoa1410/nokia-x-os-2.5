@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="timezone_filters">
+        <item>Amerika</item>
+        <item>Evropa</item>
+        <item>Afrika</item>
+        <item>Asie</item>
+        <item>Austrálie</item>
+        <item>Tichomoří</item>
+        <item>Vše</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 sekund</item>
+        <item>30 sekund</item>
+        <item>1 min.</item>
+        <item>2 minuty</item>
+        <item>5 minut</item>
+        <item>10 minut</item>
+        <item>30 minut</item>
+    </string-array>
+    <string-array name="dream_timeout_entries">
+        <item>Nikdy</item>
+        <item>15 sekund</item>
+        <item>30 sekund</item>
+        <item>1 minuta</item>
+        <item>2 minuty</item>
+        <item>5 minut</item>
+        <item>10 minut</item>
+        <item>30 minut</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Okamžitě</item>
+        <item>5 sekund</item>
+        <item>15 sekund</item>
+        <item>30 sekund</item>
+        <item>1 min.</item>
+        <item>2 minuty</item>
+        <item>5 minut</item>
+        <item>10 minut</item>
+        <item>30 minut</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Malé</item>
+        <item>Normální</item>
+        <item>Velký</item>
+        <item>Velmi velký</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Velmi pomalu</item>
+        <item>Pomalu</item>
+        <item>Normální</item>
+        <item>Rychle</item>
+        <item>Rychleji</item>
+        <item>Velmi rychle</item>
+        <item>Zčerstva</item>
+        <item>Extrémně rychle</item>
+        <item>Nejrychleji</item>
+    </string-array>
+    <string-array name="tts_pitch_entries">
+        <item>Velmi nízká</item>
+        <item>Nízká</item>
+        <item>Běžná</item>
+        <item>Vysoká</item>
+        <item>Velmi vysoká</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Hledání</item>
+        <item>Připojování</item>
+        <item>Přihlašování</item>
+        <item>Hledání IP adresy</item>
+        <item>Připojeno</item>
+        <item>Pozastaveno</item>
+        <item>Odpojování</item>
+        <item>Odpojeno</item>
+        <item>Neúspěch</item>
+        <item>Blokováno</item>
+        <item>Slabé spojení</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Hledání</item>
+        <item>Připojování k: %1$s…</item>
+        <item>Přihlašování k: %1$s…</item>
+        <item>Hledání IP adresy ze sítě %1$s…</item>
+        <item>Připojeno k: %1$s</item>
+        <item>Pozastaveno</item>
+        <item>Odpojování od: %1$s…</item>
+        <item>Odpojeno</item>
+        <item>Neúspěch</item>
+        <item>Blokováno</item>
+        <item>Slabé spojení</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_wps_setup">
+        <item>Stisknutí tlačítka</item>
+        <item>PIN ze sdíleného zařízení</item>
+        <item>PIN z tohoto zaříz.</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Připojeno</item>
+        <item>Pozváno</item>
+        <item>Neúspěch</item>
+        <item>K dispozici</item>
+        <item>Mimo rozsah</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 minuty</item>
+        <item>5 minut</item>
+        <item>1 hodina</item>
+        <item>Nikdy</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Slabá</item>
+        <item>Dobrá</item>
+        <item>Dobrá</item>
+        <item>Skvělá</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Vždy</item>
+        <item>Pouze při nabíjení</item>
+        <item>Nikdy (zvyšuje využívání dat)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Vždy</item>
+        <item>Pouze při nabíjení</item>
+        <item>Nikdy</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Auto</item>
+        <item>Pouze 5 GHz</item>
+        <item>Pouze 2,4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Doba využívání</item>
+        <item>Počet spuštění</item>
+        <item>Název aplikace</item>
+    </string-array>
+    <string-array name="wifi_eap_entries">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Žádný</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Žádný</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Staticky</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Žádný</item>
+        <item>Ručně</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Vypnuto</item>
+        <item>Upozornění</item>
+        <item>Vibrace</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Žádný</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP nebo CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Neurčeno</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>None</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Paměť telefonu</item>
+        <item>Paměťová karta</item>
+        <item>Dle rozhodnutí systému</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Povoleno</item>
+        <item>Ignorováno</item>
+        <item>Vždy se ptát</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Místo</item>
+        <item>Osobní</item>
+        <item>Zprávy</item>
+        <item>Telefon</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>hledání přibližného místa</item>
+        <item>přesné místo</item>
+        <item>GPS</item>
+        <item>vibrace</item>
+        <item>čtení kontaktů</item>
+        <item>úpravy kontaktů</item>
+        <item>Čtení protokolu volání</item>
+        <item>Úpravy nedávných hovorů</item>
+        <item>čtení kalendáře</item>
+        <item>změny kalendářů a událostí</item>
+        <item>Hledám sítí WLAN</item>
+        <item>upozornění</item>
+        <item>hledání buňky</item>
+        <item>volání na telefon</item>
+        <item>čtení SMS</item>
+        <item>psaní SMS</item>
+        <item>přijímání SMS</item>
+        <item>přijímání nouzových zpráv</item>
+        <item>přijímání MMS</item>
+        <item>přijímání vynucených zpráv WAP</item>
+        <item>posílání SMS</item>
+        <item>čtení ICC SMS</item>
+        <item>psaní ICC SMS</item>
+        <item>úpravy nastavení</item>
+        <item>nakreslení nahoře</item>
+        <item>přístup k upozorněním</item>
+        <item>Fotoaparát</item>
+        <item>nahrávání zvuku</item>
+        <item>přehrání zvuku</item>
+        <item>čtení schránky</item>
+        <item>úpravy schránky</item>
+        <item>změna sítě Wi-Fi</item>
+        <item>změna nastavení Bluetooth</item>
+        <item>změna dat</item>
+        <item>posílání MMS</item>
+        <item>čtení MMS</item>
+        <item>psaní MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Místo</item>
+        <item>Místo</item>
+        <item>Místo</item>
+        <item>Vibrace</item>
+        <item>Čtení kontaktů</item>
+        <item>Úpravy kontaktů</item>
+        <item>Čtení nedávných hovorů</item>
+        <item>Úpravy nedávných hovorů</item>
+        <item>Čtení kalendáře</item>
+        <item>Úpravy kalendáře</item>
+        <item>Místo</item>
+        <item>Posílání upozornění</item>
+        <item>Místo</item>
+        <item>Volání na telefon</item>
+        <item>Čtení SMS</item>
+        <item>Psaní SMS</item>
+        <item>Přijímání SMS</item>
+        <item>Přijímání SMS</item>
+        <item>Přijetí MMS</item>
+        <item>Přijímání SMS</item>
+        <item>Posílání SMS</item>
+        <item>Čtení SMS</item>
+        <item>Psaní SMS</item>
+        <item>Upravit nastavení</item>
+        <item>Nakreslení nahoře</item>
+        <item>Upozornění na přístup</item>
+        <item>Fotoaparát</item>
+        <item>Nahrávání zvuku</item>
+        <item>Přehrání zvuku</item>
+        <item>Čtení schránky</item>
+        <item>Úpravy schránky</item>
+        <item>Změna Wi-Fi</item>
+        <item>Změna: Bluetooth</item>
+        <item>Změna dat</item>
+        <item>Posílání MMS</item>
+        <item>Čtení MMS</item>
+        <item>Vytvoření MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Krátké</item>
+        <item>Střední</item>
+        <item>Dlouhé</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Nikdy</item>
+        <item>Pouze pro obsah DRM</item>
+        <item>Vždy</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Nikdy nepoužívat kontrolu HDCP</item>
+        <item>Používat kontrolu HDCP pouze pro obsah DRM</item>
+        <item>Vždy používat kontrolu HDCP</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Animace jsou vypnuty</item>
+        <item>Míra animace: 0,5x</item>
+        <item>Míra animace: 1x</item>
+        <item>Míra animace: 1,5x</item>
+        <item>Míra animace: 2x</item>
+        <item>Míra animace: 5x</item>
+        <item>Míra animace: 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Animace jsou vypnuty</item>
+        <item>Míra animace: 0,5x</item>
+        <item>Míra animace: 1x</item>
+        <item>Míra animace: 1,5x</item>
+        <item>Míra animace: 2x</item>
+        <item>Míra animace: 5x</item>
+        <item>Míra animace: 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Animace jsou vypnuty</item>
+        <item>Míra animace: 0,5x</item>
+        <item>Míra animace: 1x</item>
+        <item>Míra animace: 1,5x</item>
+        <item>Míra animace: 2x</item>
+        <item>Míra animace: 5x</item>
+        <item>Míra animace: 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Žádný</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi a 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Žádný</item>
+        <item>Logcat</item>
+        <item>Systrace (grafika)</item>
+        <item>Zásobník hovorů při chybě glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Vypnuto</item>
+        <item>Nakreslete modrou neobdélníkovou oblast</item>
+        <item>Zeleně zvýraznit testované příkazy kresbou</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Vypnuto</item>
+        <item>Zobrazit jako sloupcový graf</item>
+        <item>Zobrazit jako čárový graf</item>
+        <item>Spustit dumpsys gfxinfo v: adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Standardní</item>
+        <item>Žádný</item>
+        <item>Maximálně 1 proces</item>
+        <item>Maximálně 2 procesy</item>
+        <item>Maximálně 3 procesy</item>
+        <item>Maximálně 4 procesy</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>Síť VPN PPTP</item>
+        <item>Síť VPN L2TP/IPSec s předem sdílenými klíči</item>
+        <item>Síť VPN L2TP/IPSec s certifikáty</item>
+        <item>Síť VPN IPSec s předem sdílenými klíči a ověřováním Xauth</item>
+        <item>Síť VPN IPSec s certifikátem a ověřováním Xauth</item>
+        <item>Síť VPN IPSec s certifikátem a hybridním ověřováním</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Odpojeno</item>
+        <item>Otevírání sítě VPN</item>
+        <item>Připojování</item>
+        <item>Připojeno</item>
+        <item>Prodleva</item>
+        <item>Neúspěch</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Ptát se</item>
+        <item>Nikdy</item>
+        <item>Vždy</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 sekund</item>
+        <item>1 min.</item>
+        <item>5 minut</item>
+        <item>15 minut</item>
+        <item>1 hodina</item>
+        <item>2 hodiny</item>
+        <item>Vždy zapnuto</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Pouze 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Vypnuto</item>
+        <item>Pouze národní</item>
+        <item>Mezinárodní</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

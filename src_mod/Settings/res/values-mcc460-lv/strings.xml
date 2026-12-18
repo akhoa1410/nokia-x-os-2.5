@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Pievienot WLAN, lai atrastu bezvadu displejus</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN uzstādījumi</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Ieslēdz WLAN</string>
+    <string name="wifi_stopping">Izslēdz WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Neizmantot WLAN tīklu, ja vien nav laba interneta savienojuma</string>
+    <string name="wifi_scan_always_available_summary">Ļaut programmām meklēt tīklus, pat ja WLAN ir izslēgts</string>
+    <string name="wifi_scan_notify_text_location_on">Lai uzlabotu atrašanās vietas precizitāti un citiem mērķiem, dažas programmas var meklēt tuvākos tīklus pat tad, kad WLAN ir izslēgts. Lai to novērstu, atveriet Papildu > Meklēšana vienmēr pieejama.</string>
+    <string name="wifi_scan_notify_text_location_off">Programmas var meklēt tuvākos tīklus pat tad, kad WLAN ir izsl. Lai to novērstu, atveriet sadaļu Papildu.</string>
+    <string name="wifi_setting_sleep_policy_title">Neizslēgt WLAN miega režīmā</string>
+    <string name="wifi_suspend_optimizations_summary">Taupīt akum. enerģiju, kad savienots ar WLAN</string>
+    <string name="wifi_access_points">WLAN tīkli</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Savienot ar WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Ieslēgt WLAN, lai skatītu pieejamos tīklus</string>
+    <string name="wifi_empty_list_wifi_on">Meklē WLAN tīklus…</string>
+    <string name="wifi_empty_list_user_restricted">Jums nav atļaujas rediģēt WLAN tīklu.</string>
+    <string name="wifi_wps_onstart_pbc">Maršrutētājā nospiediet pogu WLAN Protected Setup. To var arī saukt par WPS, vai uz tās var būt šāds simbols:</string>
+    <string name="wifi_wps_onstart_pin">Ievadiet PIN %1$s savā WLAN maršrutētājā. Lai pabeigtu uzstādīšanu, var būt nepieciešamas divas minūtes.</string>
+    <string name="wifi_wps_connected">Savienots ar WLAN tīklu %s</string>
+    <string name="wifi_scan_always_turnon_message">"Lai nodrošinātu labāku precizitāti, %1$s vēlas meklēt jūsu atrašanās vietu pat tad, kad jums nav savienojuma ar WLAN.
+
+Vai labi?"</string>
+    <string name="wifi_skipped_message">Tālruņa uzstādīšana bez WLAN savienojuma var radīt lielas izmaksas par datiem</string>
+    <string name="wifi_setting_frequency_band_title">WLAN frekvences josla</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Vai neveidot savienojumu ar %1$s, izmantojot WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Portatīvs WLAN tīklājs</string>
+    <string name="wifi_tether_configure_ap_text">Uzstādīt WLAN tīklāju</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s portatīvs WLAN tīklājs</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN tīklājs</string>
+    <string name="status_wifi_mac_address">WLAN MAC adrese</string>
+    <string name="location_network_based">WLAN un mobilais tīkls</string>
+    <string name="location_neighborhood_level">Ļaut programmām izmantot WLAN un tīkla pozicionēšanas pakalpojumu, ko nodrošina HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN darbojas</string>
+    <string name="battery_desc_wifi">WLAN izmantotā akum. enerģ.</string>
+    <string name="battery_sugg_wifi">Izslēdziet WLAN, ja to nelietojat vai nav pieejams tīkls</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Dublēt programmas datus, WLAN paroles un citus uzstādījumus ārējos serveros</string>
+    <string name="backup_erase_dialog_message">Vai pārtraukt WLAN paroļu, grāmatzīmju, citu uzstādījumu un programmu datu dublēšanu un izdzēst visas kopijas ārējos serveros?</string>
+    <string name="wifi_setup_title">WLAN uzstādīšana</string>
+    <string name="wifi_setup_eap_not_supported">Uzstādīšanas laikā nevar konfigurēt EAP WLAN savienojumu. Pēc tam to var izdarīt šeit: Uzstādījumi > Bezvadu tīkli un tīkli.</string>
+    <string name="wifi_setup_description_connected">Pieskarieties pie Tālāk, lai turpinātu, vai pie Atpakaļ, lai savienotu ar citu WLAN tīklu</string>
+    <string name="data_usage_menu_show_wifi">Rādīt WLAN datu lietojumu</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Ja ierobežosit fona mobilos datus, dažas programmas un pakalpojumi nedarbosies, kamēr nebūs savienojuma ar WLAN tīklu.</string>
+    <string name="data_usage_restrict_background_multiuser">"Ja ierobežosit fona mobilos datus, dažas programmas un pakalpojumi nedarbosies, kamēr nebūs savienojuma ar WLAN tīklu.
+
+Šis uzstādījums ietekmē visus tālruņa lietotājus."</string>
+    <string name="data_usage_metered_body">Izvēlieties WLAN tīklus, kas ir mobilie tīklāji. Programmās, ja tās darbojas fonā, var būt ierobežots šo tīklu lietojums, un pirms programma izmantos šos savienojumus, lai lejupielādētu lielus failus, var tikt parādīts paziņojums.</string>
+    <string name="data_usage_metered_wifi">WLAN tīkli</string>
+    <string name="data_usage_metered_wifi_disabled">Lai izvēlētos mobilo tīklāju, ieslēdziet WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN un mobilais</string>
+    <string name="restriction_wifi_config_summary">Atļaut izmaiņas WLAN un mobilajos uzstādījumos</string>
+    <string name="data_usage_menu_show_wifi_hide">Paslēpt WLAN lietojumu</string>
+    <string name="data_usage_menu_show_wifi_show">Rādīt WLAN datu lietojumu</string>
+    <string name="mobile_data_switch_summary">Pāriet tiešsaistē, izmantojot kādu no SIM, ja nav pieejams WLAN</string>
+</resources>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Vzpostavi povezavo WLAN za iskanje brezžičnih zaslonov</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Nastavitve za WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Vklapljanje povezave WLAN</string>
+    <string name="wifi_stopping">Izklapljanje povezave WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Ne uporabi omrežja WLAN, če nima dobre internetne povezave</string>
+    <string name="wifi_scan_always_available_summary">Aplikacije naj iščejo omrežja, tudi ko je povezava WLAN izklopljena</string>
+    <string name="wifi_scan_notify_text_location_on">Za izboljšanje natančnosti lokacije in v druge namene nekatere aplikacije lahko iščejo omrežja v bližini, tudi če je WLAN izklopljen. Če tega ne želite, pojdite na možnost Napredno > Iskanje je vedno na voljo.</string>
+    <string name="wifi_scan_notify_text_location_off">Aplikacije lahko iščejo omrežja v bližini, tudi če je WLAN izklopljen. Če tega ne želite, pojdite na možnost Napredno.</string>
+    <string name="wifi_setting_sleep_policy_title">Ne izklopi povezave WLAN med spanjem</string>
+    <string name="wifi_suspend_optimizations_summary">Varčuj z baterijo, ko je vzpostavljena povezava WLAN</string>
+    <string name="wifi_access_points">Omrežja WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Vzpostavi povezavo WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Za prikaz razpoložljivih omrežij vklopite WLAN</string>
+    <string name="wifi_empty_list_wifi_on">Iskanje omrežij WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">Nimate dovoljenja za urejanje omrežja WLAN.</string>
+    <string name="wifi_wps_onstart_pbc">Na usmerjevalniku pritisnite gumb nastavitve WLAN Protected Setup. Morda se imenuje WPS ali vsebuje ta simbol:</string>
+    <string name="wifi_wps_onstart_pin">Vnesite PIN %1$s v usmerjevalniku WLAN. Nastavitev lahko traja do dve minuti.</string>
+    <string name="wifi_wps_connected">Povezava vzpostavljena z omrežjem WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"Za večjo natančnost želi %1$s poiskati vašo lokacijo, tudi če povezava WLAN ni vzpostavljena.
+
+V redu?"</string>
+    <string name="wifi_skipped_message">Pri nastavljanju telefona brez povezave WLAN lahko nastanejo večji stroški prenosa podatkov</string>
+    <string name="wifi_setting_frequency_band_title">Frekvenčni pas WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Se ne želite povezati s/z %1$s prek standarda WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Prenosna dostopna točka WLAN</string>
+    <string name="wifi_tether_configure_ap_text">Nast. dost. toč. WLAN</string>
+    <string name="wifi_tether_configure_subtext">Prenosna dostopna točka WLAN: %1$s %2$s</string>
+    <string name="wifi_tether_configure_ssid_default">Dostopna točka WLAN</string>
+    <string name="status_wifi_mac_address">Naslov MAC za WLAN</string>
+    <string name="location_network_based">WLAN in mobilno omrežje</string>
+    <string name="location_neighborhood_level">Aplikacije naj uporabljajo WLAN in omrežno storitev pozicioniranja, ki jo omogoča HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN se uporablja</string>
+    <string name="battery_desc_wifi">Baterijo porablja WLAN</string>
+    <string name="battery_sugg_wifi">Izklopite WLAN, ko ga ne uporabljate ali ko omrežje ni na voljo</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Varnostno kopiranje podatkov aplikacije, gesel omrežij WLAN in drugih nastavitev v zunanje strežnike</string>
+    <string name="backup_erase_dialog_message">Želite ustaviti varnostno kopiranje gesel omrežij WLAN, zaznamkov, drugih nastavitev in podatkov aplikacije ter zbrisati vse kopije v zunanjih strežnikih?</string>
+    <string name="wifi_setup_title">Nast. pov. WLAN</string>
+    <string name="wifi_setup_eap_not_supported">Med nastavitvijo ne morete konfigurirati povezave EAP za WLAN. Po nastavitvi lahko to naredite v Nastavitvah > Brezžična &amp; omrežja.</string>
+    <string name="wifi_setup_description_connected">Tapnite Naprej za nadaljevanje ali Nazaj za povezavo z drugim omrežjem WLAN</string>
+    <string name="data_usage_menu_show_wifi">Pokaži por. pod. za WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Če omejite mobilne podatke iz ozadja, nekatere aplikacije in storitve ne delujejo, če niste povezani z omrežjem WLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"Če omejite mobilne podatke iz ozadja, nekatere aplikacije in storitve ne delujejo, če niste povezani z omrežjem WLAN.
+
+Ta nastavitev velja za vse uporabnike tega telefona."</string>
+    <string name="data_usage_metered_body">Izberite omrežja WLAN, ki so mobilne dostopne točke. Aplikacije imajo lahko omejeno uporabo omrežij, ko se izvajajo v ozadju, preden pa aplikacije uporabijo te povezave za prenos velikih datotek, lahko dobite obvestilo.</string>
+    <string name="data_usage_metered_wifi">Omrežja WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Za izbiro mobilne dostopne točke vklopite WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN in mobilno</string>
+    <string name="restriction_wifi_config_summary">Dovoli spreminjanje nastavitev za WLAN in mobilnih nastavitev</string>
+    <string name="data_usage_menu_show_wifi_hide">Skrij porabo WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">Pokaži por. pod. za WLAN</string>
+    <string name="mobile_data_switch_summary">Vzpostavi povezavo s spletom prek ene od kartic SIM, ko WLAN ni na voljo</string>
+</resources>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Anslut till WLAN för att söka efter trådlösa skärmar</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN-inställningar</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Slår på WLAN</string>
+    <string name="wifi_stopping">Stänga av WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Använd inte ett WLAN-nätverk om det inte har en bra internetanslutning.</string>
+    <string name="wifi_scan_always_available_summary">Låt appen söka efter nätverk även när WLAN är av</string>
+    <string name="wifi_scan_notify_text_location_on">För att förbättra platsprecision och för andra syften kanske vissa appar söker efter nätverk i närheten, även när WLAN är av. Gå till Avancerat > Sökning alltid tillgänglig om du inte vill att det här ska ske.</string>
+    <string name="wifi_scan_notify_text_location_off">Appar kan söka efter nätverk i närheten även om WLAN är av. Du kan stänga av denna funktion under Avancerat.</string>
+    <string name="wifi_setting_sleep_policy_title">Stäng inte av WLAN i sparläge</string>
+    <string name="wifi_suspend_optimizations_summary">Spara batteri när du är ansluten till WLAN</string>
+    <string name="wifi_access_points">WLAN-nätverk</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Anslut till WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Slå på WLAN för att se tillgängliga nätverk</string>
+    <string name="wifi_empty_list_wifi_on">Söker efter WLAN-nätverk…</string>
+    <string name="wifi_empty_list_user_restricted">Du har inte behörighet att redigera WLAN-nätverket.</string>
+    <string name="wifi_wps_onstart_pbc">Tryck på WLAN Protected Setup-knappen på din router. Den kan vara märkt med WPS eller följande symbol:</string>
+    <string name="wifi_wps_onstart_pin">Ange PIN-koden %1$s på WLAN-routern. Installationen kan ta upp till två minuter.</string>
+    <string name="wifi_wps_connected">Ansluten till WLAN-nätverk %s</string>
+    <string name="wifi_scan_always_turnon_message">"För bättre precision vill %1$s söka efter din plats, även när du inte är ansluten till WLAN.
+
+Är det OK?"</string>
+    <string name="wifi_skipped_message">En konfiguration av telefonen som inte görs via WLAN kan medföra höga datakostnader</string>
+    <string name="wifi_setting_frequency_band_title">WLAN-frekvensband</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Anslut inte med %1$s med WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Portabel WLAN-hotspot</string>
+    <string name="wifi_tether_configure_ap_text">Ställa in WLAN-hotspot</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s portabel WLAN-hotspot</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN-hotspot</string>
+    <string name="status_wifi_mac_address">MAC-adress för WLAN</string>
+    <string name="location_network_based">WLAN och mobila nätverk</string>
+    <string name="location_neighborhood_level">Tillåt att appar använder WLAN och positionstjänst för nätverk som tillhandahålls av HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN körs</string>
+    <string name="battery_desc_wifi">Batteri används av WLAN</string>
+    <string name="battery_sugg_wifi">Stäng av WLAN när det inte används eller när det inte finns något nätverk</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Säkerhetskopiera appdata, WLAN-lösenord och andra inställningar till externa servrar</string>
+    <string name="backup_erase_dialog_message">Stoppa säkerhetskopiering av WLAN-lösenord, bokmärken och andra inställningar och appdata samt radera alla kopior på externa servrar?</string>
+    <string name="wifi_setup_title">Konfiguration av WLAN</string>
+    <string name="wifi_setup_eap_not_supported">Du kan inte ange en EAP WLAN-anslutning under konfigurationen. Du kan göra detta senare under Inställningar > Trådlösa nätverk.</string>
+    <string name="wifi_setup_description_connected">Tryck på Nästa för att fortsätta eller på Tillbaka för att ansluta till ett annat WLAN-nätverk</string>
+    <string name="data_usage_menu_show_wifi">Visa dataanvändning för WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Om du begränsar mängden mobil bakgrundsdata fungerar vissa appar och tjänster bara vid anslutning till WLAN-nätverk.</string>
+    <string name="data_usage_restrict_background_multiuser">"Om du begränsar mängden mobil bakgrundsdata fungerar vissa appar och tjänster bara vid anslutning till ett WLAN-nätverk.
+
+Inställningen berör alla användare av telefonen."</string>
+    <string name="data_usage_metered_body">Välj WLAN-nätverk som är mobila hotspots. Appar kan begränsas från att använda dessa nätverk när de körs i bakgrunden och du kan få ett meddelande innan apparna använder dessa anslutningar för att ladda ned större filer.</string>
+    <string name="data_usage_metered_wifi">WLAN-nätverk</string>
+    <string name="data_usage_metered_wifi_disabled">Välj en mobilhotspot genom att starta WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN och mobil</string>
+    <string name="restriction_wifi_config_summary">Tillåt ändringar av WLAN och mobilinställningar</string>
+    <string name="data_usage_menu_show_wifi_hide">Dölj WLAN-användning</string>
+    <string name="data_usage_menu_show_wifi_show">Visa dataanvändning för WLAN</string>
+    <string name="mobile_data_switch_summary">Surfa online med ett av dina SIM-kort när WLAN inte är tillgänglig</string>
+</resources>

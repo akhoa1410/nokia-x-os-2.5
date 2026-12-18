@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">டெவலப்பராக இருக்க நீங்கள் இப்போது %1$d படி விலகி இருக்கிறீர்கள்</item>
+        <item quantity="one">டெவலப்பராக இருக்க நீங்கள் இப்போது %1$d படி விலகி இருக்கிறீர்கள்</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">பாஸ்வேர்டு குறைந்தது %d எழுத்தை கொண்டிருக்க வேண்டும்</item>
+        <item quantity="one">பாஸ்வேர்டு குறைந்தது 1 எழுத்தை கொண்டிருக்க வேண்டும்</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">பாஸ்வேர்டில் குறைந்தது %d சிற்றெழுத்துக்கள் வேண்டும்</item>
+        <item quantity="one">பாஸ்வேர்டில் குறைந்தது 1 சிற்றெழுத்து வேண்டும்</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">பாஸ்வேர்டு குறைந்தது %d பெரிய எழுத்தை கொண்டிருக்க வேண்டும்</item>
+        <item quantity="one">பாஸ்வேர்டு குறைந்தது 1 பெரிய எழுத்தை கொண்டிருக்க வேண்டும்</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">பாஸ்வேர்டு குறைந்தது %d எண்களைக் கொண்டிருக்க வேண்டும்</item>
+        <item quantity="one">பாஸ்வேர்டு குறைந்தது 1 எண்ணை கொண்டிருக்க வேண்டும்</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">பாஸ்வேர்டில் குறைந்தது %d சிறப்பு எழுத்துகள் வேண்டும்</item>
+        <item quantity="one">பாஸ்வேர்டில் குறைந்தது 1 சிறப்பு எழுத்து வேண்டும்</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">பாஸ்வேர்டு எழுத்துக்கள் அல்லாத %d குறியீடுகளை பெற்றிருக்க வேண்டும்</item>
+        <item quantity="one">பாஸ்வேர்டில் அனைத்தும் எழுத்துகளாக இருக்கக்கூடாது</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d பயன்பாடுகள் அறிவிப்புகளைப் படிக்கலாம்</item>
+        <item quantity="one">%d பயன்பாட்டால் அறிவிப்புகளைப் படிக்க முடியும்</item>
+    </plurals>
+</resources>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Kumonekta sa WLAN para maghanap ng mga wireless na display</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Mga setting ng WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Ino-on ang WLAN</string>
+    <string name="wifi_stopping">Ino-off ang WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Huwag gumamit ng network na WLAN maliban kung mayroon itong magandang koneksyon sa internet</string>
+    <string name="wifi_scan_always_available_summary">Hayaang maghanap ang mga app ng mga network, kahit na naka-off ang WLAN</string>
+    <string name="wifi_scan_notify_text_location_on">Para pabutihin ang katumpakan ng lokasyon at para sa iba pang dahilan, ang ilang app ay maaaring mag-scan sa mga kalapit na network, kahit na naka-off ang WLAN. Kung ayaw mong mangyari ito, pumunta sa Advanced > Laging nakalaan ang pag-scan.</string>
+    <string name="wifi_scan_notify_text_location_off">Ang mga app ay maaaring maghanap ng mga kalapit na network, kahit na naka-off ang WLAN. Kung ayaw mo itong mangyari, pumunta sa Advanced.</string>
+    <string name="wifi_setting_sleep_policy_title">Panatilihing naka-on ang WLAN habang natutulog</string>
+    <string name="wifi_suspend_optimizations_summary">Makatipid sa bateya kapag nakakonekta ka sa WLAN</string>
+    <string name="wifi_access_points">Mga network ng WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Kumonekta sa WLAN</string>
+    <string name="wifi_empty_list_wifi_off">I-on ang WLAN para makita ang mga magagami na network</string>
+    <string name="wifi_empty_list_wifi_on">Naghahanap ng mga network ng WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">Wala kang pahintulot para i-edit ang network ng WLAN.</string>
+    <string name="wifi_wps_onstart_pbc">Pindutin ang buton ng Setup ng Protektadong WLAN sa iyong router. Maaari itong tanawaging WPS o naglalaman ng simbolo:</string>
+    <string name="wifi_wps_onstart_pin">Ipasok ang PIN %1$s sa router ng iyong WLAN. Ang setup ay maaaring tumagal nang dalawang minuto para matapos.</string>
+    <string name="wifi_wps_connected">Nakakonekta sa network ng WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"Para sa mas mainam na katumpakan, gustong hanapin ng %1$s ang iyong lokasyon, kahit hindi ka nakakonekt sa WLAN.
+
+OK ba ito?"</string>
+    <string name="wifi_skipped_message">Ang pag-set up ng iyong telepono nang walang koneksyon sa WLAN ay maaaring humantong sa malaking mga bayad sa data</string>
+    <string name="wifi_setting_frequency_band_title">Frequency band ng WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Huwag kumonekta sa %1$s gamit ang WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Nabibitbit na WLAN na hotspot</string>
+    <string name="wifi_tether_configure_ap_text">Mag-set up ng WLAN na hotspot</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s nabibitbit na WLAN na hotspot</string>
+    <string name="wifi_tether_configure_ssid_default">Hotspot na WLAN</string>
+    <string name="status_wifi_mac_address">MAC address ng WLAN</string>
+    <string name="location_network_based">WLAN at mobile na network</string>
+    <string name="location_neighborhood_level">Hinayaan ang mga app na gamitin ang serbisyo ng pagpoposisyon ng WLAN at network na ipinagkakaloob ng HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">Gumagana ang WLAN</string>
+    <string name="battery_desc_wifi">Ginagamit na baterya ng WLAN</string>
+    <string name="battery_sugg_wifi">I-off ang WLAN kapag hindi mo ito ginagamit o kapag hindi nakalaan ang isang network</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">I-back up ang data ng app, mga password ng WLAN, at iba pang setting sa mga panlabas na server</string>
+    <string name="backup_erase_dialog_message">Itigil ang pag-back up sa mga password ng iyong WLAN, bookmark, iba pang setting, at data ng app, at saka burahin ang lahat ng kopya sa mga panlabas na server?</string>
+    <string name="wifi_setup_title">Setup ng WLAN</string>
+    <string name="wifi_setup_eap_not_supported">Hindi ka makakapagkumpigura ng koneksyong EAP WLAN sa panahon ng setup. Pagkatapos ng setup, magagawa mo iyan sa Mga setting > Wireless &amp; na mga network.</string>
+    <string name="wifi_setup_description_connected">I-tap ang Susunod para magpatuloy, o Bumalik para kumonekta sa isang ibang network ng WLAN</string>
+    <string name="data_usage_menu_show_wifi">Ipakita ang paggamit ng data ng WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Kung lilimitahan mo ang mobile na data sa background, hindi gagana ang ilang app at mga serbisyo maliban lang kung nakakonekta ksa isang network ng WLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"Kung lilimitahan mo ang mobile na data, ang ilang app at serbisyo ay hindi gagana maliban lang kung nakakonekta ka sa isang network ng WLAN.
+
+Naaapektuhan ng setting na ito ang lahat ng user sa teleponong ito."</string>
+    <string name="data_usage_metered_body">Piliin ang mga network ng WLAN na mga mobile na hotspot. Ang mga app ay maaaring malimitahan sa paggamit sa mga network na ito kapag tumatakbo ang mga ito sa background, at maaari kang makakuha ng abiso bago gamitin ng mga app ang mga koneksyong ito para mag-download ng malalaking file.</string>
+    <string name="data_usage_metered_wifi">Mga network ng WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Para pumili ng mobile na hotspot, i-on ang WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN at mobile</string>
+    <string name="restriction_wifi_config_summary">Payagan ang mga pagbabago sa mga setting ng WLAN at mobile</string>
+    <string name="data_usage_menu_show_wifi_hide">Itago ang paggamit ng WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">Ipakita ang paggamit ng data ng WLAN</string>
+    <string name="mobile_data_switch_summary">Mag-online gamit ang isa sa iyong mga SIM kapag walang magagamit na WLAN</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Ngoku %1$d ushiyekelwe ngamanyathelo ukuba ube ngumphuhlisi</item>
+        <item quantity="one">Ngoku %1$d ushiyekelwe linyathelo ukuba ube ngumphuhlisi</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Ipaswdi ykho kuml ibe neeleta ezi%d ubncnci</item>
+        <item quantity="one">Ipswd yak kuml ibe nonbmba o-1 ubuncinci</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Ipaswedi yakho kumele ibenonobumba %d omncinci omnye ubuncinci</item>
+        <item quantity="one">Ipaswedi yakho kumele ibenonobumba omncinci om-1 ubuncinci</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Ipswdi ykho kmele ibe nonbumba abkhlu %d ubncnci</item>
+        <item quantity="one">Ipswdi ykho kmele ibe nonbumba omkhlu o-1 ubncnci</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Ipswdi ykho kmele ibe nmanani a-%d ubncinci</item>
+        <item quantity="one">Ipswd yak kuml ibe nenani eli-1 ubuncinci</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Ipaswedi yakho kumele ibenoonobumba %d ababodwa ubuncinci</item>
+        <item quantity="one">Ipswedi ykho kumele ibe nonbumba owdwa o-1 ubuncinci</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Ipaswedi yakho kumele ibenoonobumba %d abangezizo iileta ubuncinci</item>
+        <item quantity="one">"Ipaswedi yakho ayinak'uba ngoonobumba bonke"</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d ii-aplik zingafunda izaziso</item>
+        <item quantity="one">%d i-aplik ingafunda izaziso</item>
+    </plurals>
+</resources>

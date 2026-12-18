@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>15 সেকেন্ড</item>
+        <item>30 সেকেন্ড</item>
+        <item>1 মিনিট</item>
+        <item>2 মিনিট</item>
+        <item>5 মিনিট</item>
+        <item>10 মিনিট</item>
+        <item>30 মিনিট</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>অবিলম্বে</item>
+        <item>5 সেকেন্ড</item>
+        <item>15 সেকেন্ড</item>
+        <item>30 সেকেন্ড</item>
+        <item>1 মিনিট</item>
+        <item>2 মিনিট</item>
+        <item>5 মিনিট</item>
+        <item>10 মিনিট</item>
+        <item>30 মিনিট</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>ছোট</item>
+        <item>সাধারন</item>
+        <item>বড়</item>
+        <item>খুব বড়</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>অত্যন্ত ধীরে</item>
+        <item>ধীরে</item>
+        <item>সাধারন</item>
+        <item>দ্রুত</item>
+        <item>দ্রুততর</item>
+        <item>অতি দ্রুত</item>
+        <item>শীঘ্র</item>
+        <item>অতি শীঘ্র</item>
+        <item>দ্রুততম</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>খোঁজা হচ্ছে</item>
+        <item>সংযোগ করা হচ্ছে</item>
+        <item>সাইন ইন হচ্ছে</item>
+        <item>IP ঠিকানা খুঁজছে</item>
+        <item>সংযুক্ত</item>
+        <item>স্থগি. হ.</item>
+        <item>সংযোগ বিচ্ছিন্ন করা হচ্ছে</item>
+        <item>অসংযুক্ত</item>
+        <item>অসফল</item>
+        <item>অবরুদ্ধ</item>
+        <item>খারাপ সংযোগ</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>খোঁজা হচ্ছে</item>
+        <item>"
+ %1$s
+ …-এর সঙ্গে সংযোগ হচ্ছে"</item>
+        <item>"
+ %1$s
+ …-এ সাইন ইন করা হচ্ছে"</item>
+        <item>এখান থেকে IP ঠিকানা খোঁজা হচ্ছে %1$s…</item>
+        <item>"
+ %1$s সঙ্গে সংযোজিত"</item>
+        <item>স্থগি. হ.</item>
+        <item>"
+ %1$s
+ … থেকে বিচ্ছিন্ন হচ্ছে"</item>
+        <item>অসংযুক্ত</item>
+        <item>অসফল</item>
+        <item>অবরুদ্ধ</item>
+        <item>খারাপ সংযোগ</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>সংযুক্ত</item>
+        <item>আমন্ত্রিত</item>
+        <item>অসফল</item>
+        <item>উপলব্ধ</item>
+        <item>পরিসীমার বাইরে</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 মিনিট</item>
+        <item>5 মিনিট</item>
+        <item>1 ঘন্টা</item>
+        <item>কখনই না</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>খারাপ</item>
+        <item>ভালো</item>
+        <item>ভাল</item>
+        <item>চমত্কার</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>সর্বদা</item>
+        <item>শুধু চার্জ করার সময়ে</item>
+        <item>কখনও নয় (ডাটার ব্যবহার বৃদ্ধি করুন)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>সর্বদা</item>
+        <item>শুধু চার্জ করার সময়ে</item>
+        <item>কখনই না</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>স্বয়ং</item>
+        <item>শুধু 5 GHz</item>
+        <item>শুধু 2.4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>ব্যবহারের সময়</item>
+        <item>গণনা শুরু করুন</item>
+        <item>অ্যাপ নাম</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>কোনটি না</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>কোনটি না</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>স্ট্যাটিক</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>কোনটি না</item>
+        <item>হস্তকৃত</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>বন্ধ করুন</item>
+        <item>সূচক</item>
+        <item>কম্পন</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>কোনটি না</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP বা CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>অনির্দিষ্ট</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>ফোন স্মৃতি</item>
+        <item>মেমরি কার্ড</item>
+        <item>সিস্টেমকে সিদ্ধান্ত নিতে দিন</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>অনুমতি আছে</item>
+        <item>অগ্রাহ্য করা</item>
+        <item>সর্বদা জিজ্ঞাসা করুন</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>অবস্থান</item>
+        <item>ব্যক্তিগত</item>
+        <item>বার্তা প্রেরণ</item>
+        <item>ফোন</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>আপনার আনুমানিক অবস্থান খুঁজুন</item>
+        <item>সঠিক অবস্থান</item>
+        <item>GPS</item>
+        <item>কম্পন</item>
+        <item>পরিজনগুলি পড়ুন</item>
+        <item>পরিজন সম্পাদন করুন</item>
+        <item>কল লগ পড়ুন</item>
+        <item>সাম্প্রতিক কলগুলো সম্পাদন করুন</item>
+        <item>ক্যালেন্ডার পড়ুন</item>
+        <item>ক্যালেন্ডার এবং অনুষ্ঠানগুলি পরিবর্তন করুন</item>
+        <item>Wi-Fi নেটওয়ার্ক খুঁজুন</item>
+        <item>বিজ্ঞপ্তি</item>
+        <item>সেল স্ক্যান</item>
+        <item>কল ফোন</item>
+        <item>পাঠ্য বার্তাগুলি পড়ুন</item>
+        <item>পাঠ্য বার্তা লিখুন</item>
+        <item>পাঠ্য বার্তাগুলি প্রাপ্ত করুন</item>
+        <item>জরুরী বার্তাগুলি গ্রহণ করুন</item>
+        <item>প্রাপ্ত MMS</item>
+        <item>প্রাপ্ত WAP পুশ করুন</item>
+        <item>পাঠ্য বার্তাগুলি পাঠান</item>
+        <item>ICC SMS পড়ুন</item>
+        <item>ICC SMS লিখুন</item>
+        <item>সেটিংস সম্পাদনা করুন</item>
+        <item>উপরে আঁকুন</item>
+        <item>অধিসূচনাগুলি অ্যাক্সেস করুন</item>
+        <item>ক্যামেরা</item>
+        <item>অডিও রেকর্ড করুন</item>
+        <item>অডিও বাজান</item>
+        <item>ক্লিপবোর্ড পড়ুন</item>
+        <item>ক্লিপবোর্ড সম্পাদনা করুন</item>
+        <item>Wi-Fi নেটওয়ার্কগুলি পরিবর্তন করুন</item>
+        <item>Bluetooth সেটিংস পরিবর্তন করুন</item>
+        <item>ডাটার পরিবর্তন</item>
+        <item>MMS পাঠান</item>
+        <item>MMS পড়ুন</item>
+        <item>MMS লিখুন</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>অবস্থান</item>
+        <item>অবস্থান</item>
+        <item>অবস্থান</item>
+        <item>কম্পন</item>
+        <item>পরিজনগুলি পড়ুন</item>
+        <item>পরিজনগুলি সম্পাদন করুন</item>
+        <item>সাম্প্রতিক কলগুলো পড়ুন</item>
+        <item>সাম্প্রতিক কলগুলো সম্পাদন করুন</item>
+        <item>ক্যালেন্ডার পড়ুন</item>
+        <item>ক্যালেন্ডার সম্পাদনা করুন</item>
+        <item>অবস্থান</item>
+        <item>অধিসূচনাগুলি পাঠান</item>
+        <item>অবস্থান</item>
+        <item>কল ফোন</item>
+        <item>পাঠ্য বার্তাগুলি পড়ুন</item>
+        <item>পাঠ্য বার্তাগুলি লিখুন</item>
+        <item>পাঠ্য বার্তাগুলি প্রাপ্ত করুন</item>
+        <item>পাঠ্য বার্তাগুলি প্রাপ্ত করুন</item>
+        <item>প্রাপ্ত MMS</item>
+        <item>পাঠ্য বার্তাগুলি প্রাপ্ত করুন</item>
+        <item>SMS পাঠান</item>
+        <item>পাঠ্য বার্তাগুলি পড়ুন</item>
+        <item>পাঠ্য বার্তাগুলি লিখুন</item>
+        <item>সেটিংস সম্পাদনা করুন</item>
+        <item>উপরে আঁকুন</item>
+        <item>অধিসূচনাগুলি অ্যাক্সেস করুন</item>
+        <item>ক্যামেরা</item>
+        <item>অডিও রেকর্ড করুন</item>
+        <item>অডিও বাজান</item>
+        <item>ক্লিপবোর্ড পড়ুন</item>
+        <item>ক্লিপবোর্ড সম্পাদনা করুন</item>
+        <item>Wi-Fi পরিবর্তন হয়েছে</item>
+        <item>Bluetooth পরিবর্তন</item>
+        <item>ডাটা পরিবর্তন</item>
+        <item>MMS পাঠান</item>
+        <item>MMS পড়ুন</item>
+        <item>MMS তৈরি করুন</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>ছোট</item>
+        <item>মাধ্যম</item>
+        <item>দীর্ঘ</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>কখনই না</item>
+        <item>শুধু DRM বিষয়বস্তুর জন্য</item>
+        <item>সর্বদা</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>কখনও HDCP পরীক্ষা ব্যবহার করবেন না</item>
+        <item>শুধুমাত্র DRM বিষয়বস্তুর জন্য HDCP পরীক্ষণ ব্যবহার করুন</item>
+        <item>সর্বদা HDCP চেকিং ব্যবহার করুন</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>অ্যানিমেশন বন্ধ আছে</item>
+        <item>অ্যানিমেশন স্কেল .5x</item>
+        <item>অ্যানিমেশন স্কেল 1x</item>
+        <item>অ্যানিমেশন স্কেল 1.5x</item>
+        <item>অ্যানিমেশন স্কেল 2x</item>
+        <item>অ্যানিমেশন স্কেল 5x</item>
+        <item>অ্যানিমেশন স্কেল 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>অ্যানিমেশন বন্ধ আছে</item>
+        <item>অ্যানিমেশন স্কেল .5x</item>
+        <item>অ্যানিমেশন স্কেল 1x</item>
+        <item>অ্যানিমেশন স্কেল 1.5x</item>
+        <item>অ্যানিমেশন স্কেল 2x</item>
+        <item>অ্যানিমেশন স্কেল 5x</item>
+        <item>অ্যানিমেশন স্কেল 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>অ্যানিমেশন বন্ধ আছে</item>
+        <item>অ্যানিমেশন স্কেল .5x</item>
+        <item>অ্যানিমেশন স্কেল 1x</item>
+        <item>অ্যানিমেশন স্কেল 1.5x</item>
+        <item>অ্যানিমেশন স্কেল 2x</item>
+        <item>অ্যানিমেশন স্কেল 5x</item>
+        <item>অ্যানিমেশন স্কেল 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>কোনটি না</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi এবং 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>কোনটি না</item>
+        <item>Logcat</item>
+        <item>Systrace (গ্রাফিক্স)</item>
+        <item>glGetError-এ কল জমে আছে</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>বন্ধ করুন</item>
+        <item>অ-আয়তক্ষেত্রাকার ক্লিপ অঞ্চল নিল রঙ দিয়ে আঁকুন</item>
+        <item>পরীক্ষিত অঙ্কন কমান্ডগুলি সবুজে হাইলাইট করুন</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>বন্ধ করুন</item>
+        <item>বার চার্ট অনুসারে দেখান</item>
+        <item>লাইন গ্রাফ হিসাবে দেখান</item>
+        <item>adb shell-এর মধ্যে dumpsys gfxinfo চালান</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>স্বীকৃতমান</item>
+        <item>কোনটি না</item>
+        <item>সর্বাধিক 1 প্রক্রিয়া</item>
+        <item>সর্বাধিক 2টি প্রক্রিয়ার</item>
+        <item>সর্বাধিক 3টি প্রক্রিয়া</item>
+        <item>সর্বাধিক 4টি প্রক্রিয়া</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>প্রাক্‌-শেয়ার করা কীগুলি সহ L2TP/IPSec VPN</item>
+        <item>প্রমাণপত্রগুলি সহ L2TP/IPSec VPN</item>
+        <item>প্রাক-শেয়ার করা কীগুলির এবং Xauth প্রমাণীকরণ সহ IPSec VPN</item>
+        <item>IPSec VPN সার্টিফিকেটসহ এবং Xauth প্রমাণীকরণ</item>
+        <item>IPSec VPN এর সাথে সার্টিফিকেট ও হাইব্রিড প্রমাণীকরণ</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>অসংযুক্ত</item>
+        <item>VPN খুলছে</item>
+        <item>সংযোগ করা হচ্ছে</item>
+        <item>সংযুক্ত</item>
+        <item>সময়সীমা</item>
+        <item>অসফল</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>জিজ্ঞাসা</item>
+        <item>কখনই না</item>
+        <item>সর্বদা</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 সেকেন্ড</item>
+        <item>1 মিনিট</item>
+        <item>5 মিনিট</item>
+        <item>15 মিনিট</item>
+        <item>1 ঘন্টা</item>
+        <item>2 ঘন্টা</item>
+        <item>সর্বদা অন</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>শুধু 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>বন্ধ করুন</item>
+        <item>কেবল জাতীয়</item>
+        <item>আন্তর্জাতিক</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

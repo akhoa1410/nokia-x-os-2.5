@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Verbind met WLAN om koordlose skerms te vind</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN-instellings</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Om WLAN aan te skakel</string>
+    <string name="wifi_stopping">Om WLAN af te skakel</string>
+    <string name="wifi_poor_network_detection_summary">"Moenie 'n WLAN-netwerk gebruik tensy dit 'n goeie internetverbinding het nie"</string>
+    <string name="wifi_scan_always_available_summary">Laat toepassings vir netwerke soek, selfs wanneer WLAN af is</string>
+    <string name="wifi_scan_notify_text_location_on">Sommige toepassings kan dalk vir nabye netwerke skandeer, om liggingakkuraatheid te verbeter en vir ander doeleindes, selfs al is WLAN af. Gaan na Gevorderd > as jy nie wil hê dit moet gebeur nie. Skandering is altyd beskikbaar.</string>
+    <string name="wifi_scan_notify_text_location_off">Toepassings kan na nabygeleë netwerke soek, al is WLAN af. As jy dit nie wil hê nie, gaan na Gevorderd.</string>
+    <string name="wifi_setting_sleep_policy_title">Hou WLAN aan in slaapmodus</string>
+    <string name="wifi_suspend_optimizations_summary">Spaar battery wanneer jy aan WLAN verbind is</string>
+    <string name="wifi_access_points">WLAN-netwerke</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Verbind met WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Skakel WLAN aan om die beskikbare netwerke te sien</string>
+    <string name="wifi_empty_list_wifi_on">WLAN-netwerke word gesoek…</string>
+    <string name="wifi_empty_list_user_restricted">Jy het nie permissie om die WLAN-netwerk te wysig nie.</string>
+    <string name="wifi_wps_onstart_pbc">Druk die knoppie vir WLAN-beskermde opstelling op jou roeteerder. Dit kan WPS genoem word of dié simbool bevat:</string>
+    <string name="wifi_wps_onstart_pin">Voer die PIN %1$s op jou WLAN-roeteerder in. Die opstelling kan tot twee minute neem om te voltooi.</string>
+    <string name="wifi_wps_connected">Is verbind aan WLAN-netwerk %s</string>
+    <string name="wifi_scan_always_turnon_message">"%1$s wil vir beter akkuraatheid na jou ligging soek, selfs al is jy nie aan WLAN verbind nie.
+
+Is dit goed?"</string>
+    <string name="wifi_skipped_message">"Die opstel van jou foon sonder 'n WLAN-verbinding kan tot beduidende dataheffings lei"</string>
+    <string name="wifi_setting_frequency_band_title">WLAN-frekwensieband</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Nie met %1$s verbind deur WLAN Direct nie?</string>
+    <string name="wifi_tether_checkbox_text">Draagbare WLAN-warmkol</string>
+    <string name="wifi_tether_configure_ap_text">"Stel 'n WLAN-warmkol op"</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s draagbare WLAN-warmkol</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN-warmkol</string>
+    <string name="status_wifi_mac_address">WLAN-MAC-adres</string>
+    <string name="location_network_based">WLAN- en selfoonnetwerk</string>
+    <string name="location_neighborhood_level">Laat toepassings WLAN- en netwerkposisioneringsdiens gebruik wat deur HERE verskaf word.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN loop tans</string>
+    <string name="battery_desc_wifi">Battery deur WLAN gebruik</string>
+    <string name="battery_sugg_wifi">"Skakel WLAN af wanneer jy dit nie gebruik nie of 'n netwerk buite bereik is"</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Rugsteun toepassingsdata, WLAN-wagwoorde en ander instellings na eksterne bedieners.</string>
+    <string name="backup_erase_dialog_message">Staak rugsteun van jou WLAN-wagwoorde, boekmerke, ander instellings en toepassingsdata, en wis alle kopieë op eksterne bedieners?</string>
+    <string name="wifi_setup_title">WLAN-opstelling</string>
+    <string name="wifi_setup_eap_not_supported">"Jy kan nie tydens opstelling 'n EAP-WLAN-verbinding konfigureer nie. Ná opstelling kan jy dit in Instellings > Koordlose &amp; netwerke doen."</string>
+    <string name="wifi_setup_description_connected">"Tik Volgende om voort te gaan of Terug om met 'n ander WLAN-netwerk te verbind"</string>
+    <string name="data_usage_menu_show_wifi">Toon WLAN-datagebruik</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">"As jy selfoondata in die agtergrond beperk, sal sommige toepassings en dienste nie werk nie tensy jy aan 'n WLAN-netwerk verbind is."</string>
+    <string name="data_usage_restrict_background_multiuser">"As jy selfoondata in die agtergrond beperk, sal sommige toepassings en dienste nie werk nie tensy jy aan 'n WLAN-netwerk verbind is.
+
+Hierdie instelling raak alle gebruikers van dié foon."</string>
+    <string name="data_usage_metered_body">"Kies WLAN-netwerke wat selfoonwarmkolle is. Toepassings kan beperk word om dié netwerke te gebruik wanneer hulle in die agtergrond loop en jy kan 'n kennisgewing ontvang voordat toepassings dié verbindings gebruik om groot lêers af te laai."</string>
+    <string name="data_usage_metered_wifi">WLAN-netwerke</string>
+    <string name="data_usage_metered_wifi_disabled">"Skakel WLAN aan om 'n selfoonwarmkol te kies."</string>
+    <string name="restriction_wifi_config_title">WLAN en selfoon</string>
+    <string name="restriction_wifi_config_summary">Laat wysigings aan WLAN- en selfooninstellings toe</string>
+    <string name="data_usage_menu_show_wifi_hide">Verberg WLAN-gebruik</string>
+    <string name="data_usage_menu_show_wifi_show">Toon WLAN-datagebruik</string>
+    <string name="mobile_data_switch_summary">"Gebruik een van jou SIM's om aanlyn te gaan as geen WLAN beskikbaar is nie"</string>
+</resources>

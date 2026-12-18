@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">ڈویلپر بننے میں صرف %1$d اقدام باقی ہیں</item>
+        <item quantity="one">ڈویلپر بننے میں صرف %1$d قدم باقی ہے</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">لفظ شناخت میں کم از کم %dحروف ہونے چاہیئے</item>
+        <item quantity="one">لفظ شناخت میں کم از کم 1 حرف ہونا چاہیئے</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">آپکے لفظ شناخت میں کم از کم %d چھوٹے حروف ہونے چاہيئے</item>
+        <item quantity="one">آپکےلفظ شناخت میں کم از کم 1 چھوٹا حرف ہونا ضروری ہے</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">لفظ شناخت میں کم از کم %d بڑے حروف ہونے چاہیئے</item>
+        <item quantity="one">لفظ شناخت میں کم از کم 1 بڑا حرف ہونا چاہیئے</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">لفظ شناخت میں کم از کم %d نمبرز ہونے چاہیئے</item>
+        <item quantity="one">لفظ شناخت میں کم از کم 1 نمبر ہونا چاہیئے</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">آپکےلفظ شناخت میں کم از کم %d مخصوص کیریکٹر ہونا چاہیئے</item>
+        <item quantity="one">آپکےپاسورڈ میں کم از کم 1 مخصوص کیریکٹر ہوناچاہیئے</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">آپکے پاسورڈ میں کم از کم %d ایسے کیریکٹر ہونے چاہیۓ جو حروف نہ ہوں</item>
+        <item quantity="one">آپکا پورا پاسورڈ حروف نہیں ہوسکتاہے</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d پروگرامز اطلاعات پڑھ سکتے</item>
+        <item quantity="one">%d پروگرام اطلاعات پڑھ سکتےہیں</item>
+    </plurals>
+</resources>

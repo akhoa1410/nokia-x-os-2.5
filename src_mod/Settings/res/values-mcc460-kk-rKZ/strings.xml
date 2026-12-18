@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Сымсыз дисплейлерді табу үшін WLAN желісіне қосылыңыз</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN параметрлері</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN қосылуда</string>
+    <string name="wifi_stopping">WLAN өшірілуде</string>
+    <string name="wifi_poor_network_detection_summary">Жақсы интернет байланысы болмаса, WLAN желісін пайдаланбау</string>
+    <string name="wifi_scan_always_available_summary">Тіпті WLAN өшіп тұрғанда да қолданбаларға желілерді іздеуге рұқсат ету</string>
+    <string name="wifi_scan_notify_text_location_on">Орын дәлдігін жақсарту және басқа мақсаттар үшін кейбір қолданбалар тіпті WLAN өшірулі болса да маңайдағы желілерді іздеуі мүмкін. Егер мұның болуын қаламасаңыз, «Кеңейтілген» > «Іздеу әрқашан қол жетімді» тармағына өтіңіз.</string>
+    <string name="wifi_scan_notify_text_location_off">Қолданбалар маңайдағы желілерді тіпті WLAN өшірулі болса да іздеуі мүмкін. Бұл болмасын десеңіз, «Кеңейтілген» тармағына өтіңіз.</string>
+    <string name="wifi_setting_sleep_policy_title">Ұйқы кезінде WLAN функциясын қосулы ұстау</string>
+    <string name="wifi_suspend_optimizations_summary">WLAN желісіне қосылғанда батареяны үнемдеу</string>
+    <string name="wifi_access_points">WLAN желілері</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">WLAN желісіне қосылу</string>
+    <string name="wifi_empty_list_wifi_off">Қол жетімді желілерді көру үшін WLAN функциясын қосыңыз</string>
+    <string name="wifi_empty_list_wifi_on">WLAN желілері ізделуде…</string>
+    <string name="wifi_empty_list_user_restricted">WLAN желісін өзгертуге рұқсатыңыз жоқ.</string>
+    <string name="wifi_wps_onstart_pbc">Маршрутизаторда WLAN Protected Setup түймешігін басыңыз. Ол WPS деп аталуы немесе мына белгіні қамтуы мүмкін:</string>
+    <string name="wifi_wps_onstart_pin">WLAN маршрутизаторында PIN %1$s кодын енгізіңіз. Орнатуды аяқтау екі минуттай уақыт алуы мүмкін.</string>
+    <string name="wifi_wps_connected">%s WLAN желісіне қосылды</string>
+    <string name="wifi_scan_always_turnon_message">"Жақсырақ дәлдік үшін %1$s тіпті WLAN желісіне қосылмаған кезде де орныңызды іздегісі келеді.
+
+Рұқсат па?"</string>
+    <string name="wifi_skipped_message">Телефонды WLAN байланысынсыз орнату айтарлықтай деректер ақыларының алынуына әкелуі мүмкін</string>
+    <string name="wifi_setting_frequency_band_title">WLAN жиілік диапазоны</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">%1$s WLAN Direct функциясын пайдаланып қосылмау керек пе?</string>
+    <string name="wifi_tether_checkbox_text">Портативті WLAN хотспоты</string>
+    <string name="wifi_tether_configure_ap_text">WLAN хотспотын реттеу</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s портативті WLAN хотспоты</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN хотспоты</string>
+    <string name="status_wifi_mac_address">WLAN MAC мекенжайы</string>
+    <string name="location_network_based">WLAN және мобильді желі</string>
+    <string name="location_neighborhood_level">Қолданбаларға WLAN функциясын және HERE көрсететін желілік орналасқан жерді анықтау қызметін пайдалануға рұқсат береді.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN іске қосылған</string>
+    <string name="battery_desc_wifi">WLAN пайдаланатын батарея</string>
+    <string name="battery_sugg_wifi">Пайдаланбағанда немесе желі қол жетімді емес кезде, WLAN функциясын өшіріңіз</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Қолданба деректерінің, WLAN кілтсөздерінің және басқа параметрлердің сақтық көшірмесін сыртқы серверлерге жасаңыз</string>
+    <string name="backup_erase_dialog_message">WLAN кілтсөздерінің, бетбелгілердің, басқа параметрлердің және қолданба деректерінің сақтық көшірмесін жасауды тоқтатып, сыртқы серверлердегі барлық көшірмелерді өшіру керек пе?</string>
+    <string name="wifi_setup_title">WLAN желісін орнату</string>
+    <string name="wifi_setup_eap_not_supported">Орнату кезінде EAP WLAN байланысын конфигурациялау мүмкін емес. Орнатқаннан кейін оны «Параметрлер» > «Сымсыз желілер» тармағында орындауға болады.</string>
+    <string name="wifi_setup_description_connected">Жалғастыру үшін «Келесі» түймесін түртіңіз немесе басқа WLAN желісіне қосылу үшін «Артқа» түймесін түртіңіз</string>
+    <string name="data_usage_menu_show_wifi">WLAN деректерін пайдалануды көрсету</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Фондық мобильді деректерді шектесеңіз, WLAN желісіне қосылған болмасаңыз, кейбір қолданбалар және қызметтер жұмыс істемейді.</string>
+    <string name="data_usage_restrict_background_multiuser">"Фондық мобильді деректерді шектесеңіз, WLAN желісіне қосылған болмасаңыз, кейбір қолданбалар және қызметтер жұмыс істемейді.
+
+Бұл параметр осы телефондағы барлық пайдаланушыларға әсер етеді."</string>
+    <string name="data_usage_metered_body">Мобильді хотспоттар болып табылатын WLAN желілерін таңдаңыз. Фонда істегенде қолданбалардың осы желілерді пайдалануы шектелуі мүмкін және қолданбалар үлкен файлдарды жүктеу үшін осы байланыстарды пайдалануы алдында ескерту алуыңыз мүмкін.</string>
+    <string name="data_usage_metered_wifi">WLAN желілері</string>
+    <string name="data_usage_metered_wifi_disabled">Мобильді хотспотты таңдау үшін WLAN функциясын қосыңыз.</string>
+    <string name="restriction_wifi_config_title">WLAN және мобильді желілер</string>
+    <string name="restriction_wifi_config_summary">WLAN және мобильді параметрлерді өзгертуге рұқсат беру</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN пайдалану мәліметтерін жасыру</string>
+    <string name="data_usage_menu_show_wifi_show">WLAN деректерін пайдалануды көрсету</string>
+    <string name="mobile_data_switch_summary">WLAN қол жет. болмаса, SIM картасының біреуін пайдаланып желіге өту</string>
+</resources>

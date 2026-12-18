@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Nasa %1$d hakbang ka na lang sa pagiging isang developer</item>
+        <item quantity="one">Nasa %1$d hakbang ka na lang sa pagiging isang developer</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Dapat may kahit %d titik ang password mo</item>
+        <item quantity="one">Dapat may kahit 1 titik ang password mo</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Dapat may kahit %d maliliit na titik ang password</item>
+        <item quantity="one">Dapat may kahit 1 maliit na titik ang password mo</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Dapat may kahit %d capital na titik ang password mo</item>
+        <item quantity="one">Dapat may kahit 1 malaking titik ang password mo</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Dapat may kahit %d numero ang password mo</item>
+        <item quantity="one">Dapat may kahit 1 numero ang password mo</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Ang passw mo ay dapat may kahit %d espesyal na char</item>
+        <item quantity="one">Dapat may kahit 1 espesyal na character ang passw mo</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Dapat may kahit %d character na hindi titik ang iyong password</item>
+        <item quantity="one">Di pwdeng titik lahat ang passw. mo</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d app mababasa ang abiso</item>
+        <item quantity="one">%d app ang mkakabasa ng abiso</item>
+    </plurals>
+</resources>

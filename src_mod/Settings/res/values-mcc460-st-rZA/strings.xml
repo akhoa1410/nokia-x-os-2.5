@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Hokela ho WLAN ho fumana dipontsho tsa waelese</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Di-setting tsa WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">E a bulela WLAN</string>
+    <string name="wifi_stopping">E tima WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Se ke wa sebedisa netweke ya WLAN ntle le ha e na le kgokelo e ntle ya inthanete</string>
+    <string name="wifi_scan_always_available_summary">Dumella ditshebediso ho batla dinetweke, leha WLAN e timme</string>
+    <string name="wifi_scan_notify_text_location_on">Ho ntlafatsa nepahalo ya tulo le bakeng sa merero e meng, ditshebediso tse ding di ka nna tsa skena dinetweke, leha WLAN e timme. Haeba o sa batle hore sena se etsahale, eya ho Ho skena > ho Hatetseng pele ho fumaneha ka mehla.</string>
+    <string name="wifi_scan_notify_text_location_off">Ditshebediso di ka nna tsa batla dinetweke tse haufi, le ha WLAN e timme. Haeba o batla sena ho etsahala, eya ho E hatetseng pele.</string>
+    <string name="wifi_setting_sleep_policy_title">Boloka WLAN e buletswe ha o robaditse</string>
+    <string name="wifi_suspend_optimizations_summary">Boloka beteri ha o hoketse ho WLAN feela</string>
+    <string name="wifi_access_points">Dinetweke tsa WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Hokela ho WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Bulela WLAN ho sheba dinetweke tse fumanehang</string>
+    <string name="wifi_empty_list_wifi_on">E batla dinetweke tsa WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">Ha o na tumello ya ho edita netweke ya WLAN.</string>
+    <string name="wifi_wps_onstart_pbc">Tobetsa konopo ya the WLAN. e sireleditsweng ho router ya hao. E ka nna ya bitswa WPS kapa letshwao lena:</string>
+    <string name="wifi_wps_onstart_pin">Kenya PIN %1$s ho WLAN router ya hao. Tsheto ena e ka nka ho fihla metsotsong e mmedi.</string>
+    <string name="wifi_wps_connected">Hokela netwekeng ya WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"Bakeng sa nepahalo e ntlafetseng, %1$s e batla ho batlana le tulo ya hao, leha o sa hokela ho WLAN.
+
+Na ho lokile?"</string>
+    <string name="wifi_skipped_message">Ho seta fono ya hao ntle le kgokelo ya WLAN ho ka lebisa ditefisong tse hodimo tsa datha</string>
+    <string name="wifi_setting_frequency_band_title">Lekgubu la kgaso la WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Se ke wa hokela ho %1$s o sebedisa WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Sebaka se ratwang sa WLAN se tsamaisehang</string>
+    <string name="wifi_tether_configure_ap_text">Seta sebaka se ratwang sa WLAN</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s sebaka se ratwang sa WLAN se tsamaisehang</string>
+    <string name="wifi_tether_configure_ssid_default">Sebaka se ratwang sa WLAN</string>
+    <string name="status_wifi_mac_address">Aterese ya WLAN MAC</string>
+    <string name="location_network_based">Netweke ya WLAN le ya tseleng</string>
+    <string name="location_neighborhood_level">E dumella tshebediso ho sebedisa WLAN mme tshebeletso ya tulo ya netweke e fanwa ke HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN e a sebetsa</string>
+    <string name="battery_desc_wifi">Betri e sebediswa ke WLAN</string>
+    <string name="battery_sugg_wifi">Tima WLAN ha o sa e sebedise kapa ha netweke e sa fumanehe</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Etsa bekapo ya datha ya tshebediso, diphasewete tsa WLAN, le di-setting tse ding ho diseva tsa ka ntle</string>
+    <string name="backup_erase_dialog_message">Emisa ho etsa bekapo ya diphasewete tsa datha ya hao ya WLAN, di-bookmark, di-setting tse ding, le datha ya tshebediso, le ho phumula dikhopi tsohle tse ho diseva tsa ka ntle</string>
+    <string name="wifi_setup_title">Ho seta WLAN</string>
+    <string name="wifi_setup_eap_not_supported">O ke ke wa fetola kgokelo ya WLAN ya EAP ha o ntse o seta. Kamora ho seta, o ka etsa seo ho Di-setting > Waelese &amp; dinetweke.</string>
+    <string name="wifi_setup_description_connected">Tlanya E latelang, kapa Morao ho hokela netwekeng e fapaneng ya WLAN</string>
+    <string name="data_usage_menu_show_wifi">Bontsha tshebediso datha ya WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Haeba o thibela datha ya bokamorao, ditshebediso le ditshebeletso tse ding di ke ke tsa sebetsa ntle le ha o hoketse netwekeng ya WLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"Haeba o thibela datha ya bokamorao, ditshebediso le ditshebeletso tse ding di ke ke tsa sebetsa ntle le ha o hoketse netweke ya WLAN
+
+.Setting ena e ama basebedisi bohle fonong ena."</string>
+    <string name="data_usage_metered_body">Kgetha dinetweke tsa WLAN tse dibakeng tse ratwang. Ditshebediso di ka thibelwa ho sebedisa netweke ha di sebetsa bokamoraong, mme o ka fumana tsebiso pele tshebediso e sebedisa dikgokelo tsena ho jarolla difaele tse kgolo.</string>
+    <string name="data_usage_metered_wifi">Dinetweke tsa WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Ho kgetha sebaka se ratwang sa disele, bulela WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN le ya tseleng</string>
+    <string name="restriction_wifi_config_summary">Dumella diphetoho ho WLAN le di-setting tsa tseleng</string>
+    <string name="data_usage_menu_show_wifi_hide">Pata tshebediso ya WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">Bontsha tshebediso datha ya WLAN</string>
+    <string name="mobile_data_switch_summary">Kena inthaneteng ka e nngwe ya di-SIM ha ho se WLAN e fumaneha.</string>
+</resources>

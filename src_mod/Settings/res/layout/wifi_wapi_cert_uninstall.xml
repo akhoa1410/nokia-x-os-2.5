@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:id="@id/wifi_wapi_cert_delet_subdir_text" android:text="@string/wifi_wapi_cert_delet_subdir" style="@style/wifi_item_label" />
+        <Spinner android:textSize="18.0sp" android:id="@id/wifi_wapi_cert_delet_subdir_spinner" style="@style/wifi_item_content" />
+    </LinearLayout>
+</ScrollView>

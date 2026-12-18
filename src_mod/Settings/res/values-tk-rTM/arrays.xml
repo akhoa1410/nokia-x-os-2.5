@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>15 sekunt</item>
+        <item>30 sekunt</item>
+        <item>1 minut</item>
+        <item>2 minut</item>
+        <item>5 minut</item>
+        <item>10 minut</item>
+        <item>30 minut</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Dessine</item>
+        <item>5 sekunt</item>
+        <item>15 sekunt</item>
+        <item>30 sekunt</item>
+        <item>1 minut</item>
+        <item>2 minut</item>
+        <item>5 minut</item>
+        <item>10 minut</item>
+        <item>30 minut</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Kiçi</item>
+        <item>Adaty</item>
+        <item>Uly</item>
+        <item>Örän uly</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Örän haýal</item>
+        <item>Haýal</item>
+        <item>Adaty</item>
+        <item>Çalt</item>
+        <item>Has çalt</item>
+        <item>Örän çalt</item>
+        <item>Tiz</item>
+        <item>Örän tiz</item>
+        <item>Iň çalt</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Gözleýär</item>
+        <item>Birigýär</item>
+        <item>Girilýär</item>
+        <item>IP salgy tapylýar</item>
+        <item>Birikdi</item>
+        <item>Togtady</item>
+        <item>Birkme keslýä</item>
+        <item>Birik. kesildi</item>
+        <item>Şowsuz</item>
+        <item>Beklndi</item>
+        <item>Gowşak birikme</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Gözleýär</item>
+        <item>%1$s… toruna birigilýär</item>
+        <item>%1$s toruna girilýär…</item>
+        <item>%1$s… ulgamyndan IP salgy tapylýar</item>
+        <item>%1$s toruna birikdi</item>
+        <item>Togtady</item>
+        <item>%1$storundan kesilýär…</item>
+        <item>Birik. kesildi</item>
+        <item>Şowsuz</item>
+        <item>Beklndi</item>
+        <item>Gowşak birikme</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Birikdi</item>
+        <item>Çagrlan</item>
+        <item>Şowsuz</item>
+        <item>Elýeterli</item>
+        <item>Çäkden daşda</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 minut</item>
+        <item>5 minut</item>
+        <item>1 sagt</item>
+        <item>Hiç haçan</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Erbt</item>
+        <item>Gowy</item>
+        <item>Gowy</item>
+        <item>Ajaýyp</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Hemişe</item>
+        <item>Diňe zarýad berilýän wagty</item>
+        <item>Hiç wagt (magl uln köpelý)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Hemişe</item>
+        <item>Diňe zarýad berilýän wagty</item>
+        <item>Hiç haçan</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Awto</item>
+        <item>Diňe 5 GGs</item>
+        <item>Diňe 2.4 GGs</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Ulanyş wagty</item>
+        <item>Işlediş sany</item>
+        <item>Goým ady</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Hiç</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Hiç</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Statik</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Hiç</item>
+        <item>El bilen</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Ýapyk</item>
+        <item>Duýdr</item>
+        <item>Titret</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Hiç</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP ýa CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Görkezilmdk</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Telefon ýady</item>
+        <item>Ýat kartasy</item>
+        <item>Çözgüdi ulgam bersin</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Rgs brn</item>
+        <item>Üns brm</item>
+        <item>Hemşe sora</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Ýerleşýän ýeri</item>
+        <item>Şahsy</item>
+        <item>Habarlaşk</item>
+        <item>Telefon</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>takmynan ýerleşýän ýeriňi tap</item>
+        <item>takyk ýerleşiş</item>
+        <item>GPS</item>
+        <item>titret</item>
+        <item>kontaktlary oka</item>
+        <item>kontaktlary üýtget</item>
+        <item>Jaň žurnl oka</item>
+        <item>Soňky jaňl. üýtgt</item>
+        <item>okalan senenama</item>
+        <item>senenamalary we wakalary üýtget</item>
+        <item>Wi-Fi ulgamlary gözle</item>
+        <item>habarnama</item>
+        <item>öýjük gözlegi</item>
+        <item>jaň telefony</item>
+        <item>tekst habrlary oka</item>
+        <item>tekst habarlary ýaz</item>
+        <item>tekst habarlary al</item>
+        <item>gyssagly habarlary al</item>
+        <item>MMS al</item>
+        <item>WAP basyş düwmesini al</item>
+        <item>tekst habarlary iber</item>
+        <item>ICC SMS oka</item>
+        <item>ICC SMS ýaz</item>
+        <item>üýtgediş sazlamalary</item>
+        <item>ýokarda çyz</item>
+        <item>giriş habarnamalary</item>
+        <item>Kamera</item>
+        <item>audio ýaz</item>
+        <item>audio goýber</item>
+        <item>buferi oka</item>
+        <item>buferi üýtget</item>
+        <item>Wi-Fi torlaryny üýtget</item>
+        <item>Bluetooth sazlamalaryny üýtget</item>
+        <item>maglumat üýtgemesi</item>
+        <item>MMS iber</item>
+        <item>okalan MMS</item>
+        <item>MMS ýaz</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Ýerleşýän ýeri</item>
+        <item>Ýerleşýän ýeri</item>
+        <item>Ýerleşýän ýeri</item>
+        <item>Titret</item>
+        <item>Kontaktlary oka</item>
+        <item>Kontaktlary üýtget</item>
+        <item>Soňky jaňlary oka</item>
+        <item>Soňky jaňl. üýtgt</item>
+        <item>Senenama oka</item>
+        <item>Senenama üýtg</item>
+        <item>Ýerleşýän ýeri</item>
+        <item>Habarnamalary iber</item>
+        <item>Ýerleşýän ýeri</item>
+        <item>Telefn jaň</item>
+        <item>Tekst habrlary oka</item>
+        <item>Tekst habarlary ýaz</item>
+        <item>Tekst habarlary al</item>
+        <item>Tekst habarlary al</item>
+        <item>MMS al</item>
+        <item>Tekst habarlary al</item>
+        <item>SMS iber</item>
+        <item>Tekst habrlary oka</item>
+        <item>Tekst habarlary ýaz</item>
+        <item>Sazlama üýtgt</item>
+        <item>Ýokarda çyz</item>
+        <item>Giriş habarnamalary</item>
+        <item>Kamera</item>
+        <item>Audio ýaz</item>
+        <item>Audio goýb</item>
+        <item>Buferi oka</item>
+        <item>Buferi üýtget</item>
+        <item>Wi-Fi üýtgtm</item>
+        <item>Bluetooth üýtg</item>
+        <item>Magl üýtgm</item>
+        <item>MMS iber</item>
+        <item>MMS oka</item>
+        <item>MMS döret</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Gysga</item>
+        <item>Ortaça</item>
+        <item>Uzyn</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Hiç haçan</item>
+        <item>Diňe DRM material üçin</item>
+        <item>Hemişe</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Hiç wagt HDCP barlagyny ulanma</item>
+        <item>Diňe DRM material üçin HDCP barlagyny ulan</item>
+        <item>Hemişe HDCP barlagyny ulan</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Animasiýa ýapyk</item>
+        <item>Animasiýa şkalasy .5x</item>
+        <item>Animasiýa şkalasy 1x</item>
+        <item>Animasiýa şkalasy 1.5x</item>
+        <item>Animasiýa şkalasy 2x</item>
+        <item>Animasiýa şkalasy 5x</item>
+        <item>Animasiýa şkalasy 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Animasiýa ýapyk</item>
+        <item>Animasiýa şkalasy .5x</item>
+        <item>Animasiýa şkalasy 1x</item>
+        <item>Animasiýa şkalasy 1.5x</item>
+        <item>Animasiýa şkalasy 2x</item>
+        <item>Animasiýa şkalasy 5x</item>
+        <item>Animasiýa şkalasy 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Animasiýa ýapyk</item>
+        <item>Animasiýa şkalasy .5x</item>
+        <item>Animasiýa şkalasy 1x</item>
+        <item>Animasiýa şkalasy 1.5x</item>
+        <item>Animasiýa şkalasy 2x</item>
+        <item>Animasiýa şkalasy 5x</item>
+        <item>Animasiýa şkalasy 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Hiç</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi we 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Hiç</item>
+        <item>Logcat</item>
+        <item>Systrace (grafika)</item>
+        <item>glGetError-da jaň stegi</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Ýapyk</item>
+        <item>Dörtburç däl kesiş zolagy gök çyz</item>
+        <item>Synalan çyzuw buýruklaryny ýaşyl et</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Ýapyk</item>
+        <item>Sütünli diagramma edip görkez</item>
+        <item>Liniýa grafik edip görkez</item>
+        <item>adb shell-de dumpsys gfxinfo işlet</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Standart</item>
+        <item>Hiç</item>
+        <item>Iň köp 1 proses</item>
+        <item>Iň köp 2 proses</item>
+        <item>Iň köp 3 proses</item>
+        <item>Iň köp 4 proses</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN, öňden paýlanan açarly</item>
+        <item>L2TP/IPSec VPN, sertifikatly</item>
+        <item>Öňden paýlaşylan açarly IPSec VPN we Xauth hakykylyk barlagy</item>
+        <item>Sertifikatly IPSec VPN we Xauth hakykylyk barlagy</item>
+        <item>Sertifikatly IPSec VPN we gibrid hakykylyk barlagy</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Birik. kesildi</item>
+        <item>VPN açylýar</item>
+        <item>Birigýär</item>
+        <item>Birikdi</item>
+        <item>Wagty geçdi</item>
+        <item>Şowsuz</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Sora</item>
+        <item>Hiç haçan</item>
+        <item>Hemişe</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 sekunt</item>
+        <item>1 minut</item>
+        <item>5 minut</item>
+        <item>15 minut</item>
+        <item>1 sagt</item>
+        <item>2 sagat</item>
+        <item>Hemişe açyk</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Diňe 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Ýapyk</item>
+        <item>Diňe milli</item>
+        <item>Halkara</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

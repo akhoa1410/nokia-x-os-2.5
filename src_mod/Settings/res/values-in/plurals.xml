@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Sekarang Anda %1$d langkah lagi untuk menjadi pengembang</item>
+        <item quantity="one">Sekarang Anda %1$d langkah lagi untuk menjadi pengembang</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Sandi harus berisi minimal %d huruf</item>
+        <item quantity="one">Sandi harus berisi minimal 1 huruf</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Sandi harus memiliki minimal %d huruf kecil</item>
+        <item quantity="one">Sandi harus berisi minimal 1 huruf kecil</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Sandi harus berisi minimal %d huruf kapital</item>
+        <item quantity="one">Sandi harus berisi minimal 1 huruf besar</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Sandi harus berisi minimal %d angka</item>
+        <item quantity="one">Sandi harus berisi minimal 1 angka</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Sandi harus berisi minimal %d karakter khusus</item>
+        <item quantity="one">Sandi Anda harus berisi minimal 1 karakter khusus</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Sandi harus berisi minimal %d karakter yang bukan huruf</item>
+        <item quantity="one">Sandi tidak boleh hanya berisi huruf</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d aplikasi dapat membaca notifikasi</item>
+        <item quantity="one">Aplikasi %d dapat membaca notifikasi</item>
+    </plurals>
+</resources>

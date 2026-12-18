@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">ഒരു ഡെവലപ്പര്‍ ആകുന്നതിന് %1$d ചുവടുകള്‍ അകലെയാണ് നിങ്ങള്‍</item>
+        <item quantity="one">ഒരു ഡെവലപ്പര്‍ ആകുന്നതിന് %1$d ചുവട് അകലെയാണ് നിങ്ങള്‍</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">നിങ്ങളുടെ രഹസ്യകോഡില്‍ കുറഞ്ഞത് %d അക്ഷരം ഉണ്ടായിരിക്കണം</item>
+        <item quantity="one">നിങ്ങളുടെ രഹസ്യ. കുറഞ്ഞത് 1 അക്ഷരം ഉണ്ടാ.</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">നിങ്ങളുടെ രഹസ്യകോഡില്‍ കുറഞ്ഞത് %d ചെറിയക്ഷരങ്ങള്‍ ഉണ്ടായിരിക്കണം</item>
+        <item quantity="one">നിങ്ങളുടെ രസഹ്യകോഡില്‍ കുറഞ്ഞത് 1 ചെറിയക്ഷരം വേണം</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">രഹസ്യകോഡില്‍ കുറഞ്ഞത് %d ക്യാപിറ്റല്‍ അക്ഷര. വേണം</item>
+        <item quantity="one">നിങ്ങളുടെ രഹസ്യകോഡില്‍ കുറഞ്ഞത് 1 വലിയക്ഷരം ഉണ്ടായിരിക്കണം</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">നിങ്ങളുടെ രഹസ്യകോഡില്‍ കുറഞ്ഞത് %d നമ്പര്‍ ഉണ്ടായിരിക്കണം</item>
+        <item quantity="one">നിങ്ങളുടെ രഹസ്യകോഡില്‍ കുറഞ്ഞത് 1 സംഖ്യ വേണം</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">നിങ്ങ. രഹസ്യകോ. കുറഞ്ഞ. %d പ്രത്യേ. പ്രതീക. ഉണ്ടാ.</item>
+        <item quantity="one">നിങ്ങളുടെ രഹസ്യകോഡില്‍ കുറഞ്ഞത് 1 പ്രത്യേക പ്രതീകം ഉണ്ടായിരിക്കണം</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">രഹസ്യകോ. അക്ഷ. അല്ലാത്ത കുറഞ്ഞത് %d പ്രതീകങ്ങള്‍ ഉണ്ടായിരിക്കണം</item>
+        <item quantity="one">രഹസ്യകോഡ് മുഴുവന്‍ അക്ഷരങ്ങളായിരിക്കരുത്</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d ആപ്ലിക്കേ. അറിയി. വായിക്കും</item>
+        <item quantity="one">%d ആ. അറിയി. വായി. സാധി.</item>
+    </plurals>
+</resources>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Ak chcete nájsť bezdrôtové displeje, pripojte sa k sieti WLAN</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Nastavenia siete WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Zapnutie siete WLAN</string>
+    <string name="wifi_stopping">Vypnutie siete WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Sieť WLAN používajte, len ak má dobré internetové pripojenie</string>
+    <string name="wifi_scan_always_available_summary">Umožňuje aplikáciám hľadať siete, aj keď je sieť WLAN vypnutá</string>
+    <string name="wifi_scan_notify_text_location_on">V záujme zvýšenia presnosti určenia polohy a z iných dôvodov môžu niektoré aplikácie hľadať siete v okolí, aj keď je sieť WLAN vypnutá. Môžete to zmeniť v menu Rozšírené > Prehľadávanie vždy dostupné.</string>
+    <string name="wifi_scan_notify_text_location_off">Aplikácie môžu hľadať siete v okolí, aj keď je sieť WLAN vypnutá. Môžete to zmeniť v rozšírených nastaveniach.</string>
+    <string name="wifi_setting_sleep_policy_title">V úspornom režime ponechať WLAN zapnuté</string>
+    <string name="wifi_suspend_optimizations_summary">Šetriť batériu počas pripojenia k sieti WLAN</string>
+    <string name="wifi_access_points">Siete WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Pripojiť k sieti WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Dostupné siete sa zobrazia až po zapnutí siete WLAN</string>
+    <string name="wifi_empty_list_wifi_on">Hľadajú sa siete WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">Na konfiguráciu siete WLAN nemáte povolenie.</string>
+    <string name="wifi_wps_onstart_pbc">Na smerovači stlačte tlačidlo zabezpečeného nastavenia siete WLAN. Môže mať názov WPS alebo obsahovať tento symbol:</string>
+    <string name="wifi_wps_onstart_pin">Zadajte kód PIN %1$s na smerovači siete WLAN. Dokončenie nastavenia bude trvať najviac dve minúty.</string>
+    <string name="wifi_wps_connected">Pripojené k sieti WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"Pre lepšiu presnosť bude aplikácia %1$s chcieť vyhľadať vašu polohu, aj keď nie ste pripojení k sieti WLAN.
+
+Je to v poriadku?"</string>
+    <string name="wifi_skipped_message">Nastavenie telefónu s iným ako WLAN pripojením môže viesť k výraznému zvýšeniu poplatkov za dátové pripojenie</string>
+    <string name="wifi_setting_frequency_band_title">Frekvenčné pásmo siete WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Nechcete sa spojiť so zariadením %1$s pomocou funkcie WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Prenosný prístupový bod WLAN</string>
+    <string name="wifi_tether_configure_ap_text">Nastaviť prístupový bod WLAN</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s – prenosný prístupový bod WLAN</string>
+    <string name="wifi_tether_configure_ssid_default">Prístupový bod WLAN</string>
+    <string name="status_wifi_mac_address">Adresa MAC siete WLAN</string>
+    <string name="location_network_based">WLAN a mobilná sieť</string>
+    <string name="location_neighborhood_level">Umožňuje aplikáciám používať sieť WLAN a službu určovania polohy v sieti, ktorú poskytuje HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN aktívna</string>
+    <string name="battery_desc_wifi">Spotreba batérie – WLAN</string>
+    <string name="battery_sugg_wifi">Vypnite sieť WLAN, ak ju nepoužívate alebo ak nie je k dispozícii</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Zálohovanie aplikačných dát, hesiel siete WLAN a ďalších nastavení na externé servery</string>
+    <string name="backup_erase_dialog_message">Zastaviť zálohovanie hesiel siete WLAN, záložiek, ďalších nastavení a aplikačných dát a zmazať všetky kópie na externých serveroch?</string>
+    <string name="wifi_setup_title">Nastavenie siete WLAN</string>
+    <string name="wifi_setup_eap_not_supported">Počas nastavenia nemôžete konfigurovať pripojenie k sieti WLAN cez protokol EAP. Po nastavení to môžete urobiť cez menu Nastavenia > Bezdrôtové pripojenia a siete.</string>
+    <string name="wifi_setup_description_connected">Ak chcete pokračovať, klepnite na tlačidlo Ďalej. Ak chcete použiť inú sieť WLAN, klepnite na tlačidlo Späť.</string>
+    <string name="data_usage_menu_show_wifi">Zobraziť použitie dát WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Ak obmedzíte mobilné dátové prenosy na pozadí, niektoré aplikácie a služby nebudú pracovať, kým sa nepripojíte k sieti WLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"Ak obmedzíte mobilné dátové prenosy v pozadí, niektoré aplikácie a služby nebudú fungovať, kým sa nepripojíte k sieti WLAN.
+
+Nastavenie ovplyvní všetkých používateľov telefónu."</string>
+    <string name="data_usage_metered_body">Vyberte siete WLAN, ktoré sú mobilnými prístupovými bodmi. Aplikácie spustené v pozadí môžu mať k týmto sieťam obmedzený prístup. Skôr ako aplikácie použijú tieto pripojenia na stiahnutie veľkých súborov, môže sa zobraziť upozornenie.</string>
+    <string name="data_usage_metered_wifi">Siete WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Zapnite sieť WLAN a vyberte mobilný prístupový bod.</string>
+    <string name="restriction_wifi_config_title">WLAN a mobilné pripojenie</string>
+    <string name="restriction_wifi_config_summary">Povoliť zmeny nastavení siete WLAN a mobilných dát</string>
+    <string name="data_usage_menu_show_wifi_hide">Skryť používanie siete WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">Zobraziť použitie dát WLAN</string>
+    <string name="mobile_data_switch_summary">Prejsť online s jednou zo SIM kariet, keď nie je WLAN pripojenie</string>
+</resources>

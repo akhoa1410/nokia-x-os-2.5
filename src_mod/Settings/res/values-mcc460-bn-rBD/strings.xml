@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">বেতার ডিস্প্লে খুঁজে পেতে WLAN-এর সাথে সংযুক্ত করুন</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN সেটিং</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN চালু হয়েছে</string>
+    <string name="wifi_stopping">WLAN বন্ধ হয়েছে</string>
+    <string name="wifi_poor_network_detection_summary">ভাল ইন্টারনেট সংযোগ না থাকলে WLAN নেটওয়ার্ক ব্যবহার করবেন না</string>
+    <string name="wifi_scan_always_available_summary">এমনকি WLAN বন্ধ থাকলেও প্রয়োগটিকে নেটওয়ার্ক সন্ধান করতে দেয়</string>
+    <string name="wifi_scan_notify_text_location_on">অবস্থানের নির্ভুলতা উন্নত করতে ও অন্যান্য উদ্দেশ্যে কিছু অ্যাপ হয়তো কাছাকাছি নেটওয়ার্ক স্ক্যান করবে, এমনকি WLAN বন্ধ থাকলেও। আপনি যদি এটি না চান, তাহলে উন্নত >-এ যান। স্ক্যান সবসময় পাওয়া যায়।</string>
+    <string name="wifi_scan_notify_text_location_off">প্রয়োগসমূহ এমনকি WLAN বন্ধ থাকলেও নিকটস্থ নেটওয়ার্ক খুঁজতে পারে। আপনি এটি না হতে দিতে চাইলে, অগ্রসর-এ যান।</string>
+    <string name="wifi_setting_sleep_policy_title">সুপ্ত অবস্থায় WLAN চালু রাখুন</string>
+    <string name="wifi_suspend_optimizations_summary">আপনি WLAN-তে সংযুক্ত থাকা অবস্থায় ব্যাটারি সঞ্চয় করুন</string>
+    <string name="wifi_access_points">WLAN নেটওয়ার্কসমূহ</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">WLAN-তে সংযুক্ত করুন</string>
+    <string name="wifi_empty_list_wifi_off">উপলভ্য নেটওয়ার্কসমূহ দেখতে WLAN চালু করুন</string>
+    <string name="wifi_empty_list_wifi_on">WLAN নেটওয়ার্ক সন্ধান হচ্ছে…</string>
+    <string name="wifi_empty_list_user_restricted">WLAN নেটওয়ার্ক সম্পাদনে আপনার অনুমতি নেই।</string>
+    <string name="wifi_wps_onstart_pbc">আপনার রাউটারে WLAN সুরক্ষিত সেটআপ বোতামটি চাপুন। একে WPS বলা হতে পারে বা এতে এই প্রতীক থাকতে পারে:</string>
+    <string name="wifi_wps_onstart_pin">আপনার %1$s WLAN রাউটারে PIN প্রবেশ করান। সেটআপটি সম্পন্ন হতে দুই মিনিট পর্যন্ত সময় লাগতে পারে।</string>
+    <string name="wifi_wps_connected">WLAN নেটওয়ার্কে সংযুক্ত %s</string>
+    <string name="wifi_scan_always_turnon_message">"উত্তম সঠিকতার জন্য, %1$s আপনার অবস্থান সন্ধান করতে চায়, এমনকি আপনি যকন WLAN-এ সংযুক্ত নাই৷
+
+এটিকি ঠিক?"</string>
+    <string name="wifi_skipped_message">WLAN সংযোগ ছাড়া আপনার ফোন সেট আপ করলে উল্লেখযোগ্য ডাটা চার্জ আসতে পারে</string>
+    <string name="wifi_setting_frequency_band_title">WLAN ফ্রিকুয়েন্সি ব্যান্ড</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">WLAN Direct ব্যবহার করে %1$s-এর সাথে সংযুক্ত করবেন না?</string>
+    <string name="wifi_tether_checkbox_text">সুবহনীয় WLAN হটস্পট</string>
+    <string name="wifi_tether_configure_ap_text">WLAN হটস্পট সেট-আপ করুন</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s সুবহনীয় WLAN হটস্পট</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN হটস্পট</string>
+    <string name="status_wifi_mac_address">WLAN MAC ঠিকানা</string>
+    <string name="location_network_based">WLAN ও মোবাইল নেটওয়ার্ক</string>
+    <string name="location_neighborhood_level">প্রয়োগটিকে WLAN ও HERE সরবরাহকৃত নেটওয়ার্ক অবস্থান নির্ণয় পরিষেবা ব্যবহার করতে দেয়।</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN চলছে</string>
+    <string name="battery_desc_wifi">WLAN-কর্তৃক ব্যাটারী ব্যবহার</string>
+    <string name="battery_sugg_wifi">আপনি WLAN ব্যবহার না করলে অথবা কোন নেটওয়ার্ক উপলভ্য না হলে সেটি বন্ধ করে দিন</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">বহিঃস্থ সার্ভারে অ্যাপ ডেটা, WLAN পাসওয়ার্ড ও অন্যান্য সেটিংস ব্যাক-আপ রাখুন</string>
+    <string name="backup_erase_dialog_message">আপনার WLAN পাসওয়ার্ড, বুকমার্ক, অন্যান্য সেটিংস ও অ্যাপ ডেটা ব্যাক-আপ বন্ধ করুন, উপরুন্ত বহিঃস্থ সার্ভারে সকল কপি মুছে ফেলুন?</string>
+    <string name="wifi_setup_title">WLAN সেটআপ</string>
+    <string name="wifi_setup_eap_not_supported">সেটআপের সময় আপনি EAP WLAN সংযোগ বিন্যস্ত করতে পারবেন না। সেটআপের পর, আপনি সেটিং > বেতার &amp; নেটওয়ার্কে গিয়ে সেটি করতে পারবেন।</string>
+    <string name="wifi_setup_description_connected">চালু রাখতে পরবর্তী-তে অথবা ভিন্ন একটি WLAN নেটওয়ার্কে সংযুক্ত হতে পিছন-এ টোকা দিন</string>
+    <string name="data_usage_menu_show_wifi">WLAN ডেটা ব্যবহার দেখান</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">আপনি যদি পটভূমি মোবাইল ডাটা নিষেধ করেন, কিছু প্রয়োগ ও পরিষেবা আপনি WLAN নেটওয়ার্কে সংযুক্ত হওয়া ছাড়া কাজ করবে না।</string>
+    <string name="data_usage_restrict_background_multiuser">"আপনি যদি পটভূমি মোবাইল ডাটা নিষেধ করেন, কিছু প্রয়োগ ও পরিষেবা আপনি WLAN নেটওয়ার্কে সংযুক্ত হওয়া ছাড়া কাজ করবে না।
+
+এই সেটিংটি এই ফোনের সকল ব্যবহারকারীকে ক্ষতিগ্রস্ত করবে।"</string>
+    <string name="data_usage_metered_body">মোবাইল হটস্পট হওয়া WLAN নেটওয়ার্ক পছন্দ করুন। ব্যাকগ্রাউন্ডে চলার সময় অ্যাপগুলো এসব নেটওয়ার্ক সীমাবদ্ধ হতে পারে এবং এই অ্যাপগুলো বিশাল আকারের ফাইলসমূহ ডাউনলোড করবার আগে আপনি একটি সূচনা পেতে পারেন।</string>
+    <string name="data_usage_metered_wifi">WLAN নেটওয়ার্কসমূহ</string>
+    <string name="data_usage_metered_wifi_disabled">একটি মোবাইল হটস্পট বেছে নিতে, WLAN চালু করুন।</string>
+    <string name="restriction_wifi_config_title">WLAN ও মোবাইল</string>
+    <string name="restriction_wifi_config_summary">WLAN ও মোবাইল সেটিং-এ পরিবর্তন করতে দিন</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN ব্যবহার লুকান</string>
+    <string name="data_usage_menu_show_wifi_show">WLAN ডেটা ব্যবহার দেখান</string>
+    <string name="mobile_data_switch_summary">কোন WLAN উপলভ্য না থাকলে আপনার সিমসমূহ ব্যবহার করে অনলাইনে যান</string>
+</resources>

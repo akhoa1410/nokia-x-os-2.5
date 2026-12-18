@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">ဖြံ႔ႃဖိုးသူျဖစ္ရန္ %1$d အဆင့္သာလိုေတာ့သည္။</item>
+        <item quantity="one">ဖြံ႔ႃဖိုးသူျဖစ္ရန္ %1$d အဆင့္သာလိုေတာ့သည္</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">သင့္ပတ္(စ္)၀တ္တြင္အနည္းဆုံး %d စာလုံးပါဝင္ရမည္</item>
+        <item quantity="one">သင့္ ပက္(ခ္)၀ပ္ တြင္စာလုံး အနည္းဆုံး 1 လုံးပါ၀င္ရမည္</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">သင့္ပတ္စ္၀တ္တြင္အနည္းဆုံးစာလုံးအေသးတစ္လုံးပါရမည္ %d</item>
+        <item quantity="one">သင့္ပတ္(စ္)ဝတ္တြင္စာလုံးအေသးအနည္းဆုံးတစ္လုံးပါရမည္</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">သင့္ပတ္(စ္)၀တ္တြင္အနည္းဆုံးစာလုံးႀကီး %d ႐ွိရမည္</item>
+        <item quantity="one">သင့္ပတ္(စ္)၀စ္တြင္ စာလုံးႀကီးတစ္လုံးပါရမည္။</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">သင့္ပတ္(စ္)၀တ္တြင္အနည္းဆုံး %d နံပါတ္ပါဝင္ရမည္</item>
+        <item quantity="one">သင့္ ပက္(ခ္)၀က္တြင္ နံပါတ္တစ္ခုပါရမည္</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">သင့္ ပက္၀က္(ခ္)တြင္ အနည္းဆုံး %d အထူးအကၡရာပါရမည္</item>
+        <item quantity="one">သင့္ပတ္စ့္၀တ္တြင္အထူးစာလုံး 1 လုံးပါရမည္</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">သင့္ပတ္(စ္)၀တ္တြင္အနည္းဆုံး%d စာလုံးမဟုတ္ေသာအကၡရာပါ႐ွိရမည္</item>
+        <item quantity="one">သင့္ပတ္(စ္)ဝတ္သည္စာအကုန္လုံးမျဖစ္ရပါ</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d အပ္မွအေၾကာင္းၾကားခ်က္မ်ားကိုဖတ္ႏိုင္သည္</item>
+        <item quantity="one">%d အပ္မွအေၾကာင္းၾကားမႈမ်ားကိုဖတ္ႏိုင္သည္။</item>
+    </plurals>
+</resources>

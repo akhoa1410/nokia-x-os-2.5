@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Vezeték nélküli képernyő kereséséhez csatlakozzon WLAN-hálózathoz</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN-beállítások</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN bekapcsolása</string>
+    <string name="wifi_stopping">WLAN kikapcsolása</string>
+    <string name="wifi_poor_network_detection_summary">Csak akkor használjon WLAN-hálózatot, ha az elég gyors</string>
+    <string name="wifi_scan_always_available_summary">Az alkalmazások akkor is kereshetnek hálózatokat, ha a WLAN ki van kapcsolva</string>
+    <string name="wifi_scan_notify_text_location_on">Előfordulhat, hogy egyes alkalmazások a helymeghatározás pontosságának javításához és más okokból akkor is keresik a közeli hálózatokat, amikor a WLAN ki van kapcsolva. Ennek letiltásához válassza a Speciális > A keresés mindig elérhető menüpontot.</string>
+    <string name="wifi_scan_notify_text_location_off">Az alkalmazások még kikapcsolt WLAN esetén is kereshetnek hálózatot. Ennek letiltásához lépjen a Speciális menübe.</string>
+    <string name="wifi_setting_sleep_policy_title">Ne kapcsolja ki a WLAN-t alvó módban</string>
+    <string name="wifi_suspend_optimizations_summary">Energiatakarékos akkuhasználat WLAN-kapcsolat esetén</string>
+    <string name="wifi_access_points">WLAN-hálózatok</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Csatlakozás WLAN-hálózathoz</string>
+    <string name="wifi_empty_list_wifi_off">Az elérhető hálózatok megjelenítéséhez kapcsolja be a WLAN-t</string>
+    <string name="wifi_empty_list_wifi_on">WLAN-hálózatok keresése…</string>
+    <string name="wifi_empty_list_user_restricted">Nincs engedélye a WLAN-hálózat beállításainak módosításához.</string>
+    <string name="wifi_wps_onstart_pbc">Nyomja meg az útválasztó WLAN Protected Setup gombját. Lehet, hogy a gombon a WPS felirat vagy a következő jel látható:</string>
+    <string name="wifi_wps_onstart_pin">Adja meg a PIN-kódot (%1$s) a WLAN-routeren. A beállítás akár két percig is eltarthat.</string>
+    <string name="wifi_wps_connected">Csatlakoztatva WLAN-hálózathoz: %s</string>
+    <string name="wifi_scan_always_turnon_message">"A nagyobb pontosság érdekében a(z) %1$s alkalmazás akkor is keresni kívánja az Ön tartózkodási helyének adatait, amikor éppen nem csatlakozik WLAN-hoz.
+
+Jóváhagyja?"</string>
+    <string name="wifi_skipped_message">Ha telefonja beállítását nem WLAN-hálózaton keresztül végzi el, az jelentős adatforgalmi költségekkel járhat</string>
+    <string name="wifi_setting_frequency_band_title">WLAN frekvenciasáv</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Ne csatlakozzon a következőhöz WLAN Direct használatával: %1$s?</string>
+    <string name="wifi_tether_checkbox_text">Hordozható WLAN-pont</string>
+    <string name="wifi_tether_configure_ap_text">WLAN-pont beállítása</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s hordozható WLAN-pont</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN-internetpont</string>
+    <string name="status_wifi_mac_address">WLAN MAC-cím</string>
+    <string name="location_network_based">WLAN- és mobilhálózat</string>
+    <string name="location_neighborhood_level">Az alkalmazások használhatják a WLAN-t és a HERE által biztosított hálózati helymeghatározó szolgáltatásokat.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN fut</string>
+    <string name="battery_desc_wifi">WLAN által használt akkumulátor</string>
+    <string name="battery_sugg_wifi">Kapcsolja ki a WLAN-t, ha nem használja, vagy ha nincs elérhető hálózat</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Alkalmazásadatok, WLAN-jelszavak és más beállítások mentése külső kiszolgálókra</string>
+    <string name="backup_erase_dialog_message">Kikapcsolja a WLAN-jelszavak, a könyvjelzők, a beállítások és alkalmazásadatok mentését, és törli a meglévő példányokat a külső kiszolgálókról?</string>
+    <string name="wifi_setup_title">WLAN beállítása</string>
+    <string name="wifi_setup_eap_not_supported">Beállításkor nem konfigurálható EAP WLAN-kapcsolat. A beállítás után a műveletet a Beállítások > Vezeték nélküli kapcs. és hálózatok menüpontban végezheti el.</string>
+    <string name="wifi_setup_description_connected">Folytatás: Tovább gomb; csatlakozás WLAN-hálózathoz: Vissza gomb</string>
+    <string name="data_usage_menu_show_wifi">WLAN-adathasználat megjelenítése</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Ha korlátozza a háttérbeli adatkapcsolatot, néhány alkalmazás és szolgáltatás csak WLAN-hálózatban fog működni.</string>
+    <string name="data_usage_restrict_background_multiuser">"Ha korlátozza a háttérbeli adatkapcsolatot, néhány alkalmazás és szolgáltatás csak WLAN-hálózatban fog működni.
+
+Ez a telefon összes felhasználóját érinti."</string>
+    <string name="data_usage_metered_body">Válassza ki a mobil internetpont WLAN-hálózatokat. A háttérben futó alkalmazások számára ezek esetleg le van tiltva, és Ön értesítést kaphat, mielőtt az alkalmazások ilyen kapcsolatokon keresztül töltenének le nagyméretű fájlokat.</string>
+    <string name="data_usage_metered_wifi">WLAN-hálózatok</string>
+    <string name="data_usage_metered_wifi_disabled">Mobil internetpont választásához kapcsolja be a WLAN-t.</string>
+    <string name="restriction_wifi_config_title">WLAN és adatkapcsolat</string>
+    <string name="restriction_wifi_config_summary">WLAN- és mobilbeállítások módosításának engedélyezése</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN-használat elrejtése</string>
+    <string name="data_usage_menu_show_wifi_show">WLAN-adathasználat megjelenítése</string>
+    <string name="mobile_data_switch_summary">Ha nincs WLAN, használja az egyik SIM-et az internetkapcsolat létrehozásához</string>
+</resources>

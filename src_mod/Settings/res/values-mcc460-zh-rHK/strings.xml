@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">連接到WLAN以找尋無線顯示器</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN設定</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">正在開啟WLAN</string>
+    <string name="wifi_stopping">正在關閉WLAN</string>
+    <string name="wifi_poor_network_detection_summary">除非有良好的互聯網連接，否則不使用WLAN網絡</string>
+    <string name="wifi_scan_always_available_summary">即使WLAN已經關閉，仍然讓應用程式搜尋網絡</string>
+    <string name="wifi_scan_notify_text_location_on">為了提高位置準確度和其他目的，即使WLAN已經關閉，部分應用程式可能還是會搜尋附近的網絡。如果您不想要這樣，請前往進階>掃描總是可用。</string>
+    <string name="wifi_scan_notify_text_location_off">即使WLAN已經關閉，應用程式可能還是會搜尋附近的網絡。如果您不想要這樣，請前往進階。</string>
+    <string name="wifi_setting_sleep_policy_title">休眠時仍保持WLAN連接</string>
+    <string name="wifi_suspend_optimizations_summary">連接到WLAN後節省電力</string>
+    <string name="wifi_access_points">WLAN網絡</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">連接至WLAN</string>
+    <string name="wifi_empty_list_wifi_off">開啟WLAN以查看可用的網絡</string>
+    <string name="wifi_empty_list_wifi_on">正在搜尋WLAN網絡…</string>
+    <string name="wifi_empty_list_user_restricted">您沒有權限編輯WLAN網絡。</string>
+    <string name="wifi_wps_onstart_pbc">請按路由器上的WLAN保護設定按鈕。它可能稱為WPS或包含此符號：</string>
+    <string name="wifi_wps_onstart_pin">在您的WLAN路由器上輸入PIN：%1$s。設定程序最多需要兩分鐘完成。</string>
+    <string name="wifi_wps_connected">已連接至WLAN網絡%s</string>
+    <string name="wifi_scan_always_turnon_message">"為了提高準確度，即使當您未連接到WLAN時，%1$s仍然會搜尋您的位置。
+
+可以嗎？"</string>
+    <string name="wifi_skipped_message">在未使用WLAN連接的情況下設定手機可能會產生高額數據費用</string>
+    <string name="wifi_setting_frequency_band_title">WLAN頻段</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">不要使用WLAN Direct與%1$s連線嗎？</string>
+    <string name="wifi_tether_checkbox_text">可攜式WLAN熱點</string>
+    <string name="wifi_tether_configure_ap_text">設定WLAN熱點</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s可攜式WLAN熱點</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN熱點</string>
+    <string name="status_wifi_mac_address">WLAN MAC位址</string>
+    <string name="location_network_based">WLAN和流動網絡</string>
+    <string name="location_neighborhood_level">讓應用程式使用WLAN和HERE提供的網絡定位服務。</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN正在執行</string>
+    <string name="battery_desc_wifi">WLAN耗電量</string>
+    <string name="battery_sugg_wifi">未使用WLAN或無可用網絡時將其關閉</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">將應用程式資料、WLAN密碼和其他設定備份到外部伺服器</string>
+    <string name="backup_erase_dialog_message">要停止備份您的WLAN密碼、書籤、其他設定和應用程式資料，並清除外部伺服器上的所有副本嗎？</string>
+    <string name="wifi_setup_title">WLAN設定</string>
+    <string name="wifi_setup_eap_not_supported">設定期間無法設定EAP WLAN連接。請於設定完成後到設定>無線與網絡中另行設定。</string>
+    <string name="wifi_setup_description_connected">點擊下一步以繼續，或點擊返回以連接到不同的WLAN網絡</string>
+    <string name="data_usage_menu_show_wifi">顯示WLAN數據使用量</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">如果限制背景流動數據連接，部分應用程式和服務在您連接至WLAN網絡前可能無法運作。</string>
+    <string name="data_usage_restrict_background_multiuser">"如果限制背景流動數據連接，部分應用程式和服務在您連接至WLAN網絡前可能無法運作。
+
+這項設定會影響此手機上的所有用戶。"</string>
+    <string name="data_usage_metered_body">選擇流動熱點的WLAN網絡。背景應用程式在使用這類網絡時可能會受到限制，且應用程式使用這些連接下載大型檔案時，您也可能會收到警告。</string>
+    <string name="data_usage_metered_wifi">WLAN網絡</string>
+    <string name="data_usage_metered_wifi_disabled">要選擇流動熱點，請開啟WLAN。</string>
+    <string name="restriction_wifi_config_title">WLAN和流動</string>
+    <string name="restriction_wifi_config_summary">允許對WLAN和流動數據設定的變更</string>
+    <string name="data_usage_menu_show_wifi_hide">隱藏WLAN使用量</string>
+    <string name="data_usage_menu_show_wifi_show">顯示WLAN數據使用量</string>
+    <string name="mobile_data_switch_summary">當沒有WLAN可用時，經由您的其中一張SIM卡連接到網絡</string>
+</resources>

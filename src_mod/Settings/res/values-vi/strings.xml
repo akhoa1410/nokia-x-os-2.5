@@ -2086,4 +2086,6 @@ Kiểm tra UPIN và thử lại."</string>
     <string name="rom_changelog_fonts_summary">Cập nhật bộ phông chữ chuẩn WP 8.1 (Selawk) hỗ trợ đầy đủ dấu tiếng Việt.</string>
     <string name="rom_changelog_icons_title">Bộ icon Pin / 2 SIM / Sóng mới</string>
     <string name="rom_changelog_icons_summary">Làm mới bộ biểu tượng thanh trạng thái cho pin, 2 SIM và cột sóng di động.</string>
+    <string name="home_grid_columns_title">Lưới màn hình chính</string>
+    <string name="home_grid_columns_summary">Chọn số cột ô trên màn hình Bắt đầu</string>
 </resources>

@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>15 секунд</item>
+        <item>30 секунд</item>
+        <item>1 минут</item>
+        <item>2 минут</item>
+        <item>5 минут</item>
+        <item>10 минут</item>
+        <item>30 минут</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Шуурхай</item>
+        <item>5 секунд</item>
+        <item>15 секунд</item>
+        <item>30 секунд</item>
+        <item>1 минут</item>
+        <item>2 минут</item>
+        <item>5 минут</item>
+        <item>10 минут</item>
+        <item>30 минут</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Жижиг</item>
+        <item>Хэвийн</item>
+        <item>Том</item>
+        <item>Маш том</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Маш удаан</item>
+        <item>Удаан</item>
+        <item>Хэвийн</item>
+        <item>Хурд</item>
+        <item>Хурдан</item>
+        <item>Маш хурдан</item>
+        <item>Хурдан</item>
+        <item>Маш хурдан</item>
+        <item>Хурдан</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Хайлаа</item>
+        <item>Холболоо</item>
+        <item>Нэвтэрч байна</item>
+        <item>IP хаяг эрж байна</item>
+        <item>Холбогдов</item>
+        <item>Хойшлов</item>
+        <item>Салгаж байна</item>
+        <item>Салсан</item>
+        <item>Амжилтгүй</item>
+        <item>Хаав</item>
+        <item>Муу холболт</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Хайлаа</item>
+        <item>"
+ %1$s
+ …-д холбов"</item>
+        <item>"
+ %1$s
+ …-д нэвтэрлээ"</item>
+        <item>%1$s…-с IP хаяг эрж байна</item>
+        <item>"
+ %1$s-д холбов"</item>
+        <item>Хойшлов</item>
+        <item>"
+ %1$s
+ …-с салгаж байна"</item>
+        <item>Салсан</item>
+        <item>Амжилтгүй</item>
+        <item>Хаав</item>
+        <item>Муу холболт</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Холбогдов</item>
+        <item>Урьсан</item>
+        <item>Амжилтгүй</item>
+        <item>Боломжтой</item>
+        <item>Холбогдохгүй</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 минут</item>
+        <item>5 минут</item>
+        <item>1 цаг</item>
+        <item>Огт</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Муу</item>
+        <item>Дунд</item>
+        <item>Сайн</item>
+        <item>Онц сайн</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Байнга</item>
+        <item>Зөвхөн цэнэглэх үед</item>
+        <item>Огт (дата ашиглалт өснө)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Байнга</item>
+        <item>Зөвхөн цэнэглэх үед</item>
+        <item>Огт</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Авто</item>
+        <item>Зөвхөн 5 ГГц</item>
+        <item>Зөвхөн 2.4 ГГц</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Ашиглалтын хугацаа</item>
+        <item>Тоолж эхэл</item>
+        <item>Пр.нэр</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Алга</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Алга</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Статик</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Алга</item>
+        <item>Гар</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Унт</item>
+        <item>Дохио</item>
+        <item>Чичрүүл</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Алга</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP, CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Тодорхойгүй</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Утасны санах ой</item>
+        <item>Санах ойн карт</item>
+        <item>Системээр шийдүүл</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Зөвшөөр</item>
+        <item>Орхисон</item>
+        <item>Байнга асу</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Байршил</item>
+        <item>Хувийн</item>
+        <item>Mессеж</item>
+        <item>Утас</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>байршлаа ойролцоогоор ол</item>
+        <item>Яг байршил</item>
+        <item>GPS</item>
+        <item>чичрүүл</item>
+        <item>харилцах унш</item>
+        <item>харилцах зас</item>
+        <item>Дуудлагын бүртгэл унших</item>
+        <item>Саяхны дуудлагыг засварлах</item>
+        <item>хуанли унш</item>
+        <item>хуанли, үйл явдлыг өөрчлөх</item>
+        <item>Wi-Fi сүлжээ хайа</item>
+        <item>сануулга</item>
+        <item>үүр шалгах</item>
+        <item>утас дуудлага</item>
+        <item>текст мессеж унш</item>
+        <item>текст мессеж бич</item>
+        <item>текст мессеж ав</item>
+        <item>шуурхай мессеж хүлээн авах</item>
+        <item>MMS ав</item>
+        <item>WAP сануулга хүлээн авах</item>
+        <item>текст мессеж илгээ</item>
+        <item>ICC SMS унш</item>
+        <item>ICC SMS бич</item>
+        <item>тохиргоо засах</item>
+        <item>оройд очих</item>
+        <item>сануулгад нэвтэр</item>
+        <item>Камер</item>
+        <item>аудио бичих</item>
+        <item>аудио тоглуул</item>
+        <item>санах ой унш</item>
+        <item>санах ой зас</item>
+        <item>Wi-Fi сүлжээ өөрчил</item>
+        <item>Bluetooth тохиргоо соль</item>
+        <item>дата солих</item>
+        <item>MMS илгээ</item>
+        <item>MMS унш</item>
+        <item>MMS бич</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Байршил</item>
+        <item>Байршил</item>
+        <item>Байршил</item>
+        <item>Чичрүүл</item>
+        <item>Харилцахыг унших</item>
+        <item>Харилцахыг засварлах</item>
+        <item>Саяхны дуудлагыг унших</item>
+        <item>Саяхны дуудлагыг засварлах</item>
+        <item>Хуанли унш</item>
+        <item>Хуанли засварлах</item>
+        <item>Байршил</item>
+        <item>Сануулга илгээ</item>
+        <item>Байршил</item>
+        <item>Утасны дуудлага</item>
+        <item>Текст мессеж унш</item>
+        <item>Текст мессеж бич</item>
+        <item>Текст мессеж ав</item>
+        <item>Текст мессеж ав</item>
+        <item>MMS ав</item>
+        <item>Текст мессеж ав</item>
+        <item>SMS илгээ</item>
+        <item>Текст мессеж унш</item>
+        <item>Текст мессеж бич</item>
+        <item>Тохиргоог засварлах</item>
+        <item>Оройд очих</item>
+        <item>Сануулгад нэвтэр</item>
+        <item>Камер</item>
+        <item>Аудио бичих</item>
+        <item>Аудио тогл</item>
+        <item>Санах ой унш</item>
+        <item>Санах ой зас</item>
+        <item>Wi-Fi солих</item>
+        <item>Bluetooth соль</item>
+        <item>Дата солих</item>
+        <item>MMS илгээ</item>
+        <item>MMS унш</item>
+        <item>MMS үүсгэ</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Богино</item>
+        <item>Дунд</item>
+        <item>Урт</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Огт</item>
+        <item>Зөвхөн DRM агуулгад</item>
+        <item>Байнга</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>HDCP шалгалт бүү ашигла</item>
+        <item>DRM агуулга шалгахад л HDCP ашигла</item>
+        <item>HDCP шалгалт байнга ашигла</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Хөдөлгөөн унтарлаа</item>
+        <item>Хөдөлгөөний хэмжээ .5x</item>
+        <item>Хөдөлгөөний хэмжээ 1x</item>
+        <item>Хөдөлгөөний хэмжээ 1.5x</item>
+        <item>Хөдөлгөөний хэмжээ 2x</item>
+        <item>Хөдөлгөөний хэмжээ 5x</item>
+        <item>Хөдөлгөөний хэмжээ 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Хөдөлгөөн унтарлаа</item>
+        <item>Хөдөлгөөний хэмжээ .5x</item>
+        <item>Хөдөлгөөний хэмжээ 1x</item>
+        <item>Хөдөлгөөний хэмжээ 1.5x</item>
+        <item>Хөдөлгөөний хэмжээ 2x</item>
+        <item>Хөдөлгөөний хэмжээ 5x</item>
+        <item>Хөдөлгөөний хэмжээ 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Хөдөлгөөн унтарлаа</item>
+        <item>Хөдөлгөөний хэмжээ .5x</item>
+        <item>Хөдөлгөөний хэмжээ 1x</item>
+        <item>Хөдөлгөөний хэмжээ 1.5x</item>
+        <item>Хөдөлгөөний хэмжээ 2x</item>
+        <item>Хөдөлгөөний хэмжээ 5x</item>
+        <item>Хөдөлгөөний хэмжээ 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Алга</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi ба 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Алга</item>
+        <item>Logcat</item>
+        <item>Systrace (График)</item>
+        <item>glGetError-т дуудлагын стек</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Унт</item>
+        <item>Тэгш өнцөгт бус клип бүсийг хөх болго</item>
+        <item>Тестлсэн зургийн командуудыг ногоон болго</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Унт</item>
+        <item>Баганан диаграмаар харуул</item>
+        <item>Шугаман диаграмаар харуул</item>
+        <item>dumpsys gfxinfo-г adb shell-р ажиллуул</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Стандарт</item>
+        <item>Алга</item>
+        <item>Ихэнх 1 үйл явцад</item>
+        <item>Ихэнх 2 үйл явцад</item>
+        <item>Ихэнх 3 үйл явцад</item>
+        <item>Ихэнх 4 үйл явцад</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>Урьдчилж хуваалцсан түлхүүртэй L2TP/IPSec VPN</item>
+        <item>Сертификаттай L2TP/IPSec VPN</item>
+        <item>Урьдчилж хуваасан түлхүүр, Xauth баталгаатай IPSec VPN</item>
+        <item>Сертификат, Xauth баталгаатай IPSec VPN</item>
+        <item>Сертификат, гибрид баталгаатай IPSec VPN</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Салсан</item>
+        <item>VPN нээж байна</item>
+        <item>Холболоо</item>
+        <item>Холбогдов</item>
+        <item>Цаг дуусалт</item>
+        <item>Амжилтгүй</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Асуу</item>
+        <item>Огт</item>
+        <item>Байнга</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 секунд</item>
+        <item>1 минут</item>
+        <item>5 минут</item>
+        <item>15 минут</item>
+        <item>1 цаг</item>
+        <item>2 цаг</item>
+        <item>Байнга ас</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Зөвхөн 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Унт</item>
+        <item>Зөвхөн дотоодын</item>
+        <item>Олон улсын</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

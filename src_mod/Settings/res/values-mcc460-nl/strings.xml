@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Verbind met WLAN om draadloze schermen vinden</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN-instellingen</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN inschakelen</string>
+    <string name="wifi_stopping">WLAN uitschakelen</string>
+    <string name="wifi_poor_network_detection_summary">Gebruik alleen een WLAN-netwerk bij een goede internetverbinding</string>
+    <string name="wifi_scan_always_available_summary">Laat apps naar netwerken zoeken, zelfs als WLAN is uitgeschakeld</string>
+    <string name="wifi_scan_notify_text_location_on">Sommige apps kunnen, om de locatienauwkeurigheid te verbeteren en voor andere doeleinden, naar netwerken in de buurt scannen, zelfs als WLAN is uitgeschakeld. Als u dat niet wilt laten gebeuren, gaat u naar Geavanceerd > Scannen altijd beschikbaar.</string>
+    <string name="wifi_scan_notify_text_location_off">Apps kunnen naar netwerken in de buurt zoeken, zelfs als WLAN is uitgeschakeld. Als u dat niet wilt, gaat u naar Geavanceerd.</string>
+    <string name="wifi_setting_sleep_policy_title">Houd WLAN aan tijdens slaapstand</string>
+    <string name="wifi_suspend_optimizations_summary">Spaar de batterij als u met WLAN bent verbonden</string>
+    <string name="wifi_access_points">WLAN-netwerken</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Met WLAN verbinden</string>
+    <string name="wifi_empty_list_wifi_off">Schakel WLAN in om de beschikbare netwerken te zien</string>
+    <string name="wifi_empty_list_wifi_on">Naar WLAN-netwerken zoeken…</string>
+    <string name="wifi_empty_list_user_restricted">U hebt geen toestemming om het WLAN-netwerk te bewerken.</string>
+    <string name="wifi_wps_onstart_pbc">Druk op de WLAN Protected Setup-toets op uw router. Het kan WPS heten of dit symbool bevatten:</string>
+    <string name="wifi_wps_onstart_pin">Voer de PIN %1$s op uw WLAN-router in. De configuratie kan maximaal 2 minuten duren om te voltooien.</string>
+    <string name="wifi_wps_connected">Verbonden met WLAN-netwerk %s</string>
+    <string name="wifi_scan_always_turnon_message">"%1$s wil voor een grotere nauwkeurigheid uw locatie zoeken, zelfs als u geen verbinding met WLAN hebt.
+
+Is dat OK?"</string>
+    <string name="wifi_skipped_message">Het zonder WLAN-verbinding instellen van uw telefoon kan tot aanzienlijke gegevenskosten leiden</string>
+    <string name="wifi_setting_frequency_band_title">WLAN-frequentieband</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Niet via WLAN Direct met %1$s verbinden?</string>
+    <string name="wifi_tether_checkbox_text">Draagbare WLAN-hotspot</string>
+    <string name="wifi_tether_configure_ap_text">Stel WLAN-hotspot in</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s draagbare WLAN-hotspot</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN-hotspot</string>
+    <string name="status_wifi_mac_address">WLAN MAC-adres</string>
+    <string name="location_network_based">WLAN en mobiel netwerk</string>
+    <string name="location_neighborhood_level">Laat apps door HERE geleverde WLAN- en netwerkpositiebepalingsdienst gebruiken.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN actief</string>
+    <string name="battery_desc_wifi">Batterij gebruikt door WLAN</string>
+    <string name="battery_sugg_wifi">Schakel WLAN uit als u het niet gebruikt of als er geen netwerk beschikbaar is</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Maak een back-up van appgegevens, WLAN-wachtwoorden en andere instellingen naar externe servers</string>
+    <string name="backup_erase_dialog_message">Stoppen met het maken van back-ups van uw WLAN-wachtwoorden, bookmarks, andere instellingen, appgegevens en alle kopieën op externe servers wissen?</string>
+    <string name="wifi_setup_title">WLAN-instelling</string>
+    <string name="wifi_setup_eap_not_supported">U kunt tijdens het instellen geen EAP WLAN-verbinding configureren. Na het instellen kunt u dat doen in Instellingen > Draadloos &amp; netwerken.</string>
+    <string name="wifi_setup_description_connected">Tik op Volgende om door te gaan of Vorige om met een ander WLAN-netwerk te verbinden</string>
+    <string name="data_usage_menu_show_wifi">Toon WLAN-gegevensgebruik</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Als u mobiele data op de achtergrond beperkt, werken sommige apps en diensten alleen als u met een WLAN-netwerk verbonden bent.</string>
+    <string name="data_usage_restrict_background_multiuser">"Als u mobiele data op de achtergrond beperkt, werken sommige apps en diensten alleen als u met een WLAN-netwerk bent verbonden.
+
+Deze instellingen gelden voor alle gebruikers van deze telefoon."</string>
+    <string name="data_usage_metered_body">Kies de WLAN-netwerken die mobiele hotspots zijn. Op de achtergrond uitgevoerde apps hebben mogelijk beperkt gebruik van de netwerken en u krijgt mogelijk een melding voordat apps de verbinding gebruiken om grote bestanden te downloaden.</string>
+    <string name="data_usage_metered_wifi">WLAN-netwerken</string>
+    <string name="data_usage_metered_wifi_disabled">Als u een mobiele hotspot wilt kiezen, schakelt u WLAN in.</string>
+    <string name="restriction_wifi_config_title">WLAN en mobiel</string>
+    <string name="restriction_wifi_config_summary">Sta wijzigingen aan WLAN en mobiele instellingen toe</string>
+    <string name="data_usage_menu_show_wifi_hide">Verberg WLAN-gebruik</string>
+    <string name="data_usage_menu_show_wifi_show">Toon WLAN-gegevensgebruik</string>
+    <string name="mobile_data_switch_summary">"Ga online met een van de SIM's als er geen WLAN niet beschikbaar is"</string>
+</resources>

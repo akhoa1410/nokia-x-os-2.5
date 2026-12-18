@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>Ntk nkj 15</item>
+        <item>Ntk nkj 30</item>
+        <item>1 nkeji</item>
+        <item>Nkeji 2</item>
+        <item>Nkeji 5</item>
+        <item>Nkeji 10</item>
+        <item>Nkeji 30</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Ozugbo</item>
+        <item>Ntakịrị nkeji 5</item>
+        <item>Ntk nkj 15</item>
+        <item>Ntk nkj 30</item>
+        <item>1 nkeji</item>
+        <item>Nkeji 2</item>
+        <item>Nkeji 5</item>
+        <item>Nkeji 10</item>
+        <item>Nkeji 30</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Obere</item>
+        <item>Eburupụta</item>
+        <item>Nnukwu</item>
+        <item>Oke ibu</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Oke nwayọ</item>
+        <item>Nwayọ</item>
+        <item>Eburupụta</item>
+        <item>Ọsọ</item>
+        <item>Ọsọ ọsọ</item>
+        <item>Oke ọsọ</item>
+        <item>Ngwangwa</item>
+        <item>Oke ọsọ</item>
+        <item>Kachasị ọsọ</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Na-achọ</item>
+        <item>Na-ejikọ</item>
+        <item>Na-abanye</item>
+        <item>Ịchọta adreesị IP</item>
+        <item>Ejikọrọ</item>
+        <item>Akwụsịtụrụ</item>
+        <item>Na-akwụpụ</item>
+        <item>Akwụpụrụ</item>
+        <item>Agaghị nke ọma</item>
+        <item>Egbochr</item>
+        <item>Njikọ jọrọ njọ</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Na-achọ</item>
+        <item>Na-ejikọ na %1$s…</item>
+        <item>Na-abanye na %1$s…</item>
+        <item>Ịchọta adreesị IP site na %1$s…</item>
+        <item>Ejikọrọ na %1$s</item>
+        <item>Akwụsịtụrụ</item>
+        <item>Na-akwụpụ na %1$s…</item>
+        <item>Akwụpụrụ</item>
+        <item>Agaghị nke ọma</item>
+        <item>Egbochr</item>
+        <item>Njikọ jọrọ njọ</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Ejikọrọ</item>
+        <item>Akpọrọ</item>
+        <item>Agaghị nke ọma</item>
+        <item>Dị</item>
+        <item>"Pụrụ n'oke"</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>Nkeji 2</item>
+        <item>Nkeji 5</item>
+        <item>1 elekere</item>
+        <item>Ma ncha</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Njọ</item>
+        <item>Dt m</item>
+        <item>Mr m</item>
+        <item>Ọkachasị</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Oge niile</item>
+        <item>"Naanị mgbe akwụnyere n'ọkụ"</item>
+        <item>Ncha (welite ojiji data)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Oge niile</item>
+        <item>"Naanị mgbe akwụnyere n'ọkụ"</item>
+        <item>Ma ncha</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Akpaka</item>
+        <item>Naanị 5 GHz</item>
+        <item>Naanị 2.4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Oge ojiji</item>
+        <item>Ngụ mbido</item>
+        <item>Aha ngwa</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Enwg</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Enwg</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Kwụ otu ebe</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Enwg</item>
+        <item>Ejiakaeme</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Mgy</item>
+        <item>Nkute</item>
+        <item>Ma jiji</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Enwg</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP m. CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Akọwaghị</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Nchkw ekwntị</item>
+        <item>Kaadị nchkw</item>
+        <item>Hapụ sistemụ ikpebi</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Anabatr</item>
+        <item>Elghara</item>
+        <item>Jụọ oge niile</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Ọnọdụ</item>
+        <item>Nkeonwe</item>
+        <item>Izi ozi</item>
+        <item>Ekwentị</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>chọta ọnọdụ gị kpọmkwem</item>
+        <item>ọnọdụ kpọmkwem</item>
+        <item>GPS</item>
+        <item>ma jijiji</item>
+        <item>gụọ kọntaktị</item>
+        <item>dezie kọntaktị</item>
+        <item>Gụọ ndekọ oku</item>
+        <item>Dezie oku nso nso</item>
+        <item>gụọ kalịnda</item>
+        <item>gbanwee kalịnda na mmemme</item>
+        <item>Chọọ netwọk Wi-Fi</item>
+        <item>amamọkwa</item>
+        <item>nyocha selụ</item>
+        <item>kpọọ ekwentị</item>
+        <item>gụọ ozi ederede</item>
+        <item>dee ozi ederede</item>
+        <item>nweta ozi ederede</item>
+        <item>nweta ozi ihe mberede</item>
+        <item>nweta MMS</item>
+        <item>nweta ọkwụkwa WAP</item>
+        <item>zipu ozi ederede</item>
+        <item>gụọ ICC SMS</item>
+        <item>dee ICC SMS</item>
+        <item>dezie ntọala</item>
+        <item>"see n'elu"</item>
+        <item>nweta amamọkwa</item>
+        <item>Igweft</item>
+        <item>dekọọ ọdịyo</item>
+        <item>kpọọ ọdịyo</item>
+        <item>gụọ klipbọọdụ</item>
+        <item>dezie klipbọọdụ</item>
+        <item>gbanwee netwọk Wi-Fi</item>
+        <item>gbanwee ntọala Bluetooth</item>
+        <item>mgbanwe ụbọchị</item>
+        <item>zipu MMS</item>
+        <item>gụọ MMS</item>
+        <item>dee MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Ọnọdụ</item>
+        <item>Ọnọdụ</item>
+        <item>Ọnọdụ</item>
+        <item>Ma jiji</item>
+        <item>Gụọ kọntaktị</item>
+        <item>Dezie kọntkt</item>
+        <item>Gụọ oku nso nso a</item>
+        <item>Dezie oku nso nso</item>
+        <item>Gụọ kalịnda</item>
+        <item>Dezie kalịnda</item>
+        <item>Ọnọdụ</item>
+        <item>Zipu amamọkwa</item>
+        <item>Ọnọdụ</item>
+        <item>Kpọọ ekwnt</item>
+        <item>Gụọ ozi ederede</item>
+        <item>Dee ozi ederede</item>
+        <item>Nweta ozi ederede</item>
+        <item>Nweta ozi ederede</item>
+        <item>Nweta MMS</item>
+        <item>Nweta ozi ederede</item>
+        <item>Zipu SMS</item>
+        <item>Gụọ ozi ederede</item>
+        <item>Dee ozi ederede</item>
+        <item>Dezie ntọala</item>
+        <item>"See n'elu"</item>
+        <item>Nweta amamọkwa</item>
+        <item>Igweft</item>
+        <item>Dekọọ ọdịyo</item>
+        <item>Kpọọ ọdịyo</item>
+        <item>Gụọ klipọọdụ</item>
+        <item>Dezie klipbọdụ</item>
+        <item>Mgbnwe Wi-Fi</item>
+        <item>Mgbnwe Bluetooth</item>
+        <item>Mgbnwe data</item>
+        <item>Zipu MMS</item>
+        <item>Gụọ MMS</item>
+        <item>Mepụta MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Mkpumkpu</item>
+        <item>Ọkara</item>
+        <item>Ogo</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Ma ncha</item>
+        <item>Naanị maka ọdịnaya DRM</item>
+        <item>Oge niile</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Ejina nlele HDCP ma ncha</item>
+        <item>Jiri HDCP na-elele maka naanị ọdịnaya DRM</item>
+        <item>Jiri nlele HDCP oge niile</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Agbanyụrụ eserese</item>
+        <item>Nha eserese .5x</item>
+        <item>Nha eserese 1x</item>
+        <item>Nha eserese 1.5x</item>
+        <item>Nha eserese 2x</item>
+        <item>Nha eserese 5x</item>
+        <item>Nha eserese 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Agbanyụrụ eserese</item>
+        <item>Nha eserese .5x</item>
+        <item>Nha eserese 1x</item>
+        <item>Nha eserese 1.5x</item>
+        <item>Nha eserese 2x</item>
+        <item>Nha eserese 5x</item>
+        <item>Nha eserese 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Agbanyụrụ eserese</item>
+        <item>Nha eserese .5x</item>
+        <item>Nha eserese 1x</item>
+        <item>Nha eserese 1.5x</item>
+        <item>Nha eserese 2x</item>
+        <item>Nha eserese 5x</item>
+        <item>Nha eserese 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Enwg</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi na 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Enwg</item>
+        <item>Logcat</item>
+        <item>Systrace (Eserese)</item>
+        <item>Kpọọ ikpo na glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Mgy</item>
+        <item>Se mpgr mkp n-enwg akụkụ n agb elgw</item>
+        <item>Chpt ntimiwu ọsịse anwagoro n griin</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Mgy</item>
+        <item>Gosi ka eserese ogwe</item>
+        <item>Gosi ka eserese ahịrị</item>
+        <item>Bido dumpsys gfxinfo na adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Ọkọlọtọ</item>
+        <item>Enwg</item>
+        <item>Karịchaa 1 ụkpụrụ</item>
+        <item>Karịchaa ụkpụrụ 2</item>
+        <item>Karịchaa ụkpụrụ 3</item>
+        <item>Karịchaa ụkpụrụ 4</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN yana igodo ndị ekeburu</item>
+        <item>L2TP/IPSec VPN yana asambodo</item>
+        <item>IPSec VPN nwere igodo ekegoro yana nyocha Xauth</item>
+        <item>IPSec VPN nwere asambodo na nyocha Xauth</item>
+        <item>IPSec VPN nwere asambodo na nyocha hybrid</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Akwụpụrụ</item>
+        <item>Na-emepe VPN</item>
+        <item>Na-ejikọ</item>
+        <item>Ejikọrọ</item>
+        <item>Ngwụcha oge</item>
+        <item>Agaghị nke ọma</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Jụọ</item>
+        <item>Ma ncha</item>
+        <item>Oge niile</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>Ntk nkj 15</item>
+        <item>1 nkeji</item>
+        <item>Nkeji 5</item>
+        <item>Nkeji 15</item>
+        <item>1 elekere</item>
+        <item>Elekere 2</item>
+        <item>Gbanwuru oge niile</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Naanị 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Mgy</item>
+        <item>Naanị mba obodo</item>
+        <item>Ozuru ụwa</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

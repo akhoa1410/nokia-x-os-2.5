@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>15 ثانیې</item>
+        <item>30 ثانیې</item>
+        <item>1 دقیقه</item>
+        <item>2 دقیقې</item>
+        <item>5 دقیقې</item>
+        <item>10 دقیقې</item>
+        <item>30 دقیقې</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>په چټک ډول</item>
+        <item>5 ثانیې</item>
+        <item>15 ثانیې</item>
+        <item>30 ثانیې</item>
+        <item>1 دقیقه</item>
+        <item>2 دقیقې</item>
+        <item>5 دقیقې</item>
+        <item>10 دقیقې</item>
+        <item>30 دقیقې</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>کوچنی</item>
+        <item>نورمال</item>
+        <item>لوی</item>
+        <item>ډیر غټ</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>ډیر ورو</item>
+        <item>ورو</item>
+        <item>نورمال</item>
+        <item>تیز</item>
+        <item>زیات تیز</item>
+        <item>ډیر تیز</item>
+        <item>چټک</item>
+        <item>ډیر چټک</item>
+        <item>ترټولو تیز</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>لټون</item>
+        <item>کنیکټ کیږي</item>
+        <item>ساین ان کي</item>
+        <item>‏IP ادرس لټوي</item>
+        <item>کنیکټ شوي</item>
+        <item>وځنډول شو</item>
+        <item>ډسکنیکټ کیږي</item>
+        <item>پرې شو</item>
+        <item>ناکامه</item>
+        <item>بلاک شو</item>
+        <item>کمذوری کنیکشن</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>لټون</item>
+        <item>د %1$s… سره کنیکټ کیږي</item>
+        <item>"
+ %1$s
+ … ته ساین ان کیږي"</item>
+        <item>د %1$s… څخه IP ادرس موندل</item>
+        <item>د %1$s سره کنیکټ شو</item>
+        <item>وځنډول شو</item>
+        <item>د %1$s… څخه ډسکنیکټ کیږي</item>
+        <item>پرې شو</item>
+        <item>ناکامه</item>
+        <item>بلاک شو</item>
+        <item>کمذوری کنیکشن</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>کنیکټ شوي</item>
+        <item>بلل شوی</item>
+        <item>ناکامه</item>
+        <item>موجود</item>
+        <item>د برید ن بهر</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 دقیقې</item>
+        <item>5 دقیقې</item>
+        <item>1 ساعت</item>
+        <item>هیڅکله نه</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>کمذوری</item>
+        <item>مناسب</item>
+        <item>ښه</item>
+        <item>ډیرښه</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>همېشه</item>
+        <item>يواځې کله چې چارج کیږي</item>
+        <item>هیڅنه (ډیټا زیات استعمال)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>همېشه</item>
+        <item>يواځې کله چې چارج کیږي</item>
+        <item>هیڅکله نه</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>په خپله</item>
+        <item>يواځې 5 ګیګاهټز</item>
+        <item>يواځې 2.4 ګیګاهټز</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>د استعمال وخت</item>
+        <item>شمیر پیل کئ</item>
+        <item>ایپ نوم</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>یو هم نه</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>یو هم نه</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>ساکن</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>یو هم نه</item>
+        <item>لاسي</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>آف</item>
+        <item>بداري</item>
+        <item>وخوځوﺉ</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>یو هم نه</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>‎‫PAP یا CHAP‬</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>غیرمشخص</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>فون میموري</item>
+        <item>میموري کارډ</item>
+        <item>سستم وتوانوﺉ چې پریکړه یې وکړي</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>اجازه شوي</item>
+        <item>نګار شو</item>
+        <item>تل وپوښتئ</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>موقعیت</item>
+        <item>شخصي</item>
+        <item>پیغام لېږنه</item>
+        <item>فون</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>خپل اټکلي موقعیت معلوم کړﺉ</item>
+        <item>دقیق موقعیت</item>
+        <item>GPS</item>
+        <item>وغځوﺉ</item>
+        <item>تماسونه ولولئ</item>
+        <item>تماسونه ترمیم کړﺉ</item>
+        <item>کال لاګ ولولئ</item>
+        <item>وسني کالونه ترمیم کئ</item>
+        <item>کیلنډر ولولئ</item>
+        <item>کیلنډرې او پيښې بدلې کړﺉ</item>
+        <item>‎‫د Wi-Fi نیټ ورکس ولټوﺉ‬</item>
+        <item>خبرتیا</item>
+        <item>سیل سکین</item>
+        <item>سیل فون</item>
+        <item>متن پیغامونه ولولئ</item>
+        <item>متن پیغامونه ولیکئ</item>
+        <item>متن پیغامونه ترلاسه کړﺉ</item>
+        <item>ایمرجنسي پیغامونه ترلاسه کړﺉ</item>
+        <item>‏MMS ترلاسه کړﺉ</item>
+        <item>‏WAP فشار ترلاسه کړﺉ</item>
+        <item>متن پیغامونه ولیږﺉ</item>
+        <item>‏ICC SMS ولولئ</item>
+        <item>‏ICC SMS ولیکئ</item>
+        <item>سیټنګونه ترمیم کړﺉ</item>
+        <item>په سر راکش کړﺉ</item>
+        <item>خبرتیاو ته لاس رسي وکړﺉ</item>
+        <item>کیمره</item>
+        <item>آډیو ریکارډ کړﺉ</item>
+        <item>آډیو وچلوﺉ</item>
+        <item>کلپ بورډ ولولئ</item>
+        <item>کلپ بورډ ترمیم کړﺉ</item>
+        <item>‎‫د Wi-Fi نیټ ورک بدل کړﺉ‬</item>
+        <item>د Bluetooth سیټنګونه بدل کړﺉ</item>
+        <item>ډیټا بدلون</item>
+        <item>‏MMS ولیږﺉ</item>
+        <item>‏MMS ولولئ</item>
+        <item>‏MMS ولیکئ</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>موقعیت</item>
+        <item>موقعیت</item>
+        <item>موقعیت</item>
+        <item>وخوځوﺉ</item>
+        <item>تماسونه ولولئ</item>
+        <item>تماسونه ترمیم کئ</item>
+        <item>وسني کالونه ولولئ</item>
+        <item>وسني کالونه ترمیم کئ</item>
+        <item>کیلینډر ولولئ</item>
+        <item>کیلینډر ترمیم کړﺉ</item>
+        <item>موقعیت</item>
+        <item>خبرتیاوې خوښ کئ</item>
+        <item>موقعیت</item>
+        <item>فون ته کال وکړﺉ</item>
+        <item>متن پیغامونه ولولئ</item>
+        <item>متن پیغامونه ولیکئ</item>
+        <item>متن پیغامونه ترلاسه کئ</item>
+        <item>متن پیغامونه ترلاسه کئ</item>
+        <item>‏MMS ترلس کئ</item>
+        <item>متن پیغامونه ترلاسه کئ</item>
+        <item>‏SMS ولیږﺉ</item>
+        <item>متن پیغامونه ولولئ</item>
+        <item>متن پیغامونه ولیکئ</item>
+        <item>ترتیب جوړ کړئ</item>
+        <item>په سر وباسئ</item>
+        <item>د لاس رسۍ خبرتیاوې</item>
+        <item>کیمره</item>
+        <item>آډیو ریکارډ کړﺉ</item>
+        <item>آډیو وچلوﺉ</item>
+        <item>کلف بورډ ولولئ</item>
+        <item>کلف بورډ ترمیم کړﺉ</item>
+        <item>‏Wi-Fi بدلون</item>
+        <item>‏Bluetooth بد کئ</item>
+        <item>ډیټا بدل شو</item>
+        <item>‏MMS ولیږﺉ</item>
+        <item>‏MMS وللئ</item>
+        <item>‏MMS جوړ کئ</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>لنډ</item>
+        <item>منځنی</item>
+        <item>اوږد</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>هیڅکله نه</item>
+        <item>يواځې د DRM موادو لپاره</item>
+        <item>همېشه</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>هیڅ کله HDCP کتنه مه استعمالوﺉ</item>
+        <item>د DRM محتویاتو لپاره HDCP کتنه وکاروئ</item>
+        <item>همیشه HDCP کتنه استعمالوﺉ</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>پاریدنه آف ده</item>
+        <item>د پاریدنې درجه ‎.5x</item>
+        <item>د پاریدنې درجه 1x</item>
+        <item>د پاریدنې درجه 1.5x</item>
+        <item>د پاریدنې درجه 2x</item>
+        <item>د پاریدنې درجه 5x</item>
+        <item>د پاریدنې درجه 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>پاریدنه آف ده</item>
+        <item>د پاریدنې درجه ‎.5x</item>
+        <item>د پاریدنې درجه 1x</item>
+        <item>د پاریدنې درجه 1.5x</item>
+        <item>د پاریدنې درجه 2x</item>
+        <item>د پاریدنې درجه 5x</item>
+        <item>د پاریدنې درجه 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>پاریدنه آف ده</item>
+        <item>د پاریدنې درجه ‎.5x</item>
+        <item>د پاریدنې درجه 1x</item>
+        <item>د پاریدنې درجه 1.5x</item>
+        <item>د پاریدنې درجه 2x</item>
+        <item>د پاریدنې درجه 5x</item>
+        <item>د پاریدنې درجه 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>یو هم نه</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi ‎او‎ 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>یو هم نه</item>
+        <item>‏Logcat</item>
+        <item>‏Systrace‏ (ګرافیکونه)</item>
+        <item>په glGetError کوټې ته کال وکړﺉ</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>آف</item>
+        <item>د غیر مستطیل ټوټې په برخه کې په اسماني وباسل شوي</item>
+        <item>د ټسټ انځور امرونه شین کې وښیئ</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>آف</item>
+        <item>د پټې د چارټ په توګه وښایئ</item>
+        <item>د لیکې د ګراف په توګه وښایئ</item>
+        <item>dumpsys gfxinfo په adb shell کې وچلوﺉ</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>معیاري</item>
+        <item>یو هم نه</item>
+        <item>زیاتره 1 پروسې</item>
+        <item>زیاتره په 2 پروسو کې</item>
+        <item>زیاتره 3 پروسې</item>
+        <item>زیاتره 4 پروسې</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>‏PPTP VPN</item>
+        <item>‏L2TP/IPSec VPN د مخکی شریک شوي کلیګانو سره</item>
+        <item>‏L2TP/IPSec VPN د سندونو سره</item>
+        <item>‏IPSec VPN د مخکې څخه د شریک شوي کلیګانو او Xauth تصدیق سره</item>
+        <item>‏IPSec VPN د سندونو او Xauth د تصدیق سرہ</item>
+        <item>‏IPSec VPN د سندونو او دورګې د تصدیق سرہ</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>پرې شو</item>
+        <item>‏VPN خلاصیږي</item>
+        <item>کنیکټ کیږي</item>
+        <item>کنیکټ شوي</item>
+        <item>ټايم ختم</item>
+        <item>ناکامه</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>پوښتنه وکئ</item>
+        <item>هیڅکله نه</item>
+        <item>همېشه</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 ثانیې</item>
+        <item>1 دقیقه</item>
+        <item>5 دقیقې</item>
+        <item>15 دقیقې</item>
+        <item>1 ساعت</item>
+        <item>2 ساعته</item>
+        <item>همیشه آن</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>‎يواځې ‎3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>آف</item>
+        <item>يواځې دولتي</item>
+        <item>نړیوال</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">ਬੇਤਾਰ ਡਿਸਪਲੇ ਲੱਭਣ ਲਈ WLAN ਨਾਲ ਕਨੈਕਟ ਕਰੋ</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN ਸੈਟਿੰਗਾਂ</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN ਚਾਲੂ ਕੀਤਾ ਜਾ ਰਿਹਾ</string>
+    <string name="wifi_stopping">WLAN ਬੰਦ ਕੀਤਾ ਜਾ ਰਿਹਾ</string>
+    <string name="wifi_poor_network_detection_summary">ਉਦੋਂ ਤਕ WLAN ਨੈਟਵਰਕ ਨਾ ਵਰਤੋ ਜਦ ਤਕ ਇਸ ਤੇ ਚੰਗਾ ਇੰਟਰਨੈਟ ਕਨੈਕਸ਼ਨ ਨਾ ਹੋਵੇ</string>
+    <string name="wifi_scan_always_available_summary">ਅਨੁਪ੍ਰਯੋਗਾਂ ਨੂੰ ਨੈਟਵਰਕ ਖੋਜਣ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ, ਉਦੋਂ ਵੀ ਜਦੋਂ WLAN ਬੰਦ ਹੋਵੇ</string>
+    <string name="wifi_scan_notify_text_location_on">ਸਥਿਤੀ ਸਟੀਕਤਾ ਵਿੱਚ ਸੁਧਾਰ ਕਰਨ ਲਈ ਅਤੇ ਹੋਰ ਉਦੇਸ਼ਾਂ ਲਈ, ਕੁਝ ਅਨੁਪ੍ਰਯੋਗ ਨੇੜਲੇ ਨੈਟਵਰਕਾਂ ਲਈ ਸਕੈਨ ਕਰ ਸਕਦੇ ਹਨ, ਉਦੋਂ ਵੀ ਜਦੋਂ WLAN ਬੰਦ ਹੋਵੇ। ਜੇ ਤੁਸੀਂ ਅਜਿਹਾ ਨਹੀਂ ਹੋਣ ਦੇਣਾ ਚਾਹੁੰਦੇ, ਤਾਂ ਉੱਨਤ > ਸਕੈਨਿੰਗ ਹਮੇਸ਼ਾਂ ਉਪਲਬਧ ਤੇ ਜਾਓ।</string>
+    <string name="wifi_scan_notify_text_location_off">ਅਨੁਪ੍ਰਯੋਗ ਨੇੜਲੇ ਨੈਟਵਰਕਾਂ ਨੂੰ ਲੱਭ ਸਕਦੇ ਹਨ, ਉਸ ਵੇਲੇ ਵੀ ਜਦੋਂ WLAN ਬੰਦ ਹੁੰਦਾ ਹੈ। ਜੇ ਤੁਸੀਂ ਇਸ ਤਰ੍ਹਾਂ ਨਹੀਂ ਹੋਣ ਦੇਣਾ ਚਾਹੁੰਦੇ ਹੋ, ਤਾਂ ਉੱਨਤ ਤੇ ਜਾਓ।</string>
+    <string name="wifi_setting_sleep_policy_title">ਨੀਂਦ ਦੌਰਾਨ WLAN ਚਾਲੂ ਰੱਖੋ</string>
+    <string name="wifi_suspend_optimizations_summary">ਜਦੋਂ WLAN ਨਾਲ ਕਨੈਕਸ਼ਨ ਬਣਿਆ ਹੋਵੇ ਤਾਂ ਬੈਟਰੀ ਬਚਾਓ</string>
+    <string name="wifi_access_points">WLAN ਨੈਟਵਰਕ</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">WLAN ਨਾਲ ਕਨੈਕਟ ਕਰੋ</string>
+    <string name="wifi_empty_list_wifi_off">ਉਪਲਬਧ ਨੈਟਵਰਕ ਦੇਖਣ ਲਈ WLAN ਚਾਲੂ ਕਰੋ</string>
+    <string name="wifi_empty_list_wifi_on">WLAN ਨੈਟਵਰਕਾਂ ਲਈ ਖੋਜ ਕੀਤੀ ਜਾ ਰਹੀ…</string>
+    <string name="wifi_empty_list_user_restricted">ਤੁਹਾਡੇ ਕੋਲ WLAN ਨੈਟਵਰਕ ਨੂੰ ਸੰਪਾਦਿਤ ਕਰਨ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਹੈ।</string>
+    <string name="wifi_wps_onstart_pbc">ਆਪਣੇ ਰਾਊਟਰ ਤੇ WLAN ਸੁਰੱਖਿਅਤ ਸੈਟਅਪ ਬਟਨ ਦਬਾਓ। ਇਸ ਨੂੰ WPS ਕਿਹਾ ਜਾ ਸਕਦਾ ਹੈ ਜਾਂ ਇਸ ਵਿੱਚ ਇਹ ਚਿੰਨ੍ਹ ਸ਼ਾਮਲ ਹੋ ਸਕਦਾ ਹੈ:</string>
+    <string name="wifi_wps_onstart_pin">ਆਪਣੇ WLAN ਰਾਊਟਰ ਤੇ PIN %1$s ਦਾਖਲ ਕਰੋ। ਇਸ ਸੈਟਅਪ ਨੂੰ ਪੂਰਾ ਕਰਨ ਵਿੱਚ ਦੋ ਮਿੰਟ ਤਕ ਲੱਗ ਸਕਦੇ ਹਨ।</string>
+    <string name="wifi_wps_connected">WLAN ਨੈਟਵਰਕ %s ਨਾਲ ਕਨੈਕਟਿਡ</string>
+    <string name="wifi_scan_always_turnon_message">"ਬਿਹਤਰ ਸਟੀਕਤਾ ਲਈ, %1$s ਤੁਹਾਡੀ ਸਥਿਤੀ ਖੋਜਣਾ ਚਾਹੁੰਦਾ ਹੈ, ਉਦੋਂ ਵੀ ਜਦੋਂ ਤੁਸੀਂ WLAN ਨਾਲ ਕਨੈਕਟਿਡ ਨਾ ਹੋਵੋ।
+
+ਕੀ ਇਹ ਠੀਕ ਹੈ?"</string>
+    <string name="wifi_skipped_message">ਆਪਣੇ ਫ਼ੋਨ ਨੂੰ WLAN ਕਨੈਕਸ਼ਨ ਦੇ ਬਿਨਾਂ ਸੈਟਅਪ ਕਰਨ ਦੇ ਨਤੀਜੇ ਵੱਜੋਂ ਡਾਟਾ ਦਾ ਕਾਫ਼ੀ ਜ਼ਿਆਦਾ ਮੁੱਲ ਪੈ ਸਕਦਾ ਹੈ</string>
+    <string name="wifi_setting_frequency_band_title">WLAN ਆਵ੍ਰਿਤੀ ਬੈਂਡ</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">WLAN Direct ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ %1$s ਨਾਲ ਕਨੈਕਟ ਨਾ ਕਰੋ?</string>
+    <string name="wifi_tether_checkbox_text">ਪੋਰਟੇਬਲ WLAN ਹੋਟਸਪੋਟ</string>
+    <string name="wifi_tether_configure_ap_text">WLAN ਹੋਟਸਪੋਟ ਸੈਟਅਪ ਕਰੋ</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s ਪੋਰਟੇਬਲ WLAN ਹੋਟਸਪੋਟ</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN ਹੋਟਸਪੋਟ</string>
+    <string name="status_wifi_mac_address">WLAN MAC ਪਤਾ</string>
+    <string name="location_network_based">WLAN ਅਤੇ ਮੋਬਾਈਲ ਨੈਟਵਰਕ</string>
+    <string name="location_neighborhood_level">ਅਨੁਪ੍ਰਯੋਗਾਂ ਨੂੰ WLAN ਅਤੇ HERE ਦੁਆਰਾ ਮੁਹੱਈਆ ਕੀਤੀ ਜਾਂਦੀ ਨੈਟਵਰਕ ਸਥਿਤੀ ਨਿਰਧਾਰਨ ਸੇਵਾ ਵਰਤਣ ਦੀ ਆਗਿਆ ਦਿਓ।</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN ਚੱਲ ਰਿਹਾ ਹੈ</string>
+    <string name="battery_desc_wifi">WLAN ਦੁਆਰਾ ਵਰਤੀ ਗਈ ਬੈਟਰੀ</string>
+    <string name="battery_sugg_wifi">ਜਦੋਂ ਤੁਸੀਂ WLAN ਨੂੰ ਵਰਤ ਨਹੀਂ ਰਹੇ ਹੋ ਜਾਂ ਜਦੋਂ ਨੈਟਵਰਕ ਉਪਲਬਧ ਨਹੀਂ ਹੈ ਤਾਂ ਇਸ ਨੂੰ ਬੰਦ ਕਰ ਦਿਓ</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">ਅਨੁਪ੍ਰਯੋਗ ਡਾਟਾ, WLAN ਪਾਸਵਰਡ, ਅਤੇ ਹੋਰ ਸੈਟਿੰਗਾਂ ਨੂੰ ਬਾਹਰੀ ਸਰਵਰਾਂ ਤੇ ਬੈਕਅਪ ਕਰੋ</string>
+    <string name="backup_erase_dialog_message">ਆਪਣੇ WLAN ਪਾਸਵਰਡ, ਸਫਾ-ਚਿੰਨ੍ਹ, ਹੋਰ ਸੈਟਿੰਗਾਂ, ਅਤੇ ਅਨੁਪ੍ਰਯੋਗ ਡਾਟਾ ਨੂੰ ਬੈਕਅਪ ਕਰਨਾ ਰੋਕਣਾ ਹੈ, ਅਤੇ ਬਾਹਰੀ ਸਰਵਰਾਂ ਤੇ ਸਾਰੀਆਂ ਪ੍ਰਤਿਲਿਪੀਆਂ ਨੂੰ ਮਿਟਾਉਣਾ ਹੈ?</string>
+    <string name="wifi_setup_title">WLAN ਸੈਟਅਪ</string>
+    <string name="wifi_setup_eap_not_supported">ਤੁਸੀਂ ਸੈਟਅਪ ਦੌਰਾਨ ਕਿਸੇ EAP WLAN ਕਨੈਕਸ਼ਨ ਦਾ ਸਰੂਪਣ ਨਹੀਂ ਕਰ ਸਕਦੇ। ਸੈਟਅਪ ਤੋਂ ਬਾਅਦ, ਤੁਸੀਂ ਇਹ ਸੈਟਿੰਗਾਂ > ਬੇਤਾਰ &amp; ਨੈਟਵਰਕ ਵਿੱਚ ਕਰ ਸਕਦੇ ਹੋ।</string>
+    <string name="wifi_setup_description_connected">ਜਾਰੀ ਰੱਖਣ ਲਈ ਅੱਗੇ, ਜਾਂ ਕਿਸੇ ਵੱਖਰੇ WLAN ਨੈਟਵਰਕ ਨਾਲ ਕਨੈਕਟ ਕਰਨ ਲਈ ਪਿੱਛੇ ਖਟਖਟਾਓ</string>
+    <string name="data_usage_menu_show_wifi">WLAN ਡਾਟਾ ਵਰਤੋਂ ਦਿਖਾਓ</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">ਜੇ ਤੁਸੀਂ ਪਿਛੋਕੜ ਮੋਬਾਈਲ ਡਾਟਾ ਪ੍ਰਤਿਬੰਧਤ ਕਰਦੇ ਹੋ, ਤਾਂ ਜਦ ਤਕ ਕਿ ਤੁਸੀਂ ਕਿਸੇ WLAN ਨੈਟਵਰਕ ਨਾਲ ਕਨੈਕਟ ਨਹੀਂ ਹੋ, ਕੁਝ ਅਨੁਪ੍ਰਯੋਗ ਅਤੇ ਸੇਵਾਵਾਂ ਕੰਮ ਨਹੀਂ ਕਰਨਗੇ।</string>
+    <string name="data_usage_restrict_background_multiuser">"ਜੇ ਤੁਸੀਂ ਪਿਛੋਕੜ ਮੋਬਾਈਲ ਡਾਟਾ ਪ੍ਰਤਿਬੰਧਤ ਕਰਦੇ ਹੋ, ਤਾਂ ਜਦ ਤਕ ਤੁਸੀਂ ਕਿਸੇ WLAN ਨੈਟਵਰਕ ਨਾਲ ਕਨੈਕਟ ਨਹੀਂ ਹੋ, ਕੁਝ ਅਨੁਪ੍ਰਯੋਗ ਅਤੇ ਸੇਵਾਵਾਂ ਕੰਮ ਨਹੀਂ ਕਰਨਗੇ।
+
+ਇਹ ਸੈਟਿੰਗ ਇਸ ਫ਼ੋਨ ਤੇ ਸਾਰੇ ਉਪਭੋਗਤਾਵਾਂ ਤੇ ਅਸਰ ਕਰਦੀ ਹੈ।"</string>
+    <string name="data_usage_metered_body">ਉਹ WLAN ਨੈਟਵਰਕ ਚੁਣੋ ਜੋ ਮੋਬਾਈਲ ਹੋਟਸਪੋਟ ਹਨ। ਜਦੋਂ ਅਨੁਪ੍ਰਯੋਗ ਪਿਛੋਕੜ ਵਿੱਚ ਚੱਲ ਰਹੇ ਹੁੰਦੇ ਹਨ ਤਾਂ ਉਹਨਾਂ ਨੂੰ ਇਹਨਾਂ ਨੈਟਵਰਕਾਂ ਨੂੰ ਵਰਤਣ ਤੋਂ ਪ੍ਰਤਿਬੰਧਤ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ, ਅਤੇ ਅਨੁਪ੍ਰਯੋਗਾਂ ਦੁਆਰਾ ਵੱਡੀਆਂ ਫ਼ਾਈਲਾਂ ਡਾਊਨਲੋਡ ਕਰਨ ਵਾਸਤੇ ਇਹਨਾਂ ਕਨੈਕਸ਼ਨਾਂ ਦੀ ਵਰਤੋਂ ਕੀਤੇ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਤੁਹਾਨੂੰ ਸੂਚਨਾ ਮਿਲ ਸਕਦੀ ਹੈ।</string>
+    <string name="data_usage_metered_wifi">WLAN ਨੈਟਵਰਕ</string>
+    <string name="data_usage_metered_wifi_disabled">ਕੋਈ ਮੋਬਾਈਲ ਹੋਟਸਪੋਟ ਚੁਣਨ ਲਈ WLAN ਚਾਲੂ ਕਰੋ।</string>
+    <string name="restriction_wifi_config_title">WLAN ਅਤੇ ਮੋਬਾਈਲ</string>
+    <string name="restriction_wifi_config_summary">WLAN ਅਤੇ ਮੋਬਾਈਲ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਤਬਦੀਲੀਆਂ ਨੂੰ ਆਗਿਆ ਦਿਓ</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN ਵਰਤੋਂ ਛੁਪਾਓ</string>
+    <string name="data_usage_menu_show_wifi_show">WLAN ਡਾਟਾ ਵਰਤੋਂ ਦਿਖਾਓ</string>
+    <string name="mobile_data_switch_summary">ਕੋਈ WLAN ਉਪਲਬਧ ਨਾ ਹੋਣ ਤੇ ਆਪਣੇ SIMs ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਵਰਤਦੇ ਹੋਏ ਆਨਲਾਈਨ ਜਾਓ</string>
+</resources>

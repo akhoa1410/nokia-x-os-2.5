@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="app_ops_summaries">
+        <item>find your approximate location</item>
+        <item>exact location</item>
+        <item>GPS</item>
+        <item>vibrate</item>
+        <item>read contacts</item>
+        <item>edit contacts</item>
+        <item>Read call log</item>
+        <item>Edit recent calls</item>
+        <item>read calendar</item>
+        <item>change calendars and events</item>
+        <item>Luka ba réseau WLAN</item>
+        <item>notification</item>
+        <item>cell scan</item>
+        <item>call phone</item>
+        <item>read text messages</item>
+        <item>write text messages</item>
+        <item>receive text messages</item>
+        <item>receive emergency messages</item>
+        <item>receive MMS</item>
+        <item>receive WAP push</item>
+        <item>send text messages</item>
+        <item>read ICC SMS</item>
+        <item>write ICC SMS</item>
+        <item>edit settings</item>
+        <item>draw on top</item>
+        <item>access notifications</item>
+        <item>Camera</item>
+        <item>record audio</item>
+        <item>play audio</item>
+        <item>read clipboard</item>
+        <item>edit clipboard</item>
+        <item>Changé ba réseau WLAN</item>
+        <item>change Bluetooth settings</item>
+        <item>data change</item>
+        <item>send MMS</item>
+        <item>read MMS</item>
+        <item>write MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Location</item>
+        <item>Location</item>
+        <item>Location</item>
+        <item>Vibrate</item>
+        <item>Read contacts</item>
+        <item>Edit contacts</item>
+        <item>Read recent calls</item>
+        <item>Edit recent calls</item>
+        <item>Read calendar</item>
+        <item>Edit calendar</item>
+        <item>Location</item>
+        <item>Send notifications</item>
+        <item>Location</item>
+        <item>Call phone</item>
+        <item>Read text messages</item>
+        <item>Write text messages</item>
+        <item>Receive text messages</item>
+        <item>Receive text messages</item>
+        <item>Receive MMS</item>
+        <item>Receive text messages</item>
+        <item>Send SMS</item>
+        <item>Read text messages</item>
+        <item>Write text messages</item>
+        <item>Edit settings</item>
+        <item>Draw on top</item>
+        <item>Access notifications</item>
+        <item>Camera</item>
+        <item>Record audio</item>
+        <item>Play audio</item>
+        <item>Read clipboard</item>
+        <item>Edit clipboard</item>
+        <item>Changement ya WLAN</item>
+        <item>Bluetooth change</item>
+        <item>Data change</item>
+        <item>Send MMS</item>
+        <item>Read MMS</item>
+        <item>Create MMS</item>
+    </string-array>
+</resources>

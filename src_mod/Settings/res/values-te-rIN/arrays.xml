@@ -1,0 +1,416 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>15 సెకన్లు</item>
+        <item>30 సెకన్లు</item>
+        <item>1 నిమిషం</item>
+        <item>2 నిమిషాలు</item>
+        <item>5 నిమిషాలు</item>
+        <item>10 నిమిషాలు</item>
+        <item>30 నిమిషాలు</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>వెంటనే</item>
+        <item>5 సెకన్లు</item>
+        <item>15 సెకన్లు</item>
+        <item>30 సెకన్లు</item>
+        <item>1 నిమిషం</item>
+        <item>2 నిమిషాలు</item>
+        <item>5 నిమిషాలు</item>
+        <item>10 నిమిషాలు</item>
+        <item>30 నిమిషాలు</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>చిన్న</item>
+        <item>సామాన్య</item>
+        <item>పెద్ద</item>
+        <item>చాలా పెద్ద</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>చాలా నెమ్మదిగా</item>
+        <item>నెమ్మది</item>
+        <item>సామాన్య</item>
+        <item>వేగం</item>
+        <item>వేగంగా</item>
+        <item>చాలా వేగంగా</item>
+        <item>చాలా త్వరగా</item>
+        <item>చాలా వేగంగా</item>
+        <item>అతి వేగం</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>వెతుకుతోంది</item>
+        <item>కనెక్ట్ చేస్తోంది</item>
+        <item>సైన్ ఇన్ చేయబడుతునది</item>
+        <item>ఐపి చిరునామా కనుగొంటోంది</item>
+        <item>కనెక్ట్ చేయబడింది</item>
+        <item>నిలిపివేయబడింది</item>
+        <item>కనెక్షన్ తీసివేయబడింది</item>
+        <item>కనెక్షన్ పోయింది</item>
+        <item>విఫలమైంది</item>
+        <item>బ్లాక్ చేయబడింది</item>
+        <item>నిలకడలే.కనెక్ష.</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>వెతుకుతోంది</item>
+        <item>"
+ %1$s
+ …కు కనెక్ట్ అవుతోంది"</item>
+        <item>"
+ %1$s
+ … లోకి సైన్ ఇన్ చేస్తోంది"</item>
+        <item>%1$s…నుండి IP చిరునామా కనుగొంటోంది</item>
+        <item>"
+ %1$s కు కనెక్ట్ అయింది"</item>
+        <item>నిలిపివేయబడింది</item>
+        <item>"
+ %1$s
+ …నుండి కనెక్షన్ తీసివేస్తోంది"</item>
+        <item>కనెక్షన్ పోయింది</item>
+        <item>విఫలమైంది</item>
+        <item>బ్లాక్ చేయబడింది</item>
+        <item>నిలకడలే.కనెక్ష.</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>కనెక్ట్ చేయబడింది</item>
+        <item>ఆహ్వానించబడిన</item>
+        <item>విఫలమైంది</item>
+        <item>అందుబాటులో ఉంది</item>
+        <item>పరిధిలో లేదు</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 నిమిషాలు</item>
+        <item>5 నిమిషాలు</item>
+        <item>1 గంట</item>
+        <item>ఎప్పటికి వద్దు</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>పూర్</item>
+        <item>ఫరవాలేదు</item>
+        <item>బాగుంది</item>
+        <item>చాలా బాగుంది</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>ఎల్లప్పుడూ</item>
+        <item>ఛార్జింగ్ చేస్తున్నప్పుడు మాత్రమే</item>
+        <item>ఎప.వద్ద. (డాటా ఉప.ఎక.చేస్తు.)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>ఎల్లప్పుడూ</item>
+        <item>ఛార్జింగ్ చేస్తున్నప్పుడు మాత్రమే</item>
+        <item>ఎప్పటికి వద్దు</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>ఆటో</item>
+        <item>5 GHz మాత్రమే</item>
+        <item>2.4 GHz మాత్రమే</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>వాడుక సమయం</item>
+        <item>లాంచ్ కౌంట్</item>
+        <item>అప్లి.పేరు</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>ఏదిలేదు</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>ఏదిలేదు</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>స్థిరం</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>ఏదిలేదు</item>
+        <item>మాన్యువల్</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>ఆఫ్</item>
+        <item>అప్రమత్తం</item>
+        <item>కదలిక</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>ఏదిలేదు</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP లేక CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>పేర్కొనని</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>ఫోన్ మెమరీ</item>
+        <item>మెమరి కార్డు</item>
+        <item>సిస్టమ్‌ను నిర్ణయించనీయండి</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>అనుమతించబడ్డాయి</item>
+        <item>విస్మరించు</item>
+        <item>ఎల్లప్పుడు అడుగు</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>లొకేషన్</item>
+        <item>వ్యక్తిగత</item>
+        <item>Messaging</item>
+        <item>ఫోన్</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>మీ సుమారు లొకేషన్ కనుగొనండి</item>
+        <item>ఖచ్చితమైన లొకేషన్</item>
+        <item>GPS</item>
+        <item>కదలిక</item>
+        <item>పరిచయాలు చదువు</item>
+        <item>పరిచయాలు ఎడిట్ చెయ్యి</item>
+        <item>కాల్ లాగ్ చదవండి</item>
+        <item>ఇటీవల కాల్‌లు ఎడిట్ చెయ్యి</item>
+        <item>క్యాలెండర్ చదువు</item>
+        <item>క్యాలెండర్లు మరియు ఈవెంట్లు మార్చు</item>
+        <item>Wi-Fi నెట్‌వర్క్‌లకు వెతుకు</item>
+        <item>నోటిఫికేషన్</item>
+        <item>సెల్ స్కాన్</item>
+        <item>కాల్ ఫోన్</item>
+        <item>వచన సందేశాలు చదువు</item>
+        <item>వచన సందేశాలు వ్రాయండి</item>
+        <item>వచన సందేశాలు అందుకోవడం</item>
+        <item>అత్యవసర సందేశాలు అందుకోండి</item>
+        <item>మల్టీమీడియో సందేశం అందుకోవడం</item>
+        <item>WAP పుష్ అందుకోండి</item>
+        <item>వచన సందేశాలు పంపు</item>
+        <item>ICC SMS చదువు</item>
+        <item>ICC SMS వ్రాయి</item>
+        <item>సెట్టింగులు ఎడిట్ చెయ్యి</item>
+        <item>పైన గీయండి</item>
+        <item>నోటిఫికేషన్లు ప్రాప్యత చెయ్యి</item>
+        <item>కెమెరా</item>
+        <item>ఆడియో రికార్డ్ చెయ్యి</item>
+        <item>ఆడియో ప్లే చెయ్యి</item>
+        <item>క్లిప్‌బోర్డ్ చదువు</item>
+        <item>క్లిప్‌బోర్డ్ ఎడిట్ చెయ్యి</item>
+        <item>Wi-Fi నెట్‌వర్క్లు మార్చు</item>
+        <item>Bluetooth సెట్టింగులు మార్చు</item>
+        <item>డాటా మార్పు</item>
+        <item>మల్టీమీడియో సందేశం పంపు</item>
+        <item>మల్టీమీడియా సందేశం చదువు</item>
+        <item>మల్టీమీడియో సందేశం వ్రాయి</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>లొకేషన్</item>
+        <item>లొకేషన్</item>
+        <item>లొకేషన్</item>
+        <item>కదలిక</item>
+        <item>పరిచయాలు చదువు</item>
+        <item>పరిచయాలు ఎడిట్ చెయ్యి</item>
+        <item>ఇటీవల కాల్స్ చదవండి</item>
+        <item>ఇటీవల కాల్‌లు ఎడిట్ చెయ్యి</item>
+        <item>క్యాలండర్ చదువు</item>
+        <item>క్యాలండర్ ఎడిట్ చెయ్యి</item>
+        <item>లొకేషన్</item>
+        <item>నోటిఫికేషన్లు పంపు</item>
+        <item>లొకేషన్</item>
+        <item>ఫోన్ కాల్</item>
+        <item>వచన సందేశాలు చదువు</item>
+        <item>వచన సందేశాలు వ్రాయి</item>
+        <item>వచన సందేశాలు అందుకోండి</item>
+        <item>వచన సందేశాలు అందుకోండి</item>
+        <item>మల్టీ మీడియా సందేశం అందుకోవడం</item>
+        <item>వచన సందేశాలు అందుకోండి</item>
+        <item>వచనం పంపు</item>
+        <item>వచన సందేశాలు చదువు</item>
+        <item>వచన సందేశాలు వ్రాయి</item>
+        <item>సెట్టింగులు ఎడిట్ చెయ్యి</item>
+        <item>పైన గీయండి</item>
+        <item>నోటిఫికేషన్లు ప్రాప్తి చెయ్యి</item>
+        <item>కెమెరా</item>
+        <item>ఆడియో రికార్డ్ చెయ్యండి</item>
+        <item>ఆడియో ప్లే చెయ్యి</item>
+        <item>క్లిప్‌బోర్డ్ చదువు</item>
+        <item>క్లిప్‌బోర్డ్ ఎడిట్ చెయ్యి</item>
+        <item>Wi-Fi మార్పు</item>
+        <item>Bluetooth మార్చు</item>
+        <item>డాటా మార్పు</item>
+        <item>MMS పంపు</item>
+        <item>మల్టీమీడియా సందేశం చదువు</item>
+        <item>మల్టీమీడియా సందేశం సృష్టించు</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>షార్ట్</item>
+        <item>మధ్య</item>
+        <item>పొడవు</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>ఎప్పటికి వద్దు</item>
+        <item>DRM కంటెంట్ కోసం మాత్రమే</item>
+        <item>ఎల్లప్పుడూ</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>HDCP తనిఖీ ఎప్పుడు ఉపయోగించవద్దు</item>
+        <item>DRM కంటెంట్ కోసం HDCP తనిఖీ మాత్రమే ఉపయోగించండి</item>
+        <item>ఎల్లప్పుడూ HDCP తనిఖీ ఉపయోగించు</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>ఏనిమేషన్ ఆఫ్లో ఉంది</item>
+        <item>ఏనిమేషన్ స్కేల్ .5x</item>
+        <item>ఏనిమేషన్ స్కేల్ 1x</item>
+        <item>ఏనిమేషన్ స్కేల్ 1.5x</item>
+        <item>ఏనిమేషన్ స్కేల్ 2x</item>
+        <item>ఏనిమేషన్ స్కేల్ 5x</item>
+        <item>ఏనిమేషన్ స్కేల్ 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>ఏనిమేషన్ ఆఫ్లో ఉంది</item>
+        <item>ఏనిమేషన్ స్కేల్ .5x</item>
+        <item>ఏనిమేషన్ స్కేల్ 1x</item>
+        <item>ఏనిమేషన్ స్కేల్ 1.5x</item>
+        <item>ఏనిమేషన్ స్కేల్ 2x</item>
+        <item>ఏనిమేషన్ స్కేల్ 5x</item>
+        <item>ఏనిమేషన్ స్కేల్ 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>ఏనిమేషన్ ఆఫ్లో ఉంది</item>
+        <item>ఏనిమేషన్ స్కేల్ .5x</item>
+        <item>ఏనిమేషన్ స్కేల్ 1x</item>
+        <item>ఏనిమేషన్ స్కేల్ 1.5x</item>
+        <item>ఏనిమేషన్ స్కేల్ 2x</item>
+        <item>ఏనిమేషన్ స్కేల్ 5x</item>
+        <item>ఏనిమేషన్ స్కేల్ 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>ఏదిలేదు</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi మరియు 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>ఏదిలేదు</item>
+        <item>Logcat</item>
+        <item>Systrace (గ్రాఫిక్స్)</item>
+        <item>glGetError గురించి కాల్ స్టాక్</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>ఆఫ్</item>
+        <item>దీర్ఘచతురస్రాకారం కాని క్లిప్ ప్రాంతం నీలం రంగులో గీయండి</item>
+        <item>పరీక్షించిన డ్రాయింగ్ ఆదేశాలను ఆకుపచ్చలో హైలైట్ చెయ్యి</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>ఆఫ్</item>
+        <item>బార్ చార్ట్ లాగ చూపించు</item>
+        <item>లైన్ గ్రాఫ్ లాగ చూపించు</item>
+        <item>dumpsys gfxinfo in adb shell రన్ చెయ్యి</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>ప్రామాణిక</item>
+        <item>ఏదిలేదు</item>
+        <item>ఇంచుమించు 1 ప్రక్రియ</item>
+        <item>2 ప్రక్రియల వరకు</item>
+        <item>3 ప్రక్రియల వరకు</item>
+        <item>ఇంచుమించు 4 ప్రక్రియలు</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>ప్రీ షేర్డ్ కీలతో L2TP/IPSec VPN</item>
+        <item>ప్రమాణపత్రాలతో L2TP/IPSec VPN</item>
+        <item>ప్రీషేర్డ్ కాలతో IPSec VPN మరియు Xauth ప్రమాణీకరణ</item>
+        <item>ప్రమాణపత్రాలతో IPSec VPN మరియు Xauth ప్రమాణీకరణ</item>
+        <item>ప్రమాణపత్రాలతో IPSec VPN మరియు హైబ్రిడ్ ప్రమాణీకరణ</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>కనెక్షన్ పోయింది</item>
+        <item>VPN తెరుస్తోంది</item>
+        <item>కనెక్ట్ చేస్తోంది</item>
+        <item>కనెక్ట్ చేయబడింది</item>
+        <item>టైమ్‌అవుట్</item>
+        <item>విఫలమైంది</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>అడుగు</item>
+        <item>ఎప్పటికి వద్దు</item>
+        <item>ఎల్లప్పుడూ</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 సెకన్లు</item>
+        <item>1 నిమిషం</item>
+        <item>5 నిమిషాలు</item>
+        <item>15 నిమిషాలు</item>
+        <item>1 గంట</item>
+        <item>2 గంటలు</item>
+        <item>ఎల్లప్పుడూ ఆన్</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>3G మాత్రమే</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>ఆఫ్</item>
+        <item>జాతీయ మాత్రమే</item>
+        <item>అంతర్జాతీయ</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

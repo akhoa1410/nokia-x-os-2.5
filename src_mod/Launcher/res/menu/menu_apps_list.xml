@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/menu_to_myspace" android:title="@string/menu_to_myspace" />
+    <item android:id="@id/menu_rename_folder" android:title="@string/menu_rename_folder" />
+    <item android:id="@id/menu_delete_folder" android:title="@string/menu_delete_folder" />
+    <item android:id="@id/menu_add_to_folder" android:title="@string/menu_add_to_folder" />
+    <item android:id="@id/menu_remove_from_folder" android:title="@string/menu_remove_from_folder" />
+    <item android:id="@id/menu_delete" android:title="@string/menu_delete" />
+</menu>

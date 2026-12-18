@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">เชื่อมต่อ WLAN เพื่อค้นหาจอภาพไร้สาย</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">การตั้งค่า WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">กำลังเปิด WLAN</string>
+    <string name="wifi_stopping">กำลังปิด WLAN</string>
+    <string name="wifi_poor_network_detection_summary">ห้ามใช้เครือข่าย WLAN เว้นแต่มีการเชื่อมต่ออินเทอร์เน็ตที่ดี</string>
+    <string name="wifi_scan_always_available_summary">ให้แอปค้นหาเครือข่าย แม้จะปิด WLAN อยู่</string>
+    <string name="wifi_scan_notify_text_location_on">แอปบางตัวอาจสแกนหาเครือข่ายที่อยู่ใกล้เคียงแม้ในขณะที่ปิด WLAN อยู่เพื่อเพิ่มความแม่นยำของที่ตั้งและเพื่อวัตถุประสงค์อื่นๆ หากคุณไม่ต้องการให้มีการสแกนหาเครือข่าย ให้ไปที่ ขั้นสูง > สแกนตลอดเวลา</string>
+    <string name="wifi_scan_notify_text_location_off">แอปอาจมองหาเครือข่ายใกล้เคียง แม้ในขณะที่ปิด WLAN อยู่ หากคุณไม่ต้องการให้เกิดขึ้น ให้ไปที่ เพิ่มเติม</string>
+    <string name="wifi_setting_sleep_policy_title">เปิด WLAN ไว้ในระหว่างพัก</string>
+    <string name="wifi_suspend_optimizations_summary">ประหยัดแบตเตอรี่เมื่อเชื่อมต่อกับ WLAN แล้ว</string>
+    <string name="wifi_access_points">เครือข่าย WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">เชื่อมต่อ WLAN</string>
+    <string name="wifi_empty_list_wifi_off">เปิด WLAN เพื่อดูเครือข่ายที่ใช้ได้</string>
+    <string name="wifi_empty_list_wifi_on">กำลังค้นหาเครือข่าย WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">คุณไม่ได้รับอนุญาตให้แก้ไขเครือข่าย WLAN</string>
+    <string name="wifi_wps_onstart_pbc">กดปุ่ม WLAN Protected Setup บนเราเตอร์ของคุณ ซึ่งอาจเรียกว่า WPS หรือมีสัญลักษณ์นี้:</string>
+    <string name="wifi_wps_onstart_pin">ป้อน PIN %1$s บนเราเตอร์ WLAN การตั้งค่าอาจใช้เวลาสักครู่</string>
+    <string name="wifi_wps_connected">เชื่อมต่อกับเครือข่าย WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"เพื่อเพิ่มความแม่นยำ %1$s ต้องการค้นหาที่ตั้งของคุณ แม้ไม่ได้เชื่อมต่อ WLAN
+
+สามารถทำได้หรือไม่?"</string>
+    <string name="wifi_skipped_message">การตั้งค่าโทรศัพท์โดยไม่เชื่อมต่อ WLAN อาจทำให้มีค่าข้อมูลจำนวนมาก</string>
+    <string name="wifi_setting_frequency_band_title">คลื่นความถี่ WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">ห้ามเชื่อมต่อกับ %1$s โดยใช้ WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">ฮอตสปอต WLAN แบบพกพา</string>
+    <string name="wifi_tether_configure_ap_text">ตั้งค่าฮอตสปอต WLAN</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s ฮอตสปอต WLAN แบบพกพา</string>
+    <string name="wifi_tether_configure_ssid_default">ฮอตสปอต WLAN</string>
+    <string name="status_wifi_mac_address">ที่อยู่ MAC ของ WLAN</string>
+    <string name="location_network_based">WLAN และเครือข่ายมือถือ</string>
+    <string name="location_neighborhood_level">ให้แอปใช้ WLAN และบริการระบุตำแหน่งเครือข่ายที่ดำเนินการโดย HERE</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN กำลังทำงาน</string>
+    <string name="battery_desc_wifi">แบตเตอรี่ที่ใช้โดย WLAN</string>
+    <string name="battery_sugg_wifi">ปิด WLAN เมื่อไม่ใช่หรือเมื่อไม่สามารถใช้เครือข่ายได้</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">สำรองข้อมูลแอป, รหัสผ่าน WLAN และการตั้งค่าอื่นไปยังเซิร์ฟเวอร์ภายนอก</string>
+    <string name="backup_erase_dialog_message">หยุดสำรองข้อมูลรหัสผ่าน WLAN, บุ๊คมาร์ค, การตั้งค่าอื่น และข้อมูลแอป รวมทั้งลบสำเนาทั้งหมดบนเซิร์ฟเวอร์ภายนอกหรือไม่?</string>
+    <string name="wifi_setup_title">การตั้งค่า WLAN</string>
+    <string name="wifi_setup_eap_not_supported">คุณไม่สามารถกำหนดค่าการเชื่อมต่อ EAP WLAN ในระหว่างการตั้งค่า หลังการตั้งค่า คุณสามารถทำได้ใน การตั้งค่า > ไร้สายและเครือข่าย</string>
+    <string name="wifi_setup_description_connected">แตะ ถัดไป เพื่อดำเนินการต่อ หรือ กลับ เพื่อเชื่อมต่อกับเครือข่าย WLAN อื่น</string>
+    <string name="data_usage_menu_show_wifi">แสดงการใช้ข้อมูล WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">หากคุณจำกัดข้อมูลมือถือพื้นหลัง แอปและบริการบางอย่างจะไม่ทำงาน เว้นแต่ว่าคุณจะเชื่อมต่อกับเครือข่าย WLAN</string>
+    <string name="data_usage_restrict_background_multiuser">"หากคุณจำกัดข้อมูลมือถือพื้นหลัง แอปและบริการบางอย่างจะไม่ทำงาน เว้นแต่ว่าคุณจะเชื่อมต่อเครือข่าย WLAN
+
+การตั้งค่านี้มีผลต่อผู้ใช้ทั้งหมดบนโทรศัพท์เครื่องนี้"</string>
+    <string name="data_usage_metered_body">เลือกเครือข่าย WLAN ที่เป็นฮอตสปอตมือถือ แอปอาจถูกจำกัดการใช้เครือข่ายเหล่านี้ขณะทำงานในพื้นหลัง และคุณอาจได้รับการแจ้งเตือนก่อนที่แอปจะใช้การเชื่อมต่อดังกล่าวดาวน์โหลดไฟล์ขนาดใหญ่</string>
+    <string name="data_usage_metered_wifi">เครือข่าย WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">เปิด WLAN เพื่อเลือกฮอตสปอตบนมือถือ</string>
+    <string name="restriction_wifi_config_title">WLAN และมือถือ</string>
+    <string name="restriction_wifi_config_summary">อนุญาตการเปลี่ยนแปลงใน WLAN และการตั้งค่ามือถือ</string>
+    <string name="data_usage_menu_show_wifi_hide">ซ่อนการใช้ WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">แสดงการใช้ข้อมูล WLAN</string>
+    <string name="mobile_data_switch_summary">ออนไลน์โดยใช้ซิมใดซิมหนึ่งเมื่อไม่มี WLAN ให้บริการ</string>
+</resources>

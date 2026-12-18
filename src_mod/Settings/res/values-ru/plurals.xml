@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Еще %1$d шага, и вы – разработчик</item>
+        <item quantity="one">Еще %1$d шаг, и вы – разработчик</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Пароль должен содержать не менее %d букв</item>
+        <item quantity="one">Пароль должен содержать не менее 1 буквы</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Пароль должен содержать не менее %d маленьких букв</item>
+        <item quantity="one">Пароль должен содержать не менее 1 маленькой буквы</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Пароль должен содержать не менее %d больших букв</item>
+        <item quantity="one">Пароль должен содержать не менее 1 большой буквы</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Пароль должен содержать не менее %d цифр</item>
+        <item quantity="one">Пароль должен содержать не менее 1 цифры</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Пароль должен содержать не менее %d спец. символов</item>
+        <item quantity="one">Пароль должен содержать не менее 1 спец. символа</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Пароль должен содержать не менее %d симв., не являющихся буквами</item>
+        <item quantity="one">В пароле не могут быть только буквы</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d прил. читают уведомления</item>
+        <item quantity="one">%d может читать уведомления</item>
+    </plurals>
+</resources>

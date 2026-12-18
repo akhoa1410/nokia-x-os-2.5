@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="timezone_filters">
+        <item>Америка</item>
+        <item>Европа</item>
+        <item>Африка</item>
+        <item>Азия</item>
+        <item>Австралия</item>
+        <item>тихоокеанско</item>
+        <item>Всички</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 секунди</item>
+        <item>30 секунди</item>
+        <item>1 минута</item>
+        <item>2 минути</item>
+        <item>5 минути</item>
+        <item>10 минути</item>
+        <item>30 минути</item>
+    </string-array>
+    <string-array name="dream_timeout_entries">
+        <item>Никога</item>
+        <item>15 секунди</item>
+        <item>30 секунди</item>
+        <item>1 минута</item>
+        <item>2 минути</item>
+        <item>5 минути</item>
+        <item>10 минути</item>
+        <item>30 минути</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Незабавно</item>
+        <item>5 секунди</item>
+        <item>15 секунди</item>
+        <item>30 секунди</item>
+        <item>1 минута</item>
+        <item>2 минути</item>
+        <item>5 минути</item>
+        <item>10 минути</item>
+        <item>30 минути</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Дребен</item>
+        <item>Нормален</item>
+        <item>Едър</item>
+        <item>Много едър</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Много бавна</item>
+        <item>Бавна</item>
+        <item>Нормален</item>
+        <item>Бърза</item>
+        <item>По-бърза</item>
+        <item>Много бърза</item>
+        <item>Скоростна</item>
+        <item>Високоскоростна</item>
+        <item>Най-бърза</item>
+    </string-array>
+    <string-array name="tts_pitch_entries">
+        <item>Много нисък</item>
+        <item>Нисък</item>
+        <item>Нормален</item>
+        <item>Висок</item>
+        <item>Много висок</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Търсене</item>
+        <item>Свързване</item>
+        <item>Влизане</item>
+        <item>Търсене IP адрес</item>
+        <item>Свързан</item>
+        <item>Прекъсната</item>
+        <item>Прекъсване</item>
+        <item>Прекъсната</item>
+        <item>Неуспешно</item>
+        <item>Блокирано</item>
+        <item>Лоша връзка</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Търсене</item>
+        <item>Свързване с %1$s…</item>
+        <item>Влизане в %1$s…</item>
+        <item>Търсене на IP адрес от %1$s…</item>
+        <item>Свързан с %1$s</item>
+        <item>Прекъсната</item>
+        <item>Прекъсване на връзката с %1$s…</item>
+        <item>Прекъсната</item>
+        <item>Неуспешно</item>
+        <item>Блокирано</item>
+        <item>Лоша връзка</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_wps_setup">
+        <item>Бутон</item>
+        <item>ПИН от съответното устройство</item>
+        <item>ПИН от това у-во</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Свързан</item>
+        <item>Поканен</item>
+        <item>Неуспешно</item>
+        <item>На разположение</item>
+        <item>Извън обхват</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 минути</item>
+        <item>5 минути</item>
+        <item>1 час</item>
+        <item>Никога</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Лоша</item>
+        <item>ОК</item>
+        <item>Добра</item>
+        <item>Отлична</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Винаги</item>
+        <item>Само докато се зарежда</item>
+        <item>Никога (ползвате повече данни)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Винаги</item>
+        <item>Само докато се зарежда</item>
+        <item>Никога</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Автом.</item>
+        <item>Само 5 GHz</item>
+        <item>Само 2,4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Време използване</item>
+        <item>Брой стартирания</item>
+        <item>Име приложение</item>
+    </string-array>
+    <string-array name="wifi_eap_entries">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>ПАРОЛА</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Няма</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Няма</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Статичен</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Няма</item>
+        <item>Ръчно</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Изключено</item>
+        <item>Сигнал</item>
+        <item>Вибрации</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Няма</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP или CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Неопределен</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>None</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Памет на телефона</item>
+        <item>Карта памет</item>
+        <item>Нека системата реши</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Разрешено</item>
+        <item>Игнорирано</item>
+        <item>Винаги питай</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Местоположение</item>
+        <item>Лично</item>
+        <item>Съобщения</item>
+        <item>Телефон</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>търси приблизителното ви място</item>
+        <item>точно място</item>
+        <item>GPS</item>
+        <item>вибрации</item>
+        <item>четене на контакти</item>
+        <item>редактиране контакти</item>
+        <item>Четене дневник повиквания</item>
+        <item>Редактиране последни повиквания</item>
+        <item>четене календар</item>
+        <item>промяна на календари и събития</item>
+        <item>Търсене на Wi-Fi мрежи</item>
+        <item>известие</item>
+        <item>сканиране клетка</item>
+        <item>набери телефон</item>
+        <item>четене на SMS</item>
+        <item>писане SMS</item>
+        <item>получаване на SMS</item>
+        <item>получаване на спешни съобщения</item>
+        <item>получаване MMS</item>
+        <item>получаване автом. WAP съобщ.</item>
+        <item>изпращане sms</item>
+        <item>четене ICC SMS</item>
+        <item>писане ICC SMS</item>
+        <item>редактиране настройки</item>
+        <item>чертане отгоре</item>
+        <item>достъп до известията</item>
+        <item>Камера</item>
+        <item>запис на аудио</item>
+        <item>пускане аудио</item>
+        <item>четене клипборд</item>
+        <item>редактиране клипборд</item>
+        <item>смяна Wi-Fi мрежи</item>
+        <item>промяна Bluetooth настройки</item>
+        <item>смяна на данни</item>
+        <item>изпращане MMS</item>
+        <item>четене MMS</item>
+        <item>писане MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Местоположение</item>
+        <item>Местоположение</item>
+        <item>Местоположение</item>
+        <item>Вибрации</item>
+        <item>Чети контакти</item>
+        <item>Редактиране контакти</item>
+        <item>Четене последни повиквания</item>
+        <item>Редактиране последни повиквания</item>
+        <item>Чети календар</item>
+        <item>Редактиране календар</item>
+        <item>Местоположение</item>
+        <item>Изпращане известия</item>
+        <item>Местоположение</item>
+        <item>Набери телефон</item>
+        <item>Четене на SMS</item>
+        <item>Писане на SMS</item>
+        <item>Получаване на SMS</item>
+        <item>Получаване на SMS</item>
+        <item>Получаване MMS</item>
+        <item>Получаване на SMS</item>
+        <item>Изпращане SMS</item>
+        <item>Четене на SMS</item>
+        <item>Писане на SMS</item>
+        <item>Редактиране настройки</item>
+        <item>Чертане отгоре</item>
+        <item>Известия за достъп</item>
+        <item>Камера</item>
+        <item>Записване звук</item>
+        <item>Пускане аудио</item>
+        <item>Четене клипборд</item>
+        <item>Редактиране клипборд</item>
+        <item>Смяна Wi-Fi</item>
+        <item>Смяна Bluetooth</item>
+        <item>Смяна данни</item>
+        <item>Изпращане MMS</item>
+        <item>Чети MMS</item>
+        <item>Нов MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Кратко</item>
+        <item>Средно</item>
+        <item>Дълго</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Никога</item>
+        <item>Само за DRM съдържание</item>
+        <item>Винаги</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Никога не прави HDCP проверка</item>
+        <item>HDCP проверка само на защитеното с DRM съдържание</item>
+        <item>Винаги прави HDCP проверка</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Анимация изключена</item>
+        <item>Оразмеряване анимации 0,5x</item>
+        <item>Оразмеряване анимации 1x</item>
+        <item>Оразмеряване анимации 1,5x</item>
+        <item>Оразмеряване анимации 2x</item>
+        <item>Оразмеряване анимации 5x</item>
+        <item>Оразмеряване анимации 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Анимация изключена</item>
+        <item>Оразмеряване анимации 0,5x</item>
+        <item>Оразмеряване анимации 1x</item>
+        <item>Оразмеряване анимации 1,5x</item>
+        <item>Оразмеряване анимации 2x</item>
+        <item>Оразмеряване анимации 5x</item>
+        <item>Оразмеряване анимации 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Анимация изключена</item>
+        <item>Оразмеряване анимации 0,5x</item>
+        <item>Оразмеряване анимации 1x</item>
+        <item>Оразмеряване анимации 1,5x</item>
+        <item>Оразмеряване анимации 2x</item>
+        <item>Оразмеряване анимации 5x</item>
+        <item>Оразмеряване анимации 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Няма</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi и 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Няма</item>
+        <item>Logcat</item>
+        <item>Systrace (графики)</item>
+        <item>Стек на обръщенията при glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Изключено</item>
+        <item>Очертай неправоъгълната област за изрязване в синьо</item>
+        <item>Маркирай тестваните команди за чертане в зелено</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Изключено</item>
+        <item>Показване като стълбовидна диаграма</item>
+        <item>Показване като линейна диаграма</item>
+        <item>Изпълни dumpsys gfxinfo в adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Стандартно</item>
+        <item>Няма</item>
+        <item>Най-много 1 процес</item>
+        <item>Най-много 2 процеса</item>
+        <item>Най-много 3 процеса</item>
+        <item>Най-много 4 процеса</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN с предварително споделени ключове</item>
+        <item>L2TP/IPSec VPN със сертификати</item>
+        <item>IPSec VPN с предварително споделени ключове и Xauth удостоверяване</item>
+        <item>IPSec VPN със сертификати и Xauth удостоверяване</item>
+        <item>IPSec VPN със сертификати и хибридно удостоверяване</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Прекъсната</item>
+        <item>Отваряне на VPN</item>
+        <item>Свързване</item>
+        <item>Свързан</item>
+        <item>Време на изчакване</item>
+        <item>Неуспешно</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Питай</item>
+        <item>Никога</item>
+        <item>Винаги</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 секунди</item>
+        <item>1 минута</item>
+        <item>5 минути</item>
+        <item>15 минути</item>
+        <item>1 час</item>
+        <item>2 часа</item>
+        <item>Винаги вкл.</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Само 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Изключено</item>
+        <item>Само за страната</item>
+        <item>Международни</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

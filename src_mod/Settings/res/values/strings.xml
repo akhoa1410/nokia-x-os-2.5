@@ -2176,4 +2176,6 @@ Check your UPIN and try again."</string>
     <string name="rom_changelog_fonts_summary">Replaced system typography with WP 8.1 Selawk font family supporting full Vietnamese diacritics.</string>
     <string name="rom_changelog_icons_title">New Battery / Dual SIM / Signal Icons</string>
     <string name="rom_changelog_icons_summary">Refreshed status bar icons for battery level, dual SIM status, and network signal strength.</string>
+    <string name="home_grid_columns_title">Start screen grid</string>
+    <string name="home_grid_columns_summary">Choose tile columns on Start screen</string>
 </resources>

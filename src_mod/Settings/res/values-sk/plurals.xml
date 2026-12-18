@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Od pozície vývojára vás delí už len niekoľko krokov (%1$d)</item>
+        <item quantity="one">Od pozície vývojára vás delí už len niekoľko krokov (%1$d)</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Minimálny počet písmen v hesle: %d</item>
+        <item quantity="one">Heslo musí obsahovať aspoň 1 písmeno</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Minimálny počet malých písmen v hesle: %d</item>
+        <item quantity="one">Heslo musí obsahovať aspoň 1 malé písmeno</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Minimálny počet veľkých písmen v hesle je %d</item>
+        <item quantity="one">Heslo musí obsahovať aspoň 1 veľké písmeno</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Minimálny počet čísel v hesle: %d</item>
+        <item quantity="one">Heslo musí obsahovať aspoň 1 číslo</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Minimálny počet špeciálnych znakov v hesle je %d</item>
+        <item quantity="one">Heslo musí obsahovať aspoň 1 špeciálny znak</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Minimálny počet znakov v hesle iných než písmen: %d</item>
+        <item quantity="one">Heslo nemôže obsahovať iba písmená</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">Aplikácie čítajúce hlásenia: %d</item>
+        <item quantity="one">%d aplikácia môže čítať hlásenia</item>
+    </plurals>
+</resources>

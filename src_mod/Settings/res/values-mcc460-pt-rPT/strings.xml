@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Ligar a rede WLAN para encontrar ecrãs sem fios</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Definições de WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">A activar WLAN</string>
+    <string name="wifi_stopping">A desactivar WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Não usar uma rede WLAN excepto se tiver uma boa ligação à Internet</string>
+    <string name="wifi_scan_always_available_summary">Deixar aplicações procurar redes, mesmo quando WLAN está desactivada</string>
+    <string name="wifi_scan_notify_text_location_on">Para aumentar a precisão da localização e para outros fins, algumas aplicações podem procurar redes próximas, mesmo quando a WLAN está desactivada. Para isto não acontecer, vá para Avançadas > Procura sempre disponível.</string>
+    <string name="wifi_scan_notify_text_location_off">As aplicações podem procurar redes próximas, mesmo com a ligação WLAN desactivada. Para isto não acontecer, vá para Avançadas.</string>
+    <string name="wifi_setting_sleep_policy_title">Manter WLAN activo durante suspensão</string>
+    <string name="wifi_suspend_optimizations_summary">Poupar bateria quando ligado a rede WLAN</string>
+    <string name="wifi_access_points">Redes WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Ligar a WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Active a WLAN para ver as redes disponíveis</string>
+    <string name="wifi_empty_list_wifi_on">A procurar redes WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">Não tem autorização para editar a rede WLAN.</string>
+    <string name="wifi_wps_onstart_pbc">Prima o botão WLAN Protected Setup no router. Pode chamar-se WPS ou conter este símbolo:</string>
+    <string name="wifi_wps_onstart_pin">Introduza o PIN %1$s do router WLAN. A configuração pode demorar até dois minutos até estar concluída.</string>
+    <string name="wifi_wps_connected">Ligado à rede WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"Para ter uma maior precisão, a aplicação %1$s pretende procurar a sua localização mesmo quando não está ligado a uma rede WLAN.
+
+Pode ser?"</string>
+    <string name="wifi_skipped_message">Se configurar o telemóvel sem uma ligação WLAN pode incorrer em custos de dados significativos</string>
+    <string name="wifi_setting_frequency_band_title">Banda de frequências de WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Não estabelecer ligação com %1$s por WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Hotspot WLAN móvel</string>
+    <string name="wifi_tether_configure_ap_text">Configurar hotspot WLAN</string>
+    <string name="wifi_tether_configure_subtext">Hotspot WLAN móvel %1$s %2$s</string>
+    <string name="wifi_tether_configure_ssid_default">Hotspot WLAN</string>
+    <string name="status_wifi_mac_address">Endereço MAC de WLAN</string>
+    <string name="location_network_based">WLAN e rede móvel</string>
+    <string name="location_neighborhood_level">Deixar aplicações usar serviço de posicionamento WLAN e GPS fornecido por HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN a funcionar</string>
+    <string name="battery_desc_wifi">Bateria usada por WLAN</string>
+    <string name="battery_sugg_wifi">Desactive a WLAN quando não está a usá-la ou a rede está indisponível</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Criar cópia de segurança de dados de aplicações, senhas de WLAN e outras definições em servidores externos</string>
+    <string name="backup_erase_dialog_message">Deixar de criar cópias de segurança de senhas de WLAN, favoritos, outras definições e dados de aplicações e apagar todas as cópias nos servidores externos?</string>
+    <string name="wifi_setup_title">Configuração de WLAN</string>
+    <string name="wifi_setup_eap_not_supported">Não pode configurar uma ligação WLAN EAP durante a configuração. Posteriormente, pode fazê-lo em Definições > Redes e sem fios.</string>
+    <string name="wifi_setup_description_connected">Toque em Seguinte para continuar ou Anterior para ligar a outra rede WLAN</string>
+    <string name="data_usage_menu_show_wifi">Ver utilização de dados de WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Se limitar os dados móveis em segundo plano, algumas aplicações e serviços só funcionarão quando estiver ligado a uma rede WLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"Se limitar os dados móveis em segundo plano, algumas aplicações e serviços só funcionarão quando estiver ligado a uma rede WLAN.
+
+Esta definição afecta todos os utilizadores deste telemóvel."</string>
+    <string name="data_usage_metered_body">Escolha que redes WLAN são hotspots móveis. As aplicações podem ser impedidas de usar estas redes quando estão em segundo plano e pode ser notificado antes das aplicações usarem estas ligações para descarregar ficheiros grandes.</string>
+    <string name="data_usage_metered_wifi">Redes WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Para escolher um hotspot móvel, active a WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN e móvel</string>
+    <string name="restriction_wifi_config_summary">Permitir alterações nas definições de WLAN e móveis</string>
+    <string name="data_usage_menu_show_wifi_hide">Ocultar utilização de WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">Ver utilização de dados de WLAN</string>
+    <string name="mobile_data_switch_summary">Ir online com um dos SIM quando não existir nenhuma rede WLAN disponível</string>
+</resources>

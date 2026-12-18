@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Pro hledání bezdrátových displejů se připojte k síti WLAN</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Nastavení WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Zapínání funkce WLAN</string>
+    <string name="wifi_stopping">Vypínání funkce WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Nepoužívejte síť WLAN, pokud nemá dobré připojení k internetu</string>
+    <string name="wifi_scan_always_available_summary">Umožnit aplikacím hledání sítí i při vypnuté funkci WLAN</string>
+    <string name="wifi_scan_notify_text_location_on">Pro zlepšení přesnosti určování polohy a jiné účely mohou některé aplikace hledat sítě v okolí i v době, kdy je vypnuta funkce WLAN. Pokud to nechcete, přejděte na možnost Pokročilé > Hledání vždy k dispozici.</string>
+    <string name="wifi_scan_notify_text_location_off">Aplikace mohou hledat sítě v okolí, i když je vypnuta funkce WLAN. Pokud to nechcete, přejděte do okna Pokročilé.</string>
+    <string name="wifi_setting_sleep_policy_title">Ponechat v úsporném režimu zapnuté připojení WLAN</string>
+    <string name="wifi_suspend_optimizations_summary">Při připojení k síti WLAN šetřit energií</string>
+    <string name="wifi_access_points">Sítě WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Připojit k síti WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Chcete-li vidět dostupné sítě, zapněte funkci WLAN</string>
+    <string name="wifi_empty_list_wifi_on">Hledání sítí WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">K úpravám sítě WLAN nemáte oprávnění.</string>
+    <string name="wifi_wps_onstart_pbc">Stiskněte tlačítko WLAN Protected Setup na směrovači. Může ho označovat text WPS nebo tento symbol:</string>
+    <string name="wifi_wps_onstart_pin">Zadejte do směrovače WLAN kód PIN %1$s. Instalace může trvat dvě minuty.</string>
+    <string name="wifi_wps_connected">Připojeno k síti WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"Pro větší přesnost chce aplikace %1$s zjistit, kde se nacházíte, přestože nejste připojeni k síti WLAN.
+
+Je to v pořádku?"</string>
+    <string name="wifi_skipped_message">Nastavení telefonu bez připojení WLAN může znamenat velké poplatky za přenosy dat</string>
+    <string name="wifi_setting_frequency_band_title">Frekvenční pásmo WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Nechcete se připojit k zařízení %1$s přes funkci WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Přenosný hotspot WLAN</string>
+    <string name="wifi_tether_configure_ap_text">Nastavit hotspot WLAN</string>
+    <string name="wifi_tether_configure_subtext">Přenosný hotspot sítě WLAN %1$s %2$s</string>
+    <string name="wifi_tether_configure_ssid_default">Hotspot WLAN</string>
+    <string name="status_wifi_mac_address">Adresa MAC pro sítě WLAN</string>
+    <string name="location_network_based">WLAN a mobilní síť</string>
+    <string name="location_neighborhood_level">Povolit aplikacím využívat WLAN a určování polohy podle sítě ze služby HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">Síť WLAN pracuje</string>
+    <string name="battery_desc_wifi">Využití baterie sítí WLAN</string>
+    <string name="battery_sugg_wifi">Když funkci WLAN nepoužíváte nebo není k dispozici síť, vypněte ji</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Zálohování dat aplikací, hesel k sítím WLAN a dalších nastavení na externí servery</string>
+    <string name="backup_erase_dialog_message">Chcete ukončit zálohování hesel k sítím WLAN, záložek a dalších nastavení a dat aplikací a vymazat všechny kopie na externích serverech?</string>
+    <string name="wifi_setup_title">Nastavení sítě WLAN</string>
+    <string name="wifi_setup_eap_not_supported">Připojení WLAN EAP nelze nakonfigurovat při instalaci. Po instalaci ho můžete nakonfigurovat v okně Nastavení > Bezdrátové připojení a sítě.</string>
+    <string name="wifi_setup_description_connected">Pokračujte klepnutím na tlačítko Další nebo stiskněte tlačítko Zpět a připojte se k jiné síti WLAN</string>
+    <string name="data_usage_menu_show_wifi">Zobrazovat využití dat pro síť WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Pokud zakážete přenosy paketových dat na pozadí, nebudou některé aplikace a služby pracovat (pokud nebudete připojeni k síti WLAN).</string>
+    <string name="data_usage_restrict_background_multiuser">"Pokud zakážete přenosy paketových dat na pozadí, nebudou některé aplikace a služby pracovat (pokud nebudete připojeni k síti WLAN).
+
+Toto nastavení ovlivní všechny uživatele tohoto telefonu."</string>
+    <string name="data_usage_metered_body">Vyberte sítě WLAN, které jsou mobilními hotspoty. Aplikacím můžete zakázat využívání takových sítí, když pracují na pozadí. Před stahováním velkých souborů přes tato připojení můžete obdržet upozornění.</string>
+    <string name="data_usage_metered_wifi">Sítě WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Chcete-li vybrat mobilní hotspot, zapněte funkci WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN a paketová data</string>
+    <string name="restriction_wifi_config_summary">Povolit změny nastavení WLAN a mobilního nastavení</string>
+    <string name="data_usage_menu_show_wifi_hide">Skrýt využívání sítí WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">Zobrazovat využití dat pro síť WLAN</string>
+    <string name="mobile_data_switch_summary">Když není k dispozici síť WLAN, připojit pomocí některé SIM karty</string>
+</resources>

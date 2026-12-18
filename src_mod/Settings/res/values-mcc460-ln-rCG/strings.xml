@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Connecté na WLAN na komona ba affichage sans fil</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Ba paramètre WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Ezo pelisa WLAN</string>
+    <string name="wifi_stopping">Ezo boma WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Salela réseau WLAN te soki connexion kitoko ya internet eza te</string>
+    <string name="wifi_scan_always_available_summary">Tiya ba appl eluka ba reseau, ata soki WLAN eza ya kokufa</string>
+    <string name="wifi_scan_notify_text_location_on">Na ko amélioré précision ya esika pe ba tina misusu, ba appl misusu ekoki ko scanné ba réseau ya pembeni, ata soki WLAN eza ya kokufa. Soki olingi yango te, kende na > Avancé, Ko scanné dispo tango nioso.</string>
+    <string name="wifi_scan_notify_text_location_off">"Appl ekoki koluka ba rés. pembeni, ata soki WLAN eza ya kokufa. Soki oling'oyo esalama te, kende na Avancé."</string>
+    <string name="wifi_setting_sleep_policy_title">Tika WLAN ya kopela tango olali</string>
+    <string name="wifi_suspend_optimizations_summary">Economisé pile soki oza connecté na WLAN</string>
+    <string name="wifi_access_points">Ba réseau WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Connecté na WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Pelisa WLAN na komona ba réseau disponible</string>
+    <string name="wifi_empty_list_wifi_on">Ezo luka ba réseau ya WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">Oza na permission ya ko changé réseau WLAN te.</string>
+    <string name="wifi_wps_onstart_pbc">Fina bouton ya Kobongisa Protection ya WLAN na routeur na yo. Ekoki kobengama WPS to ko contenir symbole oyo:</string>
+    <string name="wifi_wps_onstart_pin">Kotisa PIN ya %1$s na routeur ya WLAN na yo. Ekoki kozua ti ba minute 2 na kobongisama.</string>
+    <string name="wifi_wps_connected">Connecté na réseau ya WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"Po na précision malamu, %1$s elingi koluka esika na yo, ata soki oza connecté na WLAN te.
+
+Eza OK?"</string>
+    <string name="wifi_skipped_message">Kobongisa fone na yo sans connexion ya WLAN ekomema talo ya donnée mingi</string>
+    <string name="wifi_setting_frequency_band_title">Bande ya fréquence ya WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Connecté %1$s na WLAN Direct te?</string>
+    <string name="wifi_tether_checkbox_text">Espace portable ya WLAN</string>
+    <string name="wifi_tether_configure_ap_text">Bongisa espace WLAN</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s espace mobile ya WLAN</string>
+    <string name="wifi_tether_configure_ssid_default">Espace WLAN</string>
+    <string name="status_wifi_mac_address">Adresse WLAN MAC</string>
+    <string name="location_network_based">Réseau ya WLAN pe mobile</string>
+    <string name="location_neighborhood_level">Tika ba appl esalela WLAN pe réseau ya service ya position epesami na HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN ezo tambola</string>
+    <string name="battery_desc_wifi">Pile esalami na WLAN</string>
+    <string name="battery_sugg_wifi">"Boma WLAN soki oz'osalela yango te to soki réseau eza disponible te"</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Sauvegardé donnée ya appl, ba mot de passe ya WLAN, pe ba paramètre misusu na ba serveur externe</string>
+    <string name="backup_erase_dialog_message">Stopé ko sauvegardé donnée ba mot de passe ya WLAN, ba signe na page, ba paramètre misusu, pe ba donnée ya appl, pe effacé ba copie nioso na ba serveur externe?</string>
+    <string name="wifi_setup_title">Kobongisa WLAN</string>
+    <string name="wifi_setup_eap_not_supported">Okoki ko configuré connexion EAP WLAN te na tango ya kobongisa. Sima ya kobongisa, okoki kosala yango na Ba paramètre > Sans fil &amp; réseau.</string>
+    <string name="wifi_setup_description_connected">Toqué Elandi na ko continué, to Sima na ko connecté na réseau WLAN mosusu</string>
+    <string name="data_usage_menu_show_wifi">Lakisa bosaleli donnée ya WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Soki olimité donnée mobile na fond, ba appl pe service misusu ekoki kosala te sauf soki oza connecté na réseau WLAN</string>
+    <string name="data_usage_restrict_background_multiuser">"Soki olimité donnée mobile na fond, ba appl pe service misusu ekoki kosala te sauf soki oza connecté na réseau WLAN.
+
+Paramètre oyo eza po na bato nioso na fone oyo."</string>
+    <string name="data_usage_metered_body">"Pona ba réseau WLAN oy'eza espace mobile. Ba appl ekoki kozala limité kosalela yango soki ezo tambola na fond, pe okoki kozua notification liboso ba appl esalela ba connexion yango na ko téléchargé ba fichier monene."</string>
+    <string name="data_usage_metered_wifi">Ba réseau WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Na kopona espace mobile, pelisa WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN pe mobile</string>
+    <string name="restriction_wifi_config_summary">Ndima ba changement na WLAN pe ba paramètre mobile</string>
+    <string name="data_usage_menu_show_wifi_hide">Bomba bosaleli ya WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">Lakisa bosaleli donnée ya WLAN</string>
+    <string name="mobile_data_switch_summary">Kende en ligne na moko ya ba SIM na yo soki WLAN eza dispo te</string>
+</resources>

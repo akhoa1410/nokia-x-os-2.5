@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Барои ёфтани дисплейҳои бесим ба WLAN пайваст шавед</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Танзимоти WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Фаъолсозии WLAN</string>
+    <string name="wifi_stopping">Хомӯшкунии WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Истифода набурдани WLAN то пайдоиши пайвасти интернетии хуб</string>
+    <string name="wifi_scan_always_available_summary">Иҷозат ба барномаҳо барои ҷустуҷӯи шабакаҳо, ҳатто вақте ки WLAN хомӯш аст</string>
+    <string name="wifi_scan_notify_text_location_on">Барои беҳтар кардани саҳеҳии ҷойгиршавӣ ва мақсадҳои дигар, баъзе барномаҳо метавонанд шабакаҳои ҳамсоягиро скан кунанд, ҳатто ҳангоми фаъол набудани WLAN. Агар шумо нахоҳед, ки ин амал иҷро шавад, ба Иловагӣ > Сканкунии доимӣ гузаред.</string>
+    <string name="wifi_scan_notify_text_location_off">Брнҳ шабакаҳои наздикро пайдо мекунанд, ҳатто бо WLAN хомӯш. Агар инро нахоҳед, ба Иловагӣ гузаред.</string>
+    <string name="wifi_setting_sleep_policy_title">Нигоҳ доштани WLAN-и фаъол ҳангоми хоб</string>
+    <string name="wifi_suspend_optimizations_summary">Сарфа кардани батарея ҳангоми пайвастшавӣ бо WLAN</string>
+    <string name="wifi_access_points">Шабакаҳои WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Пайваст ба WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Барои дидани шабакаҳои дастрас WLAN-ро фаъол кунед</string>
+    <string name="wifi_empty_list_wifi_on">Ҷустуҷӯи шабакаҳои WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">Шумо барои таҳрири шабакаи WLAN иҷозат надоред.</string>
+    <string name="wifi_wps_onstart_pbc">Тугмаи Танзими муҳофизати WLAN-ро дар масиргузори худ пахш кунед. Эҳтимол аст, ки ин тугма номи WPS ё рамзи онро дар бар мегирад:</string>
+    <string name="wifi_wps_onstart_pin">Рамзи PIN %1$s -ро дар масиргузори WLAN ворид кунед. Метавонад то анҷоми танзим ду дақиқаро гирад.</string>
+    <string name="wifi_wps_connected">Ба шабакаи WLAN-и %s пайваст шудааст</string>
+    <string name="wifi_scan_always_turnon_message">"Барои саҳеҳии беҳтар, %1$s мехоҳад, ки макони шуморо ҷустуҷӯ кунад, ҳатто агар шумо ба WLAN пайваст нашуда бошед.
+
+Хуб аст?"</string>
+    <string name="wifi_skipped_message">Танзимкунии телефон бе пайвасти WLAN метавонад пардохти изофиро тавлид кунад</string>
+    <string name="wifi_setting_frequency_band_title">Банди басомади WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Бо %1$s тавассути WLAN Direct пайваст нашавад?</string>
+    <string name="wifi_tether_checkbox_text">Ҳотспоти WLAN-и ҳамлпазир</string>
+    <string name="wifi_tether_configure_ap_text">Танзими ҳотспоти WLAN</string>
+    <string name="wifi_tether_configure_subtext">Ҳотспоти WLAN-и ҳамлпазири %1$s %2$s</string>
+    <string name="wifi_tether_configure_ssid_default">Ҳотспоти WLAN</string>
+    <string name="status_wifi_mac_address">Суроғаи MAC WLAN</string>
+    <string name="location_network_based">Шабакаи мобилӣ ва WLAN</string>
+    <string name="location_neighborhood_level">Ба барномаҳо иҷозат медиҳад, то ки тавонад WLAN ва хидмати ҷойгиркунии шабакавиро аз HERE истифода барад.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN дар ҳоли иҷро</string>
+    <string name="battery_desc_wifi">Истифодаи батарея бо WLAN</string>
+    <string name="battery_sugg_wifi">Хомӯш кардани WLAN ҳангоми истифода набурдани он ё вақте ки шабака дастрас нест</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Фиристодани нусхаи эҳтиётии маълумоти барнома, паролҳои WLAN ва танзимоти дигар ба серверҳои берунӣ</string>
+    <string name="backup_erase_dialog_message">Ирсоли нусхаи эҳтиётии паролҳои WLAN, хатбаракҳо, танзимоти дигар ва маълумоти барномаро манъ мекунед ва ҳамаи нусхаҳоро аз серверҳои берунӣ тоза мекунед?</string>
+    <string name="wifi_setup_title">Танзими WLAN</string>
+    <string name="wifi_setup_eap_not_supported">Ҳангоми насб, пайвасти EAP WLAN танзим намешавад. Шумо метавонед онро баъди насб дар Танзимот > Шабакаҳо ва бесим танзим кунед.</string>
+    <string name="wifi_setup_description_connected">Барои давом Навбатӣ ё барои WLAN-и дигар Қафо-ро зарба занед</string>
+    <string name="data_usage_menu_show_wifi">Намоиши истифодаи маълумоти WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Агар шумо маълумоти мобилии пасзаминаӣ маҳдуд кунед, баъзе барномаҳо ва хидматҳо кор намекунанд то вақте ки ба шабакаи WLAN пайваст нашавед.</string>
+    <string name="data_usage_restrict_background_multiuser">"Агар шумо маълумоти мобилии пасзаминаиро маҳдуд кунед, баъзе барномаҳо ва хидматҳо кор намекунанд то вақте ки шумо ба шабакаи WLAN пайваст нашавед.
+
+Ин танзим ба ҳамаи корбарони телефон таъсир мерасонад."</string>
+    <string name="data_usage_metered_body">Шабакаҳои WLAN-ро бо қобилияти ҳотспоти мобилӣ интихоб кунед. Барномаҳои пасзаминаӣ метавонанд барои истифодаи он шабакаҳо маҳдуд карда шаванд ва шумо пурсон мешавед пеш аз оне ки барномаҳои мазкур тавонанд он пайвастҳоро барои боргирии файлҳои калон истифода баранд.</string>
+    <string name="data_usage_metered_wifi">Шабакаҳои WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Барои интихоби ҳотспоти мобилӣ, WLAN-ро фаъол кунед.</string>
+    <string name="restriction_wifi_config_title">WLAN ва мобилӣ</string>
+    <string name="restriction_wifi_config_summary">Иҷозати тағйирот ба WLAN ва танзимоти мобилӣ</string>
+    <string name="data_usage_menu_show_wifi_hide">Пинҳон кардани истифодабарии WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">Намоиши истифодаи маълумоти WLAN</string>
+    <string name="mobile_data_switch_summary">Ҳангоми дастрас набудани WLAN, бо яке аз кортҳои SIM-и худ ба онлайн бароед</string>
+</resources>

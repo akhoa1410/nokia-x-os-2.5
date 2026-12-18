@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Koble deg til WLAN for å finne trådløse skjermer</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN-innstillinger</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Slår på WLAN</string>
+    <string name="wifi_stopping">Slår av WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Ikke bruk et WLAN-nettverk med mindre det har en god Internett-tilkobling</string>
+    <string name="wifi_scan_always_available_summary">La programmer søke etter nettverk, også når WLAN er av</string>
+    <string name="wifi_scan_notify_text_location_on">For å øke posisjonsnøyaktigheten og av andre grunner kan enkelte programmer søke etter nettverk i nærheten, også når WLAN er av. Gå til Avansert > Søk er alltid tilgjengelig hvis du ikke vil dette.</string>
+    <string name="wifi_scan_notify_text_location_off">Program kan se etter nettverk i nærheten, også når WLAN er av. Gå til Avansert hvis du ikke vil dette.</string>
+    <string name="wifi_setting_sleep_policy_title">Ha på WLAN i slumremodus</string>
+    <string name="wifi_suspend_optimizations_summary">Spar strøm når du er koblet til WLAN</string>
+    <string name="wifi_access_points">WLAN-nettverk</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Koble til WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Slå på WLAN for å se de tilgjengelige nettverkene</string>
+    <string name="wifi_empty_list_wifi_on">Søker etter WLAN-nettverk…</string>
+    <string name="wifi_empty_list_user_restricted">Du har ikke tillatelse til å redigere WLAN-nettverket.</string>
+    <string name="wifi_wps_onstart_pbc">Trykk på knappen WLAN Protected Setup på ruteren. Den kan hete WPS eller ha dette symbolet:</string>
+    <string name="wifi_wps_onstart_pin">Tast inn PIN-koden %1$s på WLAN-ruteren. Konfigureringen kan ta opptil to minutter.</string>
+    <string name="wifi_wps_connected">Tilkoblet WLAN-nettverket %s</string>
+    <string name="wifi_scan_always_turnon_message">"For å sikre høyere presisjon vil %1$s søke etter posisjonen din, også når du ikke er tilkoblet WLAN.
+
+Er dette OK?"</string>
+    <string name="wifi_skipped_message">Konfigurerer du telefonen uten en WLAN-tilkobling, kan det påløpe høye datakostnader</string>
+    <string name="wifi_setting_frequency_band_title">WLAN-frekvensbånd</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Ikke koble til %1$s med WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Bærbar WLAN-sone</string>
+    <string name="wifi_tether_configure_ap_text">Konfigurer WLAN-sone</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s bærbar WLAN-sone</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN-sone</string>
+    <string name="status_wifi_mac_address">WLAN MAC-adresse</string>
+    <string name="location_network_based">WLAN og mobilnett</string>
+    <string name="location_neighborhood_level">La programmer bruke WLAN og nettverksposisjonstjenesten til HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN aktivt</string>
+    <string name="battery_desc_wifi">Batteri brukt av WLAN</string>
+    <string name="battery_sugg_wifi">Slå av WLAN når det ikke brukes, eller når det ikke finnes noen nettverk</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Sikkerhetskopier programdata, WLAN-passord og andre innstillinger til eksterne servere</string>
+    <string name="backup_erase_dialog_message">Slutte å sikkerhetskopiere WLAN-passord, bokmerker, andre innstillinger og programdata pluss slette alle kopier på eksterne servere?</string>
+    <string name="wifi_setup_title">WLAN-konfigurering</string>
+    <string name="wifi_setup_eap_not_supported">Du kan ikke konfigurere en EAP WLAN-tilkobling under konfigureringen. Gjør det i Innstillinger > Trådløst og nettverk etterpå.</string>
+    <string name="wifi_setup_description_connected">Velg Neste for å fortsette eller Tilbake for å koble til et annet WLAN-nettverk</string>
+    <string name="data_usage_menu_show_wifi">Vis WLAN-databruk</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Hvis du begrenser bakgrunnsmobildata, fungerer ikke enkelte programmer og tjenester med mindre du er tilkoblet WLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"Hvis du begrenser bakgrunnsmobildata, fungerer ikke enkelte programmer og tjenester med mindre du er tilkoblet WLAN.
+
+Dette påvirker alle som bruker telefonen."</string>
+    <string name="data_usage_metered_body">Velg WLAN-nettverkene som er mobile WLAN-soner. Programmer kan hindres i å bruke disse nettverkene når de kjører i bakgrunnen, og du kan bli varslet før programmer laster ned store filer via disse tilkoblingene.</string>
+    <string name="data_usage_metered_wifi">WLAN-nettverk</string>
+    <string name="data_usage_metered_wifi_disabled">Slå på WLAN for å velge en WLAN-sone.</string>
+    <string name="restriction_wifi_config_title">WLAN og mobil</string>
+    <string name="restriction_wifi_config_summary">Tillat endringer av WLAN- og mobilinnstillinger</string>
+    <string name="data_usage_menu_show_wifi_hide">Skjul WLAN-bruk</string>
+    <string name="data_usage_menu_show_wifi_show">Vis WLAN-databruk</string>
+    <string name="mobile_data_switch_summary">Koble til med et av SIM-kortene når WLAN ikke er tilgjengelig</string>
+</resources>

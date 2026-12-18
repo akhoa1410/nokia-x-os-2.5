@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Шумо то шудани барномасоз %1$d қадам доред</item>
+        <item quantity="one">Шумо то шудани барномасоз %1$d қадам доред</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Парол бояд на камтар аз %d ҳарф бошад</item>
+        <item quantity="one">Парол бояд на камтар аз 1 ҳарф бошад</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Парол бояд ақаллан %d ҳарфи хурдро дар бар гирад</item>
+        <item quantity="one">Парол бояд ақаллан 1 ҳарфи хурдро дар бар гирад</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Парол бояд на камтар аз %d ҳарфи калон бошад</item>
+        <item quantity="one">Парол бояд на камтар аз 1 ҳарфи калон бошад</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Парол бояд на камтар аз %d рақам бошад</item>
+        <item quantity="one">Парол бояд на камтар аз 1 рақам бошад</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Парол бояд ақаллан %d аломати маҳусро дар бар гирад</item>
+        <item quantity="one">Парол бояд ақаллан 1 аломати маҳусро дар бар гирад</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Парол бояд ақаллан %d аломати ғайриҳарфиро дар бар гирад</item>
+        <item quantity="one">Парол бояд танҳо аз ҳарфҳо набошад</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d брн огоҳиҳоро мехонанд</item>
+        <item quantity="one">Брн %d огоҳиҳоро мехонад</item>
+    </plurals>
+</resources>

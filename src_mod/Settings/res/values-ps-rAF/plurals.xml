@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">ته اوس %1$d مرحلې د جوړوونکي د حیثیت نه لرې یې</item>
+        <item quantity="one">ته اوس %1$d مرحلې د جوړوړنکي د حیثیت نه لرې یې</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">ستا پاس ورډ باید د لږ نه لږ %d توری وي</item>
+        <item quantity="one">ستا پاس ورډ باید د لږ نه لږ 1 توری وي</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">ستا پاس ورډ باید د لږ نه لږ %d د کښته کیس توري ولري</item>
+        <item quantity="one">ستاسو پاسورډ باید لږ ترلږه 1 کوچنی توری ولري</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">ستا په پاس ورډ کې باید ضرور د لږ نه لږ %d لو تورې و</item>
+        <item quantity="one">ستا په پس ورډ کې باد ضرور د لږ نه لږ 1 لوی تری وي</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">ستا پاس ورډ باید د لږ نه لږ %d نمبرې وي</item>
+        <item quantity="one">ستا پاس ورډ باید د لږ نه لږ 1 نمبر وي</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">ستاسو پاسورډ باید لږ تر لږه %d ځانګړي حرفونه ولري</item>
+        <item quantity="one">ستا پاس ورډ باید 1 ځانګړی حرف ولري</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">ستا پاس ورډ باید د لږ نه لږ %d داسې حرفونه ولري چې تورې نه وي</item>
+        <item quantity="one">ستاسو پاسورډ یوازې توري نشي کېدی</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d ایپس خبرتیاوې لوستلی شي</item>
+        <item quantity="one">د%d اپ کولی شي یادښتونه ولولي</item>
+    </plurals>
+</resources>

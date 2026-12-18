@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="timezone_filters">
+        <item>Amerikka</item>
+        <item>Eurooppa</item>
+        <item>Afrikka</item>
+        <item>Aasia</item>
+        <item>Australia</item>
+        <item>Tyynimeri</item>
+        <item>Kaikki</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 sekuntia</item>
+        <item>30 sekuntia</item>
+        <item>1 minuutti</item>
+        <item>2 minuuttia</item>
+        <item>5 minuuttia</item>
+        <item>10 minuuttia</item>
+        <item>30 minuuttia</item>
+    </string-array>
+    <string-array name="dream_timeout_entries">
+        <item>Ei koskaan</item>
+        <item>15 sekuntia</item>
+        <item>30 sekuntia</item>
+        <item>1 minuutti</item>
+        <item>2 minuuttia</item>
+        <item>5 minuuttia</item>
+        <item>10 minuuttia</item>
+        <item>30 minuuttia</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Heti</item>
+        <item>5 sekuntia</item>
+        <item>15 sekuntia</item>
+        <item>30 sekuntia</item>
+        <item>1 minuutti</item>
+        <item>2 minuuttia</item>
+        <item>5 minuuttia</item>
+        <item>10 minuuttia</item>
+        <item>30 minuuttia</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Pieni</item>
+        <item>Normaali</item>
+        <item>Suuri</item>
+        <item>Erittäin suuri</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Hyvin hidas</item>
+        <item>Hidas</item>
+        <item>Normaali</item>
+        <item>Nopea</item>
+        <item>Nopeampi</item>
+        <item>Hyvin nopea</item>
+        <item>Erittäin nopea</item>
+        <item>Huippunopea</item>
+        <item>Nopein</item>
+    </string-array>
+    <string-array name="tts_pitch_entries">
+        <item>Hyvin matala</item>
+        <item>Matala</item>
+        <item>Normaali</item>
+        <item>Korkea</item>
+        <item>Hyvin korkea</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Etsitään</item>
+        <item>Yhdistää</item>
+        <item>Kirjaudutaan sisään</item>
+        <item>Haetaan IP-osoite</item>
+        <item>Yhteys</item>
+        <item>Keskeytetty</item>
+        <item>Yhteyden katkaisu</item>
+        <item>Yhteys katkaistu</item>
+        <item>Epäonnistui</item>
+        <item>Estetty</item>
+        <item>Heikko yhteys</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Etsitään</item>
+        <item>Yhdistetään: %1$s…</item>
+        <item>Kirjaudutaan sisään: %1$s…</item>
+        <item>Haetaan IP-osoite verkosta %1$s…</item>
+        <item>Yhdistetty: %1$s</item>
+        <item>Keskeytetty</item>
+        <item>Katkaistaan yhteyttä: %1$s…</item>
+        <item>Yhteys katkaistu</item>
+        <item>Epäonnistui</item>
+        <item>Estetty</item>
+        <item>Heikko yhteys</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_wps_setup">
+        <item>Paina painiketta</item>
+        <item>Vertaislaitteen PIN-koodi</item>
+        <item>PIN-koodi laitteelta</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Yhteys</item>
+        <item>Kutsuttu</item>
+        <item>Epäonnistui</item>
+        <item>Käytettävissä</item>
+        <item>Ei alueella</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 minuuttia</item>
+        <item>5 minuuttia</item>
+        <item>1 tunti</item>
+        <item>Ei koskaan</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Huono</item>
+        <item>Tyyd</item>
+        <item>Hyvä</item>
+        <item>Erinomainen</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Aina</item>
+        <item>Vain akun latautuessa</item>
+        <item>Ei koskaan (kasvattaa datan käyttöä)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Aina</item>
+        <item>Vain akun latautuessa</item>
+        <item>Ei koskaan</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Automaattinen</item>
+        <item>Vain 5 GHz</item>
+        <item>Vain 2,4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Käyttöaika</item>
+        <item>Käynnistä laskuri</item>
+        <item>Sovelluksen nimi</item>
+    </string-array>
+    <string-array name="wifi_eap_entries">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Ei</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Ei</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Kiinteä</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Ei</item>
+        <item>Manuaalinen</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Ei</item>
+        <item>Hälytys</item>
+        <item>Värinä</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Ei</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP/CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Määrittämätön</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>Ei mitään</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Puhelimen muisti</item>
+        <item>Muistikortti</item>
+        <item>Anna järjestelmän päättää</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Sallittu</item>
+        <item>Ohita</item>
+        <item>Kysy aina</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Sijainti</item>
+        <item>Henkilökohtainen</item>
+        <item>Viestit</item>
+        <item>Puhelin</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>etsiä likimääräinen sijaintisi</item>
+        <item>tarkka sijainti</item>
+        <item>GPS</item>
+        <item>värinä</item>
+        <item>lue yhteystietoja</item>
+        <item>muokkaa yhteystietoja</item>
+        <item>Lue puhelutiedot</item>
+        <item>Muokkaa puheluja</item>
+        <item>lue kalenteri</item>
+        <item>vaihda kalenterit ja tapahtumat</item>
+        <item>Etsi WLAN-verkkoja</item>
+        <item>ilmoitus</item>
+        <item>soluskannaus</item>
+        <item>soitto puhelimeen</item>
+        <item>lue tekstiviestit</item>
+        <item>kirjoita tekstiviestejä</item>
+        <item>vastaanota tekstiviestit</item>
+        <item>vastaanota hätäviestejä</item>
+        <item>vastaanota MMS</item>
+        <item>vastaanota WAP push</item>
+        <item>lähettää tekstiviestejä</item>
+        <item>lue ICC SMS</item>
+        <item>kirjoita ICC SMS</item>
+        <item>muokkaa asetuksia</item>
+        <item>piirrä päälle</item>
+        <item>käyttää ilmoituksia</item>
+        <item>Kamera</item>
+        <item>tallenna ääntä</item>
+        <item>toista audio</item>
+        <item>lue leikepöytä</item>
+        <item>muokkaa leikepöytää</item>
+        <item>vaihda WLAN-verkkoa</item>
+        <item>muuta Bluetooth-asetuksia</item>
+        <item>tietojen muutos</item>
+        <item>lähetä MMS</item>
+        <item>lue MMS</item>
+        <item>kirjoita MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Sijainti</item>
+        <item>Sijainti</item>
+        <item>Sijainti</item>
+        <item>Värinä</item>
+        <item>Lue yhteystietoja</item>
+        <item>Muokkaa yhteystietoja</item>
+        <item>Lue viim. puhelut</item>
+        <item>Muokkaa puheluja</item>
+        <item>Lue kalenteri</item>
+        <item>Muokkaa kalenteria</item>
+        <item>Sijainti</item>
+        <item>Lähetä ilmoituksia</item>
+        <item>Sijainti</item>
+        <item>Soita puhelimeen</item>
+        <item>Lue tekstiviestit</item>
+        <item>Kirjoita tekstiviesti</item>
+        <item>Vastaanota tekstiviestejä</item>
+        <item>Vastaanota tekstiviestejä</item>
+        <item>Vast.o. MMS</item>
+        <item>Vastaanota tekstiviestejä</item>
+        <item>Lähetä SMS</item>
+        <item>Lue tekstiviestit</item>
+        <item>Kirjoita tekstiviesti</item>
+        <item>Muokkaa asetuksia</item>
+        <item>Piirrä pääl</item>
+        <item>Käytä ilmoituksia</item>
+        <item>Kamera</item>
+        <item>Tallenna audiota</item>
+        <item>Toista ään</item>
+        <item>Lue leikepöytä</item>
+        <item>Muokkaa leikep.</item>
+        <item>WLAN-vaihto</item>
+        <item>Bluetooth-muutos</item>
+        <item>Tiet. muut.</item>
+        <item>Lähetä MMS</item>
+        <item>Lue MMS</item>
+        <item>Uusi MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Lyhyt</item>
+        <item>Normaali</item>
+        <item>Pitkä</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Ei koskaan</item>
+        <item>Vain DRM-sisällölle</item>
+        <item>Aina</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Älä koskaan käytä HDCP-tarkistusta</item>
+        <item>Käytä HDCP-tarkistusta vain DRM-sisällölle</item>
+        <item>Käytä aina HDCP-tarkistusta</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Animaatio ei käytössä</item>
+        <item>Animaation koko 0,5x</item>
+        <item>Animaation koko 1x</item>
+        <item>Animaation koko 1,5x</item>
+        <item>Animaation koko 2x</item>
+        <item>Animaation koko 5x</item>
+        <item>Animaation koko 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Animaatio ei käytössä</item>
+        <item>Animaation koko 0,5x</item>
+        <item>Animaation koko 1x</item>
+        <item>Animaation koko 1,5x</item>
+        <item>Animaation koko 2x</item>
+        <item>Animaation koko 5x</item>
+        <item>Animaation koko 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Animaatio ei käytössä</item>
+        <item>Animaation koko 0,5x</item>
+        <item>Animaation koko 1x</item>
+        <item>Animaation koko 1,5x</item>
+        <item>Animaation koko 2x</item>
+        <item>Animaation koko 5x</item>
+        <item>Animaation koko 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Ei</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi ja 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Ei</item>
+        <item>Logcat</item>
+        <item>Systrace (grafiikka)</item>
+        <item>Puhelupinossa glGetError-virhe</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Ei</item>
+        <item>Piirrä ei-suorak. leikkausalue sinisellä</item>
+        <item>Korosta testatut piirtokomennot vihreällä</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Ei</item>
+        <item>Näytä pylväskaaviona</item>
+        <item>Näytä viivakaaviona</item>
+        <item>Suor. adb shellissä dumpsys gfxinfo</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Normaali</item>
+        <item>Ei</item>
+        <item>Vähintään 1 prosessi</item>
+        <item>Enintään 2 prosessia</item>
+        <item>Enintään 3 prosessia</item>
+        <item>Enintään 4 prosessia</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN (esijaetut avaimet)</item>
+        <item>L2TP/IPSec VPN (varmenteet)</item>
+        <item>Todennus: IPSec VPN (esijaetut avaimet) ja Xauth</item>
+        <item>Varmennettu IPSec VPN ja Xauth-todennus</item>
+        <item>Varmennettu IPSec VPN ja yhdistelmätodennus</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Yhteys katkaistu</item>
+        <item>Avataan VPN</item>
+        <item>Yhdistää</item>
+        <item>Yhteys</item>
+        <item>Viive</item>
+        <item>Epäonnistui</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Kysy</item>
+        <item>Ei koskaan</item>
+        <item>Aina</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 sekuntia</item>
+        <item>1 minuutti</item>
+        <item>5 minuuttia</item>
+        <item>15 minuuttia</item>
+        <item>1 tunti</item>
+        <item>2 tuntia</item>
+        <item>Aina käytössä</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Vain 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Ei</item>
+        <item>Kotimaa</item>
+        <item>Ulkomaat</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

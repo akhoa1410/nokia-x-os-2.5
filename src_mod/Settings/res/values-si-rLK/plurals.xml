@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">ඔබ දැන් නිර්මාණකරුවෙකු වීමෙන් පියවර %1$d බැහැරින් සිටී</item>
+        <item quantity="one">ඔබ දැන් නිර්මාණකරුවෙකු වීමෙන් පියවර %1$d බැහැරින් සිටී</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">ඔබේ රහස් වචනයේ අඩු වශයෙන් අකුරු %d තිබිය යුතුය</item>
+        <item quantity="one">ඔබේ රහස් වචනයේ අඩු වශයෙන් අකුරු 1ක් තිබිය යුතුය</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">ඔබේ රහස් වචනයේ අඩු වශයෙන් සිම්පල් අකුරු %d ක් වත් තිබිය යුතුය</item>
+        <item quantity="one">ඔබේ රහස් වචනයේ අඩු වශයෙන් සිම්පල් අකුරු 1ක් වත් තිබිය යුතුය</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">ඔබේ රහස් වචනයේ අඩු වශයෙන් කැපිටල් අකුරු %d ක් තිබිය යුතුය</item>
+        <item quantity="one">ඔබේ රහස් වචනයේ අඩු වශයෙන් කැපිටල් අකුරු 1ක් තිබිය යුතුය</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">බේ රහස් වචනයේ අඩු වශයෙන් ඉලක්කම් %dක් තිබිය යුතුය</item>
+        <item quantity="one">බේ රහස් වචනයේ අඩු වශයෙන් ඉලක්කම් 1ක් තිබිය යුතුය</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">ඔබේ රහස් වචනයේ අඩු වශයෙන්විශේෂ අකුරු %d වත් තිබිය යුතුය</item>
+        <item quantity="one">ඔබේ රහස් වචනයේ අඩු වශයෙන්විශේෂ අකුරු 1ක් වත් තිබිය යුතුය</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">ඔබේ රහස් වචනයේ අඩු වශයෙන්විශේෂ අකුරු නොවන අක්ෂර %d අඩංගු විය යුතුය</item>
+        <item quantity="one">ඔබේ රහස්වචනය අකුරු පමණක් විය නොහැක</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d යෙදුමි දැනුම්දීම් කියවන්න නොහැකිය</item>
+        <item quantity="one">%d යෙදුමට දැනුම්දීම් කියවිය හැකිය</item>
+    </plurals>
+</resources>

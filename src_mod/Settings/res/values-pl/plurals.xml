@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Liczba kroków dzielących Cię od zostania programistą: %1$d</item>
+        <item quantity="one">Liczba kroków dzielących Cię od zostania programistą: %1$d</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Hasło musi zawierać przynajmniej %d liter</item>
+        <item quantity="one">Hasło musi zawierać minimum 1 literę</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Hasło musi zawierać minimum %d małych liter</item>
+        <item quantity="one">Hasło musi zawierać minimum 1 małą literę</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Hasło musi zawierać minimum %d wielkich liter</item>
+        <item quantity="one">Hasło musi zawierać przynajmniej 1 wielką literę</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Hasło musi zawierać minimum %d cyfr</item>
+        <item quantity="one">Hasło musi zawierać minimum 1 liczbę</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Hasło musi zawierać minimum %d znaków specjalnych</item>
+        <item quantity="one">Hasło musi zawierać minimum 1 znak specjalny</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Hasło musi zawierać minimum %d znaków innych niż litery</item>
+        <item quantity="one">Hasło nie może zawierać tylko liter</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">Aplikacje (%d) mogą odczytywać powiadomienia</item>
+        <item quantity="one">%d może czytać powiadomienia</item>
+    </plurals>
+</resources>

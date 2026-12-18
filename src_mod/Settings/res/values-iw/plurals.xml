@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">אתה נמצא כעת מרחק %1$d שלבים מהפיכתך למפתח</item>
+        <item quantity="one">אתה נמצא כעת מרחק שלב %1$d מהפיכתך למפתח</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">הסיסמה שלך חייבת לכלול %d אותיות לפחות</item>
+        <item quantity="one">הסיסמה שלך חייבת לכלול אות אחת לפחות</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">הסיסמה שלך חייבת לכלול %d אותיות קטנות לפחות</item>
+        <item quantity="one">הסיסמה שלך חייבת לכלול אות קטנה אחת לפחות</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">הסיסמה שלך חייבת לכלול %d אותיות גדולות לפחות</item>
+        <item quantity="one">הסיסמה שלך חייבת לכלול אות גדולה אחת לפחות</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">הסיסמה שלך חייבת לכלול %d מספרים לפחות</item>
+        <item quantity="one">הסיסמה שלך חייבת לכלול מספר אחד לפחות</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">הסיסמה שלך חייבת לכלול %d תווים מיוחדים לפחות</item>
+        <item quantity="one">הסיסמה שלך חייבת לכלול תו מיוחד אחד לפחות</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">הסיסמה שלך חייבת לכלול %d תווים לפחות שאינם אותיות</item>
+        <item quantity="one">הסיסמה שלך לא יכולה לכלול רק אותיות</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d יישומים שקוראים התראות</item>
+        <item quantity="one">היישום %d יכול לקרוא התראות</item>
+    </plurals>
+</resources>

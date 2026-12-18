@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Sambungkan ke WLAN untuk mencari layar nirkabel</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Pengaturan WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Mengaktifkan WLAN</string>
+    <string name="wifi_stopping">Menonaktifkan WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Jangan gunakan jaringan WLAN, kecuali jika sambungan Internet bagus</string>
+    <string name="wifi_scan_always_available_summary">Memungkinkan aplikasi mencari jaringan, meskipun WLAN tidak aktif</string>
+    <string name="wifi_scan_notify_text_location_on">Untuk meningkatkan keakuratan lokasi dan tujuan lain, sejumlah aplikasi dapat memindai jaringan di sekitar, meskipun WLAN tidak aktif. Jika Anda tidak ingin hal ini terjadi, buka Lanjutan > Pemindaian selalu tersedia.</string>
+    <string name="wifi_scan_notify_text_location_off">Aplikasi dapat mencari jaringan di sekitar, bahkan saat WLAN tidak aktif. Jika Anda ingin menonaktifkannya, buka Lanjutan.</string>
+    <string name="wifi_setting_sleep_policy_title">Tetap aktifkan WLAN saat tidur</string>
+    <string name="wifi_suspend_optimizations_summary">Hemat baterai bila tersambung ke WLAN</string>
+    <string name="wifi_access_points">Jaringan WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Sambungkan ke WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Aktifkan WLAN untuk melihat jaringan yang tersedia</string>
+    <string name="wifi_empty_list_wifi_on">Mencari jaringan WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">Anda tidak memiliki izin untuk mengedit jaringan WLAN.</string>
+    <string name="wifi_wps_onstart_pbc">Tekan tombol Konfigurasi Terlindung WLAN di router. Mungkin dengan nama WPS atau berisi simbol ini:</string>
+    <string name="wifi_wps_onstart_pin">Masukkan PIN %1$s pada router WLAN. Konfigurasi dapat diselesaikan dalam 2 menit.</string>
+    <string name="wifi_wps_connected">Tersambung ke jaringan WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"Agar lebih akurat, %1$s ingin mencari lokasi Anda, meskipun tidak tersambung ke WLAN.
+
+Bolehkan?"</string>
+    <string name="wifi_skipped_message">Mengkonfigurasi ponsel tanpa sambungan WLAN dapat menimbulkan biaya data tinggi</string>
+    <string name="wifi_setting_frequency_band_title">Pita frekuensi WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Jangan sambungkan dengan %1$s menggunakan WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Hotspot WLAN portabel</string>
+    <string name="wifi_tether_configure_ap_text">Konfigurasikan hotspot WLAN</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s hotspot WLAN portabel</string>
+    <string name="wifi_tether_configure_ssid_default">Hotspot WLAN</string>
+    <string name="status_wifi_mac_address">Alamat MAC WLAN</string>
+    <string name="location_network_based">WLAN dan jaringan seluler</string>
+    <string name="location_neighborhood_level">Memungkinkan aplikasi menggunakan WLAN dan layanan penentuan posisi jaringan yang disediakan HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN berjalan</string>
+    <string name="battery_desc_wifi">Baterai digunakan WLAN</string>
+    <string name="battery_sugg_wifi">Nonaktifkan WLAN saat Anda tidak menggunakannya atau bila jaringan tidak tersedia</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Cadangkan data aplikasi, sandi WLAN, dan pengaturan lain ke server eksternal</string>
+    <string name="backup_erase_dialog_message">Hentikan pencadangan sandi WLAN, penanda, pengaturan lain, dan data aplikasi, dan hapus semua salinan di server eksternal?</string>
+    <string name="wifi_setup_title">Konfigurasi WLAN</string>
+    <string name="wifi_setup_eap_not_supported">Sambungan WLAN EAP tidak dapat dikonfigurasi saat pengaturan. Setelah pengaturan selesai, dapat dilakukan dalam Pengaturan > Jaringan &amp; nirkabel.</string>
+    <string name="wifi_setup_description_connected">Sentuh Lanjut untuk melanjutkan atau Kembali untuk tersambung ke jaringan WLAN lain</string>
+    <string name="data_usage_menu_show_wifi">Tampilkan penggunaan data WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Jika data ponsel latar belakang dibatasi, aplikasi dan layanan tertentu tidak dapat berfungsi, kecuali jika Anda tersambung ke jaringan WLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"Jika data ponsel di latar belakang dibatasi, aplikasi dan layanan tertentu tidak dapat berfungsi, kecuali jika tersambung ke jaringan WLAN.
+
+Pengaturan tersebut akan mempengaruhi semua pengguna ponsel ini."</string>
+    <string name="data_usage_metered_body">Pilih jaringan WLAN yang akan menjadi hotspot ponsel. Aplikasi mungkin dilarang menggunakan jaringan ini bila dijalankan di latar belakang, dan Anda mungkin akan menerima notifikasi agar aplikasi dapat menggunakan sambungan ini untuk men-download file besar.</string>
+    <string name="data_usage_metered_wifi">Jaringan WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Untuk memilih hotspot ponsel, aktifkan WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN dan seluler</string>
+    <string name="restriction_wifi_config_summary">Bolehkan perubahan pada pengaturan WLAN dan ponsel</string>
+    <string name="data_usage_menu_show_wifi_hide">Sembunyikan penggunaan WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">Tampilkan penggunaan data WLAN</string>
+    <string name="mobile_data_switch_summary">Online menggunakan salah satu SIM bila WLAN tidak tersedia</string>
+</resources>

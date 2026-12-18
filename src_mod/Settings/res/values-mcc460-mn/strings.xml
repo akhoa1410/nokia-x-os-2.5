@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Утасгүй дэлгэц олох бол WLAN-д холбо</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN тохиргоо</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN асаалаа</string>
+    <string name="wifi_stopping">WLAN унтраалаа</string>
+    <string name="wifi_poor_network_detection_summary">Интернэт холболт сайн биш бол WLAN сүлжээ бүү ашигла</string>
+    <string name="wifi_scan_always_available_summary">WLAN унтарсан байхад ч сүлжээг хайхыг пр-д зөвшөөр</string>
+    <string name="wifi_scan_notify_text_location_on">Байршлын нарийвчлал ба өөр зорилгоор зарим пр.ойролцоох сүлжээг WLAN идэвхгүй үед ч хайж болно. Ингэхийг хүсэхгүй байвал Дэвшилтэт > гэсэн рүү оч. Хайлт байнга хийж болно.</string>
+    <string name="wifi_scan_notify_text_location_off">WLAN унтарсан байхад ч пр.ойролцоох сүлжээг хайж болно. Ингэхийг хүсэхгүй байвал Дэвшилтэт гэсэн рүү оч.</string>
+    <string name="wifi_setting_sleep_policy_title">Унтах үед WLAN-г асаалттай байлга</string>
+    <string name="wifi_suspend_optimizations_summary">WLAN-д холбогдсон үед баттерей хэмнэ</string>
+    <string name="wifi_access_points">WLAN сүлжээ</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">WLAN-д холбо</string>
+    <string name="wifi_empty_list_wifi_off">Идэвхтэй сүлжээ харах бол WLAN-г асаа</string>
+    <string name="wifi_empty_list_wifi_on">WLAN сүлжээ хайлаа…</string>
+    <string name="wifi_empty_list_user_restricted">Та WLAN сүлжээ засварлах эрхгүй.</string>
+    <string name="wifi_wps_onstart_pbc">Чиглүүлэгч дээрх WLAN хамгаалалттай тохируулгын товчийг дар. Үүнийг WPS гэж дууддаг эсвэл ийм тэмдэг агуулж болно:</string>
+    <string name="wifi_wps_onstart_pin">PIN-tt %1$s WLAN чиглүүлэгчид хий. Тохируулж гүйцэхэд 2 хүртэл минут болно.</string>
+    <string name="wifi_wps_connected">%s WLAN сүлжээнд холболоо</string>
+    <string name="wifi_scan_always_turnon_message">"Нарийвчлалыг сайжруулахын тулд %1$s таныг WLAN-д холбогдоогүй байхад хүртэл таны байршлыг эрж олно гэнэ.
+
+Энэ OK юу?"</string>
+    <string name="wifi_skipped_message">Утсаа WLAN холболтгүй тохируулвал дата төлбөр их гарч болно</string>
+    <string name="wifi_setting_frequency_band_title">WLAN давтамж холболт</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">WLAN Direct ашиглаж %1$s-тай холбохгүй юу?</string>
+    <string name="wifi_tether_checkbox_text">Зөөврийн WLAN цэг</string>
+    <string name="wifi_tether_configure_ap_text">WLAN цэг тохируул</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s зөөврийн WLAN цэг</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN цэг</string>
+    <string name="status_wifi_mac_address">WLAN MAC хаяг</string>
+    <string name="location_network_based">WLAN, гар утасны сүлжээ</string>
+    <string name="location_neighborhood_level">WLAN, HERE-н сүлжээ байршуулах үйлчилгээг ашиглахыг пр-д зөвшөөр.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN ажиллалаа</string>
+    <string name="battery_desc_wifi">WLAN ашигл.баттерей</string>
+    <string name="battery_sugg_wifi">Ашиглаагүй эсвэл сүлжээгүй үед WLAN-г унтраа</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Дата, WLAN нууц үг ба гадна серверийн бусад тохиргоог нөөцөл</string>
+    <string name="backup_erase_dialog_message">WLAN нууц үг, тэмдэглэгээ, бусад тохиргоо, пр-н датаг нөөцлөхөө больж, гадна сервер дээрх бүх хуулбарыг мөн устгах уу?</string>
+    <string name="wifi_setup_title">WLAN тохиргоо</string>
+    <string name="wifi_setup_eap_not_supported">Та тохируулахдаа EAP WLAN холболт хийх боломжгүй. Тохируулаад та үүнийг Тохиргоо > Утасгүй &amp; сүлжээнээс хийж болно.</string>
+    <string name="wifi_setup_description_connected">Үргэлжлүүлэх бол Дараагийн, өөр WLAN сүлжээнд холбох бол Буцах гэснийг тогш</string>
+    <string name="data_usage_menu_show_wifi">WLAN дата ашиглалт харуул</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Арын гар утасны датаг хязгаарлавал таныг WLAN сүлжээнд холбогдохоос нааш зарим пр, үйлчилгээ ажиллахгүй.</string>
+    <string name="data_usage_restrict_background_multiuser">"Арын гар утасны датаг хязгаарлавал таныг WLAN сүлжээнд холбогдохоос нааш зарим пр, үйлчилгээ ажиллахгүй.
+
+Уг тохиргоо энэ утасны бүх хэрэглэгчдэд нөлөөлнө."</string>
+    <string name="data_usage_metered_body">Гар утасны цэг WLAN сүлжээ сонго. Ард ажиллаж байхад нь эдгээр сүлжээг ашиглахыг програмд хориглож болох тул том файл татаж авахаар програмууд эдгээр холболтыг ашиглахаас өмнө та сануулга авч болно.</string>
+    <string name="data_usage_metered_wifi">WLAN сүлжээ</string>
+    <string name="data_usage_metered_wifi_disabled">Гар.утас.цэг сонгохын тулд WLAN асаа.</string>
+    <string name="restriction_wifi_config_title">WLAN, гар утас</string>
+    <string name="restriction_wifi_config_summary">WLAN, гар.утас тохиргоо өөрчлөлт зөвшөөр</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN ашиглалт нуу</string>
+    <string name="data_usage_menu_show_wifi_show">WLAN дата ашиглалт харуул</string>
+    <string name="mobile_data_switch_summary">WLAN боломжгүй үед аль нэг SIM-ээ ашиглаж онлайн бол</string>
+</resources>

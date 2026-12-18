@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Падкл.да WLAN, каб знайсці бесправадныя дысплеі</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Настройкі WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Уключэнне WLAN</string>
+    <string name="wifi_stopping">Адключэнне WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Не выкар. сетку WLAN, пакуль маецца добрае злучэнне з Інтэрнэт</string>
+    <string name="wifi_scan_always_available_summary">Дазваляць прыкладанням шукаць сеткі, нават калі WLAN адключана</string>
+    <string name="wifi_scan_notify_text_location_on">Каб палепшыць дакладнасць вызначэння месцазнаходжання, некаторыя прыкладанні могуць шукаць сеткі побач, нават калі WLAN адкл. Калі вы не хочаце, каб гэта здарылася, перайдз. ў рэжым Пашыр. > пошук заўсёды ўключаны.</string>
+    <string name="wifi_scan_notify_text_location_off">Прыкл. могуць шукаць сеткі побач, нават калі WLAN адкл. Калі вы не жад., каб гэта здарылася, перайдз. ў Пашыр.настройкі</string>
+    <string name="wifi_setting_sleep_policy_title">Захоўваць WLAN укл. падчас рэжыму сна</string>
+    <string name="wifi_suspend_optimizations_summary">Захоўв.акумул., калі вы падкл.да WLAN</string>
+    <string name="wifi_access_points">Сеткі WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Падключыцца да WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Укл. WLAN, каб прагл. даступ. сеткі</string>
+    <string name="wifi_empty_list_wifi_on">Пошук сетак WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">У вас няма дазволу на рэдагаванне сеткі WLAN.</string>
+    <string name="wifi_wps_onstart_pbc">Націсніце кнопку бяспечнай настройкі WLAN на сваім маршрутызатары. Яе можна называць WPS ці змяшчаць гэты сімвал:</string>
+    <string name="wifi_wps_onstart_pin">Увесці PIN-код %1$s у ваш маршрутызатар WLAN. Настройка зойме да двух хвілін.</string>
+    <string name="wifi_wps_connected">Падключаны да сеткі WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"Для лепшай дакладнасці %1$s хоча правяраць ваша месцазнаходжанне, нават калі вы не падключаны да WLAN.
+
+Дазволіць?"</string>
+    <string name="wifi_skipped_message">Настр.вашага тэлефона без падкл. да WLAN можа прыв. да знач.выдатк.на перад.дадз.</string>
+    <string name="wifi_setting_frequency_band_title">Дыяпазон частот WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Не злучацца з %1$s з дапамогай WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Маб.месца падключ.WLAN</string>
+    <string name="wifi_tether_configure_ap_text">Наладз. кропку доступу WLAN</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s мабільнае месца доступу WLAN</string>
+    <string name="wifi_tether_configure_ssid_default">Месца доступу да WLAN</string>
+    <string name="status_wifi_mac_address">MAC-адрас WLAN</string>
+    <string name="location_network_based">WLAN і маб. сетка</string>
+    <string name="location_neighborhood_level">Дазваляе прыкладанням выкарыстоўваць WLAN і службу пазіцыяніравання ў сетцы, прадастаўл. HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">Запуск WLAN</string>
+    <string name="battery_desc_wifi">Акум., які выкарыст. WLAN</string>
+    <string name="battery_sugg_wifi">Адкл. WLAN, калі вы не выкар. яе ці калі сетка недаступна</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Рэзервовыя копіі дадзеных прыкладанняў, паролі WLAN і іншыя настройкі знешніх сервераў</string>
+    <string name="backup_erase_dialog_message">Спыніць рэзервовае капіраванне вашых пароляў WLAN, закладак, іншых настроек і дадзеных прыкладанняў, а таксама выдаліць усе іх копіі на знешніх серверах?</string>
+    <string name="wifi_setup_title">Настройка WLAN</string>
+    <string name="wifi_setup_eap_not_supported">Немагч.правесці канф. EAP злуч. WLAN падчас настройкі. Пасля настройкі гэта можна зрабіць у Настройках > Бесправадныя &amp; сеткі.</string>
+    <string name="wifi_setup_description_connected">Націсніце Далей, каб працягваць, ці Назад, каб падключыцца да іншай сеткі WLAN</string>
+    <string name="data_usage_menu_show_wifi">Адлюстроўваць выкарыстанне дадзеных WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Калі вы абмяжуеце мабільныя дадзеныя, некаторыя прыкл. і службы не будуць прац., пакуль вы не падкл. да сеткі WLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"Калі вы абмяжуеце мабільныя дадзеныя, некаторыя прыкл. і службы не будуць прац., пакуль вы не падкл. да сеткі WLAN
+
+.Гэта настр.ўпл.на ўсіх карыст.гэтага тэлефона."</string>
+    <string name="data_usage_metered_body">Выберыце сеткі WLAN для вык. ў якасці маб.месцаў доступу. Можна абм. выкар. гэтых сетак прыкладаннямі, калі яны запушч. ў фон. рэжыме, а такс. атр. абвяшчэнне, перш чым прыкл. выкар. гэтыя падкл., каб спамп. вял. файлы</string>
+    <string name="data_usage_metered_wifi">Сеткі WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Каб выбр. мабільн. кропку доступа, укл. WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN і мабільныя</string>
+    <string name="restriction_wifi_config_summary">Дазволіць змяненні ў WLAN і мабільных настройках</string>
+    <string name="data_usage_menu_show_wifi_hide">Хаваць выкарыстанне WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">Адлюстроўваць выкарыстанне дадзеных WLAN</string>
+    <string name="mobile_data_switch_summary">Вых. у рэжым анлайн з дап.адной з вашых SIM-картак, калі няма WLAN</string>
+</resources>

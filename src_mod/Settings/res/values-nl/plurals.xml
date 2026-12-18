@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">U bent nu %1$d stap verwijderd van het ontwikkelaar zijn</item>
+        <item quantity="one">U bent nu %1$d stappen verwijderd van het ontwikkelaar zijn</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Uw wachtwoord moet minimaal %d letters bevatten</item>
+        <item quantity="one">Uw wachtwoord moet minimaal 1 letter bevatten</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Uw wachtwoord moet minimaal %d kleine letters bevatten</item>
+        <item quantity="one">Uw wachtwrd moet minimaal 1 kleine letter bevatten</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Uw wachtwoord moet minimaal %d hoofdletters bevatten</item>
+        <item quantity="one">Uw wachtwoord moet minimaal 1 hoofdletter bevatten</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Uw wachtwoord moet minimaal %d cijfers bevatten</item>
+        <item quantity="one">Uw wachtwrd moet minimaal 1 cijfer bevatten</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Uw wachtwoord moet minimaal %d speciale tekens bevatten</item>
+        <item quantity="one">Uw wachtwoord moet minimaal 1 speciaal teken bevatten</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Uw wachtwoord moet minimaal %d tekens bevatten die geen letters zijn</item>
+        <item quantity="one">Wachtwrd mag niet alleen bevatten</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d apps kunnen meldingen lezen</item>
+        <item quantity="one">%d app kan meldingen lezen</item>
+    </plurals>
+</resources>

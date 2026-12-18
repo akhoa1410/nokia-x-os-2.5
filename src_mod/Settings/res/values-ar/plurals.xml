@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">أنت الآن على بعد %1$d خطوات لتصبح مطورًا</item>
+        <item quantity="one">أنت الآن على بعد %1$d خطوة لتصبح مطورًا</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">يجب أن تتكون كلمة المرور من %d أحرف</item>
+        <item quantity="one">يجب أن تشتمل كلمة المرور على حرف واحد على الأقل</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">يجب أن تشتمل كلمة المرور على %d أحرف صغيرة على الأقل</item>
+        <item quantity="one">يجب أن تشتمل كلمة المرور على حرف واحد صغير على الأقل</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">يجب أن تتضمن كلمة المرور %d حروفًا كبيرة على الأقل</item>
+        <item quantity="one">يجب أن تشتمل كلمة المرور على حرف واحد كبير على الأقل</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">يجب أن تتضمن كلمة المرور %d أرقام على الأقل</item>
+        <item quantity="one">يجب أن تشتمل كلمة المرور على رقم واحد على الأقل</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">يجب أن تشتمل كلمة المرور على %d حروف خاصة على الأقل</item>
+        <item quantity="one">يجب أن تشتمل كلمة المرور على حرف واحد خاص على الأقل</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">يجب أن تشتمل كلمة المرور على %d حروف ليست أبجدية</item>
+        <item quantity="one">يجب ألا تكون كلمة المرور كلها حروف</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d تطبيقات تستطيع قراءة الإشعارات</item>
+        <item quantity="one">يستطيع تطبيق %d قراءة الإشعارات</item>
+    </plurals>
+</resources>

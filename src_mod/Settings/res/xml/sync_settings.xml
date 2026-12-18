@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:layout="@layout/sync_settings_title" />
+    <CheckBoxPreference android:title="@string/sync_automatically" android:key="sync_switch" />
+    <Preference android:icon="@drawable/ic_add_account_light" android:title="@string/add_account_label" android:key="add_account_button" />
+</PreferenceScreen>

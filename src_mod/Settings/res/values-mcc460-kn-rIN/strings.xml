@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">ವೈರ್‌ಲೆಸ್ ಪ್ರದರ್ಶನಗಳನ್ನು ಹುಡುಕಲು WLAN ಗೆ ಸಂಪರ್ಕಿಸಿ</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN ಸಂಯೋಜನೆಗಳು</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN ಆನ್ ಮಾಡುತ್ತಿದೆ</string>
+    <string name="wifi_stopping">WLAN ಆಫ್ ಮಾಡುತ್ತಿದೆ</string>
+    <string name="wifi_poor_network_detection_summary">ಉತ್ತಮ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕ ಇಲ್ಲದ ಹೊರತು WLAN ನೆಟ್‌ವರ್ಕ್ ಬಳಸಬೇಡಿ</string>
+    <string name="wifi_scan_always_available_summary">WLAN ಆಫ್ ಆಗಿದ್ದಾಗಲೂ, ಅಪ್ಲಿಕೇಶನ್‌ಗಳು ನೆಟ್‌ವರ್ಕ್‌ಗಳಿಗಾಗಿ ಹುಡುಕಾಟ ಮಾಡಲಿ</string>
+    <string name="wifi_scan_notify_text_location_on">ಸ್ಥಳದ ನಿಖರತೆ ಸುಧಾರಿಸಲು ಮತ್ತು ಇತರ ಉದ್ದೇಶಗಳಿಗಾಗಿ, WLAN ಆಫ್ ಆಗಿದ್ದಾಗಲೂ ಕೂಡ ಕೆಲವು ಅಪ್ಲಿಕೇಶನ್‌ಗಳು, ಸಮೀಪದ ನೆಟ್‌ವರ್ಕ್‌ಗಳಿಗಾಗಿ ಹುಡುಕಬಲ್ಲವು. ಇದು ನಿಮಗೆ ಬೇಡವೆಂದಾದರೆ, ಆಧುನೀಕೃತ > ಸ್ಕ್ಯಾನಿಂಗ್ ಸದಾ ಲಭ್ಯ ಎಂಬಲ್ಲಿಗೆ ತಲುಪಿ.</string>
+    <string name="wifi_scan_notify_text_location_off">WLAN ಆಫ್ ಇದ್ದಾಗಲೂ ಅಪ್ಲಿಕೇಶನ್‌ಗಳು ಸಮೀಪದ ನೆಟ್‌ವರ್ಕ್‌ಗಳಿಗಾಗಿ ಹುಡುಕಬಹುದಾಗಿದೆ. ಈ ರೀತಿಯಾಗುವುದು ನಿಮಗೆ ಬೇಡವೆಂದಾದರೆ, ಆಧುನೀಕೃತ ಎಂಬಲ್ಲಿಗೆ ತಲುಪಿ.</string>
+    <string name="wifi_setting_sleep_policy_title">ನಿಷ್ಕ್ರಿಯ ಸ್ಥಿತಿಯಲ್ಲಿರುವಾಗ WLAN ಆನ್ ಇರಿಸಿ</string>
+    <string name="wifi_suspend_optimizations_summary">WLAN ಗೆ ನೀವು ಸಂಪರ್ಕಿಸಿರುವಾಗ ಬ್ಯಾಟರಿ ಉಳಿಸಿ</string>
+    <string name="wifi_access_points">WLAN ನೆಟ್‌ವರ್ಕ್‌ಗಳು</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">WLAN ಗೆ ಸಂಪರ್ಕಿಸಿ</string>
+    <string name="wifi_empty_list_wifi_off">ಲಭ್ಯ ನೆಟ್‌ವರ್ಕ್‌ಗಳನ್ನು ನೋಡಲು WLAN ಆನ್ ಮಾಡಿ</string>
+    <string name="wifi_empty_list_wifi_on">WLAN ನೆಟ್‌ವರ್ಕ್‌ಗಳಿಗಾಗಿ ಹುಡುಕುತ್ತಿದೆ…</string>
+    <string name="wifi_empty_list_user_restricted">WLAN ನೆಟ್‌ವರ್ಕ್ ಪರಿಷ್ಕರಿಸಲು ನಿಮಗೆ ಅನುಮತಿ ಇಲ್ಲ.</string>
+    <string name="wifi_wps_onstart_pbc">ನಿಮ್ಮ ರೂಟರ್‌ನಲ್ಲಿ WLAN ಸಂರಕ್ಷಿತ ಸೆಟಪ್ ಬಟನ್ ಒತ್ತಿರಿ. ಅದನ್ನು WPS ಎಂದೂ ಕರೆಯಬಹುದಾಗಿದೆ ಅಥವಾ ಈ ಚಿಹ್ನೆ ಹೊಂದಿರಬಹುದಾಗಿದೆ:</string>
+    <string name="wifi_wps_onstart_pin">ನಿಮ್ಮ WLAN ರೂಟರ್‌ನಲ್ಲಿ PIN %1$s ನಮೂದಿಸಿ. ಸೆಟಪ್ ಪೂರ್ಣಗೊಳ್ಳಲು ಎರಡು ನಿಮಿಷಗಳವರೆಗೆ ಬೇಕಾಗಬಹುದು.</string>
+    <string name="wifi_wps_connected">WLAN ನೆಟ್‌ವರ್ಕ್ %s ಗೆ ಸಂಪರ್ಕಿಸಿದೆ</string>
+    <string name="wifi_scan_always_turnon_message">"ಹೆಚ್ಚಿನ ನಿಖರತೆಗಾಗಿ, WLAN ಗೆ ನೀವು ಸಂಪರ್ಕಿಸಿಲ್ಲದಿದ್ದಾಗಲೂ %1$s ನಿಮ್ಮ ಸ್ಥಳಕ್ಕಾಗಿ ಹುಡುಕಲು ಬಯಸುತ್ತಿದೆ.
+
+ಇದಕ್ಕೆ ಒಪ್ಪಿಗೆಯೇ?"</string>
+    <string name="wifi_skipped_message">WLAN ಸಂಪರ್ಕವಿಲ್ಲದೆಯೇ ನಿಮ್ಮ ಫೋನನ್ನು ಹೊಂದಿಸುವುದು ಸಾಕಷ್ಟು ಡೇಟ ಶುಲ್ಕಗಳಿಗೆ ಕಾರಣವಾಗಬಹುದು</string>
+    <string name="wifi_setting_frequency_band_title">WLAN ಫ್ರೀಕ್ವೆನ್ಸಿ ಬ್ಯಾಂಡ್</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">WLAN Direct ಬಳಸಿ %1$s ಜತೆ ಸಂಪರ್ಕಿಸುವುದು ಬೇಡವೇ?</string>
+    <string name="wifi_tether_checkbox_text">ಪೋರ್ಟೆಬಲ್ WLAN ಹಾಟ್‌ಸ್ಪಾಟ್</string>
+    <string name="wifi_tether_configure_ap_text">WLAN ಹಾಟ್‌ಸ್ಪಾಟ್ ಹೊಂದಿಸಿ</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s ಪೋರ್ಟೆಬಲ್ WLAN ಹಾಟ್‌ಸ್ಪಾಟ್</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN ಹಾಟ್‌ಸ್ಪಾಟ್</string>
+    <string name="status_wifi_mac_address">WLAN MAC ವಿಳಾಸ</string>
+    <string name="location_network_based">WLAN ಮತ್ತು ಮೊಬೈಲ್ ನೆಟ್‌ವರ್ಕ್</string>
+    <string name="location_neighborhood_level">WLAN ಮತ್ತು HERE ಒದಗಿಸಿದ ನೆಟ್‌ವರ್ಕ್ ಸ್ಥಾನೀಕರಣ ಸೇವೆಯನ್ನು ಬಳಸಲು ಅಪ್ಲಿಕೇಶನ್‌ಗಳಿಗೆ ಅನುಮತಿಸಿ.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN ಚಾಲನೆಯಲ್ಲಿದೆ</string>
+    <string name="battery_desc_wifi">WLAN ನಿಂದ ಬಳಕೆಯಾದ ಬ್ಯಾಟರಿ</string>
+    <string name="battery_sugg_wifi">ನೀವು ಬಳಸದೇ ಇರುವಾಗ ಅಥವಾ ನೆಟ್‌ವರ್ಕ್ ಲಭ್ಯವಿಲ್ಲದಿರುವಾಗ WLAN ಆಫ್ ಮಾಡಿ</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">ದತ್ತಾಂಶ, WLAN ಪಾಸ್‌ವರ್ಡ್‌ಗಳು, ಮತ್ತು ಇತರ ಸಂಯೋಜನೆಗಳನ್ನು ಬಾಹ್ಯ ಸರ್ವರ್‌ಗಳಿಗೆ ಬ್ಯಾಕ್ಅಪ್ ಮಾಡಿ.</string>
+    <string name="backup_erase_dialog_message">ನಿಮ್ಮ WLAN ಪಾಸ್‌ವರ್ಡ್‌ಗಳು, ಬುಕ್‌ಮಾರ್ಕ್‌ಗಳು, ಇತರ ಸಂಯೋಜನೆಗಳು, ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್ ದತ್ತಾಂಶದ ಬ್ಯಾಕ್ಅಪ್ ಅನ್ನು ನಿಲ್ಲಿಸಿ, ನಂತರ ಬಾಹ್ಯ ಸರ್ವರ್‌ನಿಂದಲೂ ಎಲ್ಲ ನಕಲುಗಳನ್ನು ಅಳಿಸುವುದೆ?</string>
+    <string name="wifi_setup_title">WLAN ಸೆಟಪ್</string>
+    <string name="wifi_setup_eap_not_supported">ಸೆಟಪ್ ಸಂದರ್ಭ ನೀವು EAP WLAN ಸಂಪರ್ಕ ಕಾನ್ಫಿಗರ್ ಮಾಡುವಂತಿಲ್ಲ. ಸೆಟಪ್ ಬಳಿಕ, ಅದನ್ನು ನೀವು ಸಂಯೋಜನೆಗಳು > ವೈರ್‌ಲೆಸ್ &amp; ನೆಟ್‌ವರ್ಕ್‌ಗಳು ಎಂಬಲ್ಲಿ ಮಾಡಬಹುದು.</string>
+    <string name="wifi_setup_description_connected">ಮುಂದುವರೆಯಲು ಮುಂದೆ, ಅಥವಾ ಬೇರೆ WLAN ನೆಟ್‌ವರ್ಕ್ ಸಂಪರ್ಕಿಸಲು ಹಿಂದೆ ಬಟನ್ ತಟ್ಟಿರಿ</string>
+    <string name="data_usage_menu_show_wifi">WLAN ಡೇಟ ಬಳಕೆ ತೋರಿಸಿ</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">ನೀವು ಹಿನ್ನೆಲೆ ಮೊಬೈಲ್ ಡೇಟ ನಿರ್ಬಂಧಿಸಿದರೆ, ನೀವೊಂದು WLAN ನೆಟ್‌ವರ್ಕ್‌ಗೆ ಸಂಪರ್ಕಿಸುವವರೆಗೂ ಕೆಲವು ಅಪ್ಲಿಕೇಶನ್‌ಗಳು ಮತ್ತು ಸೇವೆಗಳು ಕೆಲಸ ಮಾಡಲಾರವು.</string>
+    <string name="data_usage_restrict_background_multiuser">"ನೀವು ಹಿನ್ನೆಲೆ ಮೊಬೈಲ್ ಡೇಟ ನಿರ್ಬಂಧಿಸಿದರೆ, WLAN ನೆಟ್‌ವರ್ಕ್‌ಗೆ ನೀವು ಸಂಪರ್ಕಿಸಿದ ಹೊರತು ಕೆಲವು ಅಪ್ಲಿಕೇಶನ್‌ಗಳು ಮತ್ತು ಸೇವೆಗಳು ಕೆಲಸ ಮಾಡಲಾರವು.
+
+ಈ ಸಂಯೋಜನೆ ಈ ಫೋನ್‌ನ ಎಲ್ಲ ಬಳಕೆದಾರರಿಗೆ ಪ್ರಭಾವ ಬೀರುತ್ತದೆ."</string>
+    <string name="data_usage_metered_body">ಮೊಬೈಲ್ ಹಾಟ್‌ಸ್ಪಾಟ್‌ಗಳಾಗಿರುವ WLAN ನೆಟ್‌ವರ್ಕ್‌ಗಳನ್ನು ಆರಿಸಿ. ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಚಲಾವಣೆಯಲ್ಲಿರುವ ಅಪ್ಲಿಕೇಶನ್‌ಗಳು ಈ ನೆಟ್‌ವರ್ಕ್‌ಗಳನ್ನು ಬಳಸದಂತೆ ನಿರ್ಬಂಧಿಸಲಾಗಿರಬಹುದು, ಮತ್ತು ದೊಡ್ಡ ಫೈಲ್‌ಗಳನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಅಪ್ಲಿಕೇಶನ್‌ಗಳು ಈ ಸಂಪರ್ಕಗಳನ್ನು ಬಳಸುವ ಮೊದಲು ನಿಮಗೆ ಸೂಚನೆ ದೊರೆಯಬಹುದು.</string>
+    <string name="data_usage_metered_wifi">WLAN ನೆಟ್‌ವರ್ಕ್‌ಗಳು</string>
+    <string name="data_usage_metered_wifi_disabled">ಮೊಬೈಲ್ ಹಾಟ್‌ಸ್ಪಾಟ್ ಆರಿಸಲು, WLAN ಆನ್ ಮಾಡಿ.</string>
+    <string name="restriction_wifi_config_title">WLAN ಮತ್ತು ಮೊಬೈಲ್</string>
+    <string name="restriction_wifi_config_summary">WLAN ಮತ್ತು ಮೊಬೈಲ್ ಸಂಯೋಜನೆಗಳ ಬದಲಾವಣೆಗೆ ಅನುಮತಿಸಿ</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN ಬಳಕೆ ಮರೆಮಾಡಿ</string>
+    <string name="data_usage_menu_show_wifi_show">WLAN ಡೇಟ ಬಳಕೆ ತೋರಿಸಿ</string>
+    <string name="mobile_data_switch_summary">WLAN ಲಭ್ಯವಿಲ್ಲದಿರುವಾಗ ನಿಮ್ಮ ಸಿಮ್‌ಗಳಲ್ಲಿ ಒಂದನ್ನು ಬಳಸಿ ಆನ್‌ಲೈನ್ ಹೋಗಿ</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/content_box" android:background="@color/folder_name_bg" android:layout_width="@dimen/cell_size" android:layout_height="@dimen/cell_size">
+        <FrameLayout android:id="@id/selector_frame" android:background="@drawable/selector" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/thumbnails" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/font_regular" android:id="@id/label" android:padding="@dimen/item_padding" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/myspace_large_folder_name_top_margin" android:singleLine="true" android:textAlignment="center" />
+        <View android:id="@id/tile_dim_view" android:background="@color/edit_mode_dim" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <ViewStub android:id="@id/buttons_stub" android:layout="@layout/view_item_folder_buttons" android:inflatedId="@id/button_box" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</FrameLayout>

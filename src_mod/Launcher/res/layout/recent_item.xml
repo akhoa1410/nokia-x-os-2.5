@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/dummy" android:layout_width="fill_parent" android:layout_height="@dimen/fastlane_dummy_height">
+        <View android:layout_gravity="center" android:background="@color/fastlane_dummy_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/fastlane_common_margin_half" android:layout_marginBottom="@dimen/fastlane_common_margin_half" android:layout_marginStart="@dimen/fastlane_common_margin" android:layout_marginEnd="@dimen/fastlane_common_margin" />
+    </FrameLayout>
+    <View android:id="@id/dimming" android:background="@color/fastlane_dimming" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:layout_gravity="end|top|center" android:id="@id/remove_button" android:visibility="gone" android:layout_width="@dimen/fastlane_delete_area_width" android:layout_height="@dimen/fastlane_delete_area_height">
+        <ImageView android:layout_gravity="end|top|center" android:id="@id/remove_button_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/fastlane_common_margin" android:src="@drawable/myspace_delete" android:layout_marginEnd="@dimen/fastlane_common_margin" />
+    </FrameLayout>
+</FrameLayout>

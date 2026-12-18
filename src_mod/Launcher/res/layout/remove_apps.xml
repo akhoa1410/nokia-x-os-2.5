@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/font_header" android:textColor="@android:color/holo_blue_light" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:text="@string/something_wrong" />
+    <TextView android:textSize="@dimen/font_regular" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="12.0dip" android:text="@string/restore_desc" />
+    <TextView android:textSize="@dimen/font_regular" android:textColor="@android:color/holo_blue_light" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip" android:text="@string/goto_settings" android:onClick="gotoSettings" />
+    <ListView android:id="@android:id/list" android:layout_width="fill_parent" android:layout_height="240.0dip" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip" />
+    <TextView android:textSize="@dimen/font_regular" android:gravity="center" android:id="@id/empty_list_text" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="240.0dip" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip" android:text="@string/empty_list" />
+    <RelativeLayout android:background="#ff121212" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <Button android:id="@id/cancel_button" android:layout_width="120.0dip" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_marginBottom="6.0dip" android:text="@string/cancel" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:onClick="cancelButtonClick" />
+        <Button android:id="@id/done_button" android:layout_width="120.0dip" android:layout_height="wrap_content" android:layout_marginRight="24.0dip" android:layout_marginBottom="6.0dip" android:text="@string/uninstall" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:onClick="doneButtonClick" />
+    </RelativeLayout>
+</LinearLayout>

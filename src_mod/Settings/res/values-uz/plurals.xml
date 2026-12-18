@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Сиз энди ишлаб чиқарувчи бўлиш учун %1$d қадам яқинсиз</item>
+        <item quantity="one">Сиз энди ишлаб чиқарувчи бўлиш учун %1$d қадам яқинсиз</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Паролингиз таркибида камида %d та ҳарф бўлиши керак</item>
+        <item quantity="one">Паролингиз таркибида камида 1 та ҳарф бўлиши керак</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Паролингизда камида %d та кичик ҳарф бўлиши керак</item>
+        <item quantity="one">Парол-зда камида 1 та кичик ҳарфли белги бўлиши к-к</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Паролингиз таркибида камида %d та катта ҳарф бўлиши керак</item>
+        <item quantity="one">Паролингиз таркибида камида 1 та катта ҳарф бўлиши керак</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Паролингиз таркибида камида %d та рақам бўлиши керак</item>
+        <item quantity="one">Паролингиз таркибида камида 1 та рақам бўлиши керак</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Паролингизда камида %d махсус белги бўлиши керак</item>
+        <item quantity="one">Паролингизда камида 1 та махсус белги бўлиши керак</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Паролингизда камида ҳарф бўлмаган %d та белги бўлиши керак</item>
+        <item quantity="one">Паролингиз ҳаммаси ҳарфлардан иборат бўла олмайди</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d дастур хабарномаларни ўқиши мумкин</item>
+        <item quantity="one">%d дастур хабарномани ўқиши мумкин</item>
+    </plurals>
+</resources>

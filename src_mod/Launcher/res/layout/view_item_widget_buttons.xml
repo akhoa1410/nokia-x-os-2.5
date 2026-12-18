@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="0.0px" android:layout_height="0.0px"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/resize_frame" android:background="@drawable/widget_resize_border" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="@dimen/widget_resize_frame_margin" />
+    <com.nokia.homescreen.views.WidgetResizeHandleView android:layout_gravity="left|center" android:id="@id/resize_left" android:visibility="gone" android:layout_width="@dimen/widget_resize_handle_size" android:layout_height="@dimen/widget_resize_handle_size">
+        <ImageView android:layout_gravity="left|center" android:id="@id/resize_left_image" android:layout_width="@dimen/widget_resize_image_size" android:layout_height="@dimen/widget_resize_image_size" android:src="@drawable/myspace_freescale" />
+    </com.nokia.homescreen.views.WidgetResizeHandleView>
+    <com.nokia.homescreen.views.WidgetResizeHandleView android:layout_gravity="right|center" android:id="@id/resize_right" android:visibility="gone" android:layout_width="@dimen/widget_resize_handle_size" android:layout_height="@dimen/widget_resize_handle_size">
+        <ImageView android:layout_gravity="right|center" android:id="@id/resize_right_image" android:layout_width="@dimen/widget_resize_image_size" android:layout_height="@dimen/widget_resize_image_size" android:src="@drawable/myspace_freescale" />
+    </com.nokia.homescreen.views.WidgetResizeHandleView>
+    <com.nokia.homescreen.views.WidgetResizeHandleView android:layout_gravity="top|center" android:id="@id/resize_top" android:visibility="gone" android:layout_width="@dimen/widget_resize_handle_size" android:layout_height="@dimen/widget_resize_handle_size">
+        <ImageView android:layout_gravity="top|center" android:id="@id/resize_top_image" android:layout_width="@dimen/widget_resize_image_size" android:layout_height="@dimen/widget_resize_image_size" android:src="@drawable/myspace_freescale" />
+    </com.nokia.homescreen.views.WidgetResizeHandleView>
+    <com.nokia.homescreen.views.WidgetResizeHandleView android:layout_gravity="bottom|center" android:id="@id/resize_bottom" android:visibility="gone" android:layout_width="@dimen/widget_resize_handle_size" android:layout_height="@dimen/widget_resize_handle_size">
+        <ImageView android:layout_gravity="bottom|center" android:id="@id/resize_bottom_image" android:layout_width="@dimen/widget_resize_image_size" android:layout_height="@dimen/widget_resize_image_size" android:src="@drawable/myspace_freescale" />
+    </com.nokia.homescreen.views.WidgetResizeHandleView>
+    <FrameLayout android:layout_gravity="top|right|center" android:id="@id/button_close" android:visibility="gone" android:layout_width="@dimen/app_button_area_size" android:layout_height="@dimen/app_button_area_size">
+        <ImageView android:layout_gravity="top|right|center" android:id="@id/button_close_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/myspace_delete_btn" />
+    </FrameLayout>
+</FrameLayout>

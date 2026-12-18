@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/menu_fastlane">
+        <item android:icon="@drawable/menu_settings_btn" android:id="@id/menu_filters" android:title="@string/menu_filters" android:showAsAction="always" />
+        <item android:icon="@drawable/menu_clear_all_btn" android:id="@id/menu_clear_all" android:title="@string/menu_clear_all" android:showAsAction="always" />
+    </group>
+    <group android:id="@id/menu_launcher">
+        <item android:icon="@drawable/add_shortcut_btn" android:id="@id/menu_add_shortcut" android:title="@string/menu_add_shortcut" android:showAsAction="always" />
+        <item android:icon="@drawable/add_widget_btn" android:id="@id/menu_add_widget" android:title="@string/menu_add_widget" android:showAsAction="always" />
+        <item android:icon="@drawable/set_wallpaper_btn" android:id="@id/menu_set_wallpaper" android:title="@string/menu_set_wallpaper" android:showAsAction="always" />
+    </group>
+</menu>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.nokia.homescreen.fastlane.FutureListViewItem android:orientation="vertical" android:background="@drawable/fastlane_item_background" android:paddingTop="@dimen/fastlane_common_margin_half" android:paddingBottom="@dimen/fastlane_common_margin_half" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/fastlane_common_margin" android:paddingEnd="@dimen/fastlane_common_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/future_item_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <RelativeLayout android:layout_gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/fastlane_common_margin">
+            <TextView android:textSize="@dimen/future_font_primary" android:textColor="@color/white" android:ellipsize="marquee" android:id="@id/future_item_line1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_alignParentTop="true" android:layout_alignParentStart="true" />
+            <TextView android:textSize="@dimen/future_font_secondary" android:textColor="@color/future_secondary_text" android:ellipsize="marquee" android:id="@id/future_item_line2" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:layout_below="@id/future_item_line1" android:layout_alignStart="@id/future_item_line1" />
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/future_item_buttons" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/fastlane_common_margin_half" android:layout_marginStart="56.0dip">
+        <TextView android:textSize="@dimen/future_font_button" android:textColor="@color/white" android:gravity="center" android:id="@id/future_item_button_join" android:background="@drawable/fastlane_future_button_background" android:layout_width="0.0dip" android:layout_height="@dimen/future_item_button_height" android:text="@string/prompt_future_join" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/future_font_button" android:textColor="@color/white" android:gravity="center" android:id="@id/future_item_button_maybe" android:background="@drawable/fastlane_future_button_background" android:layout_width="0.0dip" android:layout_height="@dimen/future_item_button_height" android:text="@string/prompt_future_maybe" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/future_font_button" android:textColor="@color/white" android:gravity="center" android:id="@id/future_item_button_decline" android:background="@drawable/fastlane_future_button_background" android:layout_width="0.0dip" android:layout_height="@dimen/future_item_button_height" android:text="@string/prompt_future_decline" android:layout_weight="1.0" />
+    </LinearLayout>
+</com.nokia.homescreen.fastlane.FutureListViewItem>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Ị nọ usoro %1$d na ịbụ onye nrụpụta</item>
+        <item quantity="one">Ị nọ usoro %1$d na ịbụ onye nrụpụta</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Paswọọdụ gị g-enwrịrị opkt mkpụrụedemede %d</item>
+        <item quantity="one">Paswọọdụ gị ga-enwerịrị opkt 1 mkprdemede</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Paswọọdụ gị ga-enwerịrị opkt mpe obre mkpụrụedemede %d</item>
+        <item quantity="one">Paswọọdụ gị ga-enwrịrị opekt mpe 1 obr mkpụrụedemede</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Paswọọdụ gị g-enwerịrị opkt nnukwu mkpụrụedemede %d</item>
+        <item quantity="one">Paswọọdụ gị ga-enwerịrị opkt 1 nnkwu mkprụedemede</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Paswọọdụ gị ga-enwerịrị opekata nọmba %d</item>
+        <item quantity="one">Paswọọdụ gị ga-enwerịrị opekata 1 nọmba</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Paswọọdụ gị ga-enwerịrị opkt mpe mkprdmde %d pụrụ iche</item>
+        <item quantity="one">Paswọdụ gị g-enwerịrị opkt 1 mkpụrụedemede pụrụ iche</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Paswọọdụ gị g-enwrr opkta mkpụrụedemede %d na-abụghị mkpụrụedemede</item>
+        <item quantity="one">Paswọdụ gị nl ekwesịghị ịbụ mkprdmd</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">Ngwa %d nwere ike ịgụ ọkwa</item>
+        <item quantity="one">Ngwa %d nwere ike ịgụ ọkwa</item>
+    </plurals>
+</resources>

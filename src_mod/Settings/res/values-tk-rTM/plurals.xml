@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Işläp düzüji bolmagyňyza indi %1$d ädim galdy</item>
+        <item quantity="one">Işläp düzüji bolmagyňyza indi %1$d ädim galdy</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Parolyňda iň bolmanda %d sany harp bolmaly</item>
+        <item quantity="one">Parolyňda iň bolmanda 1 sany harp bolmaly</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Parolyňda iň bolmanda %d sany setir harp bolmaly</item>
+        <item quantity="one">Parolyňda iň bolmanda 1 sany setir harp bolmaly</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Parolyňda iň bolmanda %d sany baş harp bolmaly</item>
+        <item quantity="one">Parolyňda iň bolmanda 1 sany baş harp bolmaly</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Parolyňda iň bolmanda %d sany sifr bolmaly</item>
+        <item quantity="one">Parolyňda iň bolmanda 1 sany sifr bolmaly</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Parolyňda iň bolmanda %d sany ýörite nyşan bolmaly</item>
+        <item quantity="one">Parolyňda iň bolmanda 1 sany ýörite nyşan bolmaly</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Parolyňda iň bolmanda %d sany harp däl nyşan bolmaly</item>
+        <item quantity="one">Parolyň diňe harplar bolmaly däl</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d goýmalar habarnama okap bil</item>
+        <item quantity="one">%d habarnama okap bilmeýär</item>
+    </plurals>
+</resources>

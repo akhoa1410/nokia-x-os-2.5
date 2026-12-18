@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Şu an geliştiriciden %1$d adım ilerdesiniz</item>
+        <item quantity="one">Şu an geliştiriciden %1$d adım ilerdesiniz</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Şifrenizde en az %d harf bulunması gerekir</item>
+        <item quantity="one">Şifrenizde en az 1 harf bulunması gerekir</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Şifrenizde en az %d küçük harf bulunması gerekir</item>
+        <item quantity="one">Şifrenizde en az 1 küçük harf bulunması gerekir</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Şifrenizde en az %d büyük harf bulunması gerekir</item>
+        <item quantity="one">Şifrenizde en az 1 büyük harf bulunması gerekir</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Şifrenizde en az %d sayı bulunması gerekir</item>
+        <item quantity="one">Şifrenizde en az 1 sayı bulunması gerekir</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Şifrenizde en az %d özel karakter bulunması gerekir</item>
+        <item quantity="one">Şifrenizde en az 1 özel karakter bulunması gerekir</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Şifrenizde harf olmayan en az %d karakter bulunması gerekir</item>
+        <item quantity="one">Şifrenizde tüm harfler bulunamaz</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d uyg bildirimleri okuyabilir</item>
+        <item quantity="one">%d uyg bldrimleri okuyabilir</item>
+    </plurals>
+</resources>

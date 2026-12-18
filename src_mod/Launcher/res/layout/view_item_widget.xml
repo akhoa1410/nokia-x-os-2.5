@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layoutDirection="locale"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/content_box" android:layout_width="@dimen/cell_size" android:layout_height="@dimen/cell_size">
+        <FrameLayout android:layout_gravity="center" android:id="@id/widget_box" android:background="@color/app_link_bg_inactive" android:layout_width="@dimen/cell_size" android:layout_height="@dimen/cell_size" />
+        <TextView android:textSize="@dimen/font_normal" android:id="@id/info" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/prompt_widget_loading" />
+        <View android:id="@id/tile_dim_view" android:background="@color/edit_mode_dim" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <ViewStub android:id="@id/buttons_stub" android:layout="@layout/view_item_widget_buttons" android:inflatedId="@id/button_box" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</FrameLayout>

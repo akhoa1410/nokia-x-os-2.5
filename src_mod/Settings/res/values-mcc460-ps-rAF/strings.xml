@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">د WLAN سره کنیکټ شئ چې د وايرلیس ډسپلیز معلومه کړﺉ</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">‏WLAN سیټنګونه</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">‏WLAN آن کیږي</string>
+    <string name="wifi_stopping">‏WLAN آف کول</string>
+    <string name="wifi_poor_network_detection_summary">د WLAN نیټ ورک ترهغې پورې مه استعمالوﺉ ترڅو دا د انټرنیټ ښه کنیکشن ونه لري</string>
+    <string name="wifi_scan_always_available_summary">ایپ وتوانوﺉ چې نیټ ورکس ولټوي، که هم WLAN آف وي</string>
+    <string name="wifi_scan_notify_text_location_on">د موقعیت د درستوالي د ښه کولو او نورو اهدافو لپاره، ځینې ایپس ښایي نږدې نیټ ورکس سکین کړي، حتی که WLAN آف هم وي. که تاسو غواړﺉ چې داسې ونه شي، نو مخکې > سکینګ همیشه دستیاب وي، ته لاړ شئ.س</string>
+    <string name="wifi_scan_notify_text_location_off">ایپس ښایي د نږدې نیټ ورکس لټون وکړي، حتی که WLAN آف هم وي. که غواړﺉ چې داسې نه کیږي، نو ایډوانسډ ته لاړ شئ.</string>
+    <string name="wifi_setting_sleep_policy_title">د ویده کیدو په وخت WLAN آن وساتئ</string>
+    <string name="wifi_suspend_optimizations_summary">کله چې د WLAN سره کنیکټ یاست، نو بیټری بچت کړﺉ</string>
+    <string name="wifi_access_points">‏WLAN نیټ ورکس</string>
+    <string name="wifi_menu_p2p">‏WLAN ډایریکټ</string>
+    <string name="wifi_menu_connect">د WLAN سره کنیکټ شئ</string>
+    <string name="wifi_empty_list_wifi_off">د موجود نیټ ورکس د کتلو لپاره WLAN آن کړﺉ</string>
+    <string name="wifi_empty_list_wifi_on">د WLAN نیټ ورکس لټون کیږي…</string>
+    <string name="wifi_empty_list_user_restricted">تاسو ته د WLAN نیټ ورک د ترمیمولو اجازه نشته.</string>
+    <string name="wifi_wps_onstart_pbc">په خپل راوټر د WLAN په محفوظ شوي سیټ اپ بټن زور کړﺉ. دې ته ښایي WPS ویل کیږي یا به پې دا نښان موجود وي:</string>
+    <string name="wifi_wps_onstart_pin">په خپل WLAN راوټر PIN %1$s دننه کړﺉ. سیټ اپ په بشپیړیدو دوه دقیقې وخت اخیستلی شي.</string>
+    <string name="wifi_wps_connected">د WLAN نیټ ورک سره کنیکټ شوی %s</string>
+    <string name="wifi_scan_always_turnon_message">"د ښه درستوالي لپاره، %1$s ستاسو موقعیت لټول غواړي، که څه هم تاسو د WLAN سره کنیکټ نه یئ.
+
+سمه ده؟"</string>
+    <string name="wifi_skipped_message">پرته له WLAN د کنیکشن څخه خپل فون برابرول ښایي چې د ډیر لګښت راتللو سبب شي</string>
+    <string name="wifi_setting_frequency_band_title">د WLAN فریکوینسي بینډ</string>
+    <string name="wifi_p2p_settings_title">‏WLAN ډایریکټ</string>
+    <string name="wifi_p2p_cancel_connect_message">د WLAN Direct په کارولو د %1$s سره مه کنیکټ کوﺉ؟</string>
+    <string name="wifi_tether_checkbox_text">سپک WLAN هاټ سپاټ</string>
+    <string name="wifi_tether_configure_ap_text">د WLAN هاټ سپاټ برابر کړﺉ</string>
+    <string name="wifi_tether_configure_subtext">‏%1$s %2$s سپک WLAN هاټ سپاټ</string>
+    <string name="wifi_tether_configure_ssid_default">د WLAN هاټ سپاټ</string>
+    <string name="status_wifi_mac_address">د WLAN MAC ادرس</string>
+    <string name="location_network_based">‏WLAN او موبایل نیټ ورک</string>
+    <string name="location_neighborhood_level">ایپس وتوانوﺉ چې د WLAN او نیټ ورک د موقعیت هغه خدمت وکاروي کوم چې HERE وړاندې کړی.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">‏WLAN چلیږي</string>
+    <string name="battery_desc_wifi">بیټري WLAN استعمال کړې</string>
+    <string name="battery_sugg_wifi">کله چې WLAN نه استعمالوﺉ یا کله چې نیټ ورک دستیاب نه وي، نو آف یې کړﺉ</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">د بیک اپ ایپ ډیټا، WLAN پاس ورډز او بهرني سرورونو ته نور سیټنګونه</string>
+    <string name="backup_erase_dialog_message">د خپل WLAN پاس ورډز، کتابي نښې، نور سیټنګونو او ایپ ډیټا بیک اپ کول دروﺉ، او په بهرني سرورونو کې ټول نقلونه پاکوﺉ؟</string>
+    <string name="wifi_setup_title">د WLAN سیټ اپ</string>
+    <string name="wifi_setup_eap_not_supported">د سیټ اپ په دوران کې تاسو د EAP WLAN کنیکشن نه شئ سازولی. د سیټ اپ نه وروستو، تاسو دا په سیټنګونو > وایرلیس &amp; نیټ ورکس کې کولی شئ.</string>
+    <string name="wifi_setup_description_connected">د جاري ساتلو لپاره نیکسټ ټیپ کړﺉ، یا د مختلف WLAN نیټ ورک سره د کنیکټ کیدو لپاره بیک ټیپ کړﺉ.</string>
+    <string name="data_usage_menu_show_wifi">د WLAN ډیټا استعمال وښایئ</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">که تاسو د پس منظر موبايل ډیټا محدود کړﺉ، ځینې ایپس او خدمتونه به ترهغې کار نه کوي ترڅو چې تاسو د WLAN نیټ ورک سره کنیکټ شوي نه یاست.</string>
+    <string name="data_usage_restrict_background_multiuser">"که تاسو د پس منظر موبایل ډیټا منع کړﺉ، ځینې ایپس او خدمتونه به ترهغې پورې کار نه کوي ترڅو چې تاسو د WLAN نیټ ورک سره کنیکټ شوي نه یئ.
+
+دا سیټنګ په دې فون ټول استعمالوونکي متاثره کوي.س"</string>
+    <string name="data_usage_metered_body">د WLAN هغه نیټ ورکس منتخب کړﺉ کوم چې موبایل هاټ سپاټ وي. کله چې دا په پس منظر کې چلیږي نو ایپس ددې نیټ ورکس د استعمالولو څخه ښایي منع کړی شوې وي او تاسو ښایي مخکې ددې نه چې ایپس دا کنیکشنې د غټ فایلونو د ډاونلوډ کولو لپاره استعمال کړي، خبرتیا ترلاسه کړﺉ.</string>
+    <string name="data_usage_metered_wifi">‏WLAN نیټ ورکس</string>
+    <string name="data_usage_metered_wifi_disabled">د موبایل هاټ سپاټ د منتخب کولو لپاره WLAN آن کړﺉ.</string>
+    <string name="restriction_wifi_config_title">‏WLAN او موبایل</string>
+    <string name="restriction_wifi_config_summary">د WLAN او موبایل په سیټنګونو کې د بدلونونو اجازه ورکړﺉ</string>
+    <string name="data_usage_menu_show_wifi_hide">د WLAN استعمال پټ کړﺉ</string>
+    <string name="data_usage_menu_show_wifi_show">د WLAN ډیټا استعمال وښایئ</string>
+    <string name="mobile_data_switch_summary">د خپل SIMs په کارولو آنلاین شئ کله چې WLAN نه وي</string>
+</resources>

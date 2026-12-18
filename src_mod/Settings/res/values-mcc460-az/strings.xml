@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Simsiz displeyləri tapmaq üçün WLAN-a qoşulun</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN parametrləri</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN yandırılır</string>
+    <string name="wifi_stopping">WLAN söndürülür</string>
+    <string name="wifi_poor_network_detection_summary">Yaxşı internet bağlantısına malik olmayana kimi WLAN şəbəkəsindən istifadə etməyin</string>
+    <string name="wifi_scan_always_available_summary">Hətta WLAN sönülü olsa belə, proqramlara şəbəkələri axtarmaq imkanı ver</string>
+    <string name="wifi_scan_notify_text_location_on">Yerlə bağlı dəqiqliyi təkmilləşdirmək və digər məqsədlər üçün bəzi proqramlar hətta WLAN qeyri-aktiv olduqda belə yaxınlıqdakı şəbəkələri skanlaya bilər. Əgər bunun baş verməsini istəmirsinizsə, Təkmil-ə keçin > Skanlama hər zaman mövcuddur.</string>
+    <string name="wifi_scan_notify_text_location_off">Hətta WLAN qeyri-aktiv olduqda belə, proqramlar yaxınlıqdakı şəbəkələri axtara bilər. Bunun baş verməsini istəmirsinizsə, Təkmilə keçin.</string>
+    <string name="wifi_setting_sleep_policy_title">Yuxulama zamanı WLAN-ı aktiv saxlayın</string>
+    <string name="wifi_suspend_optimizations_summary">WLAN-a qoşulu olduqda batareyaya qənaət edir</string>
+    <string name="wifi_access_points">WLAN şəbəkələri</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">WLAN-a qoşul</string>
+    <string name="wifi_empty_list_wifi_off">Mövcud şəbəkələri görmək üçün WLAN-ı yandırın</string>
+    <string name="wifi_empty_list_wifi_on">WLAN nşəbəkələri axtarılır…</string>
+    <string name="wifi_empty_list_user_restricted">Sizin WLAN şəbəkəsini redaktə etmək icazəniz yoxdur.</string>
+    <string name="wifi_wps_onstart_pbc">Yönləndiricinizdə WLAN Qorunan Quraşdırma düyməsini basın. O, WPS adlandırıla və ya bu simvolu ehtiva edə bilər:</string>
+    <string name="wifi_wps_onstart_pin">WLAN yönləndiricinizdə %1$s PIN-i daxil edin. Quraşdırmanın tamamlanması iki dəqiqə çəkə bilər.</string>
+    <string name="wifi_wps_connected">%s WLAN şəbəkəsinə qoşulub</string>
+    <string name="wifi_scan_always_turnon_message">"Daha yaxşı dəqiqlik üçün %1$s hətta WLAN-a qoşulu olmadıqda belə, yerinizi axtarmaq istəyir.
+
+bu normaldırmı?"</string>
+    <string name="wifi_skipped_message">WLAN bağlantısı olmadan telefonunuzun quraşdırılması nəzərəçarpacaq məlumat tariflərinə gətirib çıxara bilər</string>
+    <string name="wifi_setting_frequency_band_title">WLAN tezlik zolağı</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">WLAN Direct-dən istifadə etməklə %1$s-a qoşulmasın?</string>
+    <string name="wifi_tether_checkbox_text">Portativ WLAN giriş nöqtəsi</string>
+    <string name="wifi_tether_configure_ap_text">WLAN giriş nöqtəsini quraşdır</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s portativ WLAN giriş nöqtəsi</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN giriş nöqtəsi</string>
+    <string name="status_wifi_mac_address">WLAN MAC ünvanı</string>
+    <string name="location_network_based">WLAN və mobil şəbəkə</string>
+    <string name="location_neighborhood_level">Proqramlara WLAN və HERE tərəfindən təqdim olunan şəbəkə təyinetmə xidmətindən istifadə etmək imkanı verin.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN icra olunur</string>
+    <string name="battery_desc_wifi">WLAN tərəfindən istifadə olunan batareya</string>
+    <string name="battery_sugg_wifi">İstifadə etmədikdə və ya şəbəkə mövcud olmadıqda WLAN-ı söndürün</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Proqram verilənləri, WLAN parolları və digər parametrlərin xarici serverlərdə ehtiyat nüsxəsini çıxarın</string>
+    <string name="backup_erase_dialog_message">WLAN parolları, əlfəcinlər, digər parametrlər və proqram verilənlərinin ehtiyat nüsxəsinin çıxarılması dayandırılsın və bütün surətlər xarici serverlərdən təmizlənsin?</string>
+    <string name="wifi_setup_title">WLAN quraşdırması</string>
+    <string name="wifi_setup_eap_not_supported">Quraşdırma zamanı EAP WLAN bağlantısını konfiqurasiya edə bilməzsiniz. Quraşdırmadan sonra siz onu Parametrlər > Simsiz &amp; şəbəkələrdə edə bilərsiniz.</string>
+    <string name="wifi_setup_description_connected">Davam etmək üçün Növbəti və ya başqa WLAN şəbəkəsinə qoşulmaq üçün Geri seçiminə toxunun</string>
+    <string name="data_usage_menu_show_wifi">WLAN verilənlərindən istifadəni göstərin</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Fon şəbəkə məlumatlarını məhdudlaşdırsanız, bəzi proqram və xidmətlər siz WLAN şəbəkəsinə qoşulmayana kimi işləməyəcək.</string>
+    <string name="data_usage_restrict_background_multiuser">"Fon şəbəkə məlumatlarını məhdudlaşdırsanız, siz WLAN şəbəkəsinə qoşulmayana kimi bəzi proqram və xidmətlər işləməyəcəkdir.
+
+Bu parametr bu telefondakı bütün istifadəçilərə təsir edir."</string>
+    <string name="data_usage_metered_body">Mobil giriş nöqtələri olan WLAN şəbəkələrini seçin. Fonda icra olunarkən proqramlar üçün bu şəbəkələrdən istifadə məhdudlaşdırıla bilər və proqramlar böyük faylları yükləmək üçün bu bağlantıdan istifadə etməmişdən əvvəl bildiriş ala bilərsiniz.</string>
+    <string name="data_usage_metered_wifi">WLAN şəbəkələri</string>
+    <string name="data_usage_metered_wifi_disabled">Mobil giriş nöqtəsi seçmək üçün WLAN-ı yandırın.</string>
+    <string name="restriction_wifi_config_title">WLAN və mobil</string>
+    <string name="restriction_wifi_config_summary">WLAN və mobil parametrlərə dəyişikliklər edilməsinə icazə verin</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN istifadəsini gizlət</string>
+    <string name="data_usage_menu_show_wifi_show">WLAN verilənlərindən istifadəni göstərin</string>
+    <string name="mobile_data_switch_summary">WLAN mövcud olmadıqda SİM-lərinizin birindən istifadə etməklə onlayn keçin</string>
+</resources>

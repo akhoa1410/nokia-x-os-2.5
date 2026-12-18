@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">الاتصال بـ WLAN للبحث عن شاشات لاسلكية</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">ضبط WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">تشغيل WLAN</string>
+    <string name="wifi_stopping">إيقاف تشغيل WLAN</string>
+    <string name="wifi_poor_network_detection_summary">لا تستخدم شبكة WLAN ما لم يكن الاتصال بالإنترنت جيدًا</string>
+    <string name="wifi_scan_always_available_summary">السماح للتطبيقات بالبحث عن شبكات، حتى عندما تكون WLAN متوقفة عن التشغيل</string>
+    <string name="wifi_scan_notify_text_location_on">لتحسين دقة الموقع ولأغراض أخرى، قد تبحث بعض التطبيقات عن شبكات مجاورة حتى عندما تكون WLAN متوقفة عن التشغيل. وإذا لم ترغب في حدوث هذا، فانتقل إلى متقدم > البحث متاح دائمًا.</string>
+    <string name="wifi_scan_notify_text_location_off">قد تبحث التطبيقات عن شبكات مجاورة حتى عند إيقاف WLAN. إذا لم تكن ترغب في حدوث هذا، فانتقل إلى متقدم.</string>
+    <string name="wifi_setting_sleep_policy_title">استمرار WLAN قيد التشغيل أثناء السكون</string>
+    <string name="wifi_suspend_optimizations_summary">وفر طاقة البطارية عندما تكون متصلاً بـ WLAN</string>
+    <string name="wifi_access_points">شبكات WLAN</string>
+    <string name="wifi_menu_p2p">‏WLAN Direct</string>
+    <string name="wifi_menu_connect">اتصال بـ WLAN</string>
+    <string name="wifi_empty_list_wifi_off">تشغيل WLAN لعرض الشبكات المتاحة</string>
+    <string name="wifi_empty_list_wifi_on">البحث عن شبكات WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">ليس لديك إذن بتعديل شبكة WLAN.</string>
+    <string name="wifi_wps_onstart_pbc">اضغط على الزر WLAN Protected Setup على الموجه الخاص بك. وقد يطلق عليه اسم WPS أو يحتوي على هذا الرمز:</string>
+    <string name="wifi_wps_onstart_pin">أدخل رمز PIN %1$s على موجه WLAN. قد يستغرق الإعداد حتى دقيقتين ليكتمل.</string>
+    <string name="wifi_wps_connected">متصل بشبكة WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"للحصول على دقة أفضل، يريد %1$s البحث عن موقعك، حتى عند عدم اتصالك بشبكة WLAN.
+
+هل توافق؟"</string>
+    <string name="wifi_skipped_message">سيؤدي إعداد هاتفك دون اتصال WLAN إلى أن تتحمل رسوم بيانات كبيرة</string>
+    <string name="wifi_setting_frequency_band_title">نطاق تردد WLAN</string>
+    <string name="wifi_p2p_settings_title">‏WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">هل تريد عدم الاتصال بـ %1$s باستخدام WLAN Direct؟</string>
+    <string name="wifi_tether_checkbox_text">نقطة اتصال WLAN محمولة</string>
+    <string name="wifi_tether_configure_ap_text">إعداد نقطة اتصال WLAN</string>
+    <string name="wifi_tether_configure_subtext">‏%1$s %2$s نقطة اتصال WLAN محمولة</string>
+    <string name="wifi_tether_configure_ssid_default">نقطة اتصال WLAN</string>
+    <string name="status_wifi_mac_address">عنوان WLAN MAC</string>
+    <string name="location_network_based">‏WLAN وشبكة المحمول</string>
+    <string name="location_neighborhood_level">السماح للتطبيقات باستخدام WLAN وخدمة تحديد مواقع الشبكة المقدمة من قبل HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">‏WLAN قيد التشغيل</string>
+    <string name="battery_desc_wifi">البطارية مستخدمة بواسطة WLAN</string>
+    <string name="battery_sugg_wifi">قم بإيقاف تشغيل WLAN إذا لم تكن تستخدمها أو إذا كانت الشبكة غير متاحة</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">نسخ احتياطي لبيانات التطبيق وكلمات مرور WLAN وإعدادات أخرى إلى الخوادم الخارجية</string>
+    <string name="backup_erase_dialog_message">هل تريد النسخ الاحتياطي لكلمات مرور WLAN والعلامات والإعدادات الأخرى وبيانات التطبيق، وهل تريد مسح جميع النُسخ على الأجهزة الخارجية؟</string>
+    <string name="wifi_setup_title">إعداد WLAN</string>
+    <string name="wifi_setup_eap_not_supported">لا يمكنك تكوين اتصال WLAN لـ EAP أثناء الإعداد. وبعد الإعداد يمكنك إجراء ذلك في الضبط > لاسلكي &amp; الشبكات.</string>
+    <string name="wifi_setup_description_connected">انقر فوق التالي للمتابعة أو رجوع لتتصل بشبكة WLAN مختلفة</string>
+    <string name="data_usage_menu_show_wifi">إظهار بيانات استخدام WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">في حالة تقييد البيانات المحمولة الموجودة بالخلفية، لن تعمل بعض التطبيقات والخدمات ما لم تكن متصلاً بشبكة WLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"في حالة تقييد البيانات المحمولة الجارية في الخلفية، لن تعمل بعض التطبيقات والخدمات ما لم تكن متصلاً بشبكة WLAN.
+
+يؤثر هذا الإعداد على جميع مستخدمي هذا الهاتف."</string>
+    <string name="data_usage_metered_body">اختر شبكات WLAN التي تعتبر نقاط اتصال محمولة. ربما يكون استخدام التطبيقات لهذه الشبكات مقيدًا عند تشغيلها في الخلفية وربما تحصل على إشعار قبل استخدام هذه الاتصالات لتنزيل ملفات كبيرة.</string>
+    <string name="data_usage_metered_wifi">شبكات WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">لاختيار نقطة اتصال محمول، قم بتشغيل WLAN.</string>
+    <string name="restriction_wifi_config_title">‏WLAN والمحمول</string>
+    <string name="restriction_wifi_config_summary">السماح بإجراء تغييرات على WLAN وضبط المحمول</string>
+    <string name="data_usage_menu_show_wifi_hide">إخفاء استخدام WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">إظهار بيانات استخدام WLAN</string>
+    <string name="mobile_data_switch_summary">الاتصال بالإنترنت باستخدام إحدى بطاقات SIM في حالة عدم توفر شبكة WLAN</string>
+</resources>

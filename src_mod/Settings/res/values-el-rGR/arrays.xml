@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>15 δευτερόλεπτα</item>
+        <item>30 δευτερόλεπτα</item>
+        <item>1 λεπτό</item>
+        <item>2 λεπτά</item>
+        <item>5 λεπτά</item>
+        <item>10 λεπτά</item>
+        <item>30 λεπτά</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Αμέσως</item>
+        <item>5 δευτερόλεπτα</item>
+        <item>15 δευτερόλεπτα</item>
+        <item>30 δευτερόλεπτα</item>
+        <item>1 λεπτό</item>
+        <item>2 λεπτά</item>
+        <item>5 λεπτά</item>
+        <item>10 λεπτά</item>
+        <item>30 λεπτά</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Μικρό</item>
+        <item>Κανονικό</item>
+        <item>Μεγάλο</item>
+        <item>Πολύ μεγάλο</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Πολύ αργή</item>
+        <item>Αργή</item>
+        <item>Κανονικό</item>
+        <item>Γρήγορη</item>
+        <item>Πιο γρήγορη</item>
+        <item>Πολύ γρήγορη</item>
+        <item>Αρκετά γρήγορη</item>
+        <item>Εξαιρετικά γρήγορη</item>
+        <item>Η γρηγορότερη δυνατή</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Αναζήτηση</item>
+        <item>Σύνδεση...</item>
+        <item>Σύνδεση...</item>
+        <item>Εύρεση διεύθυνσης IP...</item>
+        <item>Συνδέθηκε</item>
+        <item>Ανεστάλη</item>
+        <item>Αποσύνδεση...</item>
+        <item>Αποσυνδέθηκε</item>
+        <item>Ανεπιτυχής</item>
+        <item>Αποκλεισμένο</item>
+        <item>Κακή σύνδεση</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Αναζήτηση</item>
+        <item>Σύνδεση σε %1$s…</item>
+        <item>Σύνδεση σε %1$s…</item>
+        <item>Εύρεση διεύθυνσης IP από %1$s…</item>
+        <item>Συνδέθηκε σε %1$s</item>
+        <item>Ανεστάλη</item>
+        <item>Αποσύνδεση από %1$s…</item>
+        <item>Αποσυνδέθηκε</item>
+        <item>Ανεπιτυχής</item>
+        <item>Αποκλεισμένο</item>
+        <item>Κακή σύνδεση</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Συνδέθηκε</item>
+        <item>Προσκλήθηκε</item>
+        <item>Ανεπιτυχής</item>
+        <item>Διαθέσιμος</item>
+        <item>Εκτός εμβέλειας</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 λεπτά</item>
+        <item>5 λεπτά</item>
+        <item>1 ώρα</item>
+        <item>Ποτέ</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Κακό</item>
+        <item>Καλό</item>
+        <item>Καλό</item>
+        <item>Εξαιρετικό</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Πάντα</item>
+        <item>Μόνο κατά τη φόρτιση</item>
+        <item>Ποτέ (αυξάνει τη χρήση δεδομένων)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Πάντα</item>
+        <item>Μόνο κατά τη φόρτιση</item>
+        <item>Ποτέ</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Αυτόματη</item>
+        <item>5 GHz μόνο</item>
+        <item>2,4 GHz μόνο</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Χρόνος χρήσης</item>
+        <item>Έναρξη μέτρησης</item>
+        <item>Όνομα εφαρμογής</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Κανένα</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Κανένα</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Στατική</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Κανένα</item>
+        <item>Μη αυτόματα</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Απενεργοποιημένο</item>
+        <item>Ειδοπ</item>
+        <item>Δόνηση</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Κανένα</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP ή CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Ακαθόριστο</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Μνήμη τηλεφώνου</item>
+        <item>Κάρτα μνήμης</item>
+        <item>Να καθορίζεται από το σύστημα</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Επιτρέπ</item>
+        <item>Παραβλεψη</item>
+        <item>Πάντα ερώτηση</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Τοποθεσία</item>
+        <item>Προσωπικό</item>
+        <item>Μηνύματα</item>
+        <item>Τηλέφωνο</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>εύρεση κατά προσέγγιση θέσης</item>
+        <item>ακριβής θέση</item>
+        <item>GPS</item>
+        <item>δόνηση</item>
+        <item>ανάγνωση επαφών</item>
+        <item>επεξεργασία επαφών</item>
+        <item>Ανάγνωση μητρώου κλήσεων</item>
+        <item>Επεξεργασία πρόσφατων κλήσεων</item>
+        <item>ανάγνωση ημερολογίου</item>
+        <item>αλλαγή ημερολογίων και συμβάντων</item>
+        <item>Αναζήτηση δικτύων Wi-Fi</item>
+        <item>ειδοποίηση</item>
+        <item>ανίχνευση κυψέλης</item>
+        <item>κλήση τηλεφώνου</item>
+        <item>ανάγνωση μηνυμάτων κειμένου</item>
+        <item>γραφή μηνυμάτων κειμένου</item>
+        <item>λήψη μηνυμάτων κειμένου</item>
+        <item>λήψη επειγόντων μηνυμάτων</item>
+        <item>λήψη MMS</item>
+        <item>λήψη ωθούμενων μηνυμάτων WAP</item>
+        <item>αποστολή μηνυμάτων κειμένου</item>
+        <item>ανάγνωση ICC SMS</item>
+        <item>σύνταξη ICC SMS</item>
+        <item>επεξεργασία ρυθμίσεων</item>
+        <item>σχεδίαση από πάνω</item>
+        <item>πρόσβαση στις ειδοποιήσεις</item>
+        <item>Κάμερα</item>
+        <item>εγγραφή ήχου</item>
+        <item>αναπαραγωγή ήχου</item>
+        <item>ανάγνωση προχείρου</item>
+        <item>επεξεργασία προχείρου</item>
+        <item>αλλαγή δικτύου Wi-Fi</item>
+        <item>αλλαγή ρυθμίσεων Bluetooth</item>
+        <item>αλλαγή δεδομένων</item>
+        <item>αποστολή MMS</item>
+        <item>ανάγνωση MMS</item>
+        <item>σύνταξη MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Τοποθεσία</item>
+        <item>Τοποθεσία</item>
+        <item>Τοποθεσία</item>
+        <item>Δόνηση</item>
+        <item>Ανάγνωση επαφών</item>
+        <item>Επεξεργασία επαφών</item>
+        <item>Ανάγνωση πρόσφατων κλήσεων</item>
+        <item>Επεξεργασία πρόσφατων κλήσεων</item>
+        <item>Ανάγνωση ημερολογίου</item>
+        <item>Επεξεργασία ημερολογίου</item>
+        <item>Τοποθεσία</item>
+        <item>Αποστολή ειδοποιήσεων</item>
+        <item>Τοποθεσία</item>
+        <item>Κλήση τηλεφώνου</item>
+        <item>Ανάγνωση μηνυμάτων κειμένου</item>
+        <item>Γραφή μηνυμάτων κειμένου</item>
+        <item>Λήψη μηνυμάτων κειμένου</item>
+        <item>Λήψη μηνυμάτων κειμένου</item>
+        <item>Λήψη MMS</item>
+        <item>Λήψη μηνυμάτων κειμένου</item>
+        <item>Αποστολή SMS</item>
+        <item>Ανάγνωση μηνυμάτων κειμένου</item>
+        <item>Γραφή μηνυμάτων κειμένου</item>
+        <item>Επεξεργασία ρυθμίσεων</item>
+        <item>Σχεδίαση από πάνω</item>
+        <item>Πρόσβαση σε ειδοποιήσεις</item>
+        <item>Κάμερα</item>
+        <item>Εγγραφή ήχου</item>
+        <item>Αναπαραγωγή ήχου</item>
+        <item>Ανάγνωση προχείρου</item>
+        <item>Επεξεργασία προχείρου</item>
+        <item>Αλλαγή Wi-Fi</item>
+        <item>Αλλαγή Bluetooth</item>
+        <item>Αλλαγή δεδομένων</item>
+        <item>Αποστολή MMS</item>
+        <item>Ανάγνωση MMS</item>
+        <item>Νέο MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Μικρό</item>
+        <item>Μεσαίο</item>
+        <item>Διαρκείς</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Ποτέ</item>
+        <item>Μόνο για περιεχόμενο DRM</item>
+        <item>Πάντα</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Ποτέ χρήση ελέγχου HDCP</item>
+        <item>Χρήση ελέγχου HDCP μόνο για περιεχόμενο DRM</item>
+        <item>Πάντα χρήση ελέγχου HDCP</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Χωρίς κινούμενο σχέδιο</item>
+        <item>Κλίμακα κινουμένου σχεδίου .5x</item>
+        <item>Κλίμακα κινουμένου σχεδίου 1x</item>
+        <item>Κλίμακα κινουμένου σχεδίου 1.5x</item>
+        <item>Κλίμακα κινουμένου σχεδίου 2x</item>
+        <item>Κλίμακα κινουμένου σχεδίου 5x</item>
+        <item>Κλίμακα κινουμένου σχεδίου 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Χωρίς κινούμενο σχέδιο</item>
+        <item>Κλίμακα κινουμένου σχεδίου .5x</item>
+        <item>Κλίμακα κινουμένου σχεδίου 1x</item>
+        <item>Κλίμακα κινουμένου σχεδίου 1.5x</item>
+        <item>Κλίμακα κινουμένου σχεδίου 2x</item>
+        <item>Κλίμακα κινουμένου σχεδίου 5x</item>
+        <item>Κλίμακα κινουμένου σχεδίου 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Χωρίς κινούμενο σχέδιο</item>
+        <item>Κλίμακα κινουμένου σχεδίου .5x</item>
+        <item>Κλίμακα κινουμένου σχεδίου 1x</item>
+        <item>Κλίμακα κινουμένου σχεδίου 1.5x</item>
+        <item>Κλίμακα κινουμένου σχεδίου 2x</item>
+        <item>Κλίμακα κινουμένου σχεδίου 5x</item>
+        <item>Κλίμακα κινουμένου σχεδίου 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Κανένα</item>
+        <item>720 x 480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920 x 1080 xhdpi</item>
+        <item>1280x720 tvdpi και 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Κανένα</item>
+        <item>Logcat</item>
+        <item>Systrace (Γραφικά)</item>
+        <item>Κλήση στοίβας σε glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Απενεργοποιημένο</item>
+        <item>Σχεδίαση περιοχής μη ορθογώνιου κλιπ με μπλε</item>
+        <item>Επισήμανση ελεγμένων εντολών σχεδίασης με πράσινο χρώμα</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Απενεργοποιημένο</item>
+        <item>Εμφάνιση ως ραβδόγραμμα</item>
+        <item>Εμφάνιση ως ιστόγραμμα</item>
+        <item>Εκτέλεση dumpsys gfxinfo σε adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Κανονικό</item>
+        <item>Κανένα</item>
+        <item>Το πολύ 1 διεργασία</item>
+        <item>Το πολύ 2 διεργασίες</item>
+        <item>Το πολύ 3 διεργασίες</item>
+        <item>Το πολύ 4 διεργασίες</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>VPN L2TP/IPSec με ήδη κοινόχρηστα κλειδιά</item>
+        <item>VPN L2TP/IPSec με πιστοποιητικά</item>
+        <item>VPN IPSec με ήδη κοινόχρηστα κλειδιά και έλεγχο ταυτότητας Xauth</item>
+        <item>VPN IPSec με πιστοποιητικά και έλεγχο ταυτότητας Xauth</item>
+        <item>VPN IPSec με πιστοποιητικά και υβριδικό έλεγχο ταυτότητας</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Αποσυνδέθηκε</item>
+        <item>Άνοιγμα VPN...</item>
+        <item>Σύνδεση...</item>
+        <item>Συνδέθηκε</item>
+        <item>Χρονικό όριο</item>
+        <item>Ανεπιτυχής</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Ερώτηση</item>
+        <item>Ποτέ</item>
+        <item>Πάντα</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 δευτερόλεπτα</item>
+        <item>1 λεπτό</item>
+        <item>5 λεπτά</item>
+        <item>15 λεπτά</item>
+        <item>1 ώρα</item>
+        <item>2 ώρες</item>
+        <item>Πάντα ενεργή</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>3G μόνο</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Απενεργοποιημένο</item>
+        <item>Εγχώριες μόνο</item>
+        <item>Διεθνείς</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

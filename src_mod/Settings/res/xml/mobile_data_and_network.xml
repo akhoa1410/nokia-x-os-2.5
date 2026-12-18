@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/mobiledata_network_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:settings="http://schemas.android.com/apk/res/com.android.settings">
+    <com.android.settings.multisimsettings.WrappingMultiSwitchPreference android:persistent="false" android:title="@string/flight_mode_title" android:key="toggle_airplane" android:disableDependentsState="true" />
+    <com.android.settings.multisimsettings.WrappingMultiSwitchPreference android:title="@string/data_usage_enable_mobile" android:key="mobile_data_key" />
+    <Preference android:persistent="false" android:selectable="false" android:key="mobile_data_summary_key" android:summary="@string/mobile_data_switch_summary" />
+    <PreferenceCategory android:persistent="false" android:title="@string/sim_specifics_title" android:key="sim_specifics_key">
+        <Preference android:persistent="false" android:selectable="false" android:key="mobile_data_select_sim_summary_key" android:summary="@string/mobile_data_select_sim_summary" />
+        <com.android.settings.multisimsettings.MultiSimSwitchPreference android:persistent="false" android:layout="@layout/custom_switch" android:title="switcher" android:key="choose_sim_key" />
+        <ListPreference android:persistent="false" android:entries="@array/network_mode_entries" android:title="@string/sim1_networks_mode_title" android:key="sim1_button_network_mode_key" android:entryValues="@array/network_mode_values" />
+        <ListPreference android:persistent="false" android:entries="@array/network_mode_entries" android:title="@string/sim2_networks_mode_title" android:key="sim2_button_network_mode_key" android:entryValues="@array/network_mode_values" />
+        <Preference android:persistent="false" android:title="@string/sim1_networks_selection_title" android:key="sim1_button_carrier_sel_key" android:summary="@string/networks_selection_summary">
+            <intent android:targetPackage="com.android.phone" android:action="android.intent.action.MAIN" android:targetClass="com.android.phone.NetworkSetting">
+                <extra android:name="subscription" android:value="0" />
+            </intent>
+        </Preference>
+        <Preference android:persistent="false" android:title="@string/sim2_networks_selection_title" android:key="sim2_button_carrier_sel_key" android:summary="@string/networks_selection_summary">
+            <intent android:targetPackage="com.android.phone" android:action="android.intent.action.MAIN" android:targetClass="com.android.phone.NetworkSetting">
+                <extra android:name="subscription" android:value="1" />
+            </intent>
+        </Preference>
+        <Preference android:persistent="false" android:title="@string/sim1_sim_plan" android:key="sim1_sim_plan_key" android:summary="@string/none">
+            <intent android:targetPackage="com.nokia.autoapnselector" android:action="android.intent.action.MAIN" android:targetClass="com.nokia.autoapnselector.SimPlanSelectionActivity">
+                <extra android:name="simSlot" android:value="0" />
+            </intent>
+        </Preference>
+        <Preference android:persistent="false" android:title="@string/sim2_sim_plan" android:key="sim2_sim_plan_key" android:summary="@string/none">
+            <intent android:targetPackage="com.nokia.autoapnselector" android:action="android.intent.action.MAIN" android:targetClass="com.nokia.autoapnselector.SimPlanSelectionActivity">
+                <extra android:name="simSlot" android:value="1" />
+            </intent>
+        </Preference>
+        <Preference android:persistent="false" android:title="@string/sim1_apn_settings_title" android:key="sim1_button_apn_key">
+            <intent android:targetPackage="com.android.settings" android:action="android.intent.action.MAIN" android:targetClass="com.android.settings.ApnSettings">
+                <extra android:name="subscription" android:value="0" />
+            </intent>
+        </Preference>
+        <Preference android:persistent="false" android:title="@string/sim2_apn_settings_title" android:key="sim2_button_apn_key">
+            <intent android:targetPackage="com.android.settings" android:action="android.intent.action.MAIN" android:targetClass="com.android.settings.ApnSettings">
+                <extra android:name="subscription" android:value="1" />
+            </intent>
+        </Preference>
+    </PreferenceCategory>
+    <PreferenceCategory android:persistent="false" android:title="@string/advanced_category_title" android:key="advanced_ss_category_key">
+        <com.android.settings.multisimsettings.WrappingMultiSwitchPreference android:title="@string/data_roaming_title" android:key="button_roaming_key" android:summary="@string/data_roaming_summary" />
+        <ListPreference android:persistent="false" android:entries="@array/roaming_mode_entries" android:title="@string/data_roaming_title" android:key="button_roaming_mode_key" android:entryValues="@array/roaming_mode_values" />
+        <ListPreference android:persistent="false" android:entries="@array/network_mode_entries" android:title="@string/sim_networks_mode_title" android:key="button_network_mode_key" android:entryValues="@array/network_mode_values" />
+        <Preference android:persistent="false" android:title="@string/networks" android:key="button_carrier_sel_key" android:summary="@string/networks_selection_summary">
+            <intent android:targetPackage="com.android.phone" android:action="android.intent.action.MAIN" android:targetClass="com.android.phone.NetworkSetting" />
+        </Preference>
+        <Preference android:persistent="false" android:title="@string/sim_plan" android:key="sim_plan_key" android:summary="@string/none">
+            <intent android:targetPackage="com.nokia.autoapnselector" android:action="android.intent.action.MAIN" android:targetClass="com.nokia.autoapnselector.SimPlanSelectionActivity" />
+        </Preference>
+        <Preference android:persistent="false" android:title="@string/apn_settings" android:key="button_apn_key">
+            <intent android:targetPackage="com.android.settings" android:action="android.intent.action.MAIN" android:targetClass="com.android.settings.ApnSettings">
+                <extra android:name="subscription" android:value="0" />
+            </intent>
+        </Preference>
+        <Preference android:title="@string/mobile_hotspot">
+            <intent android:targetPackage="com.android.settings" android:action="android.intent.action.MAIN" android:targetClass="com.android.settings.TetherSettings" />
+        </Preference>
+        <Preference android:title="@string/vpn_settings_title">
+            <intent android:targetPackage="com.android.settings" android:action="android.intent.action.MAIN" android:targetClass="com.android.settings.Settings$VpnSettingsActivity" />
+        </Preference>
+        <Preference android:title="@string/configuration_message">
+            <intent android:targetPackage="com.nokia.configurationclient" android:action="android.intent.action.MAIN" android:targetClass="com.nokia.configurationclient.ConfigurationMessageActivity" />
+        </Preference>
+    </PreferenceCategory>
+    <PreferenceCategory android:persistent="false" android:title="@string/advanced_category_title" android:key="advanced_ds_category_key">
+        <com.android.settings.multisimsettings.WrappingMultiSwitchPreference android:title="@string/data_roaming_title" android:key="button_roaming_key" android:summary="@string/data_roaming_summary" />
+        <ListPreference android:persistent="false" android:entries="@array/roaming_mode_entries" android:title="@string/data_roaming_title" android:key="button_roaming_mode_key" android:entryValues="@array/roaming_mode_values" />
+        <Preference android:title="@string/mobile_hotspot">
+            <intent android:targetPackage="com.android.settings" android:action="android.intent.action.MAIN" android:targetClass="com.android.settings.Settings$TetherSettingsActivity" />
+        </Preference>
+        <Preference android:title="@string/vpn_settings_title">
+            <intent android:targetPackage="com.android.settings" android:action="android.intent.action.MAIN" android:targetClass="com.android.settings.Settings$VpnSettingsActivity" />
+        </Preference>
+        <Preference android:title="@string/configuration_message">
+            <intent android:targetPackage="com.nokia.configurationclient" android:action="android.intent.action.MAIN" android:targetClass="com.nokia.configurationclient.ConfigurationMessageActivity" />
+        </Preference>
+    </PreferenceCategory>
+    <com.android.settings.multisimsettings.WrappingMultiSwitchPreference android:persistent="false" android:title="@string/data_usage_reminder_title" android:key="data_usage_reminder" />
+    <PreferenceCategory android:layout="@layout/preference_text_link" android:key="skip_mobile_preference" />
+</PreferenceScreen>

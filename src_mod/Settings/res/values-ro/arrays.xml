@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="timezone_filters">
+        <item>America</item>
+        <item>Europa</item>
+        <item>Africa</item>
+        <item>Asia</item>
+        <item>Australia</item>
+        <item>Pacific</item>
+        <item>Toate</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 secunde</item>
+        <item>30 secunde</item>
+        <item>1 minut</item>
+        <item>2 minute</item>
+        <item>5 minute</item>
+        <item>10 minute</item>
+        <item>30 minute</item>
+    </string-array>
+    <string-array name="dream_timeout_entries">
+        <item>Niciodată</item>
+        <item>15 secunde</item>
+        <item>30 de secunde</item>
+        <item>1 minut</item>
+        <item>2 minute</item>
+        <item>5 minute</item>
+        <item>10 minute</item>
+        <item>30 de minute</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Imediat</item>
+        <item>5 secunde</item>
+        <item>15 secunde</item>
+        <item>30 secunde</item>
+        <item>1 minut</item>
+        <item>2 minute</item>
+        <item>5 minute</item>
+        <item>10 minute</item>
+        <item>30 minute</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Mic</item>
+        <item>Normală</item>
+        <item>Mare</item>
+        <item>Foarte mare</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Foarte lent</item>
+        <item>Lent</item>
+        <item>Normală</item>
+        <item>Rapid</item>
+        <item>Mai rapid</item>
+        <item>Foarte rapid</item>
+        <item>Repede</item>
+        <item>Foarte repede</item>
+        <item>Cel mai rapid</item>
+    </string-array>
+    <string-array name="tts_pitch_entries">
+        <item>Foarte scăzut</item>
+        <item>Redusă</item>
+        <item>Normală</item>
+        <item>Ridicată</item>
+        <item>Foarte ridicat</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Căutare</item>
+        <item>Conectare</item>
+        <item>Conectare</item>
+        <item>Găsire adresă IP</item>
+        <item>Conectat</item>
+        <item>Suspendat</item>
+        <item>Deconectare</item>
+        <item>Deconectat</item>
+        <item>Nereuşit</item>
+        <item>Blocat</item>
+        <item>Conexiune slabă</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Căutare</item>
+        <item>Conectare la %1$s…</item>
+        <item>Conectare la %1$s…</item>
+        <item>Găsire adresă IP de la %1$s…</item>
+        <item>Conectat la %1$s</item>
+        <item>Suspendat</item>
+        <item>Deconectare de la %1$s…</item>
+        <item>Deconectat</item>
+        <item>Nereuşit</item>
+        <item>Blocat</item>
+        <item>Conexiune slabă</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_wps_setup">
+        <item>Buton WPS</item>
+        <item>Codul PIN de la disp. pereche</item>
+        <item>PIN de la ac. disp.</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Conectat</item>
+        <item>Invitat</item>
+        <item>Nereuşit</item>
+        <item>Disponibil</item>
+        <item>Peste limită</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 minute</item>
+        <item>5 minute</item>
+        <item>1 oră</item>
+        <item>Niciodată</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Slab</item>
+        <item>Suficient</item>
+        <item>Bună</item>
+        <item>Excelentă</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Mereu</item>
+        <item>Doar la încărcare</item>
+        <item>Niciodată (creşte utilizarea datelor)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Mereu</item>
+        <item>Doar la încărcare</item>
+        <item>Niciodată</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Auto</item>
+        <item>Doar 5 GHz</item>
+        <item>Doar 2,4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Timp utilizare</item>
+        <item>Contor lansare</item>
+        <item>Nume aplicaţie</item>
+    </string-array>
+    <string-array name="wifi_eap_entries">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Fără</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Fără</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Static</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Fără</item>
+        <item>Manual</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Opr</item>
+        <item>Alertă</item>
+        <item>Vibraţii</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Fără</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP/CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Nespecificat</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>Niciuna</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Memorie telefon</item>
+        <item>Cartelă memorie</item>
+        <item>Lăsaţi sistemul să decidă</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Permisă</item>
+        <item>Ignorat</item>
+        <item>Întreabă</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Locaţie</item>
+        <item>Personal</item>
+        <item>Mesagerie</item>
+        <item>Telefon</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>găsire locaţie aproximativă</item>
+        <item>locaţie exactă</item>
+        <item>GPS</item>
+        <item>vibraţii</item>
+        <item>citire contacte</item>
+        <item>editare contacte</item>
+        <item>Jurnal apel</item>
+        <item>Editare apeluri</item>
+        <item>citire agendă</item>
+        <item>schimbare agende şi evenimente</item>
+        <item>Căutare reţele Wi-Fi</item>
+        <item>notificare</item>
+        <item>scanare celular</item>
+        <item>apelare telefon</item>
+        <item>citire mesaje text</item>
+        <item>scriere mesaje text</item>
+        <item>primire mesaje text</item>
+        <item>primire mesaje urgenţă</item>
+        <item>primire MMS</item>
+        <item>primire push WAP</item>
+        <item>expediere mesaje text</item>
+        <item>citire ICC SMS</item>
+        <item>scriere ICC SMS</item>
+        <item>editare setări</item>
+        <item>desenare peste</item>
+        <item>accesare notificări</item>
+        <item>Cameră foto-video</item>
+        <item>înregistrare audio</item>
+        <item>redare audio</item>
+        <item>citire clipboard</item>
+        <item>editare clipboard</item>
+        <item>schimbare reţele Wi-Fi</item>
+        <item>schimbare setări Bluetooth</item>
+        <item>modificare date</item>
+        <item>expediere MMS</item>
+        <item>citire MMS</item>
+        <item>scriere MMS</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Locaţie</item>
+        <item>Locaţie</item>
+        <item>Locaţie</item>
+        <item>Vibraţii</item>
+        <item>Citire contacte</item>
+        <item>Edit contacte</item>
+        <item>Citire apeluri</item>
+        <item>Editare apeluri</item>
+        <item>Citire agendă</item>
+        <item>Editare agendă</item>
+        <item>Locaţie</item>
+        <item>Expediere notificări</item>
+        <item>Locaţie</item>
+        <item>Apelare telefon</item>
+        <item>Citire mesaje text</item>
+        <item>Scriere mesaje text</item>
+        <item>Primire mesaje text</item>
+        <item>Primire mesaje text</item>
+        <item>Primire MMS</item>
+        <item>Primire mesaje text</item>
+        <item>Expediere SMS</item>
+        <item>Citire mesaje text</item>
+        <item>Scriere mesaje text</item>
+        <item>Editare setări</item>
+        <item>Desen peste</item>
+        <item>Accesare notificări</item>
+        <item>Cameră foto-video</item>
+        <item>Înregistrarea audio</item>
+        <item>Redare audio</item>
+        <item>Citire clipboard</item>
+        <item>Editare clipboard</item>
+        <item>Modificare Wi-Fi</item>
+        <item>Schimb Bluetooth</item>
+        <item>Modificare date</item>
+        <item>Expediere MMS</item>
+        <item>Citire MMS</item>
+        <item>Creare MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Scurt</item>
+        <item>Mediu</item>
+        <item>Lung</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Niciodată</item>
+        <item>Doar pentru conţinut DRM</item>
+        <item>Mereu</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Nu se utilizează verificarea HDCP</item>
+        <item>Utilizare verificare HDCP doar pentru conţinut DRM</item>
+        <item>Se utilizează mereu verificarea HDCP</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Animaţia este oprită</item>
+        <item>Scară animaţie 0,5x</item>
+        <item>Scară animaţie 1x</item>
+        <item>Scară animaţie 1,5x</item>
+        <item>Scară animaţie 2x</item>
+        <item>Scară animaţie 5x</item>
+        <item>Scară animaţie 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Animaţia este oprită</item>
+        <item>Scară animaţie 0,5x</item>
+        <item>Scară animaţie 1x</item>
+        <item>Scară animaţie 1,5x</item>
+        <item>Scară animaţie 2x</item>
+        <item>Scară animaţie 5x</item>
+        <item>Scară animaţie 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Animaţia este oprită</item>
+        <item>Scară animaţie 0,5x</item>
+        <item>Scară animaţie 1x</item>
+        <item>Scară animaţie 1,5x</item>
+        <item>Scară animaţie 2x</item>
+        <item>Scară animaţie 5x</item>
+        <item>Scară animaţie 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Fără</item>
+        <item>720x480 mdpi</item>
+        <item>1.280x720 tvdpi</item>
+        <item>1920x1080xhdpi</item>
+        <item>1280x720 tvdpi şi 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Fără</item>
+        <item>Logcat</item>
+        <item>Systrace (grafică)</item>
+        <item>Acumulare apelare glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Opr</item>
+        <item>Desen o selecţie albastră nerectang</item>
+        <item>Evidenţiere comenzi desen testate în verde</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Opr</item>
+        <item>Afişare ca grafic de bare</item>
+        <item>Afişare ca grafic de linii</item>
+        <item>Rulare dumpsys gfxinfo în adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Standard</item>
+        <item>Fără</item>
+        <item>Maximum 1 proces</item>
+        <item>Maximum 2 procese</item>
+        <item>Maxim 3 procese</item>
+        <item>Maximum 4 procese</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>RVP PPTP</item>
+        <item>RVP L2TP/IPSec cu chei prepartajate</item>
+        <item>RVP L2TP/IPSec cu certificate</item>
+        <item>IPSec RVP cu chei prepartajate şi autentificare Xauth</item>
+        <item>IPSec RVP cu certificate şi autentificare Xauth</item>
+        <item>IPSec RVP cu certificate şi autentificare hibridă</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Deconectat</item>
+        <item>Deschidere RVP</item>
+        <item>Conectare</item>
+        <item>Conectat</item>
+        <item>Expirare</item>
+        <item>Nereuşit</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Întrebaţi</item>
+        <item>Niciodată</item>
+        <item>Mereu</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 secunde</item>
+        <item>1 minut</item>
+        <item>5 minute</item>
+        <item>15 minute</item>
+        <item>1 oră</item>
+        <item>2 ore</item>
+        <item>Mereu activă</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Numai 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Opr</item>
+        <item>Doar naţional</item>
+        <item>Internaţional</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

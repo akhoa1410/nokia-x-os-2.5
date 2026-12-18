@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Зараз вы ў %1$d кроках ад таго, каб стаць распрацоўшчыкам</item>
+        <item quantity="one">Вы ў %1$d кроках ад таго, каб стаць распрацоўшчыкам</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Ваш пароль павінен змяшчаць, па меншай меры, %d літар</item>
+        <item quantity="one">Ваш пароль павінен змяшчаць, па меншай меры, 1 літару</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Ваш пароль павінен змяшчаць, па меншай меры, %d літар у ніжнім рэгістры</item>
+        <item quantity="one">Ваш пароль павінен змяшчаць, па меншай меры, 1 літару ў ніжнім рэгістры</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Ваш пароль павінен змяшчаць, па меншай меры, %d вялікіх літар</item>
+        <item quantity="one">Ваш пароль павінен змяшчаць, па меншай меры, 1 вялікую літару</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Ваш пароль павінен змяшчаць, па меншай меры, %d лічбаў</item>
+        <item quantity="one">Ваш пароль павінен змяшчаць, па меншай меры, 1 лічбу</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Ваш пароль павінен змяшчаць, па меншай меры, %d асобых сімвалаў</item>
+        <item quantity="one">Ваш пароль павінен змяшчаць, па меншай меры, 1 асобы сімвал</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">"Ваш пароль павінен змяшчаць, па меншай меры, %d сімвалаў, якія не з'яўляюцца літарамі"</item>
+        <item quantity="one">У паролі нельга мець усе літары</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d прыкладанняў могуць чытаць абвяшчэнні</item>
+        <item quantity="one">Прыкладанне %d можа чытаць абвяшчэнні</item>
+    </plurals>
+</resources>

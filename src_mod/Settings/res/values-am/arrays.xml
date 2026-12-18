@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="timezone_filters">
+        <item>አሜሪካ</item>
+        <item>አውሮፓ</item>
+        <item>አፍሪካ</item>
+        <item>እስያ</item>
+        <item>አውስትራሊያ</item>
+        <item>ፓስፊክ</item>
+        <item>ሁሉም</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 ሰከንድ</item>
+        <item>30 ሰከንድ</item>
+        <item>1 ደቂቃ</item>
+        <item>2 ደቂቃ</item>
+        <item>5 ደቂቃ</item>
+        <item>10 ደቂቃ</item>
+        <item>30 ደቂቃ</item>
+    </string-array>
+    <string-array name="dream_timeout_entries">
+        <item>በፍፁም</item>
+        <item>15 ሰከንዶች</item>
+        <item>30 ሰከንዶች</item>
+        <item>1 ደቂቃ</item>
+        <item>2 ደቂቃዎች</item>
+        <item>5 ደቂቃዎች</item>
+        <item>10 ደቂቃዎች</item>
+        <item>30 ደቂቃዎች</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>ወዲውኑ</item>
+        <item>5 ሰከንድ</item>
+        <item>15 ሰከንድ</item>
+        <item>30 ሰከንድ</item>
+        <item>1 ደቂቃ</item>
+        <item>2 ደቂቃ</item>
+        <item>5 ደቂቃ</item>
+        <item>10 ደቂቃ</item>
+        <item>30 ደቂቃ</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>ትንሽ</item>
+        <item>መደበኛ</item>
+        <item>ትልቅ</item>
+        <item>በጣም ትልቅ</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>በጣም ዝግ ያለ</item>
+        <item>ዝግ ያለ</item>
+        <item>መደበኛ</item>
+        <item>ፈጣን</item>
+        <item>ፈጠን ያለ</item>
+        <item>በጣም ፈጣን</item>
+        <item>ፈጣን</item>
+        <item>በጣም ፈጣን</item>
+        <item>በጣም ፈጣን</item>
+    </string-array>
+    <string-array name="tts_pitch_entries">
+        <item>በጣም ዝቅተኛ</item>
+        <item>ዝቅ ያለ</item>
+        <item>መደበኛ</item>
+        <item>ከፍ ያለ</item>
+        <item>በጣም ከፍተኛ</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>እየተፈለገ ነው</item>
+        <item>እየተገናኘ ነው</item>
+        <item>በመለያ እየገባ ነው</item>
+        <item>የIP አድራሻ ፍለጋ</item>
+        <item>ተገናኝቷል</item>
+        <item>ተከልክሏል</item>
+        <item>ግንኙነቱ እየተቋረጠ ነው</item>
+        <item>ከግንኙ. ውጪ</item>
+        <item>አልተሳካም</item>
+        <item>ታግዷል</item>
+        <item>ደካማ ግንኙነት</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>እየተፈለገ ነው</item>
+        <item>ከ%1$s… ጋር እየተገናኘ ነው</item>
+        <item>ወደ %1$s… እየገባ ነው</item>
+        <item>ከ%1$sየIP አድራሻ ለማግኘት እየተሞከረ ነው…</item>
+        <item>ከ %1$s ጋር ተገናኝቷል</item>
+        <item>ተከልክሏል</item>
+        <item>ከ%1$s… ጋር ያለው ግንኙነት እየተቋረጠ ነው</item>
+        <item>ከግንኙ. ውጪ</item>
+        <item>አልተሳካም</item>
+        <item>ታግዷል</item>
+        <item>ደካማ ግንኙነት</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_wps_setup">
+        <item>አዝራር ተጫን</item>
+        <item>ፒን ከአቻ መሣሪያ</item>
+        <item>ከዚህ መሣሪያ ፒን</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>ተገናኝቷል</item>
+        <item>ተጋብዟል</item>
+        <item>አልተሳካም</item>
+        <item>ይገኛሉ</item>
+        <item>ከአገልግሎት መስጫ ክልል ውጭ</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 ደቂቃ</item>
+        <item>5 ደቂቃ</item>
+        <item>1 ሰዓት</item>
+        <item>በፍጹም</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>ደካማ</item>
+        <item>ሚዛናዊ</item>
+        <item>ጥሩ</item>
+        <item>በጣም ግሩም</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>ሁልጊዜ</item>
+        <item>ባትሪ ሲሞላ ብቻ</item>
+        <item>በፍጹም (የውህብ አጠቃቀምን ይጨምረዋል)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>ሁልጊዜ</item>
+        <item>ባትሪ ሲሞላ ብቻ</item>
+        <item>በፍጹም</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>ራስ-መር</item>
+        <item>5 GHz ብቻ</item>
+        <item>2.4 GHz ብቻ</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>የአጠቃቀም ጊዜ</item>
+        <item>የማስጀመር ቆጠራ</item>
+        <item>የአፕሊ ስም</item>
+    </string-array>
+    <string-array name="wifi_eap_entries">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>የለም</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>የለም</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>ስታቲክ</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>የለም</item>
+        <item>ሰው-መር</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>ጠፍቷል</item>
+        <item>ማንቂዎች</item>
+        <item>ንዝረት</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>የለም</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP ወይም CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>ተለይቶ ያልተገለጸ</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>ምንም</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>የስልክ ማኅደረ ትውስታ</item>
+        <item>ማኅደረ ትውስታ ካርድ</item>
+        <item>ሲስተሙ ይወስን</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>ተፈቅዷል</item>
+        <item>ተትቷል</item>
+        <item>ሁልጊዜ ይጠየቅ</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>ቦታ</item>
+        <item>የግል</item>
+        <item>መልእክት መላላኪያ</item>
+        <item>ስልክ</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>የቦታ አቅራቢያዎን ይፈልጉ</item>
+        <item>ትክክለኛ ቦታ</item>
+        <item>GPS</item>
+        <item>ንዝረት</item>
+        <item>አድሻራዎች አንብብ</item>
+        <item>አድራሻዎች ይስተካከሉ</item>
+        <item>የጥሪ ዝርዝሩን ማስነበብ</item>
+        <item>የቅርብ ጥሪዎችን ያስተካክሉ</item>
+        <item>ቀን መቁጠሪያ ማንበብ</item>
+        <item>ቀን መቁጠሪያዎችን እና ክንውኖችን ለውጥ</item>
+        <item>የWi-Fi ኔትወርኮች ፍለጋ</item>
+        <item>ማሳወቂያ</item>
+        <item>የስልክ ስካን</item>
+        <item>የጥሪ ስልክ</item>
+        <item>የጽሑፍ መልእክቶች አንብብ</item>
+        <item>የጽሑፍ መልእክት ጻፍ</item>
+        <item>የጽሑፍ መልእክቶች ተቀበል</item>
+        <item>የአደጋ ጊዜ መልእክቶችን መቀበል</item>
+        <item>MMS ተቀበል</item>
+        <item>የWAP ፑሽ መቀበል</item>
+        <item>የጽሑፍ መልእክት ላክ</item>
+        <item>ICC SMS አንብብ</item>
+        <item>ICC SMS ጻፍ</item>
+        <item>መቼቶችን አስተካክል</item>
+        <item>ላይ ይውጣ</item>
+        <item>የተጠቃሚነት ማሳወቂያዎች</item>
+        <item>ካሜራ</item>
+        <item>ድምጽ ቅዳ</item>
+        <item>ድምጹን አጫውት</item>
+        <item>ክሊፕቦርዱን አንብብ</item>
+        <item>ክሊፕቦርድ ይስተካከል</item>
+        <item>የWi-Fi ኔትወርኮችን መለወጥ</item>
+        <item>የBluetooth መቼቶችን ለውጥ</item>
+        <item>የውህብ ለውጥ</item>
+        <item>MMS ላክ</item>
+        <item>MMS ማንበብ</item>
+        <item>MMS ጻፍ</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>ቦታ</item>
+        <item>ቦታ</item>
+        <item>ቦታ</item>
+        <item>ንዝረት</item>
+        <item>አድራሻዎችን አንብብ</item>
+        <item>አድራሻዎችን አስተካክል</item>
+        <item>የቅርብ ጥሪዎችን አንብብ</item>
+        <item>የቅርብ ጥሪዎችን ያስተካክሉ</item>
+        <item>ቀን መቁጠሪያ አንብብ</item>
+        <item>ቀን መቁጠሪያ አስተካክል</item>
+        <item>ቦታ</item>
+        <item>ማሳወቂያዎችን ላክ</item>
+        <item>ቦታ</item>
+        <item>ወደ ስልክ ደውል</item>
+        <item>የጽሑፍ መልእክቶችን አንብብ</item>
+        <item>የጽሑፍ መልእክቶችን ጻፍ</item>
+        <item>የጽሑፍ መልእክቶችን መቀበል</item>
+        <item>የጽሑፍ መልእክቶችን መቀበል</item>
+        <item>MMS ተቀበል</item>
+        <item>የጽሑፍ መልእክቶችን መቀበል</item>
+        <item>SMS ላክ</item>
+        <item>የጽሑፍ መልእክቶችን አንብብ</item>
+        <item>የጽሑፍ መልእክቶችን ጻፍ</item>
+        <item>መቼቶችን አስተካክል</item>
+        <item>በላዩ ሳል</item>
+        <item>ማሳወቂያዎችን ይጠቀሙ</item>
+        <item>ካሜራ</item>
+        <item>ድምጽ መቅዳት</item>
+        <item>ድምጽ አጫውት</item>
+        <item>የክሊፖርድ ንባብ</item>
+        <item>ክሊፖርድ ማስተካከል</item>
+        <item>የWi-Fi ለውጥ</item>
+        <item>የBluetooth ለውጥ</item>
+        <item>የውህብ ለውጥ</item>
+        <item>MMS ላክ</item>
+        <item>MMS አንብብ</item>
+        <item>MMS አዘጋጅ</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>አጭር</item>
+        <item>መካከለኛ</item>
+        <item>ረጅም</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>በፍጹም</item>
+        <item>ለDRM ኮንቴንት ብቻ</item>
+        <item>ሁልጊዜ</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>የHDCP ማረጋገጫ ፈጽሞ አይጠቀሙ</item>
+        <item>የDRM ኮንቴንት ብቻ ለማረጋገጥ HDCP ይጠቀሙ</item>
+        <item>ሁልጊዜ የHDCP ማረጋገጫ ተጠቀም</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>ተንቀሳቃሽ ምስል ማጥፋት</item>
+        <item>የተንቀሳቃሽ ምስል ሚዛን .5x</item>
+        <item>የተንቀሳቃሽ ምስል ሚዛን 1x</item>
+        <item>የተንቀሳቃሽ ምስል ሚዛን 1.5x</item>
+        <item>የተንቀሳቃሽ ምስል ሚዛን 2x</item>
+        <item>የተንቀሳቃሽ ምስል ሚዛን 5x</item>
+        <item>የተንቀሳቃሽ ምስል ሚዛን 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>ተንቀሳቃሽ ምስል ማጥፋት</item>
+        <item>የተንቀሳቃሽ ምስል ሚዛን .5x</item>
+        <item>የተንቀሳቃሽ ምስል ሚዛን 1x</item>
+        <item>የተንቀሳቃሽ ምስል ሚዛን 1.5x</item>
+        <item>የተንቀሳቃሽ ምስል ሚዛን 2x</item>
+        <item>የተንቀሳቃሽ ምስል ሚዛን 5x</item>
+        <item>የተንቀሳቃሽ ምስል ሚዛን 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>ተንቀሳቃሽ ምስል ማጥፋት</item>
+        <item>የተንቀሳቃሽ ምስል ሚዛን .5x</item>
+        <item>የተንቀሳቃሽ ምስል ሚዛን 1x</item>
+        <item>የተንቀሳቃሽ ምስል ሚዛን 1.5x</item>
+        <item>የተንቀሳቃሽ ምስል ሚዛን 2x</item>
+        <item>የተንቀሳቃሽ ምስል ሚዛን 5x</item>
+        <item>የተንቀሳቃሽ ምስል ሚዛን 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>የለም</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi እና 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>የለም</item>
+        <item>Logcat</item>
+        <item>Systrace (ግራፊክስ)</item>
+        <item>ወደ glGetError ደውል</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>ጠፍቷል</item>
+        <item>ሬክታንግል ያልሆነ ክሊፕ በሰማያዊ ይሳሉ</item>
+        <item>የተሞከሩ የስዕል ትእዛዞችን በአረጓዴ አድምቅ</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>ጠፍቷል</item>
+        <item>የባር ቻርት ሆኖ ይታይ</item>
+        <item>የላይን ግራፍ ሆኖ ይታይ</item>
+        <item>dumpsys gfxinfo በadb shell ይከፈት</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>መደበኛ</item>
+        <item>የለም</item>
+        <item>ቢበዛ 1 ሂደት</item>
+        <item>ቢበዛ 2 ሂደት</item>
+        <item>ቢበዛ 3 ሂደት</item>
+        <item>ቢበዛ 4 ሂደት</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN አስቀድመው ከተገባሩ ቁልፎች ጋር</item>
+        <item>L2TP/IPSec VPN ከሰርተፊኬቶች ጋር</item>
+        <item>IPSec VPNአስቀድመው ከተጋሩ ቁልፎች እና የXauth ማረጋገጫ ጋር</item>
+        <item>IPSec VPN ከሰርቲፊኬቶች እና ከXauth ማረጋገጫ ጋር</item>
+        <item>IPSec VPN ከሰርቲፊኬቶች እና ቅይጥ ማረጋገጫ ጋር</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>ከግንኙ. ውጪ</item>
+        <item>VPN እየተከፈተ ነው</item>
+        <item>እየተገናኘ ነው</item>
+        <item>ተገናኝቷል</item>
+        <item>የመቆያ ጊዜ</item>
+        <item>አልተሳካም</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>ይጠየቅ</item>
+        <item>በፍጹም</item>
+        <item>ሁልጊዜ</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 ሰከንድ</item>
+        <item>1 ደቂቃ</item>
+        <item>5 ደቂቃ</item>
+        <item>15 ደቂቃ</item>
+        <item>1 ሰዓት</item>
+        <item>2 ሰዓት</item>
+        <item>ሁልጊዜ ይብራ</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>3G ብቻ</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>ጠፍቷል</item>
+        <item>ብሔራዊ ብቻ</item>
+        <item>ዓለም-አቀፍ</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

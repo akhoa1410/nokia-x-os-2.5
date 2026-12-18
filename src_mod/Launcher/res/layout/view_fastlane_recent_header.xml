@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/fastlane_common_margin" android:layout_marginStart="@dimen/fastlane_common_margin" android:layout_marginEnd="@dimen/fastlane_common_margin">
+        <TextView android:textSize="@dimen/fastlane_font_recent_title" android:textStyle="bold" android:textColor="@color/white" android:gravity="start|center" android:id="@id/today" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/fastlane_common_margin_half" android:text="@string/prompt_past" android:includeFontPadding="false" />
+        <include android:id="@id/fastlane_empty_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/fastlane_common_margin_half" layout="@layout/fastlane_welcome_base" />
+    </LinearLayout>
+    <View android:id="@id/dimming" android:background="@color/fastlane_dimming" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

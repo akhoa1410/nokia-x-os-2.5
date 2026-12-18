@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Свържете се с WLAN, за да намерите безжични дисплеи</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Настройки за WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Включване на WLAN</string>
+    <string name="wifi_stopping">Изключване WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Не използвай WLAN мрежата, ако няма добра интернет връзка</string>
+    <string name="wifi_scan_always_available_summary">Прил. може да търси мрежи, дори при изкл. WLAN</string>
+    <string name="wifi_scan_notify_text_location_on">За по-точно локализиране, някои приложения може да сканират за мрежи наблизо, дори ако сте изключили WLAN. Ако не искате това, отидете в Разширени > Сканиране по всяко време.</string>
+    <string name="wifi_scan_notify_text_location_off">Приложенията могат да търсят мрежи наблизо, дори ако сте изключили WLAN. Ако не искате това, отидете в Разширени.</string>
+    <string name="wifi_setting_sleep_policy_title">WLAN остава вкл. в спящ режим</string>
+    <string name="wifi_suspend_optimizations_summary">Пести батерия при използване на WLAN</string>
+    <string name="wifi_access_points">WLAN мрежи</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Свързване с WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Включете WLAN, за да видите достъпните мрежи</string>
+    <string name="wifi_empty_list_wifi_on">Търсене на WLAN мрежи…</string>
+    <string name="wifi_empty_list_user_restricted">Нямате разрешение да редактирате WLAN мрежата.</string>
+    <string name="wifi_wps_onstart_pbc">Натиснете бутона за защитена WLAN връзка на рутера. На бутона може да пише WPS или да има следния символ:</string>
+    <string name="wifi_wps_onstart_pin">Въведете PIN кода %1$s в WLAN рутера. Настройката може да отнеме до две минути.</string>
+    <string name="wifi_wps_connected">Свързване с WLAN мрежа %s</string>
+    <string name="wifi_scan_always_turnon_message">"За по-добра точност, %1$s иска да търси вашето местоположение, дори когато не сте свързани с WLAN.
+
+Може ли?"</string>
+    <string name="wifi_skipped_message">Настройването на телефона без WLAN връзка може да доведе до високи разходи за данни</string>
+    <string name="wifi_setting_frequency_band_title">Честотна лента WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Не искате да се свържете с %1$s чрез WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Подвижна WLAN точка</string>
+    <string name="wifi_tether_configure_ap_text">Настройване точка WLAN</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s подвижна WLAN точка</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN точка</string>
+    <string name="status_wifi_mac_address">MAC адрес за WLAN</string>
+    <string name="location_network_based">WLAN и мобилна мрежа</string>
+    <string name="location_neighborhood_level">Приложенията могат да използват услугата на HERE за локализация чрез WLAN и мрежата.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">Използване WLAN</string>
+    <string name="battery_desc_wifi">Заряд, използван от WLAN</string>
+    <string name="battery_sugg_wifi">Изключвайте WLAN, когато не го използвате или няма достъпна мрежа</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Архивирате на външни сървъри данните на приложенията, паролите за WLAN и други настройки</string>
+    <string name="backup_erase_dialog_message">Искате ли да спрете да архивирате своите пароли за WLAN, бързи връзки, други настройки и данни на приложенията, както и да изтриете всички копия на външни сървъри?</string>
+    <string name="wifi_setup_title">Настройка WLAN</string>
+    <string name="wifi_setup_eap_not_supported">Не можете да конфигурирате WLAN връзка с EAP по време на настройването. Можете да го направите след това, в Настройки > Безжични &amp; мрежи.</string>
+    <string name="wifi_setup_description_connected">Докоснете Напред за продължаване или Назад за свързване с друга WLAN мрежа</string>
+    <string name="data_usage_menu_show_wifi">Използвани WLAN данни</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Ако ограничите мобилните данни във фон, някои приложения и услуги няма да работят, когато не сте свързани с WLAN мрежа.</string>
+    <string name="data_usage_restrict_background_multiuser">"Ако ограничите мобилните данни във фон, някои приложения и услуги няма да работят, когато не сте свързани с WLAN мрежа.
+
+Това се отнася за всички, които използват телефона."</string>
+    <string name="data_usage_metered_body">Избирайте WLAN мрежи, които са мобилни горещи точки. На приложенията във фон може да е забранено да използват тези мрежи и може да получите известие, преди приложенията да използват тези връзки за изтегляне на големи файлове.</string>
+    <string name="data_usage_metered_wifi">WLAN мрежи</string>
+    <string name="data_usage_metered_wifi_disabled">За да изберете мобилна гореща точка, включете WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN и мобилна мрежа</string>
+    <string name="restriction_wifi_config_summary">Разрешава промени в настройките за WLAN и мобилни мрежи</string>
+    <string name="data_usage_menu_show_wifi_hide">Скрий данни ползване WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">Използвани WLAN данни</string>
+    <string name="mobile_data_switch_summary">Преминете онлайн чрез една от SIM картите, ако няма достъпна WLAN мрежа</string>
+</resources>

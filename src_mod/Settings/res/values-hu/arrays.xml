@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="timezone_filters">
+        <item>Amerika</item>
+        <item>Európa</item>
+        <item>Afrika</item>
+        <item>Ázsia</item>
+        <item>Ausztrália</item>
+        <item>Csendes-óceán</item>
+        <item>Összes</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 másodperc</item>
+        <item>30 másodperc</item>
+        <item>1 perc</item>
+        <item>2 perc</item>
+        <item>5 perc</item>
+        <item>10 perc</item>
+        <item>30 perc</item>
+    </string-array>
+    <string-array name="dream_timeout_entries">
+        <item>Soha</item>
+        <item>15 másodperc</item>
+        <item>30 másodperc</item>
+        <item>1 perc</item>
+        <item>2 perc</item>
+        <item>5 perc</item>
+        <item>10 perc</item>
+        <item>30 perc</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Azonnal</item>
+        <item>5 másodperc</item>
+        <item>15 másodperc</item>
+        <item>30 másodperc</item>
+        <item>1 perc</item>
+        <item>2 perc</item>
+        <item>5 perc</item>
+        <item>10 perc</item>
+        <item>30 perc</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Kicsi</item>
+        <item>Normál</item>
+        <item>Nagy</item>
+        <item>Nagyon nagy</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Nagyon lassú</item>
+        <item>Lassú</item>
+        <item>Normál</item>
+        <item>Gyors</item>
+        <item>Gyorsabb</item>
+        <item>Nagyon gyors</item>
+        <item>Sebes</item>
+        <item>Nagyon sebes</item>
+        <item>Leggyorsabb</item>
+    </string-array>
+    <string-array name="tts_pitch_entries">
+        <item>Nagyon alacsony</item>
+        <item>Alacsony</item>
+        <item>Normál</item>
+        <item>Magas</item>
+        <item>Nagyon magas</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Keresés</item>
+        <item>Csatlakozás</item>
+        <item>Bejelentkezés</item>
+        <item>IP-cím keresése</item>
+        <item>Csatlakoztatva</item>
+        <item>Függőben</item>
+        <item>Leválasztás</item>
+        <item>Leválasztva</item>
+        <item>Sikertelen</item>
+        <item>Tiltva</item>
+        <item>Gyenge kapcsolat</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Keresés</item>
+        <item>Csatlakozás ehhez: %1$s…</item>
+        <item>Bejelentkezés ide: %1$s…</item>
+        <item>IP-cím keresése innen: %1$s…</item>
+        <item>Csatlakoztatva ehhez: %1$s</item>
+        <item>Függőben</item>
+        <item>Leválasztás innen: %1$s…</item>
+        <item>Leválasztva</item>
+        <item>Sikertelen</item>
+        <item>Tiltva</item>
+        <item>Gyenge kapcsolat</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_wps_setup">
+        <item>Nyomógomb</item>
+        <item>Partnereszköztől kapott PIN</item>
+        <item>A készülék PIN kódja</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Csatlakoztatva</item>
+        <item>Meghívva</item>
+        <item>Sikertelen</item>
+        <item>Elérhető</item>
+        <item>Hatókörön kívül</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 perc</item>
+        <item>5 perc</item>
+        <item>1 óra</item>
+        <item>Soha</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Rossz</item>
+        <item>Megf</item>
+        <item>Jó</item>
+        <item>Kiváló</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Mindig</item>
+        <item>Csak töltés közben</item>
+        <item>Soha (növeli az adatforgalmat)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Mindig</item>
+        <item>Csak töltés közben</item>
+        <item>Soha</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Automatikus</item>
+        <item>Csak 5 GHz</item>
+        <item>Csak 2,4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Használati idő</item>
+        <item>Indításszámlálás</item>
+        <item>Alkalmazásnév</item>
+    </string-array>
+    <string-array name="wifi_eap_entries">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>Nyilvános webes meghajtó</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Nincs</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Nincs</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Statikus</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Nincs</item>
+        <item>Kézi</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Ki</item>
+        <item>Jelzés</item>
+        <item>Rezgés</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Nincs</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP vagy CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Nincs megadva</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>Nincs</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Telefonmemória</item>
+        <item>Memóriakártya</item>
+        <item>A rendszer határozza meg</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Engedélyezve</item>
+        <item>Kihagyva</item>
+        <item>Mindig kérdezzen rá</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Hely</item>
+        <item>Saját</item>
+        <item>Üzenetek</item>
+        <item>Telefon</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>hozzávetőleges tartózkodási hely keresése</item>
+        <item>pontos hely</item>
+        <item>GPS</item>
+        <item>rezgés</item>
+        <item>névjegyek olvasása</item>
+        <item>névjegyek szerkesztése</item>
+        <item>Hívásnapló olvasása</item>
+        <item>Utolsó hívások szerkesztése</item>
+        <item>naptár felolvasása</item>
+        <item>naptárak és események módosítása</item>
+        <item>Wi-Fi-hálózatok keresése</item>
+        <item>értesítés</item>
+        <item>cellaazonosító</item>
+        <item>telefon hívása</item>
+        <item>SMS-ek olvasása</item>
+        <item>SMS-ek írása</item>
+        <item>SMS-ek fogadása</item>
+        <item>vészhelyzeti üzenetek fogadása</item>
+        <item>MMS fogadása</item>
+        <item>WAP push fogadása</item>
+        <item>SMS-ek küldése</item>
+        <item>ICC SMS olvasása</item>
+        <item>ICC SMS írása</item>
+        <item>beállítások szerkesztése</item>
+        <item>ábra fent</item>
+        <item>értesítések elérése</item>
+        <item>Kamera</item>
+        <item>hangrögzítés</item>
+        <item>hanglejátszás</item>
+        <item>vágólap olvasása</item>
+        <item>vágólap szerkesztése</item>
+        <item>Wi-Fi-hálózatok módosítása</item>
+        <item>Bluetooth-beállítások módosítása</item>
+        <item>adatmódosítás</item>
+        <item>MMS küldése</item>
+        <item>MMS olvasása</item>
+        <item>MMS írása</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Hely</item>
+        <item>Hely</item>
+        <item>Hely</item>
+        <item>Rezgés</item>
+        <item>Névjegyek beolvasása</item>
+        <item>Névjegyek szerkesztése</item>
+        <item>Legutóbbi hívások beolvasása</item>
+        <item>Utolsó hívások szerkesztése</item>
+        <item>Naptár felolvasása</item>
+        <item>Naptár szerkesztése</item>
+        <item>Hely</item>
+        <item>Értesítések küldése</item>
+        <item>Hely</item>
+        <item>Telefon hívása</item>
+        <item>SMS-ek olvasása</item>
+        <item>SMS-ek írása</item>
+        <item>SMS-ek fogadása</item>
+        <item>SMS-ek fogadása</item>
+        <item>MMS-fogadás</item>
+        <item>SMS-ek fogadása</item>
+        <item>SMS küldése</item>
+        <item>SMS-ek olvasása</item>
+        <item>SMS-ek írása</item>
+        <item>Beállítások szerkesztése</item>
+        <item>Ábra fent</item>
+        <item>Értesítések elérése</item>
+        <item>Kamera</item>
+        <item>Hangrögzítés</item>
+        <item>Hang lejátszása</item>
+        <item>Vágólap olvasása</item>
+        <item>Vágólap szerkesztése</item>
+        <item>Wi-Fi módosítása</item>
+        <item>Bluetooth módosítása</item>
+        <item>Adatmódosítás</item>
+        <item>MMS küldése</item>
+        <item>MMS olvasása</item>
+        <item>Új MMS</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Rövid</item>
+        <item>Közepes</item>
+        <item>Hosszú</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Soha</item>
+        <item>Csak DRM-tartalom esetén</item>
+        <item>Mindig</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Soha ne használjon HDCP-ellenőrzést</item>
+        <item>HDCP-ellenőrzés csak DRM-tartalom esetén</item>
+        <item>Mindig használjon HDCP-ellenőrzést</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Animáció kikapcsolva</item>
+        <item>Animáció mérete 0,5x</item>
+        <item>Animáció mérete 1x</item>
+        <item>Animáció mérete 1,5x</item>
+        <item>Animáció mérete 2x</item>
+        <item>Animáció mérete 5x</item>
+        <item>Animáció mérete 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Animáció kikapcsolva</item>
+        <item>Animáció mérete 0,5x</item>
+        <item>Animáció mérete 1x</item>
+        <item>Animáció mérete 1,5x</item>
+        <item>Animáció mérete 2x</item>
+        <item>Animáció mérete 5x</item>
+        <item>Animáció mérete 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Animáció kikapcsolva</item>
+        <item>Animáció mérete 0,5x</item>
+        <item>Animáció mérete 1x</item>
+        <item>Animáció mérete 1,5x</item>
+        <item>Animáció mérete 2x</item>
+        <item>Animáció mérete 5x</item>
+        <item>Animáció mérete 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Nincs</item>
+        <item>720x480 mdpi</item>
+        <item>1280x720 tvdpi</item>
+        <item>1920x1080 xhdpi</item>
+        <item>1280x720 tvdpi és 1920x1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Nincs</item>
+        <item>Logcat</item>
+        <item>Systrace (grafika)</item>
+        <item>Tároló hívása glGetError esetén</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Ki</item>
+        <item>Nem négyszög terület rajzolása kékkel</item>
+        <item>Tesztelt rajzparancs zöld kiemelése</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Ki</item>
+        <item>Megjelenítés sávdiagramként</item>
+        <item>Megjelenítés vonaldiagramként</item>
+        <item>Dumpsys gfxinfo futtatása adb shellben</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Normál</item>
+        <item>Nincs</item>
+        <item>Legfeljebb 1 folyamat</item>
+        <item>Legfeljebb 2 folyamat</item>
+        <item>Legfeljebb 3 folyamat</item>
+        <item>Legfeljebb 4 folyamat</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN előre megosztott kulcsokkal</item>
+        <item>L2TP/IPSec VPN tanúsítványokkal</item>
+        <item>IPSec VPN előre megosztott kulcsokkal és Xauth-hitelesítéssel</item>
+        <item>IPSec VPN tanúsítványokkal és Xauth-hitelesítéssel</item>
+        <item>IPSec VPN-tanúsítványokkal és hibrid hitelesítéssel</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Leválasztva</item>
+        <item>VPN megnyitása</item>
+        <item>Csatlakozás</item>
+        <item>Csatlakoztatva</item>
+        <item>Időzítés</item>
+        <item>Sikertelen</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Rákérdez</item>
+        <item>Soha</item>
+        <item>Mindig</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 másodperc</item>
+        <item>1 perc</item>
+        <item>5 perc</item>
+        <item>15 perc</item>
+        <item>1 óra</item>
+        <item>2 óra</item>
+        <item>Mindig bekapcsolt</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Csak 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Ki</item>
+        <item>Csak nemzeti</item>
+        <item>Nemzetközi</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

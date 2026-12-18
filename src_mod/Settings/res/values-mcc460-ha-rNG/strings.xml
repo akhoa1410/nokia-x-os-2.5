@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Yi haɗi da WLAN don neman alluna marasa waya</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">Saitunan WLAN</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Ana kunna WLAN</string>
+    <string name="wifi_stopping">Ana kashe WLAN</string>
+    <string name="wifi_poor_network_detection_summary">Kada a yi amfani da cibiyar sadarwar WLAN sai dai idan tana da haɗin intanet mai kyau</string>
+    <string name="wifi_scan_always_available_summary">Bar aikace-aikace ya nemi cibiyoyin sadarwa, ko da idan WLAN na kashe</string>
+    <string name="wifi_scan_notify_text_location_on">Don inganta daidaiton wuri da kuma sauran dalilai, wasu aikace-aikace za su yi sikanin na biciyoyin sadarwa na kusa, koda idan WLAN na kashe. Idan ba ka son wannan ya faru, tafi zuwa > Sikanin koyaushe yana samuwa.</string>
+    <string name="wifi_scan_notify_text_location_off">ƘIla aikace-aikace za su kulle cibiyoyin sadarwa na kusa, koda idan WLAN na kashe. Idan ba ka son wannan ya auku, tafi Ingantacce.</string>
+    <string name="wifi_setting_sleep_policy_title">Ajiye WLAN a lokacin barci</string>
+    <string name="wifi_suspend_optimizations_summary">Adana baturi idan ka yi haɗi da WLAN</string>
+    <string name="wifi_access_points">Cibiyoyin sadarwar WLAN</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">Yi haɗi da WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Kunna WLAN don ganin cibiyoyin sadarwa da suke akwai</string>
+    <string name="wifi_empty_list_wifi_on">Ana neman cibiyoyin sadarwar WLAN…</string>
+    <string name="wifi_empty_list_user_restricted">Ba ka da izini na gyara cibiyar sadarwar WLAN.</string>
+    <string name="wifi_wps_onstart_pbc">Danna maɓallin Kararren Saitin WLAN a kan rautarka. Ƙila shi za a kira WPS ko sun ƙunshi wannan alama:</string>
+    <string name="wifi_wps_onstart_pin">Shigar da PIN ɗin %1$s a kan rautar WLAN ɗinka. Saitin zai ɗauki kimanin mintoci biyu kafin ya kammala.</string>
+    <string name="wifi_wps_connected">An haɗa da cibiyar sadarwar WLAN %s</string>
+    <string name="wifi_scan_always_turnon_message">"Don daidaito mafi kyau, %1$s yana son neman wurinka, koda idan ba ka yi haɗi da WLAN ba.
+
+Ko wannan ya yi?"</string>
+    <string name="wifi_skipped_message">Saita wayarka ba tare da wani haɗin WLAN ba zai iya haifar da cajin bayanai mai yawan gaske</string>
+    <string name="wifi_setting_frequency_band_title">Tshar mitar WLAN</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">Kada a yi haɗi da %1$s ta amfani da WLAN Direct?</string>
+    <string name="wifi_tether_checkbox_text">Ƙaramar WLAN hotspot</string>
+    <string name="wifi_tether_configure_ap_text">Saita WLAN hotspot</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s ƙaramar WLAN hotspot</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN hotspot</string>
+    <string name="status_wifi_mac_address">Adiren MAC na WLAN</string>
+    <string name="location_network_based">WLAN da cibiyar sadarwar wayar hannu</string>
+    <string name="location_neighborhood_level">Bar aikace-aikace ya yi amfani da WLAN da kuma sabis na fuskantarwar cibiyar sadarwa da HERE ya samar.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN na aiki</string>
+    <string name="battery_desc_wifi">Baturi da WLAN ya yi amfani da shi</string>
+    <string name="battery_sugg_wifi">Kashe WLAN idan ba ka amfani da shi ko idan cibiyar sadarwa ba ta samuwa</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Yi wa bayanan aikace-aikace ajiyar sakayawa, Kalmomin sirrin WLAN, da kuma sauran saituna zuwa sabobin waje</string>
+    <string name="backup_erase_dialog_message">Dakatar yi wa Kalmomin sirrin WLAN, alamomin shafi, da sauran saituna, da kuma bayanan aikace-aikace, tare da share duk kwafi da aka yi a kan sabobin waje?</string>
+    <string name="wifi_setup_title">Saita WLAN</string>
+    <string name="wifi_setup_eap_not_supported">Ba za ka iya saita wani haɗin EAP WLAN a lokacin saitawa ba. Bayan saitawa, za ka iya yin wannan a cikin saituna > Cibiyoyin sadarwa &amp; marasa waya.</string>
+    <string name="wifi_setup_description_connected">Taɓa Na gaba don ci gaba, ko Baya don haɗi da wata cibiyar sadarwa WLAN daban</string>
+    <string name="data_usage_menu_show_wifi">Nuna amfani da bayanan WLAN</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Idan ka taƙaita bayanan wayar hannu na bayan fage, wasu aikace-aikace da ayyuka ba za su yi aiki ba har sai ka yi haɗi da wata cibiyar sadarwar WLAN.</string>
+    <string name="data_usage_restrict_background_multiuser">"Idan ka taƙaita bayanan wayar hannu na shimfiɗa, wasu aikace-aikace da na´urori ba za su yi aiki ba har sai ka yi haɗi da wata cibiyar sadarwar WLAN.
+
+Wannan tsari yana shafar duk masu amfani a kan wannan wayar."</string>
+    <string name="data_usage_metered_body">Zaɓi cibiyoyin sadarwar WLAN da suke hotspots na wayar hannu. Za a iya taƙaita aikace-aikace amfani da waɗannan cibiyoyin sadarwa idan suna aiki a shimfiɗa, kuma ƙila ka sami wata sanarwa kafin aikace-aikace su yi amfani da waɗannan haɗe-haɗe don sauke manyan fayiloli.</string>
+    <string name="data_usage_metered_wifi">Cibiyoyin sadarwar WLAN</string>
+    <string name="data_usage_metered_wifi_disabled">Don zaɓar wani hotspot na wayar hannu, kunna WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN da wayar hannu</string>
+    <string name="restriction_wifi_config_summary">Ƙyale canje-canje ga WLAN da kuma saitunan wayar hannu</string>
+    <string name="data_usage_menu_show_wifi_hide">Ɓoye amfani da WLAN</string>
+    <string name="data_usage_menu_show_wifi_show">Nuna amfani da bayanan WLAN</string>
+    <string name="mobile_data_switch_summary">Tafi kan layi ta amfani da ɗaya daga SIM ɗinka idan babu WLAN</string>
+</resources>

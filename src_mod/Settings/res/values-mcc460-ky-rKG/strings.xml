@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Зымсыз дисплейлерди табуу үчүн WLAN-га туташыңыз</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN орнотуулары</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">WLAN күйгүзүүдө</string>
+    <string name="wifi_stopping">WLAN өчүрүүдө</string>
+    <string name="wifi_poor_network_detection_summary">Жакшы интернет туташуусу болмоюнча, WLAN тармакты колдонбоо</string>
+    <string name="wifi_scan_always_available_summary">Тиркемелерге, WLAN өчүк болсо да, тармактарды издөөгө уруксат берет</string>
+    <string name="wifi_scan_notify_text_location_on">Туракты табуу тактыгын жакшыртууга жана башка максаттар үчүн, кээ бир тиркемелер WLAN өчүк болсо да жакын тармактарды издеп скандашы мүмкүн. Андай болушун каалабасаңыз, Кеңири > Скандоо дайым иштиктүү дегенге өтүңүз.</string>
+    <string name="wifi_scan_notify_text_location_off">Тиркемелер, WLAN өчүк болсо да жакын тармактарды издөөсү мүмкүн. Аны каалабасаңыз, Кеңириге өтүңүз.</string>
+    <string name="wifi_setting_sleep_policy_title">Уктоо учурунда WLAN-ды күйүк калтыруу</string>
+    <string name="wifi_suspend_optimizations_summary">WLAN туташканда батарея үнөмдөө</string>
+    <string name="wifi_access_points">WLAN тармактары</string>
+    <string name="wifi_menu_p2p">WLAN Direct</string>
+    <string name="wifi_menu_connect">WLAN-га туташуу</string>
+    <string name="wifi_empty_list_wifi_off">Бар тармактарды көрүүгө WLAN күйгүзүү</string>
+    <string name="wifi_empty_list_wifi_on">WLAN тармактарын издөөдө…</string>
+    <string name="wifi_empty_list_user_restricted">WLAN тармагын оңдоого уруксатыңыз жок.</string>
+    <string name="wifi_wps_onstart_pbc">Роутериңиздеги WLAN Корголгон Орнотуу баскычын басыңыз. Ал WPS деп аталышы же бул символду камтышы мүмкүн:</string>
+    <string name="wifi_wps_onstart_pin">WLAN роутериңиздеги PIN %1$s киргизиңиз. Орнотуу, бүтүрүүгө эки мүнөт алышы мүмкүн.</string>
+    <string name="wifi_wps_connected">%s WLAN тармагына туташкан</string>
+    <string name="wifi_scan_always_turnon_message">"Жакшыраак тактык үчүн, %1$s, сиз WLAN-га туташкан эмес болсоңуз да, сиздин турагыңызды издөөнү каалайт.
+
+Болобу?"</string>
+    <string name="wifi_skipped_message">Телефонуңузду WLAN байланышысыз орнотуу көп төлөмдөргө алып келүүсү мүмкүн</string>
+    <string name="wifi_setting_frequency_band_title">WLAN жыштык тилкеси</string>
+    <string name="wifi_p2p_settings_title">WLAN Direct</string>
+    <string name="wifi_p2p_cancel_connect_message">%1$s менен WLAN Direct колдонуп туташпообу?</string>
+    <string name="wifi_tether_checkbox_text">Кыймылдуу WLAN түйүнү</string>
+    <string name="wifi_tether_configure_ap_text">WLAN түйүнүн орнотуу</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s кыймылдуу WLAN түйүнү</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN түйүнү</string>
+    <string name="status_wifi_mac_address">WLAN MAC дареги</string>
+    <string name="location_network_based">WLAN жана мобилдик тармак</string>
+    <string name="location_neighborhood_level">Тиркемелерге, HERE камсыз кылган WLAN жана тармактык орун табуу кызматын колдонууга мүмкүндүк берет.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN иштеп жатат</string>
+    <string name="battery_desc_wifi">WLAN колдонгон батарея</string>
+    <string name="battery_sugg_wifi">Колдонбогон учурда же тармак жокто, WLAN-ды өчүрүү</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Тиркеме айтымдарын, WLAN парольдорун жана башка орнотууларды сырткы серверлерге камдык сактоо</string>
+    <string name="backup_erase_dialog_message">WLAN парольдоруңузду, чөп каттарды, башка орнотууларды жана тиркеме айтымдарын камдык сактоону токтотуу жана сырткы серверлердеги бардык көчүрмөлөрдү өчүрүүбү?</string>
+    <string name="wifi_setup_title">WLAN орнотуу</string>
+    <string name="wifi_setup_eap_not_supported">Орнотуу учурунда сиз EAP WLAN байланышын конфигурациялай албайсыз. Орнотуудан кийин, аны Орнотууларда > Зымсыз &amp; тармактарда аткара аласыз.</string>
+    <string name="wifi_setup_description_connected">Улантуу үчүн Кийинкини, же башка WLAN тармагына туташуу үчүн Артка таптаңыз</string>
+    <string name="data_usage_menu_show_wifi">WLAN айтым. колдону көрсөт</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Фондук мобилдик айтымдарды чектесеңиз, сиз WLAN тармагына туташмайынча кээ бир тиркемелер жана кызматтар иштебейт.</string>
+    <string name="data_usage_restrict_background_multiuser">"Эгерде сиз фондук мобилдик айтымдарды чектесеңиз, сиз WLAN тармагына туташмайынча, кээ бир тиркемелер жана кызматтар иштебейт.
+
+Бул орнотуу бул телефондогу бардык колдонуучуларга таасирин тийгизет."</string>
+    <string name="data_usage_metered_body">Мобилдик түйүндөр болгон WLAN тармактарын тандаңыз. Фондук режимдеги тиркемелерге бул тармактарды колдонуу чектелиши мүмкүн, жана тиркемелер бул туташууларды чоң файлдарды жүктөөдө колдонуудан мурун сиз билдирүү алышыңыз мүмкүн.</string>
+    <string name="data_usage_metered_wifi">WLAN тармактары</string>
+    <string name="data_usage_metered_wifi_disabled">Мобилдик түйүн тандоого, WLAN күйгүзүңүз.</string>
+    <string name="restriction_wifi_config_title">WLAN жана мобилдик</string>
+    <string name="restriction_wifi_config_summary">WLAN жана мобилдик орнотууларды өзгөртүүгө уруксат берүү</string>
+    <string name="data_usage_menu_show_wifi_hide">WLAN колдонуусун жашыруу</string>
+    <string name="data_usage_menu_show_wifi_show">WLAN айтым. колдону көрсөт</string>
+    <string name="mobile_data_switch_summary">WLAN жокто, SIM-дердин бирин колдонуп онлайн кириңиз</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Po %1$d krocích se stanete vývojářem</item>
+        <item quantity="one">Stačí %1$d krok a stanete se vývojářem</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Minimální počet písmen v hesle: %d</item>
+        <item quantity="one">Heslo musí obsahovat alespoň jedno písmeno</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Minimální počet malých písmen v hesle: %d</item>
+        <item quantity="one">Heslo musí obsahovat alespoň 1 malé písmeno</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Minimální počet velkých písmen v hesle: %d</item>
+        <item quantity="one">Minimální počet velkých písmen v hesle: 1</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Minimální počet číslic v hesle: %d</item>
+        <item quantity="one">Heslo musí obsahovat alespoň jednu číslici</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Heslo musí obsahovat speciální znaky (alespoň %d)</item>
+        <item quantity="one">Heslo musí obsahovat alespoň jeden speciální znak</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Heslo musí obsahovat jiné znaky než písmena (alespoň %d)</item>
+        <item quantity="one">Heslo nesmí obsahovat pouze písmena</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">Aplikace (%d) mohou číst upozornění</item>
+        <item quantity="one">Aplikace %d může číst upozornění</item>
+    </plurals>
+</resources>

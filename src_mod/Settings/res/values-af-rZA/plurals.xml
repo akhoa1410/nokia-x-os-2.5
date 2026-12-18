@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">"Nog net %1$d stappe, dan is jy 'n ontwikkelaar"</item>
+        <item quantity="one">"Nog net %1$d stap, dan is jy 'n ontwikkelaar"</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Jou wagwoord moet minstens %d letters hê</item>
+        <item quantity="one">Jou wagwoord moet minstens 1 letter hê</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Jou wagwoord moet minstens %d kleinletters hê</item>
+        <item quantity="one">Jou wagwoord moet minstens 1 kleinletter hê</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Jou wagwoord moet minstens %d hoofletters hê</item>
+        <item quantity="one">Jou wagwoord moet minstens 1 hoofletter hê</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Jou wagwoord moet minstens %d syfers hê</item>
+        <item quantity="one">Jou wagwoord moet minstens 1 syfer hê</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Jou wagwoord moet minstens %d spesiale karakters hê</item>
+        <item quantity="one">Jou wagwoord moet minstens 1 spesiale karakter hê</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Jou wgwrd moet mnstns %d spsiale karktrs hê wat nie letters is nie</item>
+        <item quantity="one">Jou wagwoord kan nie net letters hê nie</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d toepassings kan kennisgewings lees</item>
+        <item quantity="one">%d toep kan kennsgewings lees</item>
+    </plurals>
+</resources>

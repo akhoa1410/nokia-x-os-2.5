@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">আপনি এখন নির্মাতা হওয়া থেকে %1$d ধাপ দূরে</item>
+        <item quantity="one">আপনি এখন নির্মাতা হওয়া থেকে %1$d ধাপ দূরে</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">আপনার পাসওয়ার্ডে অবশ্যই কমপক্ষে %d টি বর্ণ থাকতে হবে</item>
+        <item quantity="one">আপনার পাসওয়ার্ডে কমপক্ষে 1টি বর্ণ থাকতে হবে</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">আপনার পাসওয়ার্ডে অবশ্যই %d-টি ছোট হাতের বর্ণ থাকতে হবে</item>
+        <item quantity="one">আপনার পাসওয়ার্ডে অবশ্যই অন্তত 1টি ছোটহাতের অক্ষর থাকতে হবে</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">আপনার পাসওয়ার্ডে অবশ্যই অন্তত %d টি বড় হাতের অক্ষর থাকতে হবে।</item>
+        <item quantity="one">আপনার পাসওয়ার্ডে অবশ্যই কমপক্ষে 1টি বড় হাতে বর্ণ থাকতে হবে</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">আপনার পাসওয়ার্ডে অবশ্যই কমপক্ষে %d টি নম্বরের থাকতে হবে</item>
+        <item quantity="one">আপনার পাসওয়ার্ডে অবশ্যই 1টি নম্বর থাকতে হবে</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">আপঃ পাসওয়ার্ডে অবঃ অন্তত %d-টি বিশেষ বর্ণঃ থাকতে হবে।</item>
+        <item quantity="one">আপনার পাসওয়ার্ডে অবশ্যই কমপক্ষে 1টি বিশেষ বর্ণ থাকতে হবে</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">আপনার পাসওয়ার্ডে অবশ্যই অক্ষর নয় এমন অন্তত %d টি বর্ণচিহ্ন থাকতে হবে</item>
+        <item quantity="one">আপঃ পাসওয়ার্ডে কেবল সবঃ অক্ষর থাকঃ</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d অ্যাপ সূচনা পড়তে পারে</item>
+        <item quantity="one">%d অ্যাপ সূচনা পড়তে পারে</item>
+    </plurals>
+</resources>

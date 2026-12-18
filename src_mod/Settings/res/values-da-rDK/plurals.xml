@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Du er nu %1$d trin fra at være en udvikler</item>
+        <item quantity="one">Du er nu %1$d trin fra at være en udvikler</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Adgangskoden skal have mindst %d bogstaver</item>
+        <item quantity="one">Adgangskoden skal have mindst 1 bogstav</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Adgangskoden skal have mindst %d små bogstaver</item>
+        <item quantity="one">Din adgangskode skal indeholde mindst 1 lille bogstav</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Adgangskoden skal have mindst %d store bogstaver</item>
+        <item quantity="one">Adgangskoden skal have mindst 1 stort bogstav</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Adgangskoden skal have mindst %d tal</item>
+        <item quantity="one">Adgangskoden skal have mindst 1 tal</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Din adgangskode skal indeholde mindst %d specialtegn</item>
+        <item quantity="one">Adgangskoden skal have mindst 1 specialtegn</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Adgangskoden skal have mindst %d tegn, der ikke er bogstaver</item>
+        <item quantity="one">Adgangskoden må ikke kun bestå af bogstaver</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d apps kan læse meddelelser</item>
+        <item quantity="one">%d app kan læse meddelelser</item>
+    </plurals>
+</resources>

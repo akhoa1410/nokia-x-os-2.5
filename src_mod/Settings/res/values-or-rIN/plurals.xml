@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">ଆପଣ ଏବେ ରଖିଛନ୍ତି %1$d ଡେଭଲପାର ହେବାର ଗୋଟିଏ ପର୍ଯ୍ୟାୟ ରୁ ଦୂରରେ</item>
+        <item quantity="one">ଆପଣ ଏବେ ରଖିଛନ୍ତି %1$d ଡେଭଲପାର ହେବାର ଗୋଟିଏ ପର୍ଯ୍ୟାୟରୁ ଦୂରରେ</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">ଆପଣଙ୍କର ପାସୱାର୍ଡ ଅତିକମ୍ ରେ %d ଅକ୍ଷର ହେବାକୁ ହେବ</item>
+        <item quantity="one">ଆପଣଙ୍କର ପାସୱାର୍ଡ ଅତିକରେ 1 ଅକ୍ଷର ହେବାକୁ ହେବ</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">ଆପଣଙ୍କର ପାସୱାର୍ଡ ନିଶ୍ଚିତଭାବରେ ଅତିକମ୍‌ରେ %d ନିମ୍ନ କ୍ଷେତ୍ର ଅକ୍ଷର ହେବା ଆବଶ୍ୟକ</item>
+        <item quantity="one">ଆପଣଙ୍କର ପାସୱାର୍ଡ ଅତିକମ୍ ରେ 1 ଲୋୟର୍ କେସ ଅକ୍ଷର ହେବାକୁ ହେବ</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">ଆପଣଙ୍କର ପାସୱାର୍ଡ ଅତିକମ୍ ରେ %d ବଡ ଅକ୍ଷର ହେବାକୁ ହେବ</item>
+        <item quantity="one">ଆପଣଙ୍କର ପାସୱାର୍ଡ ନିଶ୍ଚିତଭାବରେ 1 କ୍ୟାପିଟାଲ୍ ଅକ୍ଷର ରହିବା ଆବଶ୍ୟକ</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">ଆପଣଙ୍କର ପାସୱାର୍ଡରେ ନିଶ୍ଚିତଭାବରେ ଅତିକମ୍‌ରେ ଏକ %d ସଂଖ୍ୟା ରହିବା ଆବଶ୍ୟକ</item>
+        <item quantity="one">ଆପଣଙ୍କର ପାସୱାର୍ଡ ନିଶ୍ଚିତଭାବରେ 1 ସଂଖ୍ୟା ରହିବା ଆବଶ୍ୟକ</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">ଆପଣଙ୍କର ପାସୱାର୍ଡ ଅତିକମ୍ ରେ %d ସ୍ଵତନ୍ତ୍ର ବର୍ଣ୍ଣର ହେବାକୁ ହେବ</item>
+        <item quantity="one">ଆପଣଙ୍କର ପାସୱାର୍ଡରେ ନିଶ୍ଚିତଭାବରେ ଅତିକମ୍‌ରେ 1 ସ୍ଵତନ୍ତ୍ର ବର୍ଣ୍ଣ ରହିବା ଆବଶ୍ୟକ</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">ଆପଣଙ୍କର ପାସୱାର୍ଡ ଅତିକମ୍ ରେ %d ସ୍ଵତନ୍ତ୍ର ବର୍ଣ୍ଣର ହେବାକୁ ହେବ ଯାହା ଅକ୍ଷର ହୋଇନଥିବ</item>
+        <item quantity="one">ଆପଣଙ୍କର ପାସୱାର୍ଡଗୁଡିକ ସମସ୍ତ ଅକ୍ଷର ହୋଇପାରିବ ନାହିଁ</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d ଆପ୍ଲିକେସନ୍ ବିଜ୍ଞପ୍ତିଗୁଡିକୁ ପଠନ କରିପାରିବ</item>
+        <item quantity="one">%d ଆପ୍ଲିକେସନ୍‌ ବିଜ୍ଞପ୍ତି ପଡି ପାରେ</item>
+    </plurals>
+</resources>

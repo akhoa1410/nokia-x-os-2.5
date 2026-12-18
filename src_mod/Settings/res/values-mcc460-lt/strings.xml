@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_display_settings_empty_list_wifi_display_disabled">Prisijungti prie WLAN ir rasti belaidžius ekranus</string>
+    <string name="wifi_settings">WLAN</string>
+    <string name="wifi_settings_category">WLAN parametrai</string>
+    <string name="wifi_settings_title">WLAN</string>
+    <string name="wifi_setup_wizard_title">WLAN</string>
+    <string name="wifi_starting">Įjungiamas WLAN</string>
+    <string name="wifi_stopping">WLAN išjungiamas</string>
+    <string name="wifi_poor_network_detection_summary">Nenaudokite WLAN tinklo, nebent jo interneto ryšys geras</string>
+    <string name="wifi_scan_always_available_summary">Leisti programoms ieškoti tinklų, net kai WLAN išjungtas</string>
+    <string name="wifi_scan_notify_text_location_on">Norėdami pagerinti vietos tikslumą ir kitais tikslais kai kurios programos gali ieškoti netoliese esančių tinklų net, kai WLAN išjungtas. Jei nenorite, kad taip nutiktų, eikite į Išplėstiniai > Nuskaitymas visada pasiekiamas.</string>
+    <string name="wifi_scan_notify_text_location_off">Programos gali ieškoti netoliese esančių tinklų, net kai WLAN išjungtas. Jei to nenorite, eikite į „Išplėstiniai“.</string>
+    <string name="wifi_setting_sleep_policy_title">Laikyti WLAN įjungtą snaud. režimu</string>
+    <string name="wifi_suspend_optimizations_summary">Taupyti energiją prisijungus prie WLAN</string>
+    <string name="wifi_access_points">WLAN tinklai</string>
+    <string name="wifi_menu_p2p">„WLAN Direct“</string>
+    <string name="wifi_menu_connect">Prisijungti prie WLAN</string>
+    <string name="wifi_empty_list_wifi_off">Įjungti WLAN ir peržiūrėti pasiekiamus tinklus</string>
+    <string name="wifi_empty_list_wifi_on">Ieškoma WLAN tinklų…</string>
+    <string name="wifi_empty_list_user_restricted">Neturite leidimo redaguoti WLAN tinklo.</string>
+    <string name="wifi_wps_onstart_pbc">Paspauskite mygtuką WLAN apsaugota sąranka“ savo maršrute. Ji gali būti vadinama WPS arba joje gali būti šis simbolis:</string>
+    <string name="wifi_wps_onstart_pin">Įveskite PIN %1$s WLAN maršruto parinktuve. Sąranka gali trukti dvi minutes.</string>
+    <string name="wifi_wps_connected">Prijungta prie WLAN tinklo %s</string>
+    <string name="wifi_scan_always_turnon_message">"Kad tiksliau veiktų, %1$s nori ieškoti jūsų vietos, net kai nesate prisijungę prie WLAN.
+
+Ar gerai?"</string>
+    <string name="wifi_skipped_message">Jūsų telefono nustatymas nenaudoti WLAN ryšio gali labai padidinti mokestį už duomenis</string>
+    <string name="wifi_setting_frequency_band_title">WLAN dažnio banga</string>
+    <string name="wifi_p2p_settings_title">„WLAN Direct“</string>
+    <string name="wifi_p2p_cancel_connect_message">Neprisijungti prie „%1$s“ naudojant „WLAN Direct“?</string>
+    <string name="wifi_tether_checkbox_text">Perkeliamas WLAN prieigos taškas</string>
+    <string name="wifi_tether_configure_ap_text">Nustatyti WLAN prieigos tašką</string>
+    <string name="wifi_tether_configure_subtext">%1$s %2$s perkeliam. WLAN prieigos taškas</string>
+    <string name="wifi_tether_configure_ssid_default">WLAN prieigos taškas</string>
+    <string name="status_wifi_mac_address">WLAN MAC adresas</string>
+    <string name="location_network_based">WLAN ir mobilusis tinklas</string>
+    <string name="location_neighborhood_level">Leisti programai naudoti WLAN ir tinklo vietos nustatymo paslaugą, pateiktą HERE.</string>
+    <string name="battery_stats_wifi_running_label">WLAN</string>
+    <string name="power_wifi">WLAN</string>
+    <string name="usage_type_wifi_running">WLAN veikia</string>
+    <string name="battery_desc_wifi">WLAN naudojamas akumuliatorius</string>
+    <string name="battery_sugg_wifi">Išjungti WLAN, kai juo nesinaudojate arba kai tinklas nepasiekiamas</string>
+    <string name="gadget_wifi">WLAN</string>
+    <string name="backup_data_summary">Sukurkite programos duom. atsarginę kopiją, WLAN slaptažodžius ir kt. išor. serverių param.</string>
+    <string name="backup_erase_dialog_message">Stabdyti WLAN slaptažodžių, žymų, kitų parametrų bei programų duomenų atsarginių kopijų kūrimą ir ištrinti visas kopijas išoriniuose serveriuose?</string>
+    <string name="wifi_setup_title">WLAn sąranka</string>
+    <string name="wifi_setup_eap_not_supported">Negalite konfigūruoti EAP WLAN ryšio atlikdami sąranką. Nustatę tai galite padaryti dalyje Parametrai > Belaidžiai &amp; tinklai.</string>
+    <string name="wifi_setup_description_connected">Bakstelėkite „Kitas“ ir tęskite arba „Atgal“ ir prisijunkite prie kito WLAN tinklo</string>
+    <string name="data_usage_menu_show_wifi">Rodyti WLAN duom. naudojimą</string>
+    <string name="data_usage_tab_wifi">WLAN</string>
+    <string name="data_usage_restrict_background">Jei apribosite fono mobiliuosius duomenis, kai kurios programos ir paslaugos neveiks, nebent prisijungsite prie WLAN tinklo.</string>
+    <string name="data_usage_restrict_background_multiuser">"Jei apribosite fone vykdomus mob. duomenis, kai kurios prog. ir pasl. neveiks, nebent prisijun. prie WLAN tinklo.
+
+Šis nustatymas paveiks visus šio tel. vartot."</string>
+    <string name="data_usage_metered_body">Pasirinkite WLAN tinklus, kurie yra mobilieji prieigos taškai. Programoms turėtų būti neleidžiama naudoti šių tinklų veikiant fone, taip pat galite gauti perspėjimą prieš programoms parsisiunčiant didelius failus šiuo ryšiu.</string>
+    <string name="data_usage_metered_wifi">WLAN tinklai</string>
+    <string name="data_usage_metered_wifi_disabled">Jei norite pasirinkti prieig. prie mobil. tašką, įjunkite WLAN.</string>
+    <string name="restriction_wifi_config_title">WLAN ir mobilusis</string>
+    <string name="restriction_wifi_config_summary">Leisti keisti WLAN ir parametrus mobiliesiems</string>
+    <string name="data_usage_menu_show_wifi_hide">Slėpti WLAN naudojimą</string>
+    <string name="data_usage_menu_show_wifi_show">Rodyti WLAN duom. naudojimą</string>
+    <string name="mobile_data_switch_summary">Prisijungti prie interneto naudojant SIM, kai nėra WLAN</string>
+</resources>

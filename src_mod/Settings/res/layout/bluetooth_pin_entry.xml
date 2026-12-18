@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" style="@style/bluetooth_dialog_layout"
+      xmlns:android="http://schemas.android.com/apk/res/android">
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:gravity="center_vertical" android:id="@id/message" style="@style/bluetooth_item" />
+        <EditText android:id="@id/text" android:singleLine="true" android:inputType="textPassword" style="@style/bluetooth_item" />
+        <TextView android:id="@id/pin_values_hint" android:text="@string/bluetooth_pin_values_hint" style="@style/bluetooth_item_information" />
+        <Switch android:textAppearance="?android:textAppearanceMedium" android:id="@id/alphanumeric_pin" android:text="@string/bluetooth_enable_alphanumeric_pin" style="@style/bluetooth_item" />
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:gravity="center_vertical" android:id="@id/message_below_pin" style="@style/bluetooth_item" />
+    </LinearLayout>
+</ScrollView>

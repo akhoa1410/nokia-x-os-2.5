@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">O wà ní ìgbésẹ %1$d sí dídí amóhungbèrú</item>
+        <item quantity="one">O wà ní ìgbésẹ %1$d sí dídí amóhungbèrú</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Ọ̀rọ̀ ìgbanwl rẹ gbọd ní, ó kéré, lẹ́tà %d</item>
+        <item quantity="one">Ọ̀rọ̀ ìgbanwl rẹ gbọd ní, ó kéré, lẹ́tà 1</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Ọ̀rọ̀ ìgbaniwọl rẹ gbọd ni, ó kéré jù, lẹ́tà kékeré %d</item>
+        <item quantity="one">Ọ̀rọ̀ ìgbaniwl rẹ gbọd ni, ó kéré jù, lẹ́tà kékeré 1</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Ọ̀rọ̀ ìgbaniwọlé rẹ gbọdọ ní, ó kéré, lẹ́tà nlá %d</item>
+        <item quantity="one">Ọ̀rọ̀ ìgbaniwọlé rẹ gbọdọ ní, ó kéré, lẹ́tà nlá 1</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Ọ̀rọ̀ ìgbanwl rẹ gbọd ní, ó kéré, nọmba %d</item>
+        <item quantity="one">Ọ̀rọ̀ ìgbanwl rẹ gbọd ní, ó kéré, nọmba 1</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Ọ̀rọ̀ ìgbaniwọlé rẹ gbọdọ ní, ó kéré, àkànṣe lẹ́tà %d</item>
+        <item quantity="one">Ọ̀rọ̀ ìgbaniwọlé rẹ gbọdọ ní, ó kéré, àkànṣe lẹ́tà 1</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Ọ̀rọ̀ ìgbanwl rẹ gbọdọ ní, ó kéré, aw ohun kíkọ %d tí kìí ṣe lẹ́tà</item>
+        <item quantity="one">Ọ̀r ìgbnwl rẹ kò lè jẹ́ kìkì lẹ́tà</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">Ohun èlò %d ló lè ka ìwífúnni</item>
+        <item quantity="one">Ohun èlò %d lè ka aw ìwífúnni</item>
+    </plurals>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Сега сте %1$d чекори подалеку да станете развивач</item>
+        <item quantity="one">Сега сте %1$d чекор подалеку да станете развивач</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Лозинката мора да има барем %d букви</item>
+        <item quantity="one">Лозинката мора да има барем 1 буква</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Лозинката мора да има барем %d мали букви</item>
+        <item quantity="one">Лозинката мора да има барем 1 мала буква</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Лозинката мора да има барем %d големи букви</item>
+        <item quantity="one">Лозинката мора да има барем 1 голема буква</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Лозинката мора да има барем %d броеви</item>
+        <item quantity="one">Лозинката мора да има барем 1 број</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Лозинката мора да има барем %d посебни знаци</item>
+        <item quantity="one">Лозинката мора да има барем 1 посебен знак</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">Лозинката мора да има барем %d знаци што не се букви</item>
+        <item quantity="one">Лозинката не смее да има само букви</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">%d апликации може да читаат известувања</item>
+        <item quantity="one">%d може да чита известувања</item>
+    </plurals>
+</resources>

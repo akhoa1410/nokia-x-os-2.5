@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.nokia.homescreen">
+    <permission android:description="@string/permission_access_fastlane_provider_desc" android:label="@string/permission_access_fastlane_provider_label" android:name="com.nokia.homescreen.permission.FASTLANE" android:protectionLevel="normal"/>
+    <permission android:description="@string/permission_access_home_provider_desc" android:label="@string/permission_access_home_provider_label" android:name="com.nokia.homescreen.permission.HOME" android:protectionLevel="normal"/>
+    <permission android:description="@string/permission_install_shortcut_desc" android:label="@string/permission_install_shortcut_label" android:name="com.android.launcher.permission.INSTALL_SHORTCUT" android:permissionGroup="android.permission-group.SYSTEM_TOOLS" android:protectionLevel="normal"/>
+    <permission android:description="@string/permission_install_shortcut_desc" android:label="@string/permission_install_shortcut_label" android:name="com.android.launcher.permission.UNINSTALL_SHORTCUT" android:permissionGroup="android.permission-group.SYSTEM_TOOLS" android:protectionLevel="normal"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.READ_CALENDAR"/>
+    <uses-permission android:name="android.permission.READ_CALL_LOG"/>
+    <uses-permission android:name="android.permission.READ_SMS"/>
+    <uses-permission android:name="com.android.email.permission.ACCESS_PROVIDER"/>
+    <uses-permission android:name="com.nokia.alarmclock.permission.ACCESS_PROVIDER"/>
+    <uses-permission android:name="android.permission.BIND_APPWIDGET"/>
+    <uses-permission android:name="android.permission.STATUS_BAR_SERVICE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.WRITE_CALENDAR"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.STOP_APP_SWITCHES"/>
+    <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS"/>
+    <uses-permission android:name="android.permission.MANAGE_USERS"/>
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATIONS"/>
+    <uses-permission android:name="com.nokia.homescreen.permission.FASTLANE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.SET_WALLPAPER_HINTS"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="android.permission.READ_DREAM_STATE"/>
+    <uses-permission android:name="android.permission.SET_WALLPAPER"/>
+    <uses-permission android:name="android.permission.DELETE_PACKAGES"/>
+    <application android:allowBackup="true" android:hardwareAccelerated="true" android:icon="@drawable/app_icon" android:label="@string/app_name" android:largeHeap="true" android:supportsRtl="true" android:theme="@style/app_theme">
+        <provider android:authorities="com.nokia.homescreen.fastlane.provider" android:exported="true" android:multiprocess="false" android:name=".fastlane.provider.FastlaneProvider" android:permission="com.nokia.homescreen.permission.FASTLANE"/>
+        <provider android:authorities="com.nokia.homescreen.providers" android:exported="true" android:multiprocess="false" android:name=".providers.HomeProvider" android:permission="com.nokia.homescreen.permission.HOME"/>
+        <receiver android:name=".receivers.Receiver">
+            <intent-filter>
+                <action android:name="android.intent.action.PACKAGE_ADDED"/>
+                <action android:name="android.intent.action.PACKAGE_REMOVED"/>
+                <action android:name="android.intent.action.PACKAGE_CHANGED"/>
+                <action android:name="android.intent.action.PACKAGE_REPLACED"/>
+                <data android:scheme="package"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.EXTERNAL_APPLICATIONS_AVAILABLE"/>
+                <action android:name="android.intent.action.EXTERNAL_APPLICATIONS_UNAVAILABLE"/>
+                <action android:name="android.intent.action.LOCALE_CHANGED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MEDIA_MOUNTED"/>
+                <data android:scheme="file"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.nokia.nokiavariantmanager.intent.VARIANT_SET"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.symphonyteleca.update.INSTALLED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name=".receivers.InstallShortcutReceiver" android:permission="com.android.launcher.permission.INSTALL_SHORTCUT">
+            <intent-filter>
+                <action android:name="com.android.launcher.action.INSTALL_SHORTCUT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name=".receivers.UpdateShortcutReceiver">
+            <intent-filter>
+                <action android:name="com.android.launcher.action.UPDATE_SHORTCUT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name=".receivers.UninstallShortcutReceiver" android:permission="com.android.launcher.permission.UNINSTALL_SHORTCUT">
+            <intent-filter>
+                <action android:name="com.android.launcher.action.UNINSTALL_SHORTCUT"/>
+            </intent-filter>
+        </receiver>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:excludeFromRecents="true" android:icon="@drawable/app_icon" android:launchMode="singleTask" android:name=".LauncherActivity" android:screenOrientation="portrait" android:stateNotNeeded="true" android:theme="@style/WallpaperBackgroundTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="android.intent.category.HOME"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:name=".apps_list.NewFolderActivity" android:screenOrientation="portrait" android:theme="@style/FolderPopupTheme"/>
+        <activity android:name=".apps_list.AlphabetGrid" android:screenOrientation="portrait" android:theme="@style/AlphabetGrid"/>
+        <activity android:launchMode="singleInstance" android:name=".RemoveApps" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="com.nokia.REMOVE_APPS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/prompt_select_widget" android:name=".apps_menu.AddWidgetActivity" android:screenOrientation="portrait" android:theme="@style/app_theme_with_title"/>
+        <activity android:label="@string/prompt_select_shortcut" android:name=".apps_menu.AddShortcutActivity" android:screenOrientation="portrait" android:theme="@style/app_theme_with_title"/>
+        <activity android:excludeFromRecents="true" android:name=".status_editor.StatusEditorActivity" android:screenOrientation="portrait" android:theme="@style/NewAccountTheme"/>
+        <activity android:name=".apps_menu.FolderPopup" android:screenOrientation="portrait" android:theme="@style/FolderPopupTheme" android:windowSoftInputMode="stateHidden|adjustPan"/>
+        <receiver android:name=".future.AlertReceiver" android:process=":alertprocess">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <data android:scheme="content"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.nokia.homescreen.future.ACTION_EVENT_ALERT"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PROVIDER_CHANGED"/>
+                <data android:scheme="content"/>
+                <data android:host="com.android.calendar"/>
+            </intent-filter>
+        </receiver>
+        <service android:name=".future.AlertService" android:process=":alertprocess"/>
+        <service android:name=".fastlane.notification_service.FastlaneNotificationService"/>
+        <service android:name=".receivers.ReceiverService"/>
+    </application>
+</manifest>

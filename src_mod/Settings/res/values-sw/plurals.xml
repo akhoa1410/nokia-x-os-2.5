@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">Sasa uko hatua %1$d kuwa msanidi programu</item>
+        <item quantity="one">Sasa uko hatua %1$d kuwa msanidi programu</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_letters">
+        <item quantity="other">Nenosiri lako lazima liwe na angalau herufi %d</item>
+        <item quantity="one">Nenosiri lako lazima liwe na angalau herufi 1</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_lowercase">
+        <item quantity="other">Nywila yako lazima iwe na angalau herufi %d ndogo</item>
+        <item quantity="one">Nywila yako lazima iwe na angalau herufi 1 ndogo</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_uppercase">
+        <item quantity="other">Nenosiri yako lazima iwe na angalau herufi %d kubwa</item>
+        <item quantity="one">Nenosiri lako lazima liwe na angalau herufi 1 kubwa</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_numeric">
+        <item quantity="other">Nenosiri yako lazima iwe na angalau nambari %d</item>
+        <item quantity="one">Nenosiri lako lazima iwe na angalau nambari 1</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_symbols">
+        <item quantity="other">Nywila yako lazime iwe na angalau herufi %d maalum</item>
+        <item quantity="one">Nywila yako lazime iwe na angalau herufi 1 maalum</item>
+    </plurals>
+    <plurals name="lockpassword_password_requires_nonletter">
+        <item quantity="other">"Nywila yako lazime iwe na angalau herufi %d maalum ambazo sio h'i"</item>
+        <item quantity="one">Nywila yako haiwezi kuwa herufi tu</item>
+    </plurals>
+    <plurals name="manage_notification_access_summary_nonzero">
+        <item quantity="other">Programu %d zinaweza kusoma arifu</item>
+        <item quantity="one">%d programu inaweza kusoma arifu</item>
+    </plurals>
+</resources>

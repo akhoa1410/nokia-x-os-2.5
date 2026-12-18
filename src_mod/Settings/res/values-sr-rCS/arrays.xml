@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="screen_timeout_entries">
+        <item>15 sekundi</item>
+        <item>30 s</item>
+        <item>1 minut</item>
+        <item>2 min</item>
+        <item>5 min</item>
+        <item>10 min</item>
+        <item>30 min</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Odmah</item>
+        <item>5 s</item>
+        <item>15 sekundi</item>
+        <item>30 s</item>
+        <item>1 minut</item>
+        <item>2 min</item>
+        <item>5 min</item>
+        <item>10 min</item>
+        <item>30 min</item>
+    </string-array>
+    <string-array name="entries_font_size">
+        <item>Mali</item>
+        <item>Normalno</item>
+        <item>Veliko</item>
+        <item>Tekst sa veoma velikim slovima</item>
+    </string-array>
+    <string-array name="tts_rate_entries">
+        <item>Veoma sporo</item>
+        <item>Sporo</item>
+        <item>Normalno</item>
+        <item>Brzo</item>
+        <item>Brže</item>
+        <item>Veoma brzo</item>
+        <item>Žustro</item>
+        <item>Veoma žustro</item>
+        <item>Najbrže</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Pretraga</item>
+        <item>Povezivanje</item>
+        <item>Prijavljivanje</item>
+        <item>Nalaz IP adrese</item>
+        <item>Povezano</item>
+        <item>Obustavljeno</item>
+        <item>Prekidanje</item>
+        <item>Prekinuto</item>
+        <item>Neuspešno</item>
+        <item>Blokirano</item>
+        <item>Slaba veza</item>
+    </string-array>
+    <string-array name="wifi_status_with_ssid">
+        <item></item>
+        <item>Pretraga</item>
+        <item>Povezivanje na %1$s…</item>
+        <item>Prijavljivanje na %1$s…</item>
+        <item>Nalaz IP adrese sa mreže %1$s…</item>
+        <item>Povezano na %1$s</item>
+        <item>Obustavljeno</item>
+        <item>Isključivanje sa mreže %1$s…</item>
+        <item>Prekinuto</item>
+        <item>Neuspešno</item>
+        <item>Blokirano</item>
+        <item>Slaba veza</item>
+    </string-array>
+    <string-array name="wifi_eap_method">
+        <item>PEAP</item>
+        <item>TLS</item>
+        <item>TTLS</item>
+        <item>PWD</item>
+        <item>SIM</item>
+        <item>AKA</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Povezano</item>
+        <item>Pozvano</item>
+        <item>Neuspešno</item>
+        <item>dostupan/na</item>
+        <item>Izvan opsega</item>
+    </string-array>
+    <string-array name="bluetooth_visibility_timeout_entries">
+        <item>2 min</item>
+        <item>5 min</item>
+        <item>1 sat</item>
+        <item>Nikad</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Slab</item>
+        <item>Dobar</item>
+        <item>OK</item>
+        <item>Odličan</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries">
+        <item>Uvek</item>
+        <item>Samo tokom punjenja</item>
+        <item>Nikad (veći prenos podataka)</item>
+    </string-array>
+    <string-array name="wifi_sleep_policy_entries_wifi_only">
+        <item>Uvek</item>
+        <item>Samo tokom punjenja</item>
+        <item>Nikad</item>
+    </string-array>
+    <string-array name="wifi_frequency_band_entries">
+        <item>Automatski</item>
+        <item>Samo 5 GHz</item>
+        <item>Samo 2,4 GHz</item>
+    </string-array>
+    <string-array name="usage_stats_display_order_types">
+        <item>Vreme korišćenja</item>
+        <item>Broj pokretanja</item>
+        <item>Ime aplikacije</item>
+    </string-array>
+    <string-array name="wifi_peap_phase2_entries">
+        <item>Nema</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_phase2_entries">
+        <item>Nema</item>
+        <item>PAP</item>
+        <item>MSCHAP</item>
+        <item>MSCHAPV2</item>
+        <item>GTC</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Statička</item>
+    </string-array>
+    <string-array name="wifi_proxy_settings">
+        <item>Nema</item>
+        <item>Ručno</item>
+    </string-array>
+    <string-array name="emergency_tone_entries">
+        <item>Isključeno</item>
+        <item>Upozorenje</item>
+        <item>Vibracija</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Nema</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP/CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="bearer_entries">
+        <item>LTE</item>
+        <item>eHRPD</item>
+        <item>Neodređeno</item>
+    </string-array>
+    <string-array name="app_install_location_entries">
+        <item>Memorija telefona</item>
+        <item>Memorijska kartica</item>
+        <item>Neka sistem odluči</item>
+    </string-array>
+    <string-array name="app_ops_permissions">
+        <item>Dozvoljeno</item>
+        <item>Zanemareno</item>
+        <item>Uvek pitaj</item>
+    </string-array>
+    <string-array name="app_ops_categories">
+        <item>Lokacija</item>
+        <item>Lično</item>
+        <item>Poruke</item>
+        <item>Telefon</item>
+    </string-array>
+    <string-array name="app_ops_summaries">
+        <item>utvrđivanje približne lokacije</item>
+        <item>tačna lokacija</item>
+        <item>GPS</item>
+        <item>vibriranje</item>
+        <item>čitanje imenika</item>
+        <item>izmena kontakata</item>
+        <item>Čitanje dnevnika poziva</item>
+        <item>Izmena nedavnih poziva</item>
+        <item>čitanje kalendara</item>
+        <item>promena kalendara i događaja</item>
+        <item>Traženje Wi-Fi mreža</item>
+        <item>obaveštenje</item>
+        <item>skeniranje ćelija</item>
+        <item>mobilni telefon</item>
+        <item>čitanje tekstualnih poruka</item>
+        <item>pisanje SMS poruka</item>
+        <item>prijem tekstualnih poruka</item>
+        <item>prijem hitnih poruka</item>
+        <item>prijem MMS-a</item>
+        <item>prijem WAP push poruka</item>
+        <item>slanje tekstualnih poruka</item>
+        <item>čitanje ICC SMS-a</item>
+        <item>pisanje ICC SMS-a</item>
+        <item>izmena podešav.</item>
+        <item>prikaz iznad</item>
+        <item>pristup obaveštenjima</item>
+        <item>Kamera</item>
+        <item>snimanje zvuka</item>
+        <item>reprodukc. zvuka</item>
+        <item>čitanje ostave</item>
+        <item>izmena ostave</item>
+        <item>promena Wi-Fi mreža</item>
+        <item>promena podešav. za Bluetooth</item>
+        <item>izmena podataka</item>
+        <item>slanje MMS-a</item>
+        <item>čitanje MMS-a</item>
+        <item>pisanje MMS-a</item>
+    </string-array>
+    <string-array name="app_ops_labels">
+        <item>Lokacija</item>
+        <item>Lokacija</item>
+        <item>Lokacija</item>
+        <item>Vibracija</item>
+        <item>Čitanje kontakata</item>
+        <item>Izmena kontakata</item>
+        <item>Čitanje nedavnih poziva</item>
+        <item>Izmena nedavnih poziva</item>
+        <item>Čitanje kalendara</item>
+        <item>Izmena kalendara</item>
+        <item>Lokacija</item>
+        <item>Slanje obaveštenja</item>
+        <item>Lokacija</item>
+        <item>Pozivanje telefona</item>
+        <item>Čitanje tekstualnih poruka</item>
+        <item>Pisanje tekstualnih poruka</item>
+        <item>Prijem tekstualnih poruka</item>
+        <item>Prijem tekstualnih poruka</item>
+        <item>Primi MMS</item>
+        <item>Prijem tekstualnih poruka</item>
+        <item>Slanje SMS poruke</item>
+        <item>Čitanje tekstualnih poruka</item>
+        <item>Pisanje tekstualnih poruka</item>
+        <item>Izmena podešavanja</item>
+        <item>Crtanje iznad</item>
+        <item>Pristup obaveštenjima</item>
+        <item>Kamera</item>
+        <item>Snimanje zvuka</item>
+        <item>Reprodukcija zvuka</item>
+        <item>Čitaj ostavu</item>
+        <item>Izmena ostave</item>
+        <item>Wi-Fi izmena</item>
+        <item>Bluetooth izmena</item>
+        <item>Izmena podataka</item>
+        <item>Slanje MMS poruke</item>
+        <item>Čitanje MMS poruke</item>
+        <item>Kreiranje MMS poruka</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Kratko</item>
+        <item>Srednje</item>
+        <item>Dugi</item>
+    </string-array>
+    <string-array name="hdcp_checking_titles">
+        <item>Nikad</item>
+        <item>Samo za DRM sadržaj</item>
+        <item>Uvek</item>
+    </string-array>
+    <string-array name="hdcp_checking_summaries">
+        <item>Nikada ne koristi HDCP proveru</item>
+        <item>Koristite HDCP proveru samo za DRM sadržaj</item>
+        <item>Uvek koristi HDCP proveru</item>
+    </string-array>
+    <string-array name="window_animation_scale_entries">
+        <item>Animacija je isključena</item>
+        <item>Skala animacije 0,5x</item>
+        <item>Skala animacije 1x</item>
+        <item>Skala animacije 1,5x</item>
+        <item>Skala animacije 2x</item>
+        <item>Skala animacije 5x</item>
+        <item>Skala animacije 10x</item>
+    </string-array>
+    <string-array name="transition_animation_scale_entries">
+        <item>Animacija je isključena</item>
+        <item>Skala animacije 0,5x</item>
+        <item>Skala animacije 1x</item>
+        <item>Skala animacije 1,5x</item>
+        <item>Skala animacije 2x</item>
+        <item>Skala animacije 5x</item>
+        <item>Skala animacije 10x</item>
+    </string-array>
+    <string-array name="animator_duration_scale_entries">
+        <item>Animacija je isključena</item>
+        <item>Skala animacije 0,5x</item>
+        <item>Skala animacije 1x</item>
+        <item>Skala animacije 1,5x</item>
+        <item>Skala animacije 2x</item>
+        <item>Skala animacije 5x</item>
+        <item>Skala animacije 10x</item>
+    </string-array>
+    <string-array name="overlay_display_devices_entries">
+        <item>Nema</item>
+        <item>720×480 mdpi</item>
+        <item>1280×720 tvdpi</item>
+        <item>1920×1080 xhdpi</item>
+        <item>1280×720 tvdpi i 1920×1080 xhdpi</item>
+    </string-array>
+    <string-array name="enable_opengl_traces_entries">
+        <item>Nema</item>
+        <item>Logcat</item>
+        <item>Systrace (grafika)</item>
+        <item>Stek poziva na glGetError</item>
+    </string-array>
+    <string-array name="show_non_rect_clip_entries">
+        <item>Isključeno</item>
+        <item>Crtanje isečka koji nije pravougaoni u plavoj boji</item>
+        <item>Istaknite isprobane komande crtanja zelenom</item>
+    </string-array>
+    <string-array name="track_frame_time_entries">
+        <item>Isključeno</item>
+        <item>Prikaži kao trakasti grafikon</item>
+        <item>Prikaži kao linijski grafikon</item>
+        <item>Pokreni dumpsys gfxinfo u adb shell</item>
+    </string-array>
+    <string-array name="app_process_limit_entries">
+        <item>Standardno</item>
+        <item>Nema</item>
+        <item>Najviše 1 proces</item>
+        <item>Najviše 2 procesa</item>
+        <item>Najviše 3 procesa</item>
+        <item>Najviše 4 procesa</item>
+    </string-array>
+    <string-array name="vpn_types_long">
+        <item>PPTP VPN</item>
+        <item>L2TP/IPSec VPN sa unapred delj. ključevima</item>
+        <item>L2TP/IPSec VPN sa sertifikatima</item>
+        <item>IPSec VPN sa preliminarno deljenim šiframa i Xauth proverom</item>
+        <item>IPSec VPN sa sertifikatima i Xauth potvrdom identiteta</item>
+        <item>IPSec VPN sa sertifikatima i hibridna potvrda identiteta</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Prekinuto</item>
+        <item>Otvaranje VPN-a</item>
+        <item>Povezivanje</item>
+        <item>Povezano</item>
+        <item>Isteklo vreme</item>
+        <item>Neuspešno</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Pitaj</item>
+        <item>Nikad</item>
+        <item>Uvek</item>
+    </string-array>
+    <string-array name="cellcular2wifi_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="cellcular2wifi_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="glance_screen_timeout">
+        <item>15 sekundi</item>
+        <item>1 minut</item>
+        <item>5 min</item>
+        <item>15 minuta</item>
+        <item>1 sat</item>
+        <item>2 časa</item>
+        <item>Uvek uključeno</item>
+    </string-array>
+    <string-array name="glance_screen_timeout_value">
+        <item>15000</item>
+        <item>60000</item>
+        <item>300000</item>
+        <item>900000</item>
+        <item>3600000</item>
+        <item>7200000</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="network_mode_entries">
+        <item>GSM/WCDMA</item>
+        <item>Samo 3G</item>
+        <item>GSM</item>
+    </string-array>
+    <string-array name="preferred_network">
+        <item>WCDMA preferred</item>
+        <item>GSM only</item>
+        <item>WCDMA only</item>
+        <item>GSM auto (PRL)</item>
+        <item>CDMA auto (PRL)</item>
+        <item>CDMA only</item>
+        <item>EvDo only</item>
+        <item>GSM/CDMA auto (PRL)</item>
+        <item>LTE/CDMA/EvDo</item>
+        <item>LTE/GSM/WCDMA</item>
+        <item>Global</item>
+        <item>LTE only</item>
+        <item>LTE/WCDMA</item>
+        <item>Unknown</item>
+    </string-array>
+    <string-array name="roaming_mode_entries">
+        <item>Isključeno</item>
+        <item>Samo nacionalni</item>
+        <item>Međunarodni</item>
+    </string-array>
+    <string-array name="wifi_connect_type_entries">
+        <item>Automatically connect</item>
+        <item>Manually connect</item>
+        <item>Always ask</item>
+    </string-array>
+    <string-array name="wifi_connect_type_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

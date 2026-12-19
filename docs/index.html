@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nokia X2 OS 2.5 Update 1 — Unofficial ROM (RM-1013)</title>
+  <meta name="description" content="Nokia X2 OS 2.5 Update 1 (Unofficial) cho Nokia X2 Dual SIM RM-1013 (Android 4.3 API 18). Font WP 8.1 đủ tiếng Việt, bộ icon 2 SIM/Wi-Fi/Pin mới, kéo-thả gộp nhóm mượt 140ms và trình đa nhiệm Xóa tất cả báo RAM." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sticky Metro Topbar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="m-green"></span><span class="m-cyan"></span>
+          <span class="m-white"></span><span class="m-green"></span>
+        </span>
+        <span>Nokia X2 OS <strong>2.5 Update 1</strong></span>
+      </a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#demo">Mô phỏng</a>
+        <a href="#features">Tính năng</a>
+        <a href="#compare">So sánh</a>
+        <a href="#changelog">Changelog</a>
+        <a href="#flash">Hướng dẫn Flash</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://github.com/akhoa1410/nokia-x-os-2.5/releases/latest" class="nav-cta" target="_blank" rel="noopener">Tải ROM</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow"><span class="dot"></span> RM-1013 · Android 4.3 (API 18) · Stock 2.1.0.11 Base</div>
+          <h1>Nokia X2 OS <strong>2.5 Update 1</strong></h1>
+          <div class="hero-version">Unofficial Build · Maintainer: akhoa1410</div>
+          <p class="hero-lead">
+            Bản ROM tùy biến mang tinh thần <strong>Windows Phone 8.1</strong> kết hợp sắc xanh <strong>Nokia X</strong> cho Nokia X2 Dual SIM (RM-1013):
+            phông chữ Static TTF đủ 100% tiếng Việt, bộ icon 2 SIM/Wi-Fi/Pin sắc nét, kéo-thả gộp nhóm mượt 140ms trên lưới 4 cột chuẩn và trình đa nhiệm giải phóng RAM một chạm.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/akhoa1410/nokia-x-os-2.5/releases/latest" target="_blank" rel="noopener">
+              <span class="btn-title">⬇ Tải Full ROM</span>
+              <span class="btn-sub">Cài sạch 1 file ZIP qua TWRP</span>
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/akhoa1410/nokia-x-os-2.5/releases/latest" target="_blank" rel="noopener">
+              <span class="btn-title">⚡ Tải Patch Update</span>
+              <span class="btn-sub">Nâng cấp giữ nguyên dữ liệu</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-meta">
+          <div class="meta-tile green">
+            <div class="meta-label">Thiết bị hỗ trợ</div>
+            <div class="meta-value">Nokia X2 (RM-1013)</div>
+            <div class="meta-note">Board MSM8610 · codename <code>ara</code></div>
+          </div>
+          <div class="meta-tile">
+            <div class="meta-label">Phần cứng mục tiêu</div>
+            <div class="meta-value">Snapdragon 200 · 1 GB RAM</div>
+            <div class="meta-note">Màn hình 480×800 (hdpi)</div>
+          </div>
+          <div class="meta-tile orange">
+            <div class="meta-label">Kiểm định Font</div>
+            <div class="meta-value">19/19 Static TTF PASS</div>
+            <div class="meta-note">134/134 dấu tiếng Việt · An toàn libskia.so</div>
+          </div>
+          <div class="meta-tile purple">
+            <div class="meta-label">Icon & Hoạt ảnh</div>
+            <div class="meta-value">298 PNG mới · 140ms</div>
+            <div class="meta-note">Giữ nguyên 55/55 icon Pin WP 8.1</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 480x800 Nokia X2 Simulator -->
+    <section class="section" id="demo">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Trải nghiệm trực tiếp</div>
+          <h2>Khung mô phỏng Nokia X2 (480×800)</h2>
+          <p class="section-desc">
+            Dùng thử thanh trạng thái 2 SIM / dấu × không SIM / Wi-Fi WP 8.1, kéo-thả hoặc chạm để gộp nhóm ứng dụng (Folder) ngay trên lưới 4 cột và bấm nút Đa nhiệm chỉ icon ở đáy màn hình.
+          </p>
+        </div>
+
+        <div class="demo-layout">
+          <div class="phone-wrap">
+            <div class="phone-frame">
+              <div class="phone-earpiece"></div>
+              <div class="phone-brand">NOKIA X2</div>
+              <div class="phone-screen">
+                <!-- Status Bar -->
+                <div class="status-bar">
+                  <div class="status-left">
+                    <span class="sb-clock" id="sbClock">09:41</span>
+                  </div>
+                  <div class="status-right">
+                    <span class="sb-icon" id="sbWifi"></span>
+                    <span class="sb-icon" id="sbSim1"></span>
+                    <span class="sb-icon" id="sbSim2"></span>
+                    <span class="sb-icon" id="sbBatt"></span>
+                  </div>
+                </div>
+
+                <!-- Start Screen 4-column Metro Grid -->
+                <div class="start-area">
+                  <div class="tile-grid" id="tileGrid"></div>
+                </div>
+
+                <!-- Bottom Icon-Only Recents Button -->
+                <div class="home-bottom-bar">
+                  <button type="button" class="home-recents-btn" id="homeRecentsBtn" aria-label="Mở trình đa nhiệm">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+                      <rect x="8" y="4" width="12" height="12" />
+                      <rect x="4" y="8" width="12" height="12" fill="#000" />
+                    </svg>
+                  </button>
+                </div>
+
+                <!-- Folder Popup Overlay -->
+                <div class="folder-popup" id="folderPopup">
+                  <div class="folder-popup-head">
+                    <span class="folder-popup-title" id="folderPopupTitle">Thư mục</span>
+                    <button type="button" class="folder-close-btn" id="folderCloseBtn">Đóng</button>
+                  </div>
+                  <div class="folder-grid" id="folderGrid"></div>
+                  <button type="button" class="folder-ungroup-btn" id="folderUngroupBtn">Bung nhóm về lưới 4 cột</button>
+                </div>
+
+                <!-- Recents Overlay -->
+                <div class="recents-overlay" id="recentsOverlay">
+                  <div class="recents-top">
+                    <span class="recents-top-title">Đa nhiệm (Recents)</span>
+                    <button type="button" class="recents-close" id="recentsClose" aria-label="Đóng">×</button>
+                  </div>
+                  <div class="recents-list" id="recentsList"></div>
+                  <div class="recents-footer">
+                    <div class="recents-ram" id="recentsRam">RAM trống: -- MB</div>
+                    <button type="button" class="recents-clear-btn" id="recentsClearBtn">Xóa tất cả</button>
+                  </div>
+                </div>
+
+                <!-- Toast -->
+                <div class="phone-toast" id="phoneToast"></div>
+              </div>
+
+              <!-- Capacitive Keys -->
+              <div class="phone-nav">
+                <button type="button" id="capBack" title="Quay lại">←</button>
+                <button type="button" id="capHome" title="Trang chính">⌂</button>
+              </div>
+            </div>
+            <div class="phone-caption">Tỷ lệ gốc 480×800 · Font WP 8.1 (Open Sans)</div>
+          </div>
+
+          <div class="demo-controls">
+            <div class="ctrl-card">
+              <h3>Giả lập Thanh trạng thái WP 8.1</h3>
+              <div class="toggle-grid">
+                <button type="button" class="toggle-btn is-on" id="togSim1">
+                  <span>SIM 1</span><span class="toggle-pill">CÓ SIM</span>
+                </button>
+                <button type="button" class="toggle-btn is-on" id="togSim2">
+                  <span>SIM 2</span><span class="toggle-pill">CÓ SIM</span>
+                </button>
+                <button type="button" class="toggle-btn is-on" id="togWifi">
+                  <span>Wi-Fi</span><span class="toggle-pill">BẬT</span>
+                </button>
+                <button type="button" class="toggle-btn" id="togBatt">
+                  <span>Pin sạc</span><span class="toggle-pill">BÌNH THƯỜNG</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="ctrl-card green">
+              <h3>Thử gộp nhóm ứng dụng (Folder) & Đa nhiệm</h3>
+              <p class="ctrl-hint">
+                Trên máy tính: <strong>kéo thả trực tiếp</strong> một ô ứng dụng 1×1 chồng lên ô khác để tạo Folder (hoặc thả vào Folder sẵn có).
+                Trên điện thoại: bật <strong>chế độ chạm để gộp nhóm</strong> rồi bấm 2 ô liên tiếp.
+              </p>
+              <div class="demo-btn-row">
+                <button type="button" class="action-chip" id="btnMergeMode">Bật chế độ chạm để gộp nhóm</button>
+                <button type="button" class="action-chip" id="btnQuickDemoFolder">Gộp nhanh 2 app đầu</button>
+                <button type="button" class="action-chip" id="btnOpenRecents">Mở trình Đa nhiệm</button>
+                <button type="button" class="action-chip" id="btnResetGrid">Đặt lại lưới 4 cột</button>
+              </div>
+            </div>
+
+            <div class="ctrl-card">
+              <h3>Khác biệt nổi bật trên màn hình chính</h3>
+              <p class="ctrl-hint">
+                • Không còn chữ <strong>"Đa nhiệm"</strong> thô ở đáy Home — thay bằng nút chỉ icon căn giữa <strong>48×30dp</strong> gọn gàng.<br />
+                • Không còn khung SIM thô khi tháo SIM — thay bằng cụm sóng mờ kèm dấu <strong>×</strong> trắng chuẩn WP 8.1.<br />
+                • Thử gộp 2 app rồi chạm vào nhóm để mở popup xem ảnh thu nhỏ 2×2 và bung nhóm lại.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Highlights -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Nâng cấp cốt lõi</div>
+          <h2>Điểm nổi bật trên Nokia X2 OS 2.5 Update 1</h2>
+          <p class="section-desc">Tất cả thay đổi đều bám sát phần cứng Snapdragon 200 (1 GB RAM) và giữ ổn định tối đa cho các thư viện gốc của Nokia X2.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-tile green">
+            <div class="feature-tag">U1-1 · Typography</div>
+            <h3>Font WP 8.1 toàn hệ thống</h3>
+            <p>Ánh xạ bộ <code>Open Sans</code> Static TrueType (header <code>00010000</code>, không <code>fvar</code>) đủ 134/134 dấu tiếng Việt cho NokiaPure, Roboto và DroidSans. Giữ nguyên <code>system_fonts.xml</code> gốc chống lỗi SIGSEGV <code>libskia.so</code>.</p>
+          </article>
+          <article class="feature-tile">
+            <div class="feature-tag">U1-2 · SystemUI</div>
+            <h3>Icon 2 SIM, × không SIM & Wi-Fi mới</h3>
+            <p>Vẽ lại 298 PNG RGBA đúng kích thước gốc bằng script Pillow: thanh sóng bậc thang đứng kèm số <code>1</code>/<code>2</code> tinh tế, dấu <code>×</code> trắng rõ nét khi tháo SIM, 3 vòng cung Wi-Fi đồng tâm và giữ nguyên 55 icon Pin WP 8.1.</p>
+          </article>
+          <article class="feature-tile orange">
+            <div class="feature-tag">U1-3A · Grid</div>
+            <h3>Lưới 4 cột chuẩn & Nút chỉ icon</h3>
+            <p>Gỡ bỏ tùy chọn lưới 6 cột khỏi Settings và Launcher để cố định lưới 4 cột chuẩn WP, đồng thời bỏ chữ “Đa nhiệm” ở đáy Home, giữ nút chỉ icon căn giữa 48×30dp không che Tile cuối.</p>
+          </article>
+          <article class="feature-tile purple">
+            <div class="feature-tag">U1-3B · Launcher</div>
+            <h3>Kéo-thả tự gộp nhóm mượt 140ms</h3>
+            <p>Thả ứng dụng vào vùng tâm 50%×50% của app khác sẽ tự tạo <code>AppsMenuFolder</code> lưu bền vững vào SQLite (<code>content</code> + <code>folderitems</code>), thả vào cạnh/khoảng trống vẫn đổi chỗ mượt 140ms (<code>DecelerateInterpolator</code>).</p>
+          </article>
+          <article class="feature-tile blue">
+            <div class="feature-tag">RC1 · Multitasking</div>
+            <h3>Đa nhiệm vuốt dọc & Xóa tất cả RAM</h3>
+            <p>Hỗ trợ vuốt dọc nhạy đóng từng thẻ (ngưỡng 25%), hoạt ảnh 140–150ms, thanh đáy báo RAM trống/tổng theo thời gian thực và nút Xóa tất cả kèm Toast dung lượng RAM đã giải phóng.</p>
+          </article>
+          <article class="feature-tile green">
+            <div class="feature-tag">U1-4 · Settings</div>
+            <h3>Changelog độc lập & Rebrand sạch</h3>
+            <p>Cập nhật nhận diện <strong>Nokia X2 OS 2.5 Update 1</strong> (Maintainer: <code>akhoa1410</code>), tách Nhật ký thay đổi ra mục độc lập ngay trên trang chính Cài đặt bằng Fragment riêng không sửa <code>AndroidManifest.xml</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="section" id="compare">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">So sánh phiên bản</div>
+          <h2>Stock 2.1.0.11 vs 2.5 RC1 vs 2.5 Update 1</h2>
+        </div>
+
+        <div class="table-wrap">
+          <table class="compare">
+            <thead>
+              <tr>
+                <th>Hạng mục</th>
+                <th>Stock 2.1.0.11</th>
+                <th>2.5 RC1</th>
+                <th class="col-u1">2.5 Update 1</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Font hệ thống & tiếng Việt</td>
+                <td>NokiaPure / Roboto mặc định</td>
+                <td>Open Sans + sửa <code>system_fonts.xml</code> (nguy cơ <code>libskia.so</code>)</td>
+                <td class="col-u1">19/19 Static TTF PASS (134/134 VN), giữ nguyên <code>system_fonts.xml</code> gốc an toàn</td>
+              </tr>
+              <tr>
+                <td>Icon cột sóng 2 SIM & không SIM</td>
+                <td>Khung SIM + anten Nokia cũ</td>
+                <td>Một phần icon mới, còn khung SIM cũ</td>
+                <td class="col-u1">298 PNG WP 8.1 mới: bậc thang sắc nét, <code>1</code>/<code>2</code> gọn, dấu <code>×</code> trắng không SIM</td>
+              </tr>
+              <tr>
+                <td>Icon Wi-Fi & Pin</td>
+                <td>Wi-Fi Holo xanh, Pin stock</td>
+                <td>Pin WP 8.1 mới, Wi-Fi còn Holo xanh</td>
+                <td class="col-u1">Wi-Fi 3 vòng cung trắng #FFFFFF + giữ nguyên 55/55 icon Pin WP 8.1</td>
+              </tr>
+              <tr>
+                <td>Lưới Tile màn hình chính</td>
+                <td>4 cột chuẩn</td>
+                <td>Thêm tùy chọn 4/6 cột (dễ lệch Tile)</td>
+                <td class="col-u1">Cố định 4 cột chuẩn, gọn gàng và ổn định như gốc</td>
+              </tr>
+              <tr>
+                <td>Kéo-thả gộp nhóm (Folder)</td>
+                <td>Không tự gộp khi kéo chồng</td>
+                <td>Không hỗ trợ</td>
+                <td class="col-u1">Tự tạo/thêm Folder lưu DB bền vững + đổi chỗ mượt 140ms</td>
+              </tr>
+              <tr>
+                <td>Nút Đa nhiệm đáy Home</td>
+                <td>Không có</td>
+                <td>Pill có chữ “Đa nhiệm”</td>
+                <td class="col-u1">Nút chỉ icon căn giữa 48×30dp, không che Tile cuối</td>
+              </tr>
+              <tr>
+                <td>Trình đa nhiệm (Recents)</td>
+                <td>Đóng bằng nút X, không có Clear All</td>
+                <td>Vuốt dọc + Clear All báo RAM</td>
+                <td class="col-u1">Giữ nguyên vuốt nhạy 140–150ms + Clear All báo RAM</td>
+              </tr>
+              <tr>
+                <td>Changelog trong Cài đặt</td>
+                <td>Không có</td>
+                <td>Lồng trong Giới thiệu điện thoại</td>
+                <td class="col-u1">Mục độc lập ngay trang chính Cài đặt (EN/VI đầy đủ)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Changelog -->
+    <section class="section" id="changelog">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Nhật ký phát hành</div>
+          <h2>Changelog (đồng bộ với Settings.apk)</h2>
+          <p class="section-desc">Thông tin bản dựng được đồng bộ trực tiếp với mục Nhật ký thay đổi trong Cài đặt trên máy.</p>
+        </div>
+
+        <div class="changelog-grid">
+          <div class="cl-card latest">
+            <div class="cl-head">
+              <h3>Nokia X2 OS 2.5 Update 1</h3>
+              <span class="cl-badge">Mới nhất</span>
+            </div>
+            <ul class="cl-list">
+              <li>
+                <strong>Font WP 8.1 toàn hệ thống</strong>
+                <span>Bộ font Static TrueType (Open Sans) đủ 134/134 dấu tiếng Việt ánh xạ NokiaPure, Roboto, DroidSans và AndroidClock; giữ nguyên <code>system_fonts.xml</code> gốc ổn định <code>libskia.so</code>.</span>
+              </li>
+              <li>
+                <strong>Icon 2 SIM, không SIM, Wi-Fi & Pin WP 8.1</strong>
+                <span>Vẽ lại 298 PNG cột sóng 2 SIM bậc thang sắc nét, dấu × trắng khi chưa lắp SIM, 3 vòng cung Wi-Fi đồng tâm và giữ nguyên 55/55 icon Pin WP 8.1.</span>
+              </li>
+              <li>
+                <strong>Kéo-thả gộp nhóm mượt 140ms (lưới 4 cột)</strong>
+                <span>Gỡ tùy chọn 6 cột, cố định lưới 4 cột chuẩn; kéo thả chồng tâm để tạo/thêm vào nhóm ứng dụng lưu DB bền vững, lệch cạnh đổi chỗ mượt 140ms (<code>DecelerateInterpolator</code>).</span>
+              </li>
+              <li>
+                <strong>Nút Đa nhiệm gọn chỉ icon ở đáy Home</strong>
+                <span>Bỏ chữ “Đa nhiệm”, chỉ giữ biểu tượng căn giữa 48×30dp với vùng bấm thoải mái, không che Tile cuối.</span>
+              </li>
+              <li>
+                <strong>Nhận diện mới & Changelog độc lập</strong>
+                <span>Cập nhật phiên bản <code>Nokia X2 OS 2.5 Update 1</code>, tác giả <code>akhoa1410 (Unofficial)</code> và tách Changelog ra mục độc lập ngay trong trang chính Cài đặt.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="cl-card prev">
+            <div class="cl-head">
+              <h3>Nokia X2 OS 2.5 RC1</h3>
+              <span class="cl-badge">Nền trước</span>
+            </div>
+            <ul class="cl-list">
+              <li>
+                <strong>Trình đa nhiệm vuốt mượt & Xóa tất cả báo RAM</strong>
+                <span>Vuốt dọc nhạy đóng từng thẻ (ngưỡng 25%), hoạt ảnh 140–150ms, thanh đáy hiển thị RAM trống/tổng và nút Xóa tất cả kèm Toast dung lượng RAM đã giải phóng.</span>
+              </li>
+              <li>
+                <strong>Tối ưu hiệu năng 1 GB RAM</strong>
+                <span>Tinh chỉnh WindowManager (<code>max_events_per_sec=90</code>), hoạt ảnh <code>framework-res</code> 150–180ms (<code>decelerate_quint</code>), Dalvik VM (<code>heapsize=256m</code>, <code>purgeable_assets=1</code>) trên Snapdragon 200.</span>
+              </li>
+              <li>
+                <strong>Bộ icon Pin WP 8.1 mới</strong>
+                <span>Thiết kế phẳng bộ 55 PNG icon Pin ngang chuẩn Windows Phone 8.1 (cảnh báo đỏ 0%, cam 15%, tia sét sạc cyan <code>#00BCE4</code>).</span>
+              </li>
+              <li>
+                <strong>Rebrand & nền Stock 2.1.0.11 Deodex</strong>
+                <span>Xây dựng từ nền RM-1013 Stock 2.1.0.11 sạch (<code>0</code> tệp <code>.odex</code>), bổ sung thông tin maintainer <code>akhoa1410 (Unofficial)</code>.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TWRP Flash Guide -->
+    <section class="section" id="flash">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Cài đặt an toàn</div>
+          <h2>Hướng dẫn Flash qua TWRP</h2>
+          <p class="section-desc">Chọn đúng gói tải về tương ứng với phiên bản đang chạy trên Nokia X2 (RM-1013) của bạn.</p>
+        </div>
+
+        <div class="flash-tabs" role="tablist">
+          <button type="button" class="flash-tab active" data-tab="tab-patch" role="tab">Patch Update (Giữ dữ liệu)</button>
+          <button type="button" class="flash-tab" data-tab="tab-full" role="tab">Full ROM (Cài sạch 1 file)</button>
+        </div>
+
+        <div class="flash-panel active" id="tab-patch" role="tabpanel">
+          <div class="warning-box">
+            <strong>⚠ Cảnh báo bắt buộc:</strong> Luôn thực hiện <strong>TWRP Backup</strong> (<code>System</code> + <code>Boot</code> + <code>Data</code>) trước khi flash để phòng sự cố. Gói Patch Update chỉ dùng khi máy đang ở nền Stock 2.1.0.11 hoặc 2.5 RC1.
+          </div>
+          <ol class="steps">
+            <li>Sao lưu dữ liệu quan trọng và tạo bản <strong>Backup</strong> đầy đủ trong TWRP Recovery.</li>
+            <li>Chép file <code>NokiaX2_OS2.5_Update1_Patch.zip</code> (từ GitHub Releases) vào thẻ nhớ microSD hoặc bộ nhớ máy.</li>
+            <li>Khởi động vào <strong>TWRP</strong> → chọn <code>Install</code> → chọn gói Patch ZIP → kéo thanh trượt <code>Swipe to Confirm Flash</code>.</li>
+            <li>Sau khi flash xong, chọn <code>Wipe Cache / Dalvik</code> (KHÔNG wipe Data nếu muốn giữ dữ liệu).</li>
+            <li>Chọn <code>Reboot System</code> và chờ lần khởi động đầu tiên (khoảng 1–3 phút).</li>
+          </ol>
+        </div>
+
+        <div class="flash-panel" id="tab-full" role="tabpanel">
+          <div class="warning-box">
+            <strong>⚠ Cài sạch sẽ xóa dữ liệu người dùng:</strong> Sao lưu danh bạ, ảnh, tin nhắn ra thẻ nhớ/máy tính và tạo <strong>TWRP Backup</strong> toàn bộ hệ thống trước khi Wipe.
+          </div>
+          <ol class="steps">
+            <li>Khởi động vào <strong>TWRP Recovery</strong> trên Nokia X2 (RM-1013).</li>
+            <li>Vào mục <code>Backup</code> và sao lưu <code>Boot</code>, <code>System</code>, <code>Data</code> ra thẻ nhớ ngoài.</li>
+            <li>Quay lại chọn <code>Wipe</code> → <code>Advanced Wipe</code> → tick <code>Dalvik Cache</code>, <code>System</code>, <code>Data</code>, <code>Cache</code> → kéo thanh trượt xác nhận.</li>
+            <li>Chọn <code>Install</code> → chọn file <code>NokiaX2_OS2.5_Update1_Full.zip</code> → <code>Swipe to Confirm Flash</code>.</li>
+            <li>Chọn <code>Reboot System</code> (lần đầu máy tối ưu Dalvik khoảng 2–5 phút là bình thường).</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ & Credits -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Hỏi đáp & Ghi nhận</div>
+          <h2>Lưu ý, FAQ & Credit</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Vì sao bản Update 1 dùng Open Sans thay vì Selawik gốc của Microsoft?</summary>
+            <div class="faq-body">
+              Kiểm định kỹ thuật cho thấy bộ <code>selawk*.ttf</code> gốc chỉ hỗ trợ <strong>38/134</strong> ký tự tiếng Việt (thiếu <code>ơ, ư</code> và hầu hết dấu kép/hỏi/ngã/nặng). Trong khi đó <code>Open Sans</code> là Static TrueType chuẩn (<code>00010000</code>, không bảng <code>fvar</code>), đủ <strong>134/134</strong> dấu tiếng Việt và có nét Humanist gần gũi phong cách WP 8.1.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>ROM có bị lỗi sập libskia.so hay lỗi hiển thị dấu tiếng Việt không?</summary>
+            <div class="faq-body">
+              Không. Bản Update 1 giữ nguyên 100% <code>system_fonts.xml</code> gốc của Nokia X2 và chỉ thay thế các tệp font Static TTF đã qua kiểm định header <code>\x00\x01\x00\x00</code> + bảng TrueType đầy đủ.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>Kéo-thả gộp nhóm ứng dụng có bị bung lại sau khi khởi động lại máy?</summary>
+            <div class="faq-body">
+              Không. Khi gộp 2 app hoặc thêm app vào nhóm, Launcher thực hiện SQLite transaction trực tiếp trên bảng <code>content</code> và <code>folderitems</code> của <code>launcher_menu.db</code> nên dữ liệu nhóm lưu bền vững qua mọi lần khởi động lại.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>ROM có hỗ trợ mẫu Nokia X / XL khác RM-1013 không?</summary>
+            <div class="faq-body">
+              Không. Bản dựng này được phát triển và căn chỉnh riêng cho <strong>Nokia X2 Dual SIM (RM-1013 / ara / MSM8610)</strong>. Tuyệt đối không flash lên RM-980, RM-1030 hoặc thiết bị khác.
+            </div>
+          </details>
+        </div>
+
+        <div class="credits-grid">
+          <div class="credit-card">
+            <div class="role">Maintainer & Modder</div>
+            <h4>akhoa1410</h4>
+            <p>Thiết kế, tinh chỉnh Smali/XML, bộ icon WP 8.1 (298 PNG), kiểm định font tiếng Việt và đóng gói bản dựng Unofficial.</p>
+          </div>
+          <div class="credit-card">
+            <div class="role">ROM nền & Công cụ</div>
+            <h4>Nokia X2 Stock 2.1.0.11</h4>
+            <p>Nền Android 4.3 (API 18) Deodexed cho RM-1013 · Apktool 2.9.3 · Pillow · TWRP Recovery.</p>
+          </div>
+          <div class="credit-card">
+            <div class="role">Font & Miễn trừ</div>
+            <h4>Open Sans (Apache 2.0)</h4>
+            <p>Dự án cộng đồng phi lợi nhuận (Unofficial). Người dùng tự chịu trách nhiệm sao lưu trước khi flash.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© 2026 Nokia X2 OS 2.5 Update 1 (Unofficial) · Maintained by <strong>akhoa1410</strong></div>
+      <div class="footer-links">
+        <a href="https://github.com/akhoa1410/nokia-x-os-2.5" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/akhoa1410/nokia-x-os-2.5/releases/latest" target="_blank" rel="noopener">Releases</a>
+        <a href="https://github.com/akhoa1410/nokia-x-os-2.5/issues" target="_blank" rel="noopener">Issues</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

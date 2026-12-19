@@ -9,7 +9,6 @@
         </intent>
     </Preference>
     <PreferenceScreen android:title="@string/wallpaper_home_settings_title" android:key="wallpaperhome" android:fragment="com.android.settings.WallpaperHomeTypeSettings" />
-    <ListPreference android:persistent="false" android:entries="@array/home_grid_columns_entries" android:title="@string/home_grid_columns_title" android:key="home_grid_columns" android:summary="@string/home_grid_columns_summary" android:dialogTitle="@string/home_grid_columns_title" android:negativeButtonText="@null" android:entryValues="@array/home_grid_columns_values" />
     <com.android.settings.WrappingSwitchPreference android:title="@string/accelerometer_title" android:key="accelerometer" />
     <ListPreference android:persistent="false" android:entries="@array/screen_timeout_entries" android:title="@string/screen_timeout" android:key="screen_timeout" android:summary="@string/screen_timeout_summary" android:negativeButtonText="@null" android:entryValues="@array/screen_timeout_values" />
     <com.android.settings.WrappingSwitchPreference android:persistent="false" android:title="@string/screen_double_tap_title" android:key="screen_double_tap" android:summaryOn="@string/double_tap_summary" android:summaryOff="@string/double_tap_summary" />

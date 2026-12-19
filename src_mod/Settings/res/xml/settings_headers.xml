@@ -51,5 +51,6 @@
     <header android:icon="@drawable/ic_settings_nps" android:id="@id/feedback_to_nokia" android:title="@string/feedback_to_nokia">
         <intent android:action="com.nokia.feedbacktonokia.MAIN" android:data="nps://launch_feedbacktonokia/settings" />
     </header>
+    <header android:icon="@drawable/ic_settings_service_notifications" android:id="@id/changelog_settings" android:title="@string/rom_changelog_title" android:fragment="com.android.settings.ChangelogSettings" />
     <header android:icon="@drawable/ic_settings_about" android:id="@id/about_settings" android:title="@string/about_settings" android:fragment="com.android.settings.DeviceInfoSettings" />
 </preference-headers>

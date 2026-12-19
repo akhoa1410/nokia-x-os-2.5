@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/rom_changelog_title"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/rom_changelog_cat_build" android:key="rom_changelog_cat_build">
+        <Preference android:title="@string/rom_changelog_build_title" android:key="rom_changelog_build" android:summary="@string/rom_changelog_build_summary" style="preferenceInformationStyle" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/rom_changelog_cat_u1" android:key="rom_changelog_cat_u1">
+        <Preference android:title="@string/rom_changelog_fonts_title" android:key="rom_changelog_fonts" android:summary="@string/rom_changelog_fonts_summary" style="preferenceInformationStyle" />
+        <Preference android:title="@string/rom_changelog_icons_title" android:key="rom_changelog_icons" android:summary="@string/rom_changelog_icons_summary" style="preferenceInformationStyle" />
+        <Preference android:title="@string/rom_changelog_tiles_title" android:key="rom_changelog_tiles" android:summary="@string/rom_changelog_tiles_summary" style="preferenceInformationStyle" />
+        <Preference android:title="@string/rom_changelog_home_btn_title" android:key="rom_changelog_home_btn" android:summary="@string/rom_changelog_home_btn_summary" style="preferenceInformationStyle" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/rom_changelog_cat_rc1" android:key="rom_changelog_cat_rc1">
+        <Preference android:title="@string/rom_changelog_recents_title" android:key="rom_changelog_recents" android:summary="@string/rom_changelog_recents_summary" style="preferenceInformationStyle" />
+        <Preference android:title="@string/rom_changelog_perf_title" android:key="rom_changelog_perf" android:summary="@string/rom_changelog_perf_summary" style="preferenceInformationStyle" />
+        <Preference android:title="@string/rom_changelog_settings_title" android:key="rom_changelog_settings" android:summary="@string/rom_changelog_settings_summary" style="preferenceInformationStyle" />
+    </PreferenceCategory>
+</PreferenceScreen>

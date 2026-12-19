@@ -561,4 +561,5 @@
     <item type="id" name="vpn_create" />
     <item type="id" name="vpn_lockdown" />
     <item type="id" name="wifi_wps" />
+    <item type="id" name="changelog_settings" />
 </resources>

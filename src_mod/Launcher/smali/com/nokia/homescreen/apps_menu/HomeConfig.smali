@@ -1204,42 +1204,17 @@
 .end method
 
 .method public static getGridColumns(Landroid/content/Context;)I
-    .locals 4
+    .locals 1
     .param p0, "context"    # Landroid/content/Context;
 
     .prologue
-    const/4 v1, 0x4
+    const/4 v0, 0x4
 
-    const/4 v2, 0x6
-
-    if-nez p0, :cond_0
-
-    :goto_0
-    return v1
-
-    :cond_0
-    invoke-virtual {p0}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
-
-    move-result-object v0
-
-    const-string v3, "nokia_home_grid_columns"
-
-    invoke-static {v0, v3, v1}, Landroid/provider/Settings$System;->getInt(Landroid/content/ContentResolver;Ljava/lang/String;I)I
-
-    move-result v0
-
-    if-ne v0, v2, :cond_1
-
-    move v1, v2
-
-    goto :goto_0
-
-    :cond_1
-    goto :goto_0
+    return v0
 .end method
 
 .method public static getGridMenuMargin(Landroid/content/Context;)I
-    .locals 4
+    .locals 2
     .param p0, "context"    # Landroid/content/Context;
 
     .prologue
@@ -1247,60 +1222,17 @@
 
     move-result-object v0
 
-    invoke-static {p0}, Lcom/nokia/homescreen/apps_menu/HomeConfig;->getGridColumns(Landroid/content/Context;)I
-
-    move-result v1
-
-    const/4 v2, 0x6
-
-    if-ne v1, v2, :cond_1
-
-    const v1, 0x7f07000d
-
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v1
-
-    mul-int/lit8 v1, v1, 0x2
-
-    invoke-virtual {v0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
-
-    move-result-object v3
-
-    iget v3, v3, Landroid/util/DisplayMetrics;->widthPixels:I
-
-    sub-int/2addr v3, v1
-
-    invoke-static {p0}, Lcom/nokia/homescreen/apps_menu/HomeConfig;->getTileCellSize(Landroid/content/Context;)I
-
-    move-result v1
-
-    mul-int/lit8 v1, v1, 0x6
-
-    sub-int/2addr v3, v1
-
-    div-int/lit8 v1, v3, 0x2
-
-    if-gez v1, :cond_0
-
-    const/4 v1, 0x0
-
-    :cond_0
-    :goto_0
-    return v1
-
-    :cond_1
     const v1, 0x7f07001c
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result v1
 
-    goto :goto_0
+    return v1
 .end method
 
 .method public static getTileCellSize(Landroid/content/Context;)I
-    .locals 5
+    .locals 2
     .param p0, "context"    # Landroid/content/Context;
 
     .prologue
@@ -1308,100 +1240,21 @@
 
     move-result-object v0
 
-    invoke-static {p0}, Lcom/nokia/homescreen/apps_menu/HomeConfig;->getGridColumns(Landroid/content/Context;)I
-
-    move-result v1
-
-    const/4 v2, 0x6
-
-    if-ne v1, v2, :cond_0
-
-    const v1, 0x7f07000d
-
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v1
-
-    mul-int/lit8 v1, v1, 0x2
-
-    invoke-virtual {v0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
-
-    move-result-object v3
-
-    iget v3, v3, Landroid/util/DisplayMetrics;->widthPixels:I
-
-    sub-int/2addr v3, v1
-
-    const v4, 0x7f07001b
-
-    invoke-virtual {v0, v4}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v4
-
-    invoke-static {v3, v4}, Ljava/lang/Math;->min(II)I
-
-    move-result v3
-
-    div-int/lit8 v1, v3, 0x6
-
-    if-lez v1, :cond_0
-
-    :goto_0
-    return v1
-
-    :cond_0
     const v1, 0x7f07001e
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result v1
 
-    goto :goto_0
+    return v1
 .end method
 
 .method public static getTileHalfGap(Landroid/content/Context;)I
-    .locals 3
+    .locals 1
     .param p0, "context"    # Landroid/content/Context;
 
     .prologue
-    invoke-static {p0}, Lcom/nokia/homescreen/apps_menu/HomeConfig;->getGridColumns(Landroid/content/Context;)I
-
-    move-result v0
-
-    const/4 v1, 0x6
-
-    if-ne v0, v1, :cond_1
-
-    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
-
-    move-result-object v0
-
-    iget v0, v0, Landroid/util/DisplayMetrics;->density:F
-
-    const/high16 v1, 0x3fa00000    # 1.25f
-
-    mul-float/2addr v0, v1
-
-    invoke-static {v0}, Ljava/lang/Math;->round(F)I
-
-    move-result v0
-
-    const/4 v1, 0x1
-
-    if-ge v0, v1, :cond_0
-
-    move v0, v1
-
-    :cond_0
-    :goto_0
-    return v0
-
-    :cond_1
     const/4 v0, 0x0
 
-    goto :goto_0
+    return v0
 .end method

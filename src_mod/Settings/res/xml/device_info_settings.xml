@@ -32,18 +32,6 @@
     <Preference android:title="@string/product_name" android:key="product_name" android:summary="@string/device_info_default" style="preferenceInformationStyle" />
     <Preference android:title="@string/platform_type" android:key="platform_version" android:summary="@string/device_info_default" style="preferenceInformationStyle" />
     <Preference android:title="@string/rom_maintainer_title" android:key="rom_maintainer" android:summary="@string/rom_maintainer_summary" style="preferenceInformationStyle" />
-    <PreferenceScreen android:title="@string/rom_changelog_title" android:key="rom_changelog" android:summary="@string/rom_changelog_summary">
-        <PreferenceCategory android:title="@string/rom_changelog_cat_build" android:key="rom_changelog_cat_build">
-            <Preference android:title="@string/rom_changelog_build_title" android:key="rom_changelog_build" android:summary="@string/rom_changelog_build_summary" style="preferenceInformationStyle" />
-        </PreferenceCategory>
-        <PreferenceCategory android:title="@string/rom_changelog_cat_features" android:key="rom_changelog_cat_features">
-            <Preference android:title="@string/rom_changelog_perf_title" android:key="rom_changelog_perf" android:summary="@string/rom_changelog_perf_summary" style="preferenceInformationStyle" />
-            <Preference android:title="@string/rom_changelog_recents_title" android:key="rom_changelog_recents" android:summary="@string/rom_changelog_recents_summary" style="preferenceInformationStyle" />
-            <Preference android:title="@string/rom_changelog_tiles_title" android:key="rom_changelog_tiles" android:summary="@string/rom_changelog_tiles_summary" style="preferenceInformationStyle" />
-            <Preference android:title="@string/rom_changelog_fonts_title" android:key="rom_changelog_fonts" android:summary="@string/rom_changelog_fonts_summary" style="preferenceInformationStyle" />
-            <Preference android:title="@string/rom_changelog_icons_title" android:key="rom_changelog_icons" android:summary="@string/rom_changelog_icons_summary" style="preferenceInformationStyle" />
-        </PreferenceCategory>
-    </PreferenceScreen>
     <Preference android:title="@string/software_version" android:key="software_version" android:summary="@string/device_info_default" style="preferenceInformationStyle" />
     <Preference android:title="@string/product_code" android:key="product_code" android:summary="@string/device_info_default" style="preferenceInformationStyle" />
     <Preference android:title="@string/subvariant_code" android:key="subvariant_code" android:summary="@string/device_info_default" style="preferenceInformationStyle" />

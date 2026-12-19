@@ -24,8 +24,6 @@
 
 .field private mGlanceScreen:Lcom/android/settings/WrappingSwitchPreference;
 
-.field private mHomeGridColumns:Landroid/preference/ListPreference;
-
 .field private mListGlanceScreen:Landroid/preference/ListPreference;
 
 .field private mNotificationPulse:Landroid/preference/CheckBoxPreference;
@@ -443,85 +441,6 @@
     return-void
 .end method
 
-.method private updateHomeGridColumnsSummary(I)V
-    .locals 5
-    .param p1, "columns"    # I
-
-    .prologue
-    iget-object v2, p0, Lcom/android/settings/DisplaySettings;->mHomeGridColumns:Landroid/preference/ListPreference;
-
-    if-nez v2, :cond_0
-
-    return-void
-
-    :cond_0
-    invoke-virtual {v2}, Landroid/preference/ListPreference;->getEntryValues()[Ljava/lang/CharSequence;
-
-    move-result-object v3
-
-    .local v3, "values":[Ljava/lang/CharSequence;
-    invoke-virtual {v2}, Landroid/preference/ListPreference;->getEntries()[Ljava/lang/CharSequence;
-
-    move-result-object v0
-
-    .local v0, "entries":[Ljava/lang/CharSequence;
-    if-eqz v3, :cond_1
-
-    if-eqz v0, :cond_1
-
-    array-length v4, v0
-
-    if-nez v4, :cond_2
-
-    :cond_1
-    return-void
-
-    :cond_2
-    const/4 v1, 0x0
-
-    .local v1, "i":I
-    :goto_0
-    array-length v4, v3
-
-    if-ge v1, v4, :cond_4
-
-    array-length v4, v0
-
-    if-ge v1, v4, :cond_4
-
-    aget-object v4, v3, v1
-
-    invoke-virtual {v4}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    move-result-object v4
-
-    invoke-static {v4}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
-
-    move-result v4
-
-    if-ne p1, v4, :cond_3
-
-    aget-object v4, v0, v1
-
-    invoke-virtual {v2, v4}, Landroid/preference/ListPreference;->setSummary(Ljava/lang/CharSequence;)V
-
-    return-void
-
-    :cond_3
-    add-int/lit8 v1, v1, 0x1
-
-    goto :goto_0
-
-    :cond_4
-    const/4 v4, 0x0
-
-    aget-object v4, v0, v4
-
-    invoke-virtual {v2, v4}, Landroid/preference/ListPreference;->setSummary(Ljava/lang/CharSequence;)V
-
-    return-void
-.end method
-
 .method private updateScreenSaverSummary()V
     .locals 2
 
@@ -567,40 +486,6 @@
     .line 352
     invoke-direct {p0}, Lcom/android/settings/DisplaySettings;->updateWifiDisplaySummary()V
 
-    iget-object v0, p0, Lcom/android/settings/DisplaySettings;->mHomeGridColumns:Landroid/preference/ListPreference;
-
-    if-eqz v0, :cond_grid_resume_skip
-
-    invoke-virtual {p0}, Lcom/android/settings/SettingsPreferenceFragment;->getContentResolver()Landroid/content/ContentResolver;
-
-    move-result-object v0
-
-    const-string v1, "nokia_home_grid_columns"
-
-    const/4 v2, 0x4
-
-    invoke-static {v0, v1, v2}, Landroid/provider/Settings$System;->getInt(Landroid/content/ContentResolver;Ljava/lang/String;I)I
-
-    move-result v0
-
-    const/4 v1, 0x6
-
-    if-eq v0, v1, :cond_grid_resume_val
-
-    const/4 v0, 0x4
-
-    :cond_grid_resume_val
-    iget-object v1, p0, Lcom/android/settings/DisplaySettings;->mHomeGridColumns:Landroid/preference/ListPreference;
-
-    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v1, v2}, Landroid/preference/ListPreference;->setValue(Ljava/lang/String;)V
-
-    invoke-direct {p0, v0}, Lcom/android/settings/DisplaySettings;->updateHomeGridColumnsSummary(I)V
-
-    :cond_grid_resume_skip
     .line 353
     return-void
 .end method
@@ -1293,50 +1178,6 @@
 
     .line 197
     :cond_4
-    const-string v5, "home_grid_columns"
-
-    invoke-virtual {p0, v5}, Landroid/preference/PreferenceFragment;->findPreference(Ljava/lang/CharSequence;)Landroid/preference/Preference;
-
-    move-result-object v5
-
-    check-cast v5, Landroid/preference/ListPreference;
-
-    iput-object v5, p0, Lcom/android/settings/DisplaySettings;->mHomeGridColumns:Landroid/preference/ListPreference;
-
-    iget-object v5, p0, Lcom/android/settings/DisplaySettings;->mHomeGridColumns:Landroid/preference/ListPreference;
-
-    if-eqz v5, :cond_grid_skip
-
-    const-string v5, "nokia_home_grid_columns"
-
-    const/4 v6, 0x4
-
-    invoke-static {v3, v5, v6}, Landroid/provider/Settings$System;->getInt(Landroid/content/ContentResolver;Ljava/lang/String;I)I
-
-    move-result v0
-
-    const/4 v5, 0x6
-
-    if-eq v0, v5, :cond_grid_val_ok
-
-    const/4 v0, 0x4
-
-    :cond_grid_val_ok
-    iget-object v5, p0, Lcom/android/settings/DisplaySettings;->mHomeGridColumns:Landroid/preference/ListPreference;
-
-    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-virtual {v5, v6}, Landroid/preference/ListPreference;->setValue(Ljava/lang/String;)V
-
-    iget-object v5, p0, Lcom/android/settings/DisplaySettings;->mHomeGridColumns:Landroid/preference/ListPreference;
-
-    invoke-virtual {v5, p0}, Landroid/preference/Preference;->setOnPreferenceChangeListener(Landroid/preference/Preference$OnPreferenceChangeListener;)V
-
-    invoke-direct {p0, v0}, Lcom/android/settings/DisplaySettings;->updateHomeGridColumnsSummary(I)V
-
-    :cond_grid_skip
     return-void
 
     :cond_5
@@ -1714,7 +1555,7 @@
 
     move-result v4
 
-    if-eqz v4, :cond_grid_pref
+    if-eqz v4, :cond_1
 
     .line 436
     check-cast p2, Ljava/lang/Boolean;
@@ -1738,56 +1579,6 @@
 
     :cond_8
     invoke-static {v4, v7, v6}, Landroid/provider/Settings$System;->putInt(Landroid/content/ContentResolver;Ljava/lang/String;I)Z
-
-    goto :goto_1
-
-    :cond_grid_pref
-    const-string v4, "home_grid_columns"
-
-    invoke-virtual {v4, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_1
-
-    :try_start_1
-    move-object v4, p2
-
-    check-cast v4, Ljava/lang/String;
-
-    invoke-static {v4}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
-
-    move-result v3
-
-    const/4 v4, 0x6
-
-    if-eq v3, v4, :cond_grid_save
-
-    const/4 v3, 0x4
-
-    :cond_grid_save
-    invoke-virtual {p0}, Lcom/android/settings/SettingsPreferenceFragment;->getContentResolver()Landroid/content/ContentResolver;
-
-    move-result-object v4
-
-    const-string v6, "nokia_home_grid_columns"
-
-    invoke-static {v4, v6, v3}, Landroid/provider/Settings$System;->putInt(Landroid/content/ContentResolver;Ljava/lang/String;I)Z
-
-    invoke-direct {p0, v3}, Lcom/android/settings/DisplaySettings;->updateHomeGridColumnsSummary(I)V
-    :try_end_1
-    .catch Ljava/lang/NumberFormatException; {:try_start_1 .. :try_end_1} :catch_1
-
-    goto :goto_1
-
-    :catch_1
-    move-exception v0
-
-    const-string v4, "DisplaySettings"
-
-    const-string v6, "could not persist home grid columns setting"
-
-    invoke-static {v4, v6, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     goto :goto_1
 .end method

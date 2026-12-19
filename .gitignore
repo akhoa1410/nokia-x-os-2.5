@@ -1,15 +1,12 @@
-# Chặn đẩy file ROM nặng (GitHub giới hạn 100MB/file qua Git push)
-tools/
 rom_work/
 decompiled/
 patch_out/
 full_out/
+tools/
 logs/
-*.zip
-*.tar.gz
 *.apk
 *.jar
+*.zip
 *.img
+*.win*
 *.odex
-__pycache__/
-.DS_Store

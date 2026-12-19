@@ -760,12 +760,4 @@
         <item>WAPI ASCII</item>
         <item>WAPI hexadecimal</item>
     </string-array>
-    <string-array name="home_grid_columns_entries">
-        <item>4 columns (Default)</item>
-        <item>6 columns (Expanded)</item>
-    </string-array>
-    <string-array name="home_grid_columns_values">
-        <item>4</item>
-        <item>6</item>
-    </string-array>
 </resources>

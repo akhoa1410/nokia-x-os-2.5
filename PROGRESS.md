@@ -1,4 +1,4 @@
-# Nokia X OS 2.5 (RM-1013 Stock 2.1 Base) — Tiến độ dự án
+# Nokia X2 OS 2.5 Update 1 (RM-1013 Stock 2.1 Base) — Tiến độ dự án
 
 ## Trạng thái tổng quan
 - **Pha 0 — Khảo sát & bung mã nguồn nền Stock 2.1 đã Deodex**: **Hoàn thành**
@@ -6,7 +6,12 @@
 - **Pha 2 — Phông chữ WP 8.1 và tối ưu độ mượt toàn hệ thống**: **Hoàn thành**
 - **Pha 3 — Thiết kế lại bộ icon Pin, 2 SIM và Sóng mạng (`SystemUI`)**: **Hoàn thành**
 - **Pha 4 — Nâng cấp Đa nhiệm & Nút Đa nhiệm ở đáy màn hình chính (`SystemUI` + `Launcher`)**: **Hoàn thành**
-- **Lưu ý quy trình**: Tệp `AGENTS.md` chưa tồn tại trong thư mục gốc repository tại thời điểm thực hiện Pha 0; toàn bộ thao tác chỉ xử lý cục bộ trên mã nguồn ROM đã giải nén (không chạm thiết bị).
+- **Pha U1-1 — Font WP 8.1 Static TTF toàn hệ thống (giữ `system_fonts.xml` gốc chống lỗi `libskia.so`)**: **Hoàn thành**
+- **Pha U1-2 — Vẽ lại icon sóng 2 SIM, dấu × không SIM & Wi-Fi chuẩn WP 8.1 (`SystemUI`)**: **Hoàn thành**
+- **Pha U1-3A — Gỡ tùy chọn lưới 6 cột & bỏ chữ "Đa nhiệm" ở đáy Home (`Settings` + `Launcher`)**: **Hoàn thành**
+- **Pha U1-3B — Kéo-thả tự gộp nhóm ứng dụng (`AppsMenuFolder`) lưu DB bền vững (`Launcher`)**: **Hoàn thành**
+- **Pha U1-4 — Rebrand `Nokia X2 OS 2.5 Update 1` & tách Changelog ra trang chính Cài đặt**: **Hoàn thành**
+- **Lưu ý quy trình**: Tệp `AGENTS.md` chưa tồn tại trong thư mục gốc repository; toàn bộ thao tác chỉ xử lý cục bộ trên mã nguồn ROM đã giải nén (chưa build lại APK hay `git push` trong đợt Update 1).
 
 ---
 
@@ -158,3 +163,36 @@
   - `patch_out/ready/app/SystemUI.apk` (`2,7M`)
   - `patch_out/ready/app/Launcher.apk` (`726K`)
 - Đồng bộ toàn bộ `20` tệp sửa của `SystemUI` sang `src_mod/SystemUI/` và `8` tệp sửa của `Launcher` sang `src_mod/Launcher/`.
+
+---
+
+## Nokia X2 OS 2.5 Update 1 (Maintainer: `akhoa1410 (Unofficial)`)
+
+### Pha U1-1: Font WP 8.1 Static TrueType toàn hệ thống (an toàn `libskia.so`)
+- Kiểm định Python bắt buộc cho `assets/fonts/`: phát hiện `selawk*.ttf` chỉ có `38/134` glyph tiếng Việt (thiếu `ơư` và dấu kép — không đạt); chọn bộ **`OpenSans-*.ttf`** Static TrueType (`00010000`, `fvar=False`, `CFF=False`, đủ `134/134` dấu tiếng Việt + `€₫—–…•°×÷©®™`).
+- Ánh xạ **19/19** tệp `.ttf` PASS (`17` tệp trong `patch_out/ready/fonts/` gồm `NokiaPureS40LATN_{Rg,Bd,Lt}.ttf`, `Roboto-*.ttf`, `RobotoCondensed-*.ttf`, `DroidSans.ttf`, `DroidSans-Bold.ttf` + `2` tệp trong `decompiled/SystemUI/assets/fonts/AndroidClock{,2}.ttf`).
+- **Xóa `patch_out/ready/etc/system_fonts.xml`** để giữ nguyên 100% `system_fonts.xml` gốc của Nokia X2, triệt tiêu rủi ro SIGSEGV `libskia.so`.
+
+### Pha U1-2: Vẽ lại icon sóng 2 SIM, không SIM & Wi-Fi chuẩn WP 8.1 (`SystemUI`)
+- Tạo script `scripts/gen_wp81_status_icons.py` (Pillow, RGBA căn pixel đúng `WxH` gốc, `#FFFFFF` đạt / `#66FFFFFF` chưa đạt) và xuất ảnh xem trước 4× tại `assets/preview_status_icons.png`.
+- Cập nhật **298 PNG** trong `decompiled/SystemUI/res/drawable-*/` (`drawable-hdpi-v4`: 254, `drawable-ldrtl-hdpi-v4`: 12, `drawable-ldrtl-sw720dp-hdpi-v13`: 11, `drawable-sw720dp-hdpi-v13`: 21):
+  - Cột sóng thường & 2 SIM bậc thang đứng gọn sắc nét, bỏ khung SIM thô, chỉ số `1`/`2`/`1R`/`2R` tinh tế ở góc trên trái.
+  - Trạng thái chưa lắp SIM / null / offline: 4 vạch mờ + dấu **`×`** trắng sắc nét góc trên trái.
+  - Icon Wi-Fi: chấm đáy + 3 vòng cung đồng tâm bo đều (gỡ màu xanh Holo bản `_fully`).
+- Giữ nguyên 100% **55/55** icon Pin (`*batt*.png`).
+
+### Pha U1-3A: Gỡ tùy chọn lưới 6 cột & nút Đa nhiệm gọn chỉ icon
+- `decompiled/Settings/`: gỡ hoàn toàn `home_grid_columns` / `nokia_home_grid_columns` khỏi `display_settings.xml`, `DisplaySettings.smali`, `values/arrays.xml`, `values-vi/arrays.xml`, `values/strings.xml`, `values-vi/strings.xml`.
+- `decompiled/Launcher/`: cố định 4 cột mặc định trong `HomeConfig.smali` (`getGridColumns=4`, `getGridMenuMargin=0x7f07001c`, `getTileCellSize=0x7f07001e`, `getTileHalfGap=0`); thay `TextView` chữ `"Đa nhiệm"` ở `page_apps_menu.xml` bằng `ImageView` căn giữa chỉ icon (`48×30dp`, `@drawable/ic_home_recents`).
+- Giữ nguyên 100% hoạt ảnh 140ms `DecelerateInterpolator` trong `MenuGridView$6.smali`.
+
+### Pha U1-3B: Kéo-thả tự gộp nhóm ứng dụng (`Launcher`)
+- `AppsMenuContent.smali`: thêm `mergeIntoFolder(IIILjava/lang/String;)I` chạy trong SQLite transaction an toàn (`CONFLICT_IGNORE = 4`): thả app (`type=1`) vào app khác tự tạo `AppsMenuFolder` (`type=5`, `w=1, h=1, available=1`) tại vị trí/màu ô đích và gán cả 2 app vào `folderitems` (`pos_x = -1, pos_y = -1` trong `content`); thả vào folder sẵn có (`type=5`) thêm trực tiếp vào `folderitems`.
+- `MenuGridView.smali`: thêm `findMergeTarget(II)` (vùng tâm 50%×50%, bỏ qua Widget/mép màn hình) và `mergeItemsIntoFolder(...)` (gỡ view trước khi phát `notifyChanged(3, -1)` để `updatePositions()` không ghi đè DB và `clearCache=true` cập nhật ảnh xem trước nhóm tức thì). Lệch ra cạnh/khoảng trống vẫn giữ sắp xếp mượt 140ms.
+
+### Pha U1-4: Nhận diện `Nokia X2 OS 2.5 Update 1` & Changelog độc lập
+- `patch_out/ready/build.prop`: cập nhật `ro.product.platform=Nokia X2 OS 2.5 Update 1`, thêm `ro.rom.version` và `ro.rom.maintainer=akhoa1410 (Unofficial)`.
+- `decompiled/Settings/`:
+  - Đổi `process_kernel_label` sang `Nokia X2 OS 2.5 Update 1` (Anh/Việt).
+  - Gỡ `rom_changelog` khỏi `res/xml/device_info_settings.xml`.
+  - Tách **Nhật ký thay đổi (Changelog)** thành mục độc lập trên trang chính Cài đặt (`res/xml/settings_headers.xml` → `com.android.settings.ChangelogSettings` + `res/xml/rom_changelog_settings.xml`, không sửa `AndroidManifest.xml`), trình bày đầy đủ từ `2.5 Update 1` đến `2.5 RC1` (song ngữ Anh/Việt, sửa ghi chú font chính xác là Open Sans).

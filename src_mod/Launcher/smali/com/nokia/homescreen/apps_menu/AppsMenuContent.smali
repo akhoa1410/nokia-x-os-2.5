@@ -10978,3 +10978,502 @@
 
     goto :goto_0
 .end method
+
+.method public mergeIntoFolder(IIILjava/lang/String;)I
+    .locals 10
+    .param p1, "dragId"    # I
+    .param p2, "targetId"    # I
+    .param p3, "targetType"    # I
+    .param p4, "defaultName"    # Ljava/lang/String;
+
+    .prologue
+    if-lez p1, :cond_invalid
+
+    if-lez p2, :cond_invalid
+
+    if-eq p1, p2, :cond_invalid
+
+    if-nez p4, :cond_name_ok
+
+    const-string p4, "Folder"
+
+    :cond_name_ok
+    const/4 v5, -0x1
+
+    const/4 v2, 0x0
+
+    monitor-enter p0
+
+    :try_start_0
+    invoke-virtual {p0}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
+
+    move-result-object v0
+
+    .local v0, "db":Landroid/database/sqlite/SQLiteDatabase;
+    invoke-virtual {v0}, Landroid/database/sqlite/SQLiteDatabase;->beginTransaction()V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_outer
+    .catchall {:try_start_0 .. :try_end_0} :catchall_outer
+
+    :try_start_1
+    const/4 v3, 0x5
+
+    if-ne p3, v3, :cond_check_shortcut
+
+    # Case A: drop app onto existing AppsMenuFolder (type = 5)
+    new-instance v1, Landroid/content/ContentValues;
+
+    invoke-direct {v1}, Landroid/content/ContentValues;-><init>()V
+
+    const-string v3, "folder_id"
+
+    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v3, "app_id"
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v3, "folderitems"
+
+    const/4 v4, 0x0
+
+    const/4 v6, 0x4
+
+    invoke-virtual {v0, v3, v4, v1, v6}, Landroid/database/sqlite/SQLiteDatabase;->insertWithOnConflict(Ljava/lang/String;Ljava/lang/String;Landroid/content/ContentValues;I)J
+
+    # Hide dragged app from home screen grid (pos_x = -1, pos_y = -1)
+    new-instance v1, Landroid/content/ContentValues;
+
+    invoke-direct {v1}, Landroid/content/ContentValues;-><init>()V
+
+    const-string v3, "pos_x"
+
+    const/4 v4, -0x1
+
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v3, "pos_y"
+
+    invoke-virtual {v1, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v3, "content"
+
+    const-string v4, "_id = ?"
+
+    const/4 v6, 0x1
+
+    new-array v6, v6, [Ljava/lang/String;
+
+    const/4 v7, 0x0
+
+    invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object p4
+
+    aput-object p4, v6, v7
+
+    invoke-virtual {v0, v3, v1, v4, v6}, Landroid/database/sqlite/SQLiteDatabase;->update(Ljava/lang/String;Landroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/String;)I
+
+    invoke-virtual {v0}, Landroid/database/sqlite/SQLiteDatabase;->setTransactionSuccessful()V
+
+    move v5, p2
+
+    goto/16 :goto_end_tx
+
+    :cond_check_shortcut
+    const/4 v3, 0x1
+
+    if-ne p3, v3, :cond_end_tx_only
+
+    # Case B: drop app onto another AppsMenuShortcut (type = 1) -> create new folder
+    const-string v3, "SELECT parent, pos_x, pos_y, row, color FROM content WHERE _id = ?"
+
+    const/4 v4, 0x1
+
+    new-array v4, v4, [Ljava/lang/String;
+
+    const/4 v6, 0x0
+
+    invoke-static {p2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    aput-object v7, v4, v6
+
+    invoke-virtual {v0, v3, v4}, Landroid/database/sqlite/SQLiteDatabase;->rawQuery(Ljava/lang/String;[Ljava/lang/String;)Landroid/database/Cursor;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_end_tx_only
+
+    invoke-interface {v2}, Landroid/database/Cursor;->moveToFirst()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_end_tx_only
+
+    const/4 v3, 0x0
+
+    invoke-interface {v2, v3}, Landroid/database/Cursor;->getInt(I)I
+
+    move-result v3
+
+    const/4 v4, 0x1
+
+    invoke-interface {v2, v4}, Landroid/database/Cursor;->getInt(I)I
+
+    move-result v4
+
+    const/4 v6, 0x2
+
+    invoke-interface {v2, v6}, Landroid/database/Cursor;->getInt(I)I
+
+    move-result v6
+
+    const/4 v7, 0x3
+
+    invoke-interface {v2, v7}, Landroid/database/Cursor;->getInt(I)I
+
+    move-result v7
+
+    const/4 v5, 0x4
+
+    invoke-interface {v2, v5}, Landroid/database/Cursor;->getInt(I)I
+
+    move-result v5
+
+    invoke-interface {v2}, Landroid/database/Cursor;->close()V
+
+    const/4 v2, 0x0
+
+    const/4 v1, -0x1
+
+    if-ne v4, v1, :cond_create_new
+
+    const/4 v5, -0x1
+
+    goto/16 :goto_end_tx
+
+    :cond_create_new
+    new-instance v1, Landroid/content/ContentValues;
+
+    invoke-direct {v1}, Landroid/content/ContentValues;-><init>()V
+
+    const-string v8, "type"
+
+    const/4 v9, 0x5
+
+    invoke-static {v9}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v9
+
+    invoke-virtual {v1, v8, v9}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v8, "name"
+
+    invoke-virtual {v1, v8, p4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v8, "tlit_name"
+
+    invoke-static {p4}, Lcom/nokia/homescreen/apps_menu/items/ItemStructure;->transliterateName(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-virtual {v1, v8, v9}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
+
+    const-string v8, "parent"
+
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v3
+
+    invoke-virtual {v1, v8, v3}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v3, "pos_x"
+
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v3, "pos_y"
+
+    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v3, "row"
+
+    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v3, "color"
+
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v3, "w"
+
+    const/4 v4, 0x1
+
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v3, "h"
+
+    invoke-virtual {v1, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v3, "available"
+
+    invoke-virtual {v1, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v3, "system_app"
+
+    const/4 v4, 0x0
+
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v3, "widget"
+
+    invoke-virtual {v1, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v3, "content"
+
+    const/4 v4, 0x0
+
+    invoke-virtual {v0, v3, v4, v1}, Landroid/database/sqlite/SQLiteDatabase;->insert(Ljava/lang/String;Ljava/lang/String;Landroid/content/ContentValues;)J
+
+    move-result-wide v8
+
+    const-wide/16 v3, 0x0
+
+    cmp-long v3, v8, v3
+
+    if-lez v3, :cond_insert_fail
+
+    long-to-int v5, v8
+
+    # Add target app (p2) into folderitems
+    new-instance v1, Landroid/content/ContentValues;
+
+    invoke-direct {v1}, Landroid/content/ContentValues;-><init>()V
+
+    const-string v3, "folder_id"
+
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v3, "app_id"
+
+    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v3, "folderitems"
+
+    const/4 v4, 0x0
+
+    const/4 v6, 0x4
+
+    invoke-virtual {v0, v3, v4, v1, v6}, Landroid/database/sqlite/SQLiteDatabase;->insertWithOnConflict(Ljava/lang/String;Ljava/lang/String;Landroid/content/ContentValues;I)J
+
+    # Add dragged app (p1) into folderitems
+    const-string v3, "app_id"
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v3, "folderitems"
+
+    const/4 v4, 0x0
+
+    const/4 v6, 0x4
+
+    invoke-virtual {v0, v3, v4, v1, v6}, Landroid/database/sqlite/SQLiteDatabase;->insertWithOnConflict(Ljava/lang/String;Ljava/lang/String;Landroid/content/ContentValues;I)J
+
+    # Hide both apps from home screen grid (pos_x = -1, pos_y = -1)
+    new-instance v1, Landroid/content/ContentValues;
+
+    invoke-direct {v1}, Landroid/content/ContentValues;-><init>()V
+
+    const-string v3, "pos_x"
+
+    const/4 v4, -0x1
+
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v3, "pos_y"
+
+    invoke-virtual {v1, v3, v4}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v3, "content"
+
+    const-string v4, "_id = ? OR _id = ?"
+
+    const/4 v6, 0x2
+
+    new-array v6, v6, [Ljava/lang/String;
+
+    const/4 v7, 0x0
+
+    invoke-static {p2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object p4
+
+    aput-object p4, v6, v7
+
+    const/4 v7, 0x1
+
+    invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object p4
+
+    aput-object p4, v6, v7
+
+    invoke-virtual {v0, v3, v1, v4, v6}, Landroid/database/sqlite/SQLiteDatabase;->update(Ljava/lang/String;Landroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/String;)I
+
+    invoke-virtual {v0}, Landroid/database/sqlite/SQLiteDatabase;->setTransactionSuccessful()V
+
+    goto :goto_end_tx
+
+    :cond_insert_fail
+    const/4 v5, -0x1
+
+    goto :goto_end_tx
+
+    :cond_end_tx_only
+    const/4 v5, -0x1
+
+    :goto_end_tx
+    if-eqz v2, :cond_no_cur_close
+
+    invoke-interface {v2}, Landroid/database/Cursor;->close()V
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_tx
+    .catchall {:try_start_1 .. :try_end_1} :catchall_tx
+
+    :cond_no_cur_close
+    :try_start_2
+    invoke-virtual {v0}, Landroid/database/sqlite/SQLiteDatabase;->endTransaction()V
+    :try_end_2
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_outer
+    .catchall {:try_start_2 .. :try_end_2} :catchall_outer
+
+    monitor-exit p0
+
+    return v5
+
+    :catch_tx
+    move-exception v3
+
+    const/4 v5, -0x1
+
+    if-eqz v2, :cond_tx_err_end
+
+    :try_start_3
+    invoke-interface {v2}, Landroid/database/Cursor;->close()V
+    :try_end_3
+    .catch Ljava/lang/Throwable; {:try_start_3 .. :try_end_3} :catch_ignore_1
+
+    :catch_ignore_1
+    :cond_tx_err_end
+    :try_start_4
+    invoke-virtual {v0}, Landroid/database/sqlite/SQLiteDatabase;->endTransaction()V
+    :try_end_4
+    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_outer
+    .catchall {:try_start_4 .. :try_end_4} :catchall_outer
+
+    monitor-exit p0
+
+    return v5
+
+    :catchall_tx
+    move-exception v3
+
+    if-eqz v2, :cond_tx_fin_end
+
+    :try_start_5
+    invoke-interface {v2}, Landroid/database/Cursor;->close()V
+    :try_end_5
+    .catch Ljava/lang/Throwable; {:try_start_5 .. :try_end_5} :catch_ignore_2
+
+    :catch_ignore_2
+    :cond_tx_fin_end
+    :try_start_6
+    invoke-virtual {v0}, Landroid/database/sqlite/SQLiteDatabase;->endTransaction()V
+
+    throw v3
+    :try_end_6
+    .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_outer
+    .catchall {:try_start_6 .. :try_end_6} :catchall_outer
+
+    :catch_outer
+    move-exception v3
+
+    :try_start_7
+    const-string v4, "AppsMenuContent"
+
+    const-string v6, "mergeIntoFolder failed"
+
+    invoke-static {v4, v6, v3}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    :try_end_7
+    .catchall {:try_start_7 .. :try_end_7} :catchall_outer
+
+    monitor-exit p0
+
+    const/4 v5, -0x1
+
+    return v5
+
+    :catchall_outer
+    move-exception v3
+
+    monitor-exit p0
+
+    throw v3
+
+    :cond_invalid
+    const/4 v5, -0x1
+
+    return v5
+.end method

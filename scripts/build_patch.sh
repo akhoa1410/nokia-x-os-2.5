@@ -1,15 +1,16 @@
 #!/usr/bin/env bash
 set -e
 BASE=~/nokia-x-os-2.5
-VER="${1:-rc1}"
+VER="${1:-v2.5-update1}"
 TMP="$BASE/patch_out/tmp_zip"
 rm -rf "$TMP" && mkdir -p "$TMP/META-INF/com/google/android" "$TMP/system/app" "$TMP/system/framework" "$TMP/system/fonts" "$TMP/system/etc"
 
-# Chép toàn bộ file đã build vào gói tạm trước
-for sub in app framework fonts etc; do
+for sub in app framework fonts; do
   [ -d "$BASE/patch_out/ready/$sub" ] && [ "$(ls -A "$BASE/patch_out/ready/$sub")" ] && cp -f "$BASE/patch_out/ready/$sub/"* "$TMP/system/$sub/" || true
 done
 [ -f "$BASE/patch_out/ready/build.prop" ] && cp -f "$BASE/patch_out/ready/build.prop" "$TMP/system/build.prop"
+# Luôn đính kèm system_fonts.xml gốc để an toàn 100% khi nâng cấp từ bất kỳ bản nào
+cp -f "$BASE/rom_work/system/etc/system_fonts.xml" "$TMP/system/etc/system_fonts.xml"
 
 UB="$TMP/META-INF/com/google/android/update-binary"
 cat << 'SCRIPT' > "$UB"
@@ -18,10 +19,11 @@ OUTFD=$2
 ZIPFILE=$3
 ui_print() { echo -e "ui_print $1\nui_print" > /proc/self/fd/$OUTFD; }
 
-ui_print "========================================="
-ui_print "  Nokia X OS 2.5 Unofficial - Patch      "
-ui_print "  Maintainer: akhoa1410                  "
-ui_print "========================================="
+ui_print "============================================="
+ui_print "  Nokia X2 OS 2.5 Update 1 - Patch Update    "
+ui_print "  Device: Nokia X2 (RM-1013)                 "
+ui_print "  Maintainer: akhoa1410                      "
+ui_print "============================================="
 
 mount /system 2>/dev/null || /sbin/busybox mount /system 2>/dev/null || true
 if [ ! -f /system/build.prop ]; then
@@ -37,7 +39,6 @@ rm -rf /tmp/x2_patch
 ui_print "Dang xoa .odex cu va cap quyen 0644..."
 SCRIPT
 
-# Tự tạo sẵn danh sách xóa .odex + chmod chuẩn cho từng APK/JAR (không phụ thuộc cờ unzip của BusyBox)
 for f in "$TMP"/system/app/*.apk "$TMP"/system/framework/*.apk "$TMP"/system/framework/*.jar; do
   [ -e "$f" ] || continue
   rel="${f#$TMP}"
@@ -51,16 +52,19 @@ chmod 0644 /system/fonts/* 2>/dev/null || true
 chmod 0644 /system/etc/system_fonts.xml 2>/dev/null || true
 chmod 0644 /system/build.prop 2>/dev/null || true
 
+sync
 umount /system 2>/dev/null || /sbin/busybox umount /system 2>/dev/null || true
-ui_print "Hoan tat! Hay Wipe Dalvik Cache truoc khi khoi dong lai."
+ui_print "Cai dat Patch Update 1 thanh cong!"
+ui_print "Hay Wipe Cache/Dalvik truoc khi Reboot."
 exit 0
 SCRIPT_END
 
 chmod +x "$UB"
 touch "$TMP/META-INF/com/google/android/updater-script"
 
-OUT="$BASE/patch_out/NokiaX_OS_2.5_Patch_${VER}.zip"
+OUT="$BASE/patch_out/NokiaX2_OS_2.5_Update1_Patch_${VER}.zip"
 rm -f "$OUT"
 cd "$TMP" && zip -r9 "$OUT" META-INF system
 sha256sum "$OUT" > "${OUT}.sha256"
-echo "Da tao Patch ZIP: $OUT"
+rm -rf "$TMP"
+echo "Da tao Patch Update ZIP: $OUT"

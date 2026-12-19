@@ -449,8 +449,4 @@
         <item>1</item>
         <item>2</item>
     </string-array>
-    <string-array name="home_grid_columns_entries">
-        <item>4 cột (Mặc định)</item>
-        <item>6 cột (Mở rộng)</item>
-    </string-array>
 </resources>

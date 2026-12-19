@@ -10,3 +10,6 @@ logs/
 *.img
 *.win*
 *.odex
+
+__pycache__/
+*.pyc

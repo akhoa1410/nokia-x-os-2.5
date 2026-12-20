@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cài đặt WP 8.1</string>
+    <string name="header_settings">CÀI ĐẶT</string>
+    <string name="pivot_system">hệ thống</string>
+    <string name="pivot_apps">ứng dụng</string>
+    <string name="state_on">Bật</string>
+    <string name="state_off">Tắt</string>
+    <string name="status_on">đã bật</string>
+    <string name="status_off">đã tắt</string>
+    <string name="action_more_info">thông tin khác</string>
+    <string name="action_less_info">thu gọn</string>
+    <string name="toast_write_error">Không thể ghi Settings.System (cần quyền hệ thống)</string>
+    <string name="toast_wallpaper_updated">Đã cập nhật ảnh nền</string>
+    <string name="toast_wallpaper_error">Không thể đặt ảnh nền</string>
+    <string name="toast_lock_wallpaper_saved">Đã lưu ảnh nền màn hình khóa</string>
+</resources>

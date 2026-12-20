@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout android:orientation="vertical" android:paddingLeft="@dimen/search_padding_horizontal" android:paddingTop="@dimen/search_padding_vertical" android:paddingRight="@dimen/search_padding_horizontal" android:paddingBottom="@dimen/search_padding_vertical" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content"
+<LinearLayout android:orientation="vertical" android:background="#ff000000" android:paddingLeft="10.0dip" android:paddingTop="12.0dip" android:paddingRight="10.0dip" android:paddingBottom="8.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <LinearLayout android:orientation="vertical" android:layout_width="@dimen/search_text_width" android:layout_height="wrap_content" android:layout_marginTop="@dimen/search_text_margintop">
-        <TextView android:textSize="@dimen/search_text_size" android:textStyle="normal" android:textColor="@color/search_prompt_text_color" android:ellipsize="end" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/search_text_marginbottom" android:text="@string/prompt_search" android:singleLine="true" />
-        <View android:background="@color/search_divider_color" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/wp81_search_box_bg" android:paddingLeft="12.0dip" android:paddingRight="10.0dip" android:layout_width="fill_parent" android:layout_height="44.0dip">
+        <TextView android:textSize="17.0sp" android:textColor="#ffcccccc" android:ellipsize="end" android:gravity="center_vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/prompt_search" android:singleLine="true" android:layout_weight="1.0" android:fontFamily="sans-serif-light" />
+        <ImageView android:id="@id/icon_search_view" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_marginLeft="8.0dip" android:src="@drawable/searchbar_search_white" android:scaleType="fitCenter" />
     </LinearLayout>
-    <ImageView android:id="@id/icon_search_view" android:layout_width="@dimen/search_icon_size" android:layout_height="@dimen/search_icon_size" android:src="@drawable/searchbar_search_white" android:layout_alignParentEnd="true" />
-</RelativeLayout>
+</LinearLayout>

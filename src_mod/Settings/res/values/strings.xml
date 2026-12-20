@@ -235,7 +235,7 @@
     <string name="sd_card_settings_label">SD card</string>
     <string name="proxy_settings_label">Proxy settings</string>
     <string name="cancel">Cancel</string>
-    <string name="settings_label">Settings</string>
+    <string name="settings_label">settings</string>
     <string name="settings_label_launcher">Settings</string>
     <string name="settings_shortcut">Settings shortcut</string>
     <string name="airplane_mode">Flight mode</string>
@@ -1413,7 +1413,7 @@ If your phone has multiple users, using this shortcut on the lock screen tempora
     <string name="menu_stats_last_unplugged">While last unplugged for %1$s</string>
     <string name="menu_stats_total">Total</string>
     <string name="menu_stats_refresh">Refresh</string>
-    <string name="process_kernel_label">Nokia X2 OS 2.5 Update 2</string>
+    <string name="process_kernel_label">Nokia X2 OS 2.5 Final</string>
     <string name="process_mediaserver_label">Mediaserver</string>
     <string name="voice_input_output_settings">Voice input &amp; output</string>
     <string name="voice_input_output_settings_title">Voice input &amp; output settings</string>
@@ -2159,13 +2159,24 @@ Check your UPIN and try again."</string>
     <string name="wifi_wapi_certification_dont_exist">The network password you typed is not correct. Please try again.</string>
     <string name="wifi_wapi_user_cert">User certificate</string>
     <string name="rom_maintainer_title">Maintainer / Build</string>
-    <string name="rom_maintainer_summary">akhoa1410 (Unofficial)</string>
+    <string name="rom_maintainer_summary">akhoa1410</string>
     <string name="rom_changelog_title">Changelog</string>
-    <string name="rom_changelog_summary">Nokia X2 OS 2.5 Update 2 release notes &amp; build info</string>
+    <string name="rom_changelog_summary">Nokia X2 OS 2.5 Final release notes &amp; build info</string>
     <string name="rom_changelog_cat_build">Build Information</string>
-    <string name="rom_changelog_build_title">Nokia X2 OS 2.5 Update 2 — RM-1013</string>
-    <string name="rom_changelog_build_summary">Maintainer: akhoa1410 (Unofficial) · Base: Stock 2.1.0.11</string>
-    <string name="rom_changelog_cat_u2">2.5 Update 2</string>
+    <string name="rom_changelog_build_title">Nokia X2 OS 2.5 Final — RM-1013</string>
+    <string name="rom_changelog_build_summary">Maintainer: akhoa1410 · Base: Stock 2.1.0.11 (Android 4.3 API 18)</string>
+    <string name="rom_changelog_cat_u4">2.5 Final</string>
+    <string name="rom_changelog_u4_summary">1. Fixed Glance Screen clock losing minutes (104dp vertical layout, HH/h + mm).\n2. Unified numeric dd/MM/yyyy date format across Keyguard &amp; Glance Screen.\n3. Enlarged lockscreen battery icon (~+25%, fitCenter) &amp; added live WP 8.1 Wi-Fi indicator beside it.\n4. Widened &amp; balanced dual-SIM signal bars (3px bar / 3px gap, shared Y_BOTTOM=21, clear × and 1/2 labels).\n5. Completed 4 WP 8.1 UI sounds (Lock, Unlock, Charging, LowBattery) and enabled wired USB/AC charging sound in PowerUI.\n6. Action Center brightness slider with smooth tracking and Auto checkmark.\n7. Finalized system identity, About &amp; Changelog as Nokia X2 OS 2.5 Final.</string>
+    <string name="rom_changelog_cat_u3">Launcher &amp; Action Center</string>
+    <string name="rom_changelog_u3_launcher_title">Flush 2x2 Folder Tiles, Scrollable Footer &amp; WP 8.1 Transitions</string>
+    <string name="rom_changelog_u3_launcher_summary">Removed 3px internal gap inside 2x2 folder preview tiles, moved the crisp WP 8.1 → App List and Multitask circular buttons into the scrollable Start footer (no longer overlapping tiles), added API 18 Turnstile/Zoom app-open transitions, and refined the 140ms tile slide curve.</string>
+    <string name="rom_changelog_u3_applist_title">WP 8.1 App List, Search Bar &amp; Fastlane Toggle</string>
+    <string name="rom_changelog_u3_applist_summary">Redesigned the App List with pure #000000 black background, flat 0dp search bar with thin magnifying glass, #1BA1E2 accent-bordered letter headers, and added Settings.System nokia_disable_fastlane to optionally disable swiping to Fastlane.</string>
+    <string name="rom_changelog_u3_actioncenter_title">Windows Phone 8.1 Action Center (SystemUI)</string>
+    <string name="rom_changelog_u3_actioncenter_summary">Rebuilt the notification shade on pure black #000000 with a single 5-tile flat Quick Actions row (Wi-Fi, Bluetooth, Data, Location, Silent; #1BA1E2 ON / #1F1F1F OFF), compact Settings &amp; Clear All bar, and flat dark notification cards while preserving crisp status icons and live battery %.</string>
+    <string name="rom_changelog_u3_settings_title">WP 8.1 Metro Settings &amp; Lockscreen Clock Options</string>
+    <string name="rom_changelog_u3_settings_summary">Applied pure black Metro styling across Settings and sub-screens (thin lowercase headers, no dividers, flat rectangular switches/checkboxes), plus new Display toggles for Fastlane and WP 8.1 lockscreen clock style &amp; full date.</string>
+    <string name="rom_changelog_cat_u2">Status Bar &amp; Folders</string>
     <string name="rom_changelog_u2_status_title">Balanced Dual-SIM Signal, Center-Aligned Wi-Fi &amp; Lockscreen Sync</string>
     <string name="rom_changelog_u2_status_summary">Redesigned dual-SIM and no-SIM icons with natural WP 8.1 bar spacing, aligned Wi-Fi, Signal, and Battery strictly to Battery center_y, fixed status bar layout_gravity, and synced 100% of Keyguard lockscreen and framework-res status icons.</string>
     <string name="rom_changelog_u2_batt_title">Optional Live Battery Percentage Toggle</string>
@@ -2176,7 +2187,7 @@ Check your UPIN and try again."</string>
     <string name="rom_changelog_u2_home_btns_summary">Moved icon-only circular WP 8.1 buttons (→ App List and Recents) to bottom-right with 1.5dp white stroke, and added 76dp clipToPadding=false bottom padding so the final tile row scrolls fully above the buttons.</string>
     <string name="rom_changelog_u2_changelog_title">Full-Text Scrollable Changelog</string>
     <string name="rom_changelog_u2_changelog_summary">Rebuilt Changelog with a native ScrollView layout and unlimited multi-line TextViews so release notes are never truncated by Android 4.3 Preference maxLines.</string>
-    <string name="rom_changelog_cat_u1">2.5 Update 1</string>
+    <string name="rom_changelog_cat_u1">Typography &amp; Icons</string>
     <string name="rom_changelog_fonts_title">System-wide WP 8.1 Typography</string>
     <string name="rom_changelog_fonts_summary">Static TrueType fonts (Open Sans) with 100% Vietnamese diacritics mapped across NokiaPure, Roboto, and DroidSans while keeping stock system_fonts.xml for libskia stability.</string>
     <string name="rom_changelog_icons_title">WP 8.1 Dual-SIM, Wi-Fi &amp; Battery Icons</string>
@@ -2185,13 +2196,19 @@ Check your UPIN and try again."</string>
     <string name="rom_changelog_tiles_summary">Restored standard 4-column Start grid with drag-and-drop folder creation/merging saved to Launcher DB, keeping smooth 140ms DecelerateInterpolator tile reordering.</string>
     <string name="rom_changelog_home_btn_title">Icon-Only Home Recents Button</string>
     <string name="rom_changelog_home_btn_summary">Removed text label on the Start screen bottom Recents button, leaving a centered crisp icon with comfortable touch area.</string>
-    <string name="rom_changelog_cat_rc1">2.5 RC1</string>
+    <string name="rom_changelog_cat_rc1">Core System &amp; Performance</string>
     <string name="rom_changelog_recents_title">Smooth Swipe Recents &amp; Clear All RAM</string>
     <string name="rom_changelog_recents_summary">Vertical swipe-to-dismiss cards, fast 140–150ms transitions, live free/total RAM readout, and one-tap Clear All button with freed RAM toast.</string>
     <string name="rom_changelog_perf_title">1 GB RAM &amp; Animation Tuning</string>
     <string name="rom_changelog_perf_summary">Tuned WindowManager, 150–180ms framework-res transitions, and Dalvik VM settings for Snapdragon 200 with 1 GB RAM.</string>
     <string name="rom_changelog_settings_title">OS Branding &amp; Standalone Changelog</string>
-    <string name="rom_changelog_settings_summary">Added Nokia X2 OS 2.5 Update 1 identity, maintainer info (akhoa1410), and moved Changelog to a standalone entry on the main Settings screen.</string>
+    <string name="rom_changelog_settings_summary">Nokia X2 OS 2.5 Final identity, maintainer info (akhoa1410), and standalone Changelog entry in Settings.</string>
     <string name="show_battery_percent_title">Show battery percentage</string>
     <string name="show_battery_percent_summary">Display numeric battery level next to the battery icon in the status bar</string>
+    <string name="disable_fastlane_title">Disable Fastlane tab</string>
+    <string name="disable_fastlane_summary">Hide the Recent (Fastlane) page when swiping left from Start; applies when returning to Home</string>
+    <string name="lockscreen_clock_category_title">Lockscreen clock (WP 8.1)</string>
+    <string name="lockscreen_clock_style_title">Clock style</string>
+    <string name="lockscreen_full_date_title">Show full day and date</string>
+    <string name="lockscreen_full_date_summary">Display full weekday and date (Day/Month/Year) below the lockscreen clock</string>
 </resources>

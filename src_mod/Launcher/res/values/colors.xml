@@ -43,5 +43,5 @@
     <color name="folder_name_bg_active">#66fbd30d</color>
     <color name="folder_bg">#ff1f1f1f</color>
     <color name="empty_item_bg">#1affffff</color>
-    <color name="app_list_highlight">#ff00bce4</color>
+    <color name="app_list_highlight">#ff1ba1e2</color>
 </resources>

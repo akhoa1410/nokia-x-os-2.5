@@ -146,6 +146,8 @@
 
     move-result-object v5
 
+    invoke-static {v5}, Lcom/nokia/homescreen/LauncherActivity;->applyAppOpenTransition(Landroid/content/Context;)V
+
     check-cast v5, Lcom/nokia/homescreen/LauncherActivity;
 
     invoke-virtual {v5}, Lcom/nokia/homescreen/LauncherActivity;->onActivityLaunched()V

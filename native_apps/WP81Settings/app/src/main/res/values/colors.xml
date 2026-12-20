@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wp_black">#ff000000</color>
+    <color name="wp_white">#ffffffff</color>
+    <color name="wp_muted">#ff999999</color>
+    <color name="wp_dim_tab">#ff555555</color>
+    <color name="wp_surface">#ff171717</color>
+    <color name="wp_default_accent">#ff0078d7</color>
+</resources>

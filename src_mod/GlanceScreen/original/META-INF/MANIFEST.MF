@@ -1,0 +1,39 @@
+Manifest-Version: 1.0
+Created-By: 1.0 (MP)
+
+Name: res/layout/glance_screen_view.xml
+SHA-256-Digest: 1tYIrQHsUdTZBOP32A6XheTDq0SYgi0a+kj03EgEg9Q=
+
+Name: res/layout/griditem.xml
+SHA-256-Digest: 0qrHks0LZ+ybkHyIoYksGwgmGhHZD0jI8wF6zGpccZ4=
+
+Name: AndroidManifest.xml
+SHA-256-Digest: TbIyMzwphehT+2Daq17T7ZGKIATg2AY/1xo5fxfzMag=
+
+Name: resources.arsc
+SHA-256-Digest: fStIMvKGVEqdmBYPk6Kgrr6bsztxc/Zq7eAHUs39mAk=
+
+Name: res/drawable-hdpi/n_glance_settings.png
+SHA-256-Digest: 0Vh5pbz2WFGF+IvbXcTe4blYXgQEZZEY5joAmYYbraI=
+
+Name: res/drawable-hdpi/n_status_alarm.png
+SHA-256-Digest: MJipNbBQ4f1FVdGTJFrs0gtOkz+jW1MDIFMQGD6VytI=
+
+Name: res/drawable-hdpi/n_status_battery_0.png
+SHA-256-Digest: H2a+4EhmfP2ELQ2b9RAeMtGeKY4lNR+dswI6tT8XoTY=
+
+Name: res/drawable-hdpi/n_status_batterycharging.png
+SHA-256-Digest: Nxxld7pI7RZ5DgiNndy67qJDc2b4CT9cuPv1Pfhf388=
+
+Name: res/drawable-hdpi/n_status_batterycharging_done.png
+SHA-256-Digest: N4+k3P8bUS0QWCNmdd4o7gSIAlbjV1StW3/MMBO1cEA=
+
+Name: res/drawable-hdpi/n_status_silent.png
+SHA-256-Digest: Qk4AlDNUEwTX/5avPl0hVtlXcR2lzzyGmu7dbvpuxVk=
+
+Name: res/drawable-hdpi/n_status_vibrate.png
+SHA-256-Digest: +PAChdEs9XW/4dIk55bjV5GTLsMPU45lUrNwrmw00ME=
+
+Name: classes.dex
+SHA-256-Digest: X2Z5GPWGvODyylp8xlR9GSiM6iOQ+Xy9VN9rMY43Hj0=
+

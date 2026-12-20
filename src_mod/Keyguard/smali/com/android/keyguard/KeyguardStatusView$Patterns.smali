@@ -32,75 +32,15 @@
 .end method
 
 .method static update(Landroid/content/Context;)V
-    .locals 6
+    .locals 1
     .param p0, "context"    # Landroid/content/Context;
 
     .prologue
-    .line 272
-    invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
+    const-string v0, "dd/MM/yyyy"
 
-    move-result-object v2
+    sput-object v0, Lcom/android/keyguard/KeyguardStatusView$Patterns;->dateView:Ljava/lang/String;
 
-    .line 273
-    .local v2, "locale":Ljava/util/Locale;
-    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    sput-object v0, Lcom/android/keyguard/KeyguardStatusView$Patterns;->cacheKey:Ljava/lang/String;
 
-    move-result-object v3
-
-    .line 274
-    .local v3, "res":Landroid/content/res/Resources;
-    const v4, 0x7f0500a6
-
-    invoke-virtual {v3, v4}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
-
-    move-result-object v0
-
-    .line 275
-    .local v0, "dateViewSkel":Ljava/lang/String;
-    new-instance v4, Ljava/lang/StringBuilder;
-
-    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v2}, Ljava/util/Locale;->toString()Ljava/lang/String;
-
-    move-result-object v5
-
-    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v4
-
-    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v4
-
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    .line 276
-    .local v1, "key":Ljava/lang/String;
-    sget-object v4, Lcom/android/keyguard/KeyguardStatusView$Patterns;->cacheKey:Ljava/lang/String;
-
-    invoke-virtual {v1, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_0
-
-    .line 281
-    :goto_0
     return-void
-
-    .line 278
-    :cond_0
-    invoke-static {v2, v0}, Landroid/text/format/DateFormat;->getBestDateTimePattern(Ljava/util/Locale;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    sput-object v4, Lcom/android/keyguard/KeyguardStatusView$Patterns;->dateView:Ljava/lang/String;
-
-    .line 280
-    sput-object v1, Lcom/android/keyguard/KeyguardStatusView$Patterns;->cacheKey:Ljava/lang/String;
-
-    goto :goto_0
 .end method

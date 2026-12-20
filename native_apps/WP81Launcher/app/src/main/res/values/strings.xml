@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Start WP 8.1</string>
+    <string name="folder_default_title">nhóm</string>
+    <string name="search_hint">tìm ứng dụng</string>
+    <string name="no_apps_found">không tìm thấy ứng dụng</string>
+    <string name="action_pin_to_start">ghim vào màn hình bắt đầu</string>
+    <string name="action_uninstall">gỡ cài đặt</string>
+    <string name="action_app_info">thông tin ứng dụng</string>
+    <string name="action_rename_folder">đổi tên nhóm</string>
+    <string name="action_ok">lưu</string>
+    <string name="action_cancel">hủy</string>
+    <string name="content_desc_app_list">Danh sách ứng dụng</string>
+    <string name="content_desc_recents">Đa nhiệm</string>
+    <string name="content_desc_start">Màn hình chính</string>
+    <string name="content_desc_unpin">Bỏ ghim</string>
+    <string name="content_desc_resize">Đổi kích cỡ</string>
+</resources>

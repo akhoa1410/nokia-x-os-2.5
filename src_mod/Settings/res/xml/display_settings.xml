@@ -18,5 +18,10 @@
     <com.android.settings.WarnedListPreference android:entries="@array/entries_font_size" android:title="@string/title_font_size" android:key="font_size" android:summary="@string/summary_font_size" android:dialogTitle="@string/dialog_title_font_size" android:negativeButtonText="@null" android:entryValues="@array/entryvalues_font_size" />
     <CheckBoxPreference android:persistent="false" android:title="@string/notification_pulse_title" android:key="notification_pulse" />
     <CheckBoxPreference android:persistent="false" android:title="@string/show_battery_percent_title" android:key="show_battery_percent" android:summary="@string/show_battery_percent_summary" />
+    <CheckBoxPreference android:persistent="false" android:title="@string/disable_fastlane_title" android:key="disable_fastlane" android:summary="@string/disable_fastlane_summary" />
+    <PreferenceCategory android:title="@string/lockscreen_clock_category_title">
+        <ListPreference android:persistent="false" android:entries="@array/lockscreen_clock_style_entries" android:title="@string/lockscreen_clock_style_title" android:key="lockscreen_clock_style" android:defaultValue="1" android:negativeButtonText="@null" android:entryValues="@array/lockscreen_clock_style_values" />
+        <CheckBoxPreference android:persistent="false" android:title="@string/lockscreen_full_date_title" android:key="lockscreen_full_date" android:summary="@string/lockscreen_full_date_summary" android:defaultValue="true" />
+    </PreferenceCategory>
     <PreferenceScreen android:title="@string/wifi_display_settings_title" android:key="wifi_display" android:fragment="com.android.settings.wfd.WifiDisplaySettings" />
 </PreferenceScreen>

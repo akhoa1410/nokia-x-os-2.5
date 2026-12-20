@@ -55,34 +55,20 @@
 
 # virtual methods
 .method isPluggedIn()Z
-    .locals 3
+    .locals 1
 
     .prologue
+    .line 492
+    iget v0, p0, Lcom/android/keyguard/KeyguardUpdateMonitor$BatteryStatus;->plugged:I
+
+    if-eqz v0, :cond_0
+
     const/4 v0, 0x1
 
-    .line 492
-    iget v1, p0, Lcom/android/keyguard/KeyguardUpdateMonitor$BatteryStatus;->plugged:I
-
-    if-eq v1, v0, :cond_0
-
-    iget v1, p0, Lcom/android/keyguard/KeyguardUpdateMonitor$BatteryStatus;->plugged:I
-
-    const/4 v2, 0x2
-
-    if-eq v1, v2, :cond_0
-
-    iget v1, p0, Lcom/android/keyguard/KeyguardUpdateMonitor$BatteryStatus;->plugged:I
-
-    const/4 v2, 0x4
-
-    if-ne v1, v2, :cond_1
-
-    :cond_0
-    :goto_0
     return v0
 
-    :cond_1
+    :cond_0
     const/4 v0, 0x0
 
-    goto :goto_0
+    return v0
 .end method

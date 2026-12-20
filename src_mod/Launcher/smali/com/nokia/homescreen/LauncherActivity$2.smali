@@ -118,6 +118,41 @@
     .prologue
     const/4 v1, 0x2
 
+    if-nez p1, :cond_allow_sel
+
+    iget-object v0, p0, Lcom/nokia/homescreen/LauncherActivity$2;->this$0:Lcom/nokia/homescreen/LauncherActivity;
+
+    invoke-static {v0}, Lcom/nokia/homescreen/LauncherActivity;->access$200(Lcom/nokia/homescreen/LauncherActivity;)Lcom/nokia/homescreen/HomescreenViewPager;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_allow_sel
+
+    invoke-virtual {v0}, Lcom/nokia/homescreen/HomescreenViewPager;->isFastlaneDisabled()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_allow_sel
+
+    iget-object v0, p0, Lcom/nokia/homescreen/LauncherActivity$2;->this$0:Lcom/nokia/homescreen/LauncherActivity;
+
+    invoke-static {v0}, Lcom/nokia/homescreen/LauncherActivity;->access$200(Lcom/nokia/homescreen/LauncherActivity;)Lcom/nokia/homescreen/HomescreenViewPager;
+
+    move-result-object v0
+
+    const/4 p1, 0x1
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, p1, v1}, Landroid/support/v4/view/ViewPager;->setCurrentItem(IZ)V
+
+    iget-object v0, p0, Lcom/nokia/homescreen/LauncherActivity$2;->this$0:Lcom/nokia/homescreen/LauncherActivity;
+
+    invoke-static {v0, p1}, Lcom/nokia/homescreen/LauncherActivity;->access$102(Lcom/nokia/homescreen/LauncherActivity;I)I
+
+    return-void
+
+    :cond_allow_sel
     .line 206
     iget-object v0, p0, Lcom/nokia/homescreen/LauncherActivity$2;->this$0:Lcom/nokia/homescreen/LauncherActivity;
 

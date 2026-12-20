@@ -1,4 +1,4 @@
-# Nokia X2 OS 2.5 Update 2 (RM-1013 Stock 2.1 Base) — Tiến độ dự án
+# Nokia X2 OS 2.5 Final (RM-1013 Stock 2.1 Base) — Tiến độ dự án
 
 ## Trạng thái tổng quan
 - **Pha 0 — Khảo sát & bung mã nguồn nền Stock 2.1 đã Deodex**: **Hoàn thành**
@@ -16,7 +16,17 @@
 - **Pha U2-3 — Vá lỗi FC gộp nhóm, Folder 2×2 sát mép WP 8.1 & kéo-thả app từ nhóm ra Home (`Launcher`)**: **Hoàn thành**
 - **Pha U2-4 — Cụm 2 nút tròn nổi góc dưới phải (`→` App List + Đa nhiệm) & cuộn không che Tile cuối (`Launcher`)**: **Hoàn thành**
 - **Pha U2-5 — Trang Changelog `ScrollView` toàn văn & nâng nhận diện `Nokia X2 OS 2.5 Update 2` (`Settings` + `build.prop`)**: **Hoàn thành**
-- **Lưu ý quy trình**: Tệp `AGENTS.md` chưa tồn tại trong thư mục gốc repository; toàn bộ thao tác Update 2 chỉ xử lý cục bộ trên mã nguồn đã giải nén (chưa build lại APK hay `git push`).
+- **Pha U3-1 — Folder 2×2 ghép khít 0px, cụm 2 nút tròn WP 8.1 đưa vào Footer cuộn & hiệu ứng Turnstile/Zoom API 18 (`Launcher`)**: **Hoàn thành**
+- **Pha U3-2 — App List đen tuyền `#000000`, thanh tìm kiếm phẳng 0dp, ô chữ cái accent `#1BA1E2` & công tắc tắt Fastlane (`Launcher`)**: **Hoàn thành**
+- **Pha U3-3 — Action Center WP 8.1 nền đen `#000000` với 1 hàng 5 ô Quick Actions phẳng & thẻ thông báo tối (`SystemUI`)**: **Hoàn thành**
+- **Pha U3-4 — Giao diện Settings Metro WP 8.1, tùy chọn tắt Fastlane / đồng hồ màn hình khóa & nâng nhận diện `Nokia X2 OS 2.5 Update 3` (`Settings` + `build.prop`)**: **Hoàn thành**
+- **Pha U4-1 — Sửa triệt để đồng hồ Glance Screen mất phút (`104dp` dọc, `HH`/`h` + `mm`) & đồng bộ ngày số `dd/MM/yyyy` (`GlanceScreen` + `Keyguard`)**: **Hoàn thành**
+- **Pha U4-2 — Phóng to cân đối icon Pin Màn hình khóa (~+25%, `fitCenter`) & thêm icon sóng Wi-Fi WP 8.1 kế bên (`Keyguard`)**: **Hoàn thành**
+- **Pha U4-3 — Nới rộng tự nhiên 2 cột sóng SIM 1/SIM 2 (`3px` vạch / `3px` khe, `Y_BOTTOM=21`, tách rõ `×` và `1`/`2`) (`SystemUI`)**: **Hoàn thành**
+- **Pha U4-4 — Hoàn thiện bộ 4 âm thanh WP 8.1, script dự phòng `gen_wp81_fallback_sounds.py` & bật âm thanh cắm sạc USB/AC trong `PowerUI` (`SystemUI`)**: **Hoàn thành**
+- **Pha U4-5 — Cập nhật nhận diện bản dựng, Thông tin & Nhật ký thay đổi lên `Nokia X2 OS 2.5 Update 4` Pre-Final (`build.prop` + `WP81Settings` + `Settings` + `PROGRESS.md`)**: **Hoàn thành**
+- **Mốc `v2.5-final` — Chốt phiên bản `Nokia X2 OS 2.5 Final` (`build.prop` + `WP81Settings` + `Settings`), đại tu trang giới thiệu tối giản `docs/` bằng ảnh chụp thật & đồng bộ `README.md`**: **Hoàn thành**
+- **Lưu ý quy trình**: Tệp `AGENTS.md` chưa tồn tại trong thư mục gốc repository; toàn bộ thao tác Update 3 chỉ xử lý cục bộ trên mã nguồn đã giải nén (chưa build lại APK hay `git push`).
 
 ---
 
@@ -228,3 +238,13 @@
 ### Pha U2-5: Trang Changelog cuộn toàn văn & nhận diện `Nokia X2 OS 2.5 Update 2`
 - Tạo `decompiled/Settings/res/layout/rom_changelog_view.xml` (`ScrollView` + `TextView` đa dòng không cắt chữ) và sửa `ChangelogSettings.smali` kế thừa `android.app.Fragment`, inflate trực tiếp layout mới (không đụng `AndroidManifest.xml`).
 - Cập nhật song ngữ Anh/Việt (`strings.xml`, `values-vi/strings.xml`) và `patch_out/ready/build.prop` sang `Nokia X2 OS 2.5 Update 2`, giữ đầy đủ lịch sử `2.5 Update 1` và `2.5 RC1`.
+
+
+---
+
+## Mốc `v2.5-final` — Nokia X2 OS 2.5 Final (Maintainer: `akhoa1410`)
+
+- **Chốt nhận diện bản dựng:** Cập nhật `patch_out/ready/build.prop` (`ro.product.platform`, `ro.rom.version`, `ro.rom.maintainer=akhoa1410`), `native_apps/WP81Settings/` (`AndroidManifest.xml`, `MainActivity.java`, `AboutActivity.java`, `ChangelogActivity.java`, `SettingsTheme.java`) và `decompiled/Settings/res/values{,-vi}/strings.xml` sang **`Nokia X2 OS 2.5 Final`** (loại bỏ toàn bộ nhãn RC / Pre-Final / Update 4 trong giao diện Thông tin & Nhật ký thay đổi).
+- **Đại tu trang giới thiệu `docs/`:** Xóa sạch mã nguồn simulator tương tác cũ; thiết kế lại `docs/index.html`, `docs/style.css` theo phong cách Metro phẳng tối giản (`#000000` / `#0078D7`), hiển thị 5 ảnh chụp màn hình thật `480×800` trong `docs/screenshots/` (`home.png`, `applist.png`, `settings.png`, `action_center.png`, `lockscreen.png`) kèm lightbox xem ảnh lớn gọn nhẹ trong `docs/app.js`.
+- **Đồng bộ `README.md`:** Cập nhật toàn bộ tiêu đề, bảng thông số, hàng ảnh chụp thực tế, link trang giới thiệu, link tải duy nhất bản **2.5 Final** và hướng dẫn flash TWRP.
+- **Giữ nguyên thành phần đã ổn định:** Không sửa logic của `WP81Launcher`, `SystemUI`, `Keyguard`; không tự build lại APK hay chạy lệnh `git`.

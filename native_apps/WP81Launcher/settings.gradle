@@ -1,0 +1,2 @@
+rootProject.name = "WP81Launcher"
+include ':app'

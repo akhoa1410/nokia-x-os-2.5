@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="notification_panel_solid_background">#ff000000</color>
+    <color name="status_bar_recents_app_label_color">#ffffffff</color>
+    <color name="notification_list_shadow_top">#00000000</color>
+    <color name="notification_panel_scrim_color">#ff000000</color>
+    <color name="control_panel_background_color">#ff000000</color>
+    <color name="control_panel_background_color_solid">#ff000000</color>
+    <color name="control_panel_active_sim">#ff0078d7</color>
+    <color name="control_panel_inactive_sim">#ffcccccc</color>
+    <color name="control_panel_active_selection">#ff000000</color>
+    <color name="control_panel_inactive_selection">#ff000000</color>
+    <color name="control_panel_button_text">#ffcccccc</color>
+    <color name="control_panel_button_active_text">#ff0078d7</color>
+    <color name="control_panel_tab_text">#ffffffff</color>
+    <color name="control_panel_tab_active_text">#ffcccccc</color>
+    <color name="control_panel_tab_inactive_text">#ff888888</color>
+    <color name="control_panel_tab_inactive_color">#ff000000</color>
+    <color name="control_panel_sim_text">#ffffffff</color>
+    <color name="control_panel_sim_number_text">#ffcccccc</color>
+    <color name="control_panel_shade_dark">#ff000000</color>
+    <color name="control_panel_shade_light">#ff000000</color>
+    <color name="control_panel_clock_text">#ffffffff</color>
+    <color name="ds_active_normal">#ff0078d7</color>
+    <color name="ds_active_press">#ff005a9e</color>
+    <color name="ds_inactive_normal">#ff1f1f1f</color>
+    <color name="ds_inactive_press">#ff333333</color>
+    <color name="brightness_slider_background">#ff000000</color>
+    <color name="brightness_toggle_background">#ffffffff</color>
+    <color name="status_bar_default_background">#ff000000</color>
+    <color name="status_bar_ongoing_call">#8000ba29</color>
+    <color name="recents_background">#ff404040</color>
+</resources>

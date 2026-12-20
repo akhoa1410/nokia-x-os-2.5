@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_label">Hệ thống</string>
-    <string name="status_bar_clear_all_button">Xóa</string>
+    <string name="status_bar_clear_all_button">xóa tất cả</string>
     <string name="status_bar_do_not_disturb_button">Đừng làm phiền</string>
     <string name="status_bar_please_disturb_button">Hiển thị thông báo</string>
     <string name="status_bar_recent_remove_item_title">Xóa</string>
@@ -162,7 +162,7 @@
     <string name="quick_settings_bluetooth_multiple_devices_label">Bluetooth (%d thiết bị)</string>
     <string name="quick_settings_bluetooth_off_label">Đã tắt Bluetooth</string>
     <string name="quick_settings_brightness_label">Độ sáng</string>
-    <string name="quick_settings_rotation_unlocked_label">T.động xoay</string>
+    <string name="quick_settings_rotation_unlocked_label">xoay</string>
     <string name="quick_settings_rotation_locked_label">Không xoay</string>
     <string name="quick_settings_ime_label">Ph.pháp nhập</string>
     <string name="quick_settings_location_label">Đã bật vị trí</string>
@@ -184,12 +184,12 @@
     <string name="status_bar_help_text">"Xem thông báo chỉ với một lần trượt xuống.
 Trượt xuống lần nữa để kiểm soát hệ thống."</string>
     <string name="battery_pull_out">Pin đã bị tháo</string>
-    <string name="bt_off">Bluetooth</string>
+    <string name="bt_off">bluetooth</string>
     <string name="bt_text">%s</string>
     <string name="bt_visibility">%s</string>
     <string name="choose_sim">Chọn SIM</string>
     <string name="control_panel_label_text">Kiểm soát</string>
-    <string name="data_usage_enable_mobile">Dữ liệu di động</string>
+    <string name="data_usage_enable_mobile">dữ liệu</string>
     <string name="dreams_dock_launcher">Bắt đầu Daydream</string>
     <string name="emergency_calls">Cuộc gọi khẩn cấp</string>
     <string name="external_storage_turn_off">Bộ nhớ ngoài tắt</string>
@@ -208,8 +208,8 @@ Trượt xuống lần nữa để kiểm soát hệ thống."</string>
     <string name="screenshot_sd_card_full">Không thể lưu ảnh chụp màn hình. Thẻ nhớ đầy.</string>
     <string name="screenshot_sd_card_not_insert">Không thể lưu ảnh chụp màn hình. Lắp thẻ nhớ trước.</string>
     <string name="settings_label">Cài đặt mạng</string>
-    <string name="settings_text">Cài đặt</string>
-    <string name="silent_text">I.lặng</string>
+    <string name="settings_text">tất cả cài đặt</string>
+    <string name="silent_text">im lặng</string>
     <string name="sim_number_1">1</string>
     <string name="sim_number_2">2</string>
     <string name="sim_offline">Ngoại tuyến</string>
@@ -219,7 +219,7 @@ Trượt xuống lần nữa để kiểm soát hệ thống."</string>
     <string name="wifi_connecting">Đang kết nối</string>
     <string name="wifi_networks_header">Mạng Wi-Fi</string>
     <string name="wifi_networks_text">%s</string>
-    <string name="wifi_off">Wi‑Fi</string>
+    <string name="wifi_off">wi‑fi</string>
     <string name="wifi_searching_network">Đang tìm kiếm</string>
     <string name="recents_clear_all">Xóa tất cả</string>
     <string name="recents_ram_info_format">RAM trống: %1$d / %2$d MB</string>

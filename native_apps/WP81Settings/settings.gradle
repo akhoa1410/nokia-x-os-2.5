@@ -1,0 +1,2 @@
+rootProject.name = "WP81Settings"
+include ':app'

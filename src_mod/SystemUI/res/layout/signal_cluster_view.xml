@@ -1,13 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<com.android.systemui.statusbar.SignalClusterView android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center_vertical"
+<com.android.systemui.statusbar.SignalClusterView android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="fill_parent"
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <FrameLayout android:layout_gravity="center_vertical" android:id="@id/wifi_combo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="-6.0dip">
-        <ImageView android:layout_gravity="center_vertical" android:id="@id/wifi_signal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="center" />
-        <ImageView android:layout_gravity="bottom|center" android:id="@id/wifi_inout" android:layout_width="wrap_content" android:layout_height="wrap_content" />
-    </FrameLayout>
-    <View android:id="@id/spacer" android:visibility="gone" android:layout_width="6.0dip" android:layout_height="6.0dip" />
-    <LinearLayout android:layout_gravity="center_vertical" android:id="@id/mobile_combo" android:layout_width="wrap_content" android:layout_height="wrap_content">
-        <ImageView android:layout_gravity="bottom|right|center" android:id="@id/mobile_inout" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/mobile_combo" android:layout_width="wrap_content" android:layout_height="fill_parent">
+        <ImageView android:layout_gravity="bottom|right|center" android:id="@id/mobile_inout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingEnd="2.0dip" />
         <FrameLayout android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
             <View android:visibility="invisible" android:layout_width="4.0dip" android:layout_height="4.0dip" />
             <FrameLayout android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
@@ -17,5 +12,10 @@
         </FrameLayout>
     </LinearLayout>
     <ImageView android:layout_gravity="center_vertical" android:id="@id/rat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/single_sim_space_before_rat" />
-    <ImageView android:layout_gravity="center_vertical" android:id="@id/airplane" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <View android:id="@id/spacer" android:visibility="gone" android:layout_width="4.0dip" android:layout_height="4.0dip" />
+    <FrameLayout android:layout_gravity="center_vertical" android:id="@id/wifi_combo" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginStart="5.0dip">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/wifi_signal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="center" />
+        <ImageView android:layout_gravity="bottom|center" android:id="@id/wifi_inout" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/airplane" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dip" />
 </com.android.systemui.statusbar.SignalClusterView>

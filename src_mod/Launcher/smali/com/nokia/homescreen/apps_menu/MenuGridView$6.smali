@@ -45,7 +45,9 @@
 
     new-instance v0, Landroid/view/animation/DecelerateInterpolator;
 
-    invoke-direct {v0}, Landroid/view/animation/DecelerateInterpolator;-><init>()V
+    const/high16 v1, 0x40000000    # 2.0f
+
+    invoke-direct {v0, v1}, Landroid/view/animation/DecelerateInterpolator;-><init>(F)V
 
     iput-object v0, p0, Lcom/nokia/homescreen/apps_menu/MenuGridView$6;->mInterpolator:Landroid/view/animation/DecelerateInterpolator;
 

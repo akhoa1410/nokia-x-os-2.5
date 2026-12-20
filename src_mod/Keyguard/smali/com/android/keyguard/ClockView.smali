@@ -111,12 +111,15 @@
 
     move-result-object v0
 
+    if-eqz v0, :cond_24h
+
     invoke-static {v0}, Landroid/text/format/DateFormat;->is24HourFormat(Landroid/content/Context;)Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
+    :cond_24h
     const-string v0, "HH"
 
     :goto_0
@@ -127,7 +130,7 @@
 
     .line 189
     :cond_0
-    const-string v0, "hh"
+    const-string v0, "h"
 
     goto :goto_0
 .end method
@@ -196,13 +199,23 @@
     .line 144
     iget-object v0, p0, Landroid/view/View;->mContext:Landroid/content/Context;
 
+    if-eqz v0, :cond_0
+
     iget-object v1, p0, Lcom/android/keyguard/ClockView;->mIntentReceiver:Landroid/content/BroadcastReceiver;
 
     sget-object v2, Landroid/os/UserHandle;->OWNER:Landroid/os/UserHandle;
 
     move-object v5, v4
 
+    :try_start_reg
     invoke-virtual/range {v0 .. v5}, Landroid/content/Context;->registerReceiverAsUser(Landroid/content/BroadcastReceiver;Landroid/os/UserHandle;Landroid/content/IntentFilter;Ljava/lang/String;Landroid/os/Handler;)Landroid/content/Intent;
+    :try_end_reg
+    .catch Ljava/lang/Throwable; {:try_start_reg .. :try_end_reg} :catch_reg
+
+    goto :cond_0
+
+    :catch_reg
+    move-exception v0
 
     .line 148
     .end local v3    # "filter":Landroid/content/IntentFilter;
@@ -212,18 +225,21 @@
     if-nez v0, :cond_1
 
     .line 149
-    new-instance v0, Lcom/android/keyguard/ClockView$FormatChangeObserver;
-
-    invoke-direct {v0, p0}, Lcom/android/keyguard/ClockView$FormatChangeObserver;-><init>(Lcom/android/keyguard/ClockView;)V
-
-    iput-object v0, p0, Lcom/android/keyguard/ClockView;->mFormatChangeObserver:Landroid/database/ContentObserver;
-
-    .line 150
     iget-object v0, p0, Landroid/view/View;->mContext:Landroid/content/Context;
+
+    if-eqz v0, :cond_1
 
     invoke-virtual {v0}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
 
     move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    new-instance v1, Lcom/android/keyguard/ClockView$FormatChangeObserver;
+
+    invoke-direct {v1, p0}, Lcom/android/keyguard/ClockView$FormatChangeObserver;-><init>(Lcom/android/keyguard/ClockView;)V
+
+    iput-object v1, p0, Lcom/android/keyguard/ClockView;->mFormatChangeObserver:Landroid/database/ContentObserver;
 
     sget-object v1, Landroid/provider/Settings$System;->CONTENT_URI:Landroid/net/Uri;
 
@@ -231,7 +247,15 @@
 
     iget-object v4, p0, Lcom/android/keyguard/ClockView;->mFormatChangeObserver:Landroid/database/ContentObserver;
 
+    :try_start_obs
     invoke-virtual {v0, v1, v2, v4}, Landroid/content/ContentResolver;->registerContentObserver(Landroid/net/Uri;ZLandroid/database/ContentObserver;)V
+    :try_end_obs
+    .catch Ljava/lang/Throwable; {:try_start_obs .. :try_end_obs} :catch_obs
+
+    goto :cond_1
+
+    :catch_obs
+    move-exception v0
 
     .line 154
     :cond_1
@@ -262,12 +286,21 @@
 
     if-eqz v0, :cond_0
 
-    .line 164
     iget-object v0, p0, Landroid/view/View;->mContext:Landroid/content/Context;
 
+    if-eqz v0, :cond_0
+
+    :try_start_ur
     iget-object v1, p0, Lcom/android/keyguard/ClockView;->mIntentReceiver:Landroid/content/BroadcastReceiver;
 
     invoke-virtual {v0, v1}, Landroid/content/Context;->unregisterReceiver(Landroid/content/BroadcastReceiver;)V
+    :try_end_ur
+    .catch Ljava/lang/Throwable; {:try_start_ur .. :try_end_ur} :catch_ur
+
+    goto :cond_0
+
+    :catch_ur
+    move-exception v0
 
     .line 166
     :cond_0
@@ -275,16 +308,27 @@
 
     if-eqz v0, :cond_1
 
-    .line 167
     iget-object v0, p0, Landroid/view/View;->mContext:Landroid/content/Context;
+
+    if-eqz v0, :cond_1
 
     invoke-virtual {v0}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
 
     move-result-object v0
 
+    if-eqz v0, :cond_1
+
+    :try_start_uo
     iget-object v1, p0, Lcom/android/keyguard/ClockView;->mFormatChangeObserver:Landroid/database/ContentObserver;
 
     invoke-virtual {v0, v1}, Landroid/content/ContentResolver;->unregisterContentObserver(Landroid/database/ContentObserver;)V
+    :try_end_uo
+    .catch Ljava/lang/Throwable; {:try_start_uo .. :try_end_uo} :catch_uo
+
+    goto :cond_1
+
+    :catch_uo
+    move-exception v0
 
     .line 171
     :cond_1
@@ -298,7 +342,7 @@
 .end method
 
 .method protected onFinishInflate()V
-    .locals 2
+    .locals 1
 
     .prologue
     .line 124
@@ -314,17 +358,6 @@
     check-cast v0, Landroid/widget/TextView;
 
     iput-object v0, p0, Lcom/android/keyguard/ClockView;->mTimeViewHour:Landroid/widget/TextView;
-
-    .line 126
-    iget-object v0, p0, Lcom/android/keyguard/ClockView;->mTimeViewHour:Landroid/widget/TextView;
-
-    const-string v1, "/system/fonts/NokiaPureS40LATN_Lt.ttf"
-
-    invoke-static {v1}, Landroid/graphics/Typeface;->createFromFile(Ljava/lang/String;)Landroid/graphics/Typeface;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
     .line 127
     invoke-static {}, Ljava/util/Calendar;->getInstance()Ljava/util/Calendar;
@@ -344,7 +377,27 @@
     .locals 5
 
     .prologue
-    .line 181
+    :try_start_0
+    iget-object v2, p0, Lcom/android/keyguard/ClockView;->mCalendar:Ljava/util/Calendar;
+
+    if-nez v2, :cond_cal_ok
+
+    invoke-static {}, Ljava/util/Calendar;->getInstance()Ljava/util/Calendar;
+
+    move-result-object v2
+
+    iput-object v2, p0, Lcom/android/keyguard/ClockView;->mCalendar:Ljava/util/Calendar;
+
+    :cond_cal_ok
+    iget-object v2, p0, Lcom/android/keyguard/ClockView;->mTimeViewHour:Landroid/widget/TextView;
+
+    if-nez v2, :cond_tv_ok
+
+    return-void
+
+    :cond_tv_ok
+    invoke-direct {p0}, Lcom/android/keyguard/ClockView;->setDateFormat()V
+
     iget-object v2, p0, Lcom/android/keyguard/ClockView;->mCalendar:Ljava/util/Calendar;
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
@@ -353,17 +406,19 @@
 
     invoke-virtual {v2, v3, v4}, Ljava/util/Calendar;->setTimeInMillis(J)V
 
-    .line 183
     iget-object v2, p0, Lcom/android/keyguard/ClockView;->mFormat:Ljava/lang/String;
 
+    if-nez v2, :cond_fmt_ok
+
+    const-string v2, "HH"
+
+    :cond_fmt_ok
     iget-object v3, p0, Lcom/android/keyguard/ClockView;->mCalendar:Ljava/util/Calendar;
 
     invoke-static {v2, v3}, Landroid/text/format/DateFormat;->format(Ljava/lang/CharSequence;Ljava/util/Calendar;)Ljava/lang/CharSequence;
 
     move-result-object v0
 
-    .line 184
-    .local v0, "newTimeHour":Ljava/lang/CharSequence;
     const-string v2, "mm"
 
     iget-object v3, p0, Lcom/android/keyguard/ClockView;->mCalendar:Ljava/util/Calendar;
@@ -372,38 +427,48 @@
 
     move-result-object v1
 
-    .line 185
-    .local v1, "newTimeMin":Ljava/lang/CharSequence;
-    iget-object v2, p0, Lcom/android/keyguard/ClockView;->mTimeViewHour:Landroid/widget/TextView;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+    if-eqz v0, :cond_skip_h
 
-    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    :cond_skip_h
+    const-string v3, "line.separator"
 
-    const-string v4, "line.separator"
-
-    invoke-static {v4}, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3}, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    if-nez v3, :cond_sep_ok
 
-    move-result-object v3
+    const-string v3, "\n"
 
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    :cond_sep_ok
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    if-eqz v1, :cond_skip_m
 
-    invoke-virtual {v2, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    .line 186
+    :cond_skip_m
+    iget-object v3, p0, Lcom/android/keyguard/ClockView;->mTimeViewHour:Landroid/widget/TextView;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v3, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    :try_end_0
+    .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
+
+    :goto_done
     return-void
+
+    :catch_0
+    move-exception v0
+
+    goto :goto_done
 .end method

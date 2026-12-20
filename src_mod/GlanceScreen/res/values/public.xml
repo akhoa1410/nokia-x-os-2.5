@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <public type="drawable" name="n_glance_settings" id="0x7f020000" />
+    <public type="drawable" name="n_status_alarm" id="0x7f020001" />
+    <public type="drawable" name="n_status_battery_0" id="0x7f020002" />
+    <public type="drawable" name="n_status_batterycharging" id="0x7f020003" />
+    <public type="drawable" name="n_status_batterycharging_done" id="0x7f020004" />
+    <public type="drawable" name="n_status_silent" id="0x7f020005" />
+    <public type="drawable" name="n_status_vibrate" id="0x7f020006" />
+    <public type="layout" name="glance_screen_view" id="0x7f030000" />
+    <public type="layout" name="griditem" id="0x7f030001" />
+    <public type="color" name="glance_clock_foreground" id="0x7f040000" />
+    <public type="dimen" name="minutes_top_padding" id="0x7f050000" />
+    <public type="dimen" name="minutes_bottom_padding" id="0x7f050001" />
+    <public type="dimen" name="clock_left_margin" id="0x7f050002" />
+    <public type="string" name="glance_screen_name" id="0x7f060000" />
+    <public type="string" name="nokia_dream_name" id="0x7f060001" />
+    <public type="id" name="glance_notifications_area" id="0x7f070000" />
+    <public type="id" name="glance_clock" id="0x7f070001" />
+    <public type="id" name="time_display_hours" id="0x7f070002" />
+    <public type="id" name="time_display_minutes" id="0x7f070003" />
+    <public type="id" name="bottom_row_container" id="0x7f070004" />
+    <public type="id" name="charge_icon" id="0x7f070005" />
+    <public type="id" name="silent_icon" id="0x7f070006" />
+    <public type="id" name="vibrate_icon" id="0x7f070007" />
+    <public type="id" name="alarm_icon" id="0x7f070008" />
+    <public type="id" name="image" id="0x7f070009" />
+    <public type="id" name="glance_date_view" id="0x7f07000a" />
+</resources>

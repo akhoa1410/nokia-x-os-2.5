@@ -279,7 +279,7 @@
 
     if-eqz v9, :cond_draw_done
 
-    # Compute rows = (wanted + cols - 1) / cols, gap = 3px (crisp WP 8.1 thin divider)
+    # Compute rows = (wanted + cols - 1) / cols, gap = 0px (flush WP 8.1 folder grid)
     add-int v9, v6, v5
 
     add-int/lit8 v9, v9, -0x1
@@ -291,35 +291,20 @@
     const/4 v9, 0x2
 
     :cond_rows_ok
-    # slotBaseW = (cell - (cols - 1) * 3) / cols -> store in v10
-    add-int/lit8 v10, v5, -0x1
+    # slotBaseW = cell / cols -> store in v10
+    div-int v10, v1, v5
 
-    mul-int/lit8 v10, v10, 0x3
-
-    sub-int v10, v1, v10
-
-    div-int/2addr v10, v5
-
-    # slotBaseH = (cell - (rows - 1) * 3) / rows -> store in v11
-    add-int/lit8 v11, v9, -0x1
-
-    mul-int/lit8 v11, v11, 0x3
-
-    sub-int v11, v1, v11
-
-    div-int/2addr v11, v9
+    # slotBaseH = cell / rows -> store in v11
+    div-int v11, v1, v9
 
     # col = n % cols -> v12, row = n / cols -> v13
     rem-int v12, v7, v5
 
     div-int v13, v7, v5
 
-    # x = col * (slotBaseW + 3), w = (col == cols - 1) ? (cell - x) : slotBaseW
-    add-int/lit8 v14, v10, 0x3
+    # x = col * slotBaseW, w = (col == cols - 1) ? (cell - x) : slotBaseW
+    mul-int v14, v10, v12
 
-    mul-int/2addr v14, v12
-
-    # Save rect in android.graphics.RectF? Better compute using Paint/drawRect directly with floats!
     # Check if last column -> store actual width in v10
     add-int/lit8 v8, v5, -0x1
 
@@ -328,10 +313,8 @@
     sub-int v10, v1, v14
 
     :cond_w_ok
-    # y = row * (slotBaseH + 3) -> store in v12
-    add-int/lit8 v8, v11, 0x3
-
-    mul-int/2addr v8, v13
+    # y = row * slotBaseH -> store in v12
+    mul-int v8, v11, v13
 
     move v12, v8
 

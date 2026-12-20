@@ -81,4 +81,5 @@
     <item type="id" name="wipe_dialog_msg" />
     <item type="id" name="msim_keyguard_sim_pin_view" />
     <item type="id" name="msim_keyguard_sim_puk_view" />
+    <item type="id" name="wifi_icon" />
 </resources>

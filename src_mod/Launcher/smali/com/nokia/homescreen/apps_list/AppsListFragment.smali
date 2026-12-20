@@ -505,6 +505,8 @@
 
     move-result-object v3
 
+    invoke-static {v3}, Lcom/nokia/homescreen/LauncherActivity;->applyAppOpenTransition(Landroid/content/Context;)V
+
     check-cast v3, Lcom/nokia/homescreen/LauncherActivity;
 
     invoke-virtual {v3}, Lcom/nokia/homescreen/LauncherActivity;->onActivityLaunched()V
@@ -1357,6 +1359,10 @@
 
     .line 139
     .local v2, "root":Landroid/widget/FrameLayout;
+    const/high16 v3, -0x1000000
+
+    invoke-virtual {v2, v3}, Landroid/view/View;->setBackgroundColor(I)V
+
     new-instance v3, Landroid/widget/ExpandableListView;
 
     iget-object v4, p0, Lcom/nokia/homescreen/apps_list/AppsListFragment;->mContext:Landroid/content/Context;
@@ -1368,7 +1374,19 @@
     .line 140
     iget-object v3, p0, Lcom/nokia/homescreen/apps_list/AppsListFragment;->mView:Landroid/widget/ExpandableListView;
 
+    const/high16 v4, -0x1000000
+
+    invoke-virtual {v3, v4}, Landroid/view/View;->setBackgroundColor(I)V
+
+    invoke-virtual {v3, v4}, Landroid/widget/AbsListView;->setCacheColorHint(I)V
+
     invoke-virtual {v3, v5}, Landroid/widget/ListView;->setDivider(Landroid/graphics/drawable/Drawable;)V
+
+    const/4 v4, 0x0
+
+    invoke-virtual {v3, v4}, Landroid/widget/ListView;->setDividerHeight(I)V
+
+    invoke-virtual {v3, v5}, Landroid/widget/ExpandableListView;->setChildDivider(Landroid/graphics/drawable/Drawable;)V
 
     .line 141
     iget-object v3, p0, Lcom/nokia/homescreen/apps_list/AppsListFragment;->mView:Landroid/widget/ExpandableListView;

@@ -449,4 +449,12 @@
         <item>1</item>
         <item>2</item>
     </string-array>
+    <string-array name="lockscreen_clock_style_entries">
+        <item>Mặc định Nokia X</item>
+        <item>Windows Phone 8.1 chuẩn</item>
+    </string-array>
+    <string-array name="lockscreen_clock_style_values">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
 </resources>

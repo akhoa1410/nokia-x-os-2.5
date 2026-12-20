@@ -72,6 +72,10 @@
     <public type="drawable" name="status_vibrate" id="0x7f02003b" />
     <public type="drawable" name="widgets_clear_btn_normal" id="0x7f02003d" />
     <public type="drawable" name="widgets_clear_btn_pressed" id="0x7f02003e" />
+    <public type="drawable" name="stat_sys_wifi_signal_1" id="0x7f02003f" />
+    <public type="drawable" name="stat_sys_wifi_signal_2" id="0x7f020040" />
+    <public type="drawable" name="stat_sys_wifi_signal_3" id="0x7f020041" />
+    <public type="drawable" name="stat_sys_wifi_signal_4" id="0x7f020042" />
     <public type="layout" name="default_navigation" id="0x7f030000" />
     <public type="layout" name="griditemicon" id="0x7f030001" />
     <public type="layout" name="keyguard_account_view" id="0x7f030002" />
@@ -433,6 +437,7 @@
     <public type="id" name="wipe_dialog_msg" id="0x7f080064" />
     <public type="id" name="msim_keyguard_sim_pin_view" id="0x7f080065" />
     <public type="id" name="msim_keyguard_sim_puk_view" id="0x7f080066" />
+    <public type="id" name="wifi_icon" id="0x7f080067" />
     <public type="bool" name="kg_enable_camera_default_widget" id="0x7f090000" />
     <public type="bool" name="kg_top_align_page_shrink_on_bouncer_visible" id="0x7f090001" />
     <public type="bool" name="kg_show_ime_at_screen_on" id="0x7f090002" />

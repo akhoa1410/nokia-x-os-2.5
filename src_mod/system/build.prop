@@ -162,7 +162,9 @@ ro.config.alarm_alert=Default_Clock.ogg
 ro.config.notification_sound=Default_Notification.ogg
 ro.config.ringtone=Nokia_Tune.ogg
 
-ro.product.platform=Nokia X OS 2.5
+ro.product.platform=Nokia X2 OS 2.5 Update 4
+ro.rom.version=Nokia X2 OS 2.5 Update 4
+ro.rom.maintainer=akhoa1410 (Unofficial)
 
 #System property for enabling Fast Dormancy
 persist.env.fastdorm.enabled=true
@@ -196,7 +198,7 @@ ro.qc.sdk.izat.service_mask=0x0
 persist.gps.qc_nlp_in_use=0
 ro.gps.agps_provider=1
 
-# Nokia X OS 2.5 — 1GB RAM & UI Smoothness Tuning (Snapdragon 200)
+# Nokia X2 OS 2.5 Update 4 — 1GB RAM & UI Smoothness Tuning (Snapdragon 200)
 persist.sys.purgeable_assets=1
 debug.sf.hw=1
 persist.sys.ui.hw=1

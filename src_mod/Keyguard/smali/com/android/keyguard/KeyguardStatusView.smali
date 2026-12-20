@@ -31,6 +31,8 @@
 
 .field private mRingerMode:Landroid/widget/ImageView;
 
+.field private mWifiIcon:Landroid/widget/ImageView;
+
 .field private mShowAltClock:Z
 
 .field private mSwipeChallenge:Lcom/android/keyguard/SwipeChallengeLayout;
@@ -147,49 +149,29 @@
 
     .line 146
     .local v3, "level":I
-    iget v5, p1, Lcom/android/keyguard/KeyguardUpdateMonitor$BatteryStatus;->status:I
+    iget v4, p1, Lcom/android/keyguard/KeyguardUpdateMonitor$BatteryStatus;->plugged:I
 
     .line 147
-    .local v5, "status":I
-    const/4 v4, 0x0
+    .local v4, "plugged":I
+    if-eqz v4, :cond_0
 
-    .local v4, "plugged":Z
-    const/4 v0, 0x0
-
-    .line 148
-    .local v0, "full":Z
-    packed-switch v5, :pswitch_data_0
-
-    .line 157
-    :goto_0
-    :pswitch_0
-    div-int/lit8 v2, v3, 0xc
-
-    .line 158
-    .local v2, "idx":I
-    const/4 v6, 0x7
-
-    if-le v2, v6, :cond_0
-
-    const/4 v2, 0x7
-
-    .line 160
-    :cond_0
-    if-eqz v0, :cond_1
-
-    const v1, 0x7f020039
+    const v1, 0x7f020030
 
     .line 163
     .local v1, "icon":I
-    :goto_1
+    :goto_0
     iget-object v6, p0, Lcom/android/keyguard/KeyguardStatusView;->mBatteryIcon:Landroid/widget/ImageView;
 
     invoke-virtual {v6, v1}, Landroid/widget/ImageView;->setImageResource(I)V
 
-    .line 164
-    iget-object v6, p0, Lcom/android/keyguard/KeyguardStatusView;->mBatteryIcon:Landroid/widget/ImageView;
+    const/4 v7, 0x0
 
+    invoke-virtual {v6, v7}, Landroid/widget/ImageView;->setImageLevel(I)V
+
+    .line 164
     invoke-virtual {v6, v3}, Landroid/widget/ImageView;->setImageLevel(I)V
+
+    invoke-virtual {v6}, Landroid/view/View;->invalidate()V
 
     .line 165
     iget-object v6, p0, Lcom/android/keyguard/KeyguardStatusView;->mBatteryIcon:Landroid/widget/ImageView;
@@ -216,48 +198,17 @@
 
     invoke-virtual {v6, v7}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
+    invoke-direct {p0}, Lcom/android/keyguard/KeyguardStatusView;->updateWifiStatus()V
+
     .line 167
     return-void
 
-    .line 150
-    .end local v1    # "icon":I
-    .end local v2    # "idx":I
-    :pswitch_1
-    const/4 v4, 0x1
-
-    .line 151
-    goto :goto_0
-
-    .line 153
-    :pswitch_2
-    const/4 v0, 0x1
-
-    goto :goto_0
-
     .line 160
-    .restart local v2    # "idx":I
-    :cond_1
-    if-eqz v4, :cond_2
-
-    const v1, 0x7f020030
-
-    goto :goto_1
-
-    :cond_2
+    .end local v1    # "icon":I
+    :cond_0
     const v1, 0x7f020027
 
-    goto :goto_1
-
-    .line 148
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x2
-        :pswitch_1
-        :pswitch_0
-        :pswitch_0
-        :pswitch_2
-    .end packed-switch
+    goto :goto_0
 .end method
 
 .method private updateVolume()V
@@ -355,6 +306,171 @@
     goto :goto_2
 .end method
 
+.method private updateWifiStatus()V
+    .locals 6
+
+    .prologue
+    :try_start_0
+    iget-object v0, p0, Lcom/android/keyguard/KeyguardStatusView;->mWifiIcon:Landroid/widget/ImageView;
+
+    if-nez v0, :cond_have_view
+
+    const v0, 0x7f080067
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/widget/ImageView;
+
+    iput-object v0, p0, Lcom/android/keyguard/KeyguardStatusView;->mWifiIcon:Landroid/widget/ImageView;
+
+    if-nez v0, :cond_have_view
+
+    return-void
+
+    :cond_have_view
+    iget-object v1, p0, Landroid/view/View;->mContext:Landroid/content/Context;
+
+    if-nez v1, :cond_ctx_ok
+
+    const/16 v1, 0x8
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    return-void
+
+    :cond_ctx_ok
+    const-string v2, "connectivity"
+
+    invoke-virtual {v1, v2}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Landroid/net/ConnectivityManager;
+
+    if-nez v2, :cond_cm_ok
+
+    const/16 v1, 0x8
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    return-void
+
+    :cond_cm_ok
+    const/4 v3, 0x1
+
+    invoke-virtual {v2, v3}, Landroid/net/ConnectivityManager;->getNetworkInfo(I)Landroid/net/NetworkInfo;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_hide
+
+    invoke-virtual {v2}, Landroid/net/NetworkInfo;->isConnected()Z
+
+    move-result v2
+
+    if-nez v2, :cond_connected
+
+    :cond_hide
+    const/16 v1, 0x8
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    return-void
+
+    :cond_connected
+    const-string v2, "wifi"
+
+    invoke-virtual {v1, v2}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Landroid/net/wifi/WifiManager;
+
+    const/4 v3, 0x4
+
+    if-eqz v2, :cond_pick_icon
+
+    invoke-virtual {v2}, Landroid/net/wifi/WifiManager;->getConnectionInfo()Landroid/net/wifi/WifiInfo;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_pick_icon
+
+    invoke-virtual {v2}, Landroid/net/wifi/WifiInfo;->getRssi()I
+
+    move-result v2
+
+    const/4 v4, 0x5
+
+    invoke-static {v2, v4}, Landroid/net/wifi/WifiManager;->calculateSignalLevel(II)I
+
+    move-result v3
+
+    :cond_pick_icon
+    const/4 v4, 0x1
+
+    if-gt v3, v4, :cond_chk2
+
+    const v5, 0x7f02003f
+
+    goto :goto_apply
+
+    :cond_chk2
+    const/4 v4, 0x2
+
+    if-ne v3, v4, :cond_chk3
+
+    const v5, 0x7f020040
+
+    goto :goto_apply
+
+    :cond_chk3
+    const/4 v4, 0x3
+
+    if-ne v3, v4, :cond_lvl4
+
+    const v5, 0x7f020041
+
+    goto :goto_apply
+
+    :cond_lvl4
+    const v5, 0x7f020042
+
+    :goto_apply
+    invoke-virtual {v0, v5}, Landroid/widget/ImageView;->setImageResource(I)V
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+    :try_end_0
+    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_sec
+    .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_any
+
+    :goto_done
+    return-void
+
+    :catch_sec
+    move-exception v0
+
+    iget-object v1, p0, Lcom/android/keyguard/KeyguardStatusView;->mWifiIcon:Landroid/widget/ImageView;
+
+    if-eqz v1, :cond_done
+
+    const/16 v2, 0x8
+
+    invoke-virtual {v1, v2}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_done
+    goto :goto_done
+
+    :catch_any
+    move-exception v0
+
+    goto :goto_done
+.end method
+
 
 # virtual methods
 .method public getAppWidgetId()I
@@ -384,6 +500,8 @@
     iget-object v1, p0, Lcom/android/keyguard/KeyguardStatusView;->mInfoCallback:Lcom/android/keyguard/KeyguardUpdateMonitorCallback;
 
     invoke-virtual {v0, v1}, Lcom/android/keyguard/KeyguardUpdateMonitor;->registerCallback(Lcom/android/keyguard/KeyguardUpdateMonitorCallback;)V
+
+    invoke-virtual {p0}, Lcom/android/keyguard/KeyguardStatusView;->refresh()V
 
     .line 243
     return-void
@@ -522,6 +640,16 @@
 
     iput-object v0, p0, Lcom/android/keyguard/KeyguardStatusView;->mRingerMode:Landroid/widget/ImageView;
 
+    const v0, 0x7f080067
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/widget/ImageView;
+
+    iput-object v0, p0, Lcom/android/keyguard/KeyguardStatusView;->mWifiIcon:Landroid/widget/ImageView;
+
     .line 179
     new-instance v0, Lcom/android/internal/widget/LockPatternUtils;
 
@@ -558,6 +686,7 @@
     return-void
 .end method
 
+
 .method protected refresh()V
     .locals 4
 
@@ -565,8 +694,11 @@
     .line 207
     iget-object v2, p0, Lcom/android/keyguard/KeyguardStatusView;->mClockView:Lcom/android/keyguard/ClockView;
 
+    if-eqz v2, :cond_clk_skip
+
     invoke-virtual {v2}, Lcom/android/keyguard/ClockView;->updateTime()V
 
+    :cond_clk_skip
     .line 209
     iget-object v2, p0, Landroid/view/View;->mContext:Landroid/content/Context;
 
@@ -574,6 +706,8 @@
 
     .line 211
     iget-object v2, p0, Lcom/android/keyguard/KeyguardStatusView;->mDateView:Landroid/widget/TextClock;
+
+    if-eqz v2, :cond_date_skip
 
     sget-object v3, Lcom/android/keyguard/KeyguardStatusView$Patterns;->dateView:Ljava/lang/String;
 
@@ -585,6 +719,8 @@
     sget-object v3, Lcom/android/keyguard/KeyguardStatusView$Patterns;->dateView:Ljava/lang/String;
 
     invoke-virtual {v2, v3}, Landroid/widget/TextClock;->setFormat12Hour(Ljava/lang/CharSequence;)V
+
+    :cond_date_skip
 
     .line 214
     invoke-static {}, Ljava/util/Calendar;->getInstance()Ljava/util/Calendar;
@@ -599,10 +735,18 @@
 
     iget-object v3, p0, Lcom/android/keyguard/KeyguardStatusView;->mClockView:Lcom/android/keyguard/ClockView;
 
+    if-eqz v3, :cond_alt_fmt
+
     invoke-virtual {v3}, Lcom/android/keyguard/ClockView;->getHourFormat()Ljava/lang/String;
 
     move-result-object v3
 
+    goto :goto_alt_append
+
+    :cond_alt_fmt
+    const-string v3, "HH"
+
+    :goto_alt_append
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
@@ -641,6 +785,8 @@
     .line 224
     :goto_0
     invoke-virtual {p0}, Lcom/android/keyguard/KeyguardStatusView;->refreshAlarmStatus()V
+
+    invoke-direct {p0}, Lcom/android/keyguard/KeyguardStatusView;->updateWifiStatus()V
 
     .line 225
     return-void

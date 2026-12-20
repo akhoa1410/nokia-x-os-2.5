@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:constantSize="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true" android:state_pressed="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="#ff005a9e" />
+                    <corners android:radius="0.0dip" />
+                </shape>
+            </item>
+            <item>
+                <bitmap android:gravity="center" android:src="@drawable/wp_qs_silent_on" />
+            </item>
+        </layer-list>
+    </item>
+    <item android:state_checked="true" android:state_pressed="false">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="#ff0078d7" />
+                    <corners android:radius="0.0dip" />
+                </shape>
+            </item>
+            <item>
+                <bitmap android:gravity="center" android:src="@drawable/wp_qs_silent_on" />
+            </item>
+        </layer-list>
+    </item>
+    <item android:state_checked="false" android:state_pressed="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="#ff333333" />
+                    <corners android:radius="0.0dip" />
+                </shape>
+            </item>
+            <item>
+                <bitmap android:gravity="center" android:src="@drawable/wp_qs_silent_off" />
+            </item>
+        </layer-list>
+    </item>
+    <item android:state_checked="false" android:state_pressed="false">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="#ff1e1e1e" />
+                    <corners android:radius="0.0dip" />
+                </shape>
+            </item>
+            <item>
+                <bitmap android:gravity="center" android:src="@drawable/wp_qs_silent_off" />
+            </item>
+        </layer-list>
+    </item>
+</selector>

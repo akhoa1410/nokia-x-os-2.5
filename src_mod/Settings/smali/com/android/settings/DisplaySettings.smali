@@ -30,6 +30,12 @@
 
 .field private mShowBatteryPercent:Landroid/preference/CheckBoxPreference;
 
+.field private mDisableFastlane:Landroid/preference/CheckBoxPreference;
+
+.field private mLockscreenClockStyle:Landroid/preference/ListPreference;
+
+.field private mLockscreenFullDate:Landroid/preference/CheckBoxPreference;
+
 .field private final mReceiver:Landroid/content/BroadcastReceiver;
 
 .field private final mRotationPolicyListener:Lcom/android/internal/view/RotationPolicy$RotationPolicyListener;
@@ -491,6 +497,96 @@
     .line 353
     invoke-direct {p0}, Lcom/android/settings/DisplaySettings;->updateBatteryPercentCheckbox()V
 
+    invoke-direct {p0}, Lcom/android/settings/DisplaySettings;->updateWp81Prefs()V
+
+    return-void
+.end method
+
+.method private updateWp81Prefs()V
+    .locals 5
+
+    .prologue
+    invoke-virtual {p0}, Lcom/android/settings/SettingsPreferenceFragment;->getContentResolver()Landroid/content/ContentResolver;
+
+    move-result-object v0
+
+    if-nez v0, :cond_cr_ok
+
+    return-void
+
+    :cond_cr_ok
+    iget-object v1, p0, Lcom/android/settings/DisplaySettings;->mDisableFastlane:Landroid/preference/CheckBoxPreference;
+
+    if-eqz v1, :cond_fl_done
+
+    const-string v2, "nokia_disable_fastlane"
+
+    const/4 v3, 0x0
+
+    invoke-static {v0, v2, v3}, Landroid/provider/Settings$System;->getInt(Landroid/content/ContentResolver;Ljava/lang/String;I)I
+
+    move-result v2
+
+    if-eqz v2, :cond_fl_false
+
+    const/4 v3, 0x1
+
+    :cond_fl_false
+    invoke-virtual {v1, v3}, Landroid/preference/TwoStatePreference;->setChecked(Z)V
+
+    :cond_fl_done
+    iget-object v1, p0, Lcom/android/settings/DisplaySettings;->mLockscreenFullDate:Landroid/preference/CheckBoxPreference;
+
+    if-eqz v1, :cond_fd_done
+
+    const-string v2, "nokia_lockscreen_full_date"
+
+    const/4 v3, 0x1
+
+    invoke-static {v0, v2, v3}, Landroid/provider/Settings$System;->getInt(Landroid/content/ContentResolver;Ljava/lang/String;I)I
+
+    move-result v2
+
+    if-eqz v2, :cond_fd_false
+
+    const/4 v3, 0x1
+
+    goto :goto_fd_set
+
+    :cond_fd_false
+    const/4 v3, 0x0
+
+    :goto_fd_set
+    invoke-virtual {v1, v3}, Landroid/preference/TwoStatePreference;->setChecked(Z)V
+
+    :cond_fd_done
+    iget-object v1, p0, Lcom/android/settings/DisplaySettings;->mLockscreenClockStyle:Landroid/preference/ListPreference;
+
+    if-eqz v1, :cond_cs_done
+
+    const-string v2, "nokia_lockscreen_clock_style"
+
+    const/4 v3, 0x1
+
+    invoke-static {v0, v2, v3}, Landroid/provider/Settings$System;->getInt(Landroid/content/ContentResolver;Ljava/lang/String;I)I
+
+    move-result v2
+
+    invoke-static {v2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Landroid/preference/ListPreference;->setValue(Ljava/lang/String;)V
+
+    invoke-virtual {v1}, Landroid/preference/ListPreference;->getEntry()Ljava/lang/CharSequence;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_cs_done
+
+    invoke-virtual {v1, v2}, Landroid/preference/ListPreference;->setSummary(Ljava/lang/CharSequence;)V
+
+    :cond_cs_done
     return-void
 .end method
 
@@ -1138,6 +1234,42 @@
 
     iput-object v5, p0, Lcom/android/settings/DisplaySettings;->mShowBatteryPercent:Landroid/preference/CheckBoxPreference;
 
+    const-string v5, "disable_fastlane"
+
+    invoke-virtual {p0, v5}, Landroid/preference/PreferenceFragment;->findPreference(Ljava/lang/CharSequence;)Landroid/preference/Preference;
+
+    move-result-object v5
+
+    check-cast v5, Landroid/preference/CheckBoxPreference;
+
+    iput-object v5, p0, Lcom/android/settings/DisplaySettings;->mDisableFastlane:Landroid/preference/CheckBoxPreference;
+
+    const-string v5, "lockscreen_full_date"
+
+    invoke-virtual {p0, v5}, Landroid/preference/PreferenceFragment;->findPreference(Ljava/lang/CharSequence;)Landroid/preference/Preference;
+
+    move-result-object v5
+
+    check-cast v5, Landroid/preference/CheckBoxPreference;
+
+    iput-object v5, p0, Lcom/android/settings/DisplaySettings;->mLockscreenFullDate:Landroid/preference/CheckBoxPreference;
+
+    const-string v5, "lockscreen_clock_style"
+
+    invoke-virtual {p0, v5}, Landroid/preference/PreferenceFragment;->findPreference(Ljava/lang/CharSequence;)Landroid/preference/Preference;
+
+    move-result-object v5
+
+    check-cast v5, Landroid/preference/ListPreference;
+
+    iput-object v5, p0, Lcom/android/settings/DisplaySettings;->mLockscreenClockStyle:Landroid/preference/ListPreference;
+
+    if-eqz v5, :cond_cs_init_skip
+
+    invoke-virtual {v5, p0}, Landroid/preference/Preference;->setOnPreferenceChangeListener(Landroid/preference/Preference$OnPreferenceChangeListener;)V
+
+    :cond_cs_init_skip
+
     invoke-direct {p0}, Lcom/android/settings/DisplaySettings;->updateBatteryPercentCheckbox()V
 
     .line 174
@@ -1602,7 +1734,7 @@
 
     move-result v4
 
-    if-eqz v4, :cond_1
+    if-eqz v4, :cond_check_clock_style
 
     .line 436
     check-cast p2, Ljava/lang/Boolean;
@@ -1628,6 +1760,57 @@
     invoke-static {v4, v7, v6}, Landroid/provider/Settings$System;->putInt(Landroid/content/ContentResolver;Ljava/lang/String;I)Z
 
     goto :goto_1
+
+    :cond_check_clock_style
+    const-string v4, "lockscreen_clock_style"
+
+    invoke-virtual {v4, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_1
+
+    :try_start_cs
+    check-cast p2, Ljava/lang/String;
+
+    invoke-static {p2}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v3
+
+    invoke-virtual {p0}, Lcom/android/settings/SettingsPreferenceFragment;->getContentResolver()Landroid/content/ContentResolver;
+
+    move-result-object v4
+
+    const-string v7, "nokia_lockscreen_clock_style"
+
+    invoke-static {v4, v7, v3}, Landroid/provider/Settings$System;->putInt(Landroid/content/ContentResolver;Ljava/lang/String;I)Z
+
+    iget-object v4, p0, Lcom/android/settings/DisplaySettings;->mLockscreenClockStyle:Landroid/preference/ListPreference;
+
+    if-eqz v4, :cond_cs_chg_done
+
+    invoke-virtual {v4, p2}, Landroid/preference/ListPreference;->setValue(Ljava/lang/String;)V
+
+    invoke-virtual {v4}, Landroid/preference/ListPreference;->getEntry()Ljava/lang/CharSequence;
+
+    move-result-object v4
+
+    if-eqz v4, :cond_cs_chg_done
+
+    iget-object v7, p0, Lcom/android/settings/DisplaySettings;->mLockscreenClockStyle:Landroid/preference/ListPreference;
+
+    invoke-virtual {v7, v4}, Landroid/preference/ListPreference;->setSummary(Ljava/lang/CharSequence;)V
+    :try_end_cs
+    .catch Ljava/lang/Throwable; {:try_start_cs .. :try_end_cs} :catch_cs
+
+    :cond_cs_chg_done
+    :goto_cs_done
+    goto :goto_1
+
+    :catch_cs
+    move-exception v3
+
+    goto :goto_cs_done
 .end method
 
 .method public onPreferenceClick(Landroid/preference/Preference;)Z
@@ -1754,6 +1937,68 @@
     goto :goto_2
 
     :cond_3
+    iget-object v1, p0, Lcom/android/settings/DisplaySettings;->mDisableFastlane:Landroid/preference/CheckBoxPreference;
+
+    if-eqz v1, :cond_check_fd
+
+    if-ne p2, v1, :cond_check_fd
+
+    invoke-virtual {v1}, Landroid/preference/TwoStatePreference;->isChecked()Z
+
+    move-result v0
+
+    invoke-virtual {p0}, Lcom/android/settings/SettingsPreferenceFragment;->getContentResolver()Landroid/content/ContentResolver;
+
+    move-result-object v3
+
+    const-string v4, "nokia_disable_fastlane"
+
+    if-eqz v0, :cond_fl_off
+
+    move v1, v2
+
+    :goto_fl_put
+    invoke-static {v3, v4, v1}, Landroid/provider/Settings$System;->putInt(Landroid/content/ContentResolver;Ljava/lang/String;I)Z
+
+    goto :goto_1
+
+    :cond_fl_off
+    const/4 v1, 0x0
+
+    goto :goto_fl_put
+
+    :cond_check_fd
+    iget-object v1, p0, Lcom/android/settings/DisplaySettings;->mLockscreenFullDate:Landroid/preference/CheckBoxPreference;
+
+    if-eqz v1, :cond_super_click
+
+    if-ne p2, v1, :cond_super_click
+
+    invoke-virtual {v1}, Landroid/preference/TwoStatePreference;->isChecked()Z
+
+    move-result v0
+
+    invoke-virtual {p0}, Lcom/android/settings/SettingsPreferenceFragment;->getContentResolver()Landroid/content/ContentResolver;
+
+    move-result-object v3
+
+    const-string v4, "nokia_lockscreen_full_date"
+
+    if-eqz v0, :cond_fd_off
+
+    move v1, v2
+
+    :goto_fd_put
+    invoke-static {v3, v4, v1}, Landroid/provider/Settings$System;->putInt(Landroid/content/ContentResolver;Ljava/lang/String;I)Z
+
+    goto :goto_1
+
+    :cond_fd_off
+    const/4 v1, 0x0
+
+    goto :goto_fd_put
+
+    :cond_super_click
     invoke-super {p0, p1, p2}, Landroid/preference/PreferenceFragment;->onPreferenceTreeClick(Landroid/preference/PreferenceScreen;Landroid/preference/Preference;)Z
 
     move-result v2

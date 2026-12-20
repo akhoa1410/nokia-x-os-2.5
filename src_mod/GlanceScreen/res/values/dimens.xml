@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="minutes_top_padding">0.0dip</dimen>
+    <dimen name="minutes_bottom_padding">0.0dip</dimen>
+    <dimen name="clock_left_margin">9.0dip</dimen>
+</resources>

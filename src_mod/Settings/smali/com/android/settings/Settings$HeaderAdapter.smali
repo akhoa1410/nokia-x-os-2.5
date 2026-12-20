@@ -274,6 +274,39 @@
     .line 700
     check-cast v8, Landroid/widget/TextView;
 
+    const v9, -0xe45e1e
+
+    invoke-virtual {v8, v9}, Landroid/widget/TextView;->setTextColor(I)V
+
+    const/high16 v9, -0x1000000
+
+    invoke-virtual {v8, v9}, Landroid/view/View;->setBackgroundColor(I)V
+
+    const/high16 v9, 0x41600000    # 14.0f
+
+    invoke-virtual {v8, v9}, Landroid/widget/TextView;->setTextSize(F)V
+
+    const-string v9, "sans-serif-light"
+
+    const/4 v10, 0x0
+
+    invoke-static {v9, v10}, Landroid/graphics/Typeface;->create(Ljava/lang/String;I)Landroid/graphics/Typeface;
+
+    move-result-object v9
+
+    if-eqz v9, :cond_cat_tf_done
+
+    invoke-virtual {v8, v9}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
+
+    :cond_cat_tf_done
+    const/16 v9, 0x10
+
+    const/16 v10, 0x18
+
+    const/4 v11, 0x4
+
+    invoke-virtual {v8, v9, v10, v9, v11}, Landroid/widget/TextView;->setPadding(IIII)V
+
     iput-object v8, v3, Lcom/android/settings/Settings$HeaderAdapter$HeaderViewHolder;->title:Landroid/widget/TextView;
 
     goto :goto_0

@@ -456,9 +456,9 @@
 
     invoke-virtual {v0}, Lcom/android/systemui/statusbar/policy/BatteryController;->updatePercentViews()V
 
-    const-string v11, "status"
+    const-string v11, "plugged"
 
-    const/4 v12, 0x1
+    const/4 v12, 0x0
 
     move-object/from16 v0, p2
 
@@ -467,20 +467,24 @@
     move-result v9
 
     .line 74
-    .local v9, "status":I
-    const v6, 0x7f020175
+    .local v9, "pluggedExtra":I
+    if-eqz v9, :cond_not_plugged
 
-    .line 75
-    .local v6, "icon":I
+    const/4 v8, 0x1
+
+    const v6, 0x7f02017e
+
+    goto :goto_0
+
+    :cond_not_plugged
     const/4 v8, 0x0
 
-    .line 76
-    .local v8, "plugged":Z
-    packed-switch v9, :pswitch_data_0
+    const v6, 0x7f020175
 
     .line 85
+    .local v6, "icon":I
+    .local v8, "plugged":Z
     :goto_0
-    :pswitch_0
     move-object/from16 v0, p0
 
     iget-object v11, v0, Lcom/android/systemui/statusbar/policy/BatteryController;->mIconViews:Ljava/util/ArrayList;
@@ -512,8 +516,14 @@
     .local v10, "v":Landroid/widget/ImageView;
     invoke-virtual {v10, v6}, Landroid/widget/ImageView;->setImageResource(I)V
 
+    const/4 v11, 0x0
+
+    invoke-virtual {v10, v11}, Landroid/widget/ImageView;->setImageLevel(I)V
+
     .line 89
     invoke-virtual {v10, v7}, Landroid/widget/ImageView;->setImageLevel(I)V
+
+    invoke-virtual {v10}, Landroid/view/View;->invalidate()V
 
     .line 90
     move-object/from16 v0, p0
@@ -544,25 +554,6 @@
     add-int/lit8 v4, v4, 0x1
 
     goto :goto_1
-
-    .line 78
-    .end local v1    # "N":I
-    .end local v4    # "i":I
-    .end local v10    # "v":Landroid/widget/ImageView;
-    :pswitch_1
-    const/4 v8, 0x1
-
-    .line 79
-    const v6, 0x7f02017e
-
-    .line 80
-    goto :goto_0
-
-    .line 82
-    :pswitch_2
-    const v6, 0x7f020115
-
-    goto :goto_0
 
     .line 93
     .restart local v1    # "N":I
@@ -663,18 +654,7 @@
     .end local v6    # "icon":I
     .end local v7    # "level":I
     .end local v8    # "plugged":Z
-    .end local v9    # "status":I
+    .end local v9    # "pluggedExtra":I
     :cond_2
     return-void
-
-    .line 76
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x2
-        :pswitch_1
-        :pswitch_0
-        :pswitch_0
-        :pswitch_2
-    .end packed-switch
 .end method

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.WP81Settings" parent="@android:style/Theme.Holo.NoActionBar">
+        <item name="android:windowBackground">@color/wp_black</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:colorBackground">@color/wp_black</item>
+        <item name="android:textColor">@color/wp_white</item>
+    </style>
+</resources>

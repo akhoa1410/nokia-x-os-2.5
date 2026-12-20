@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="id" name="glance_notifications_area" />
+    <item type="id" name="glance_clock" />
+    <item type="id" name="time_display_hours" />
+    <item type="id" name="time_display_minutes" />
+    <item type="id" name="bottom_row_container" />
+    <item type="id" name="charge_icon" />
+    <item type="id" name="silent_icon" />
+    <item type="id" name="vibrate_icon" />
+    <item type="id" name="alarm_icon" />
+    <item type="id" name="image" />
+    <item type="id" name="glance_date_view" />
+</resources>

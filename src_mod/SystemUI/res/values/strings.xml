@@ -4,7 +4,7 @@
     <string name="config_systemBarComponent">com.android.systemui.statusbar.tablet.TabletStatusBar</string>
     <string name="system_ui_date_pattern">@android:string/system_ui_date_pattern</string>
     <string name="app_label">System</string>
-    <string name="status_bar_clear_all_button">Clear</string>
+    <string name="status_bar_clear_all_button">clear all</string>
     <string name="status_bar_do_not_disturb_button">Do not disturb</string>
     <string name="status_bar_please_disturb_button">Show notifications</string>
     <string name="status_bar_recent_remove_item_title">Remove</string>
@@ -167,7 +167,7 @@
     <string name="quick_settings_bluetooth_multiple_devices_label">Bluetooth (%d devices)</string>
     <string name="quick_settings_bluetooth_off_label">Bluetooth turned off</string>
     <string name="quick_settings_brightness_label">Brightness</string>
-    <string name="quick_settings_rotation_unlocked_label">Auto-rotate</string>
+    <string name="quick_settings_rotation_unlocked_label">rotate</string>
     <string name="quick_settings_rotation_locked_label">No rotation</string>
     <string name="quick_settings_ime_label">Input method</string>
     <string name="quick_settings_location_label">Location turned on</string>
@@ -189,12 +189,12 @@
     <string name="status_bar_help_text">"See your notifications with just one swipe down.
 Swipe down again for system controls."</string>
     <string name="battery_pull_out">Your battery has been removed</string>
-    <string name="bt_off">Bluetooth</string>
+    <string name="bt_off">bluetooth</string>
     <string name="bt_text">%s</string>
     <string name="bt_visibility">%s</string>
     <string name="choose_sim">Choose SIM</string>
     <string name="control_panel_label_text">Controls</string>
-    <string name="data_usage_enable_mobile">Mobile data</string>
+    <string name="data_usage_enable_mobile">data</string>
     <string name="dreams_dock_launcher">Start Daydream</string>
     <string name="emergency_calls">Emergency calls</string>
     <string name="external_storage_turn_off">External storage is off</string>
@@ -213,8 +213,8 @@ Swipe down again for system controls."</string>
     <string name="screenshot_sd_card_full">"Couldn't save screenshot. Your memory card is full."</string>
     <string name="screenshot_sd_card_not_insert">"Couldn't save screenshot. Put in your memory card first."</string>
     <string name="settings_label">Network settings</string>
-    <string name="settings_text">Settings</string>
-    <string name="silent_text">Silent</string>
+    <string name="settings_text">all settings</string>
+    <string name="silent_text">silent</string>
     <string name="sim1">%s</string>
     <string name="sim2">%s</string>
     <string name="sim_number_1">1</string>
@@ -229,7 +229,7 @@ Swipe down again for system controls."</string>
     <string name="wifi_network_state">%s</string>
     <string name="wifi_networks_header">Wi-Fi networks</string>
     <string name="wifi_networks_text">%s</string>
-    <string name="wifi_off">Wi‑Fi</string>
+    <string name="wifi_off">wi‑fi</string>
     <string name="wifi_searching_network">Searching</string>
     <string name="recents_clear_all">Clear all</string>
     <string name="recents_ram_info_format">Free RAM: %1$d / %2$d MB</string>

@@ -185,7 +185,7 @@ Try again in %d seconds."</string>
     <string name="msim_kg_sim_pin_msg_format" formatted="false">SUB:%d : %s.</string>
     <string name="msim_carrier_text_format" formatted="false">%s, %s</string>
     <string name="wipe_confirmation_code">A1B2C3</string>
-    <string name="abbrev_wday_month_day_no_year">EEEEMMMMd</string>
+    <string name="abbrev_wday_month_day_no_year">dd/MM/yyyy</string>
     <string name="accessibility_battery_level">Battery is at %d percent.</string>
     <string name="cancel_msg">Cancel</string>
     <string name="keyguard_password_enter_default">Enter security code</string>

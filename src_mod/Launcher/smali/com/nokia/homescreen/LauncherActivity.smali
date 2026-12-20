@@ -367,11 +367,28 @@
     .line 431
     iget-object v0, p0, Lcom/nokia/homescreen/LauncherActivity;->mPager:Lcom/nokia/homescreen/HomescreenViewPager;
 
+    if-eqz v0, :cond_set_done
+
+    if-nez p1, :cond_pos_ok
+
+    invoke-virtual {v0}, Lcom/nokia/homescreen/HomescreenViewPager;->isFastlaneDisabled()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_pos_ok_reload
+
+    const/4 p1, 0x1
+
+    :cond_pos_ok_reload
+    iget-object v0, p0, Lcom/nokia/homescreen/LauncherActivity;->mPager:Lcom/nokia/homescreen/HomescreenViewPager;
+
+    :cond_pos_ok
     invoke-virtual {v0, p1, p2}, Landroid/support/v4/view/ViewPager;->setCurrentItem(IZ)V
 
     .line 432
     invoke-direct {p0, p1}, Lcom/nokia/homescreen/LauncherActivity;->resetView(I)V
 
+    :cond_set_done
     .line 433
     return-void
 .end method
@@ -819,6 +836,20 @@
     :cond_2
     iget-object v2, p0, Lcom/nokia/homescreen/LauncherActivity;->mPager:Lcom/nokia/homescreen/HomescreenViewPager;
 
+    if-nez v0, :cond_init_page_ok
+
+    invoke-virtual {v2}, Lcom/nokia/homescreen/HomescreenViewPager;->isFastlaneDisabled()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_init_page_reload
+
+    move v0, v1
+
+    :cond_init_page_reload
+    iget-object v2, p0, Lcom/nokia/homescreen/LauncherActivity;->mPager:Lcom/nokia/homescreen/HomescreenViewPager;
+
+    :cond_init_page_ok
     invoke-virtual {v2, v0}, Landroid/support/v4/view/ViewPager;->setCurrentItem(I)V
 
     .line 200
@@ -1236,6 +1267,31 @@
     .line 391
     iput-boolean v2, p0, Lcom/nokia/homescreen/LauncherActivity;->mHasBeenShown:Z
 
+    iget-object v0, p0, Lcom/nokia/homescreen/LauncherActivity;->mPager:Lcom/nokia/homescreen/HomescreenViewPager;
+
+    if-eqz v0, :cond_resume_fl_done
+
+    invoke-virtual {v0}, Lcom/nokia/homescreen/HomescreenViewPager;->refreshFastlaneSetting()V
+
+    invoke-virtual {v0}, Lcom/nokia/homescreen/HomescreenViewPager;->isFastlaneDisabled()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_resume_fl_done
+
+    invoke-virtual {v0}, Landroid/support/v4/view/ViewPager;->getCurrentItem()I
+
+    move-result v1
+
+    if-nez v1, :cond_resume_fl_done
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v2, v1}, Landroid/support/v4/view/ViewPager;->setCurrentItem(IZ)V
+
+    iput v2, p0, Lcom/nokia/homescreen/LauncherActivity;->mSelectedPage:I
+
+    :cond_resume_fl_done
     .line 394
     new-instance v0, Landroid/content/Intent;
 
@@ -1379,6 +1435,38 @@
     move v0, v1
 
     .line 540
+    goto :goto_0
+.end method
+
+.method public static applyAppOpenTransition(Landroid/content/Context;)V
+    .locals 3
+    .param p0, "ctx"    # Landroid/content/Context;
+
+    .prologue
+    if-eqz p0, :cond_ret
+
+    instance-of v0, p0, Landroid/app/Activity;
+
+    if-eqz v0, :cond_ret
+
+    :try_start_0
+    check-cast p0, Landroid/app/Activity;
+
+    const v0, 0x7f040002
+
+    const v1, 0x7f040003
+
+    invoke-virtual {p0, v0, v1}, Landroid/app/Activity;->overridePendingTransition(II)V
+    :try_end_0
+    .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_ret
+    :goto_0
+    return-void
+
+    :catch_0
+    move-exception v0
+
     goto :goto_0
 .end method
 

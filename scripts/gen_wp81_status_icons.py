@@ -1,23 +1,24 @@
 #!/usr/bin/env python3
 """
-Generate authentic, geometrically aligned Windows Phone 8.1 status bar icons
-for Nokia X2 (SystemUI, Keyguard Lockscreen, and framework-res):
+Generate authentic, pixel-aligned Windows Phone 8.1 status bar icons for Nokia X2
+(SystemUI, Keyguard Lockscreen, and framework-res):
 
-- Single source of truth: measures center_y and content_bbox of
-  decompiled/SystemUI/res/drawable-hdpi-v4/stat_sys_battery_100.png
-- Dual-SIM & single-SIM stepped vertical signal bars (#FFFFFF active, #66FFFFFF inactive)
-  with airy WP 8.1 bar widths & spacing, clean SIM 1/2 superscript digits,
-  and crisp network labels (G/E/3G/H/H+) aligned to Pin's center_y & bottom baseline
-- No-SIM / null signal icons with dimmed bars + crisp white '×' at top-left
-- Concentric WP 8.1 Wi-Fi fan icons (dot + 3 arcs) shifted/scaled to match Pin's
-  exact center_y & bottom baseline
-- 100% Lockscreen sync: copies SystemUI WP 8.1 battery/charging PNGs into
-  decompiled/Keyguard/res/drawable-hdpi-v4/status_battery_*.png
-- Syncs framework-res status battery, CDMA/EVDO/WiMAX signal, and Wi-Fi icons
-  preserving each original file's exact WxH canvas dimensions
-- Never modifies SystemUI's own stat_sys_battery_*.png reference files
-- Exports preview sheet assets/preview_status_icons.png with a hero side-by-side
-  alignment strip: [Wi-Fi] [Dual-SIM Signal] [Battery] on a shared center_y guide
+- Single unified optical height (OPTICAL_H ~ 16px on 26px canvas / ~22px on 36-38px canvas)
+  and single shared baseline (Y_BOTTOM) across EVERY icon so they align dead-level pixel-for-pixel.
+- Dual-SIM & single-SIM 5-bar stepped vertical WP 8.1 signal bars:
+  #FFFFFF active, #55FFFFFF inactive, airy 2px gaps, crisp slim superscript 1/2 (no box),
+  no-SIM / null dimmed 5 bars + sharp white '×'.
+- Crisp straight WP 8.1 data labels: G, E, 3G, H, H+, 4G, LTE, 1X.
+- Authentic WP 8.1 Wi-Fi fan: 4 concentric ~92° arcs + bottom dot matching OPTICAL_H & Y_BOTTOM.
+- Authentic WP 8.1 Battery: sharp 0dp horizontal rectangle, 2px white border, 1px inner gap,
+  small right positive nub, smooth fill 0..100% (WP red <=15%).
+- Authentic Lumia WP 8.1 Charging icon: crisp flat white 2-prong wall plug on the left of the battery
+  (NO old Android lightning bolt!).
+- All secondary status icons redrawn flat white on identical OPTICAL_H & Y_BOTTOM:
+  Bluetooth, Bluetooth Connected, Airplane, Vibrate, Silent, Alarm, GPS, Headset, Sync.
+- Syncs SystemUI WP 8.1 battery & charging icons into Keyguard Lockscreen and framework-res.
+- Exports assets/preview_status_icons.png featuring a complete mock WP 8.1 status bar on #000000
+  plus zoomed alignment guide strips.
 """
 
 import glob
@@ -25,87 +26,97 @@ import math
 import os
 import re
 import shutil
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SYSTEMUI_RES = os.path.join(ROOT, "decompiled", "SystemUI", "res")
+SYSTEMUI_HDPI = os.path.join(SYSTEMUI_RES, "drawable-hdpi-v4")
 KEYGUARD_HDPI = os.path.join(ROOT, "decompiled", "Keyguard", "res", "drawable-hdpi-v4")
 FRAMEWORK_RES = os.path.join(ROOT, "decompiled", "framework-res", "res")
-BATTERY_REF_PATH = os.path.join(SYSTEMUI_RES, "drawable-hdpi-v4", "stat_sys_battery_100.png")
+BATTERY_REF_PATH = os.path.join(SYSTEMUI_HDPI, "stat_sys_battery_100.png")
 PREVIEW_PATH = os.path.join(ROOT, "assets", "preview_status_icons.png")
 
 FONT_SEMI = os.path.join(ROOT, "assets", "fonts", "OpenSans-SemiBold.ttf")
 FONT_BOLD = os.path.join(ROOT, "assets", "fonts", "OpenSans-Bold.ttf")
 FONT_REG = os.path.join(ROOT, "assets", "fonts", "OpenSans-Regular.ttf")
+SEGMDL2_FONT = os.path.join(ROOT, "assets", "wp81_official_icons", "segmdl2.ttf")
+HAS_SEGMDL2 = os.path.isfile(SEGMDL2_FONT)
+
+# Official Segoe MDL2 Assets codepoints used when segmdl2.ttf is present
+MDL2_GLYPHS = {
+    "bt": "\uE702",
+    "airplane": "\uE709",
+    "vibrate": "\uE877",
+    "silent": "\uE74F",
+    "alarm": "\uE823",
+    "gps": "\uE81D",
+    "headset": "\uE7F6",
+    "sync": "\uE895",
+}
 
 WHITE = (255, 255, 255, 255)
-DIM = (255, 255, 255, 0x66)  # #66FFFFFF
-SUBTLE_WHITE = (255, 255, 255, 235)
-LOW_RED = (229, 20, 0, 255)     # WP 8.1 red accent
-WP_CYAN = (27, 161, 226, 255)  # WP 8.1 cyan accent
+DIM = (255, 255, 255, 0x55)          # #55FFFFFF requested by spec
+SUBTLE_WHITE = (255, 255, 255, 240)
+LOW_RED = (229, 20, 0, 255)          # WP 8.1 red accent
+WP_CYAN = (0, 120, 215, 255)         # WP 8.1 Cobalt / Accent
 TRANSPARENT = (0, 0, 0, 0)
 
-SS = 8  # Supersampling scale for ultra-crisp arcs and glyphs
+SS = 8  # Supersampling scale for ultra-sharp arcs & diagonal lines
+
+# Unified optical reference band (matches SystemUI stat_sys_battery_100.png 32x26 -> h=16, y=5..21)
+REF = {
+    "canvas_w": 32,
+    "canvas_h": 26,
+    "top": 5,
+    "bottom": 21,
+    "content_h": 16,
+    "center_y": 13.0,
+    "center_y_ratio": 13.0 / 26.0,
+    "content_h_ratio": 16.0 / 26.0,
+}
 
 
 def load_font(path, size):
     return ImageFont.truetype(path, size)
 
 
-def measure_battery_reference():
-    """Measure the exact geometry of SystemUI's stat_sys_battery_100.png."""
-    with Image.open(BATTERY_REF_PATH) as orig:
-        im = orig.convert("RGBA")
-        cw, ch = im.size
-        bbox = im.getbbox()
-    if bbox is None:
-        raise RuntimeError(f"Battery reference image is empty: {BATTERY_REF_PATH}")
-    top, bottom = bbox[1], bbox[3]
-    content_h = bottom - top
-    center_y = (top + bottom) / 2.0
-    return {
-        "canvas_w": cw,
-        "canvas_h": ch,
-        "bbox": bbox,
-        "top": top,
-        "bottom": bottom,
-        "content_h": content_h,
-        "center_y": center_y,
-        "center_y_ratio": center_y / ch,
-        "content_h_ratio": content_h / ch,
-    }
-
-
-def target_vertical_band(canvas_h, ref):
+def target_vertical_band(canvas_h, ref=REF):
     """
-    Compute integer (y_top, y_bottom, max_h, center_y) aligned to the battery reference.
-    - Phone status bar canvases (26px and 27px) share Pin's exact pixel band (top=5, bottom=21, h=16, cy=13.0).
-    - Smaller/larger canvases (13px, 36px, 38px) scale proportionally from Pin's ratios.
+    Single unified optical band (y_top, y_bottom, optical_h, center_y) across ALL canvases:
+    - 26px & 27px status bar canvases share exact pixel band: y_top=5, y_bottom=21, h=16, cy=13.0.
+    - 36px & 38px hdpi canvases share OPTICAL_H=22px (~21-22px per spec) on exact proportional baseline.
+    - Smaller 13px split icons scale proportionally.
     """
-    if canvas_h in (ref["canvas_h"], ref["canvas_h"] + 1):
-        y_top = ref["top"]
-        y_bottom = ref["bottom"]
-        max_h = y_bottom - y_top
-        return y_top, y_bottom, max_h, (y_top + y_bottom) / 2.0
+    if canvas_h in (26, 27):
+        return 5, 21, 16, 13.0
+    if canvas_h == 36:
+        return 7, 29, 22, 18.0
+    if canvas_h == 38:
+        return 8, 30, 22, 19.0
+    if canvas_h == 24:
+        return 4, 20, 16, 12.0
 
     scaled_h = max(6, round(canvas_h * ref["content_h_ratio"]))
-    # Prefer matching parity with canvas_h so center_y hits an exact half-step
-    if canvas_h % 2 == 0 and scaled_h % 2 != 0:
-        scaled_h += 1
-    elif canvas_h % 2 == 1 and scaled_h % 2 == 0:
-        scaled_h += 1
+    if (canvas_h % 2) != (scaled_h % 2):
+        scaled_h += 1 if scaled_h < canvas_h - 2 else -1
     scaled_cy = canvas_h * ref["center_y_ratio"]
     y_top = round(scaled_cy - scaled_h / 2.0)
     y_bottom = y_top + scaled_h
     return y_top, y_bottom, scaled_h, (y_top + y_bottom) / 2.0
 
 
+def mask_erase(img, draw_fn):
+    cut = Image.new("L", img.size, 0)
+    cd = ImageDraw.Draw(cut)
+    draw_fn(cd)
+    inv = cut.point(lambda v: 255 - v)
+    img.putalpha(ImageChops.multiply(img.split()[3], inv))
+
+
 def draw_text_centered(draw, text, font, cx, cy, fill):
     bbox = draw.textbbox((0, 0), text, font=font)
     tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
-    x = cx - tw / 2 - bbox[0]
-    y = cy - th / 2 - bbox[1]
-    draw.text((x, y), text, font=font, fill=fill)
+    draw.text((cx - tw / 2 - bbox[0], cy - th / 2 - bbox[1]), text, font=font, fill=fill)
 
 
 def draw_text_right_top(draw, text, font, x_right, y_top, fill):
@@ -130,41 +141,13 @@ def draw_text_left_center(draw, text, font, x_left, y_center, fill):
     draw.text((x_left - bbox[0], y_center - th / 2 - bbox[1]), text, font=font, fill=fill)
 
 
-def bar_geometry(x_right, y_bottom, max_h, bar_w, gap, n_bars=4):
-    """Compute integer pixel-snapped bar rectangles (x0, y0, x1, y1) from shortest to tallest."""
-    bars = []
-    if n_bars == 4 and max_h == 16:
-        # Exact +4px linear staircase matching authentic WP 8.1 geometry
-        heights = [4, 8, 12, 16]
-    elif n_bars == 4:
-        ratios = [0.26, 0.50, 0.75, 1.00]
-        heights = [max(2, round(max_h * r)) for r in ratios]
-    else:
-        heights = [max(2, round(max_h * (i + 1) / n_bars)) for i in range(n_bars)]
-
-    total_w = n_bars * bar_w + (n_bars - 1) * gap
-    x_start = x_right - total_w
-    for i in range(n_bars):
-        h = heights[i]
-        x0 = x_start + i * (bar_w + gap)
-        x1 = x0 + bar_w
-        y1 = y_bottom
-        y0 = y1 - h
-        bars.append((x0, y0, x1, y1))
-    return bars
-
-
-def draw_bars_pixel_crisp(img, bars, level, dim_all=False, active_color=WHITE, inactive_color=DIM):
-    """Draw strictly integer pixel-aligned stepped bars directly on 1x RGBA canvas."""
-    draw = ImageDraw.Draw(img)
-    for i, (x0, y0, x1, y1) in enumerate(bars):
-        is_active = (not dim_all) and (i < level)
-        color = active_color if is_active else inactive_color
-        draw.rectangle((x0, y0, x1 - 1, y1 - 1), fill=color)
+def draw_text_layer(w, h, draw_fn):
+    layer = Image.new("RGBA", (w * SS, h * SS), TRANSPARENT)
+    draw_fn(ImageDraw.Draw(layer))
+    return layer.resize((w, h), Image.BOX)
 
 
 def draw_x_overlay(w, h, cx, cy, arm, stroke, fill=WHITE):
-    """Draw crisp supersampled '×' mark as an RGBA layer."""
     layer = Image.new("RGBA", (w * SS, h * SS), TRANSPARENT)
     d = ImageDraw.Draw(layer)
     scx, scy = cx * SS, cy * SS
@@ -172,7 +155,7 @@ def draw_x_overlay(w, h, cx, cy, arm, stroke, fill=WHITE):
     sw = max(1, round(stroke * SS))
     d.line((scx - sa, scy - sa, scx + sa, scy + sa), fill=fill, width=sw)
     d.line((scx - sa, scy + sa, scx + sa, scy - sa), fill=fill, width=sw)
-    r = sw / 2
+    r = sw / 2.0
     for px, py in (
         (scx - sa, scy - sa),
         (scx + sa, scy + sa),
@@ -183,228 +166,278 @@ def draw_x_overlay(w, h, cx, cy, arm, stroke, fill=WHITE):
     return layer.resize((w, h), Image.BOX)
 
 
-def draw_text_layer(w, h, draw_fn):
+def draw_no_sim_badge(w, h, cx, cy, r, stroke, fill=WHITE):
+    """Authentic WP 8.1 circle-slash (no-SIM) badge with 1px cutout halo for crisp visibility."""
+    cut = Image.new("L", (w * SS, h * SS), 0)
+    cd = ImageDraw.Draw(cut)
     layer = Image.new("RGBA", (w * SS, h * SS), TRANSPARENT)
     d = ImageDraw.Draw(layer)
-    draw_fn(d)
-    return layer.resize((w, h), Image.BOX)
+    scx, scy = cx * SS, cy * SS
+    sr = r * SS
+    sw = max(1, round(stroke * SS))
+    pad = 0.9 * SS
+
+    cd.ellipse((scx - sr - pad, scy - sr - pad, scx + sr + pad, scy + sr + pad), fill=255)
+    d.ellipse((scx - sr, scy - sr, scx + sr, scy + sr), outline=fill, width=sw)
+    ir = max(1.0, sr - sw * 0.45)
+    off = ir * 0.7071
+    d.line((scx - off, scy - off, scx + off, scy + off), fill=fill, width=sw)
+    return cut.resize((w, h), Image.BOX), layer.resize((w, h), Image.BOX)
 
 
-def make_plain_signal(w, h, level, ref, rtl=False):
-    """Single-SIM / plain stepped WP 8.1 signal bars aligned to Pin's center_y."""
-    img = Image.new("RGBA", (w, h), TRANSPARENT)
-    y_top, y_bottom, max_h, _ = target_vertical_band(h, ref)
+def render_mdl2_glyph(w, h, key, fill=WHITE):
+    """Render official Segoe MDL2 glyph aligned strictly to OPTICAL_H & Y_BOTTOM if segmdl2.ttf exists."""
+    if not HAS_SEGMDL2 or key not in MDL2_GLYPHS:
+        return None
+    glyph = MDL2_GLYPHS[key]
+    y_top, y_bottom, max_h, y_center = target_vertical_band(h)
+    probe = Image.new("RGBA", (max(w, h) * SS * 2, max(w, h) * SS * 2), TRANSPARENT)
+    pd = ImageDraw.Draw(probe)
+    font = load_font(SEGMDL2_FONT, round(max_h * 1.15 * SS))
+    bbox = pd.textbbox((0, 0), glyph, font=font)
+    gw, gh = max(1, bbox[2] - bbox[0]), max(1, bbox[3] - bbox[1])
+    target_h = max_h * SS
+    scale = target_h / gh
+    max_w = (w - 2) * SS
+    if gw * scale > max_w:
+        scale = max_w / gw
+    font = load_font(SEGMDL2_FONT, max(8, round(max_h * 1.15 * SS * scale)))
+    canvas = Image.new("RGBA", (w * SS, h * SS), TRANSPARENT)
+    d = ImageDraw.Draw(canvas)
+    draw_text_centered(d, glyph, font, (w / 2.0) * SS, y_center * SS, fill)
+    return canvas.resize((w, h), Image.BOX)
 
-    if h >= 32:
-        bar_w = 5 if w >= 34 else 4
-        gap = 3
-        total_w = 4 * bar_w + 3 * gap
-        x_right = w - max(1, (w - total_w) // 2)
+
+def bar_geometry_5(x_right, y_bottom, max_h, bar_w, gap):
+    """Authentic WP 8.1 5-bar linear staircase rising exactly to max_h (OPTICAL_H)."""
+    if max_h == 16:
+        heights = [3, 6, 9, 12, 16]
+    elif max_h == 22:
+        heights = [4, 8, 12, 17, 22]
     else:
-        # 29x26 -> bar_w=4, gap=3 (25px wide, 2px left/right margins)
-        bar_w, gap = 4, 3
-        total_w = 4 * bar_w + 3 * gap
-        x_right = w - max(1, (w - total_w) // 2)
+        heights = [max(2, round(max_h * (i + 1) / 5.0)) for i in range(5)]
+    n_bars = 5
+    total_w = n_bars * bar_w + (n_bars - 1) * gap
+    x_start = x_right - total_w
+    bars = []
+    for i in range(n_bars):
+        h = heights[i]
+        x0 = x_start + i * (bar_w + gap)
+        bars.append((x0, y_bottom - h, x0 + bar_w, y_bottom))
+    return bars
 
-    bars = bar_geometry(x_right, y_bottom, max_h, bar_w, gap, 4)
-    draw_bars_pixel_crisp(img, bars, level)
+
+def level_to_active_bars(level):
+    """Map Android 0..4 signal levels cleanly to WP 8.1 5-bar display (4 => full 5/5)."""
+    return {0: 0, 1: 1, 2: 2, 3: 3, 4: 5}.get(level, max(0, min(5, level)))
+
+
+def draw_bars_crisp(img, bars, level, dim_all=False):
+    active = 0 if dim_all else level_to_active_bars(level)
+    d = ImageDraw.Draw(img)
+    for i, (x0, y0, x1, y1) in enumerate(bars):
+        color = WHITE if i < active else DIM
+        d.rectangle((x0, y0, x1 - 1, y1 - 1), fill=color)
+
+
+# ---------------------------------------------------------------------------
+# Signal & Network Icons (5-bar WP 8.1)
+# ---------------------------------------------------------------------------
+
+def make_plain_signal(w, h, level, rtl=False):
+    if h >= 32:
+        bar_w, gap = 4, 3
+        w = max(w, 46)
+    else:
+        bar_w, gap = 3, 3  # 5*3 + 4*3 = 27px airy WP 8.1 bars
+        w = max(w, 37)     # ~+28% wider than old 29px canvas
+    img = Image.new("RGBA", (w, h), TRANSPARENT)
+    _, y_bottom, max_h, _ = target_vertical_band(h)
+    total_w = 5 * bar_w + 4 * gap
+    x_right = w - max(2, (w - total_w) // 2)
+    bars = bar_geometry_5(x_right, y_bottom, max_h, bar_w, gap)
+    draw_bars_crisp(img, bars, level)
     if rtl:
         img = img.transpose(Image.FLIP_LEFT_RIGHT)
     return img
 
 
-def make_cdma_roam_signal(w, h, level, ref, tag="R"):
-    """Framework CDMA roaming / active-roaming signal icons (28x38)."""
+def make_cdma_roam_signal(w, h, level, tag="R"):
+    bar_w, gap = 3, 3
+    w = max(w, 37)
     img = Image.new("RGBA", (w, h), TRANSPARENT)
-    y_top, y_bottom, max_h, _ = target_vertical_band(h, ref)
-    bar_w, gap = 4, 3
-    total_w = 4 * bar_w + 3 * gap
-    x_right = w - max(1, (w - total_w) // 2)
-    bars = bar_geometry(x_right, y_bottom, max_h, bar_w, gap, 4)
-    draw_bars_pixel_crisp(img, bars, level)
-
-    def _draw_tag(d):
-        f = load_font(FONT_BOLD, round(9.5 * SS))
-        draw_text_left_top(d, tag, f, (bars[0][0]) * SS, y_top * SS, WHITE)
-
-    img = Image.alpha_composite(img, draw_text_layer(w, h, _draw_tag))
+    y_top, y_bottom, max_h, _ = target_vertical_band(h)
+    total_w = 5 * bar_w + 4 * gap
+    x_right = w - max(2, (w - total_w) // 2)
+    bars = bar_geometry_5(x_right, y_bottom, max_h, bar_w, gap)
+    draw_bars_crisp(img, bars, level)
+    f = load_font(FONT_BOLD, round(9.0 * SS))
+    img = Image.alpha_composite(
+        img,
+        draw_text_layer(w, h, lambda d: draw_text_left_top(d, tag, f, bars[0][0] * SS, y_top * SS, WHITE)),
+    )
     return img
 
 
-def make_null_signal(w, h, ref, sim_idx=None, rtl=False):
-    """Dimmed stepped WP 8.1 bars + crisp white '×' at top-left (optional SIM digit)."""
-    img = Image.new("RGBA", (w, h), TRANSPARENT)
-    y_top, y_bottom, max_h, _ = target_vertical_band(h, ref)
+def make_null_signal(w, h, sim_idx=None, rtl=False):
+    y_top, y_bottom, max_h, _ = target_vertical_band(h)
 
     if h >= 32:
-        bar_w, gap, pad_r = 5, 3, 4
-        x_cx, x_cy, x_arm, x_stroke = 10.0, y_top + 5.5, 3.6, 2.0
-    elif w <= 18:
-        # 18x27 narrow no_sim icon
-        bar_w, gap, pad_r = 3, 1, 1
-        x_cx, x_cy, x_arm, x_stroke = 4.6, y_top + 3.8, 2.4, 1.5
-    elif w <= 20:
-        # 20x26 status_nosim
-        bar_w, gap, pad_r = 3, 2, 1
-        x_cx, x_cy, x_arm, x_stroke = 4.5, y_top + 3.8, 2.4, 1.5
-    elif w <= 26:
-        # 26x27 Dual-SIM null/no-sim icons — airy bars with non-overlapping '×' and '1'/'2'
-        bar_w, gap, pad_r = 3, 2, 1
-        x_cx, x_cy, x_arm, x_stroke = 4.4, y_top + 3.6, 2.3, 1.45
-    elif w <= 29:
-        # 28x26 / 29x26 offline / RTL null
-        bar_w, gap, pad_r = (4, 2, 2) if w == 28 else (4, 3, 2)
-        x_cx, x_cy, x_arm, x_stroke = 5.8, y_top + 3.8, 2.6, 1.6
+        bar_w, gap, pad_r = 4, 3, 3
+        w = max(w, 46)
+        b_cx, b_cy, b_r, b_stroke = 10.0, y_top + 5.2, 4.6, 1.65
+    elif sim_idx is not None:
+        bar_w, gap, pad_r = 3, 3, 3
+        w = max(w, 42)
+        b_cx, b_cy, b_r, b_stroke = 6.2, y_top + 4.0, 3.6, 1.3
     else:
-        # Wide null/nosim icons (36x26, 38x27)
-        bar_w, gap, pad_r = 4, 3, 2
-        x_cx = 6.2 if w <= 36 else 7.2
-        x_cy, x_arm, x_stroke = y_top + 3.8, 2.8, 1.7
+        bar_w, gap, pad_r = 3, 3, 3
+        w = max(w, 38)
+        b_cx, b_cy, b_r, b_stroke = 7.8, y_top + 4.2, 3.8, 1.3
 
-    bars = bar_geometry(w - pad_r, y_bottom, max_h, bar_w, gap, 4)
-    draw_bars_pixel_crisp(img, bars, 0, dim_all=True)
-
-    x_layer = draw_x_overlay(w, h, x_cx, x_cy, x_arm, x_stroke, WHITE)
-    img = Image.alpha_composite(img, x_layer)
+    img = Image.new("RGBA", (w, h), TRANSPARENT)
+    bars = bar_geometry_5(w - pad_r, y_bottom, max_h, bar_w, gap)
+    draw_bars_crisp(img, bars, 0, dim_all=True)
 
     if sim_idx is not None:
-        # Place crisp small SIM digit cleanly between '×' and bar 2, above bar 1
-        f_sim = load_font(FONT_BOLD, round(7.6 * SS))
-
-        def _draw_sim(d):
-            if w <= 26:
-                draw_text_left_top(d, str(sim_idx), f_sim, 10.6 * SS, (y_top + 0.2) * SS, SUBTLE_WHITE)
-            else:
-                draw_text_left_top(d, str(sim_idx), f_sim, 14.2 * SS, (y_top + 0.2) * SS, SUBTLE_WHITE)
-
-        img = Image.alpha_composite(img, draw_text_layer(w, h, _draw_sim))
+        # Sharp white 'x' clearly separated from the 5 dimmed bars and superscript 1/2
+        x_cx = max(4.8, bars[0][0] - 5.0)
+        img = Image.alpha_composite(img, draw_x_overlay(w, h, x_cx, y_top + 4.0, 2.5, 1.4, WHITE))
+        f_sim = load_font(FONT_SEMI, round(8.0 * SS))
+        sx = bars[0][0] + 0.6
+        img = Image.alpha_composite(
+            img,
+            draw_text_layer(w, h, lambda d: draw_text_left_top(d, str(sim_idx), f_sim, sx * SS, (y_top + 0.2) * SS, WHITE)),
+        )
+    else:
+        cut_1x, badge_1x = draw_no_sim_badge(w, h, b_cx, b_cy, b_r, b_stroke, WHITE)
+        inv = cut_1x.point(lambda v: 255 - v)
+        img.putalpha(ImageChops.multiply(img.split()[3], inv))
+        img = Image.alpha_composite(img, badge_1x)
 
     if rtl:
         img = img.transpose(Image.FLIP_LEFT_RIGHT)
     return img
 
 
-def make_dual_sim_signal(w, h, level, sim_idx, net_label, ref, roaming=False):
-    """
-    Airy WP 8.1 combined Dual-SIM signal + network label (G/E/3G/H/H+) + clean SIM digit (1/2).
-    Canvas: 77x27 (3G) or 59x27 (H/G/E/H+), vertically aligned to Pin's exact band (y=5..21, cy=13.0).
-    """
-    img = Image.new("RGBA", (w, h), TRANSPARENT)
-    y_top, y_bottom, max_h, y_center = target_vertical_band(h, ref)
-
-    # Spacious WP 8.1 bar width & gap (4px wide, 3px gap -> 25px total)
-    bar_w, gap, pad_r = 4, 3, 2
-    bars = bar_geometry(w - pad_r, y_bottom, max_h, bar_w, gap, 4)
-    draw_bars_pixel_crisp(img, bars, level)
-
-    bars_x0 = bars[0][0]
+def make_dual_sim_signal(w, h, level, sim_idx, net_label, roaming=False):
+    """5-bar WP 8.1 Dual-SIM signal (3px bar / 3px gap) + slim superscript 1/2 + crisp G/E/3G/H/H+ label."""
     label_text = net_label.upper()
+    if len(label_text) >= 2:
+        w = max(w, 82)
+    else:
+        w = max(w, 64)
+
+    img = Image.new("RGBA", (w, h), TRANSPARENT)
+    y_top, y_bottom, max_h, y_center = target_vertical_band(h)
+
+    bar_w, gap, pad_r = 3, 3, 3
+    bars = bar_geometry_5(w - pad_r, y_bottom, max_h, bar_w, gap)
+    draw_bars_crisp(img, bars, level)
+    bars_x0 = bars[0][0]
+
     sim_text = f"{sim_idx}R" if roaming else str(sim_idx)
 
     def _draw_labels(d):
-        # Clean superscript SIM digit sitting comfortably in the staircase pocket above bars 0 & 1
-        sim_font_sz = 8.4 if not roaming else 7.6
-        f_sim = load_font(FONT_BOLD, round(sim_font_sz * SS))
-        sim_right = (bars_x0 + 10.2) * SS if not roaming else (bars_x0 + 11.4) * SS
-        draw_text_right_top(d, sim_text, f_sim, sim_right, y_top * SS, WHITE)
+        sim_sz = 7.8 if not roaming else 7.0
+        f_sim = load_font(FONT_SEMI, round(sim_sz * SS))
+        # Slim superscript sitting cleanly inside Y_TOP..Y_BOTTOM above bars 0 & 1
+        sim_left = (bars_x0 + 0.2) * SS
+        draw_text_left_top(d, sim_text, f_sim, sim_left, (y_top + 0.2) * SS, WHITE)
 
-        # Clean WP 8.1 network label centered vertically on Pin's center_y with generous gap before bars
-        if label_text in ("3G", "H+"):
-            f_net = load_font(FONT_SEMI, round(15.0 * SS))
-            net_right = (bars_x0 - 7.5) * SS
-        else:
-            f_net = load_font(FONT_SEMI, round(15.5 * SS))
-            net_right = (bars_x0 - 7.5) * SS
-        draw_text_right_center(d, label_text, f_net, net_right, y_center * SS, WHITE)
+        # Clean straight Segoe-like data label beside bars, aligned on shared center_y
+        f_net = load_font(FONT_REG, round((14.2 if label_text in ("3G", "H+") else 15.0) * SS))
+        draw_text_right_center(d, label_text, f_net, (bars_x0 - 6.0) * SS, y_center * SS, WHITE)
 
     img = Image.alpha_composite(img, draw_text_layer(w, h, _draw_labels))
     return img
 
 
-def make_net_signal(w, h, level, net_label, ref, roaming=False):
-    """
-    Single-slot signal icons with network label (3G / 1X / G / E / H / H+) in WP 8.1 style.
-    Supports full height (36x26, 40x27) and compact split height (40x13).
-    """
-    img = Image.new("RGBA", (w, h), TRANSPARENT)
-    y_top, y_bottom, max_h, y_center = target_vertical_band(h, ref)
+def make_net_signal(w, h, level, net_label, roaming=False):
+    y_top, y_bottom, max_h, y_center = target_vertical_band(h)
     label_text = net_label.upper()
 
     if h <= 14:
-        # Compact 40x13 split icon — still airy with 2px gap
-        bar_w, gap, pad_r = 3, 2, 1
-        bars = bar_geometry(w - pad_r, y_bottom, max_h, bar_w, gap, 4)
-        draw_bars_pixel_crisp(img, bars, level)
+        img = Image.new("RGBA", (w, h), TRANSPARENT)
+        bar_w, gap, pad_r = 2, 2, 1
+        bars = bar_geometry_5(w - pad_r, y_bottom, max_h, bar_w, gap)
+        draw_bars_crisp(img, bars, level)
         bars_x0 = bars[0][0]
-
-        def _draw_compact(d):
-            text = f"{label_text}R" if roaming else label_text
-            f_sz = 8.2 if roaming else 9.6
-            f_net = load_font(FONT_BOLD, round(f_sz * SS))
-            draw_text_right_center(d, text, f_net, (bars_x0 - 2.8) * SS, y_center * SS, WHITE)
-
-        img = Image.alpha_composite(img, draw_text_layer(w, h, _draw_compact))
+        text = f"{label_text}R" if roaming else label_text
+        f_net = load_font(FONT_SEMI, round((7.8 if roaming else 9.0) * SS))
+        img = Image.alpha_composite(
+            img,
+            draw_text_layer(w, h, lambda d: draw_text_right_center(d, text, f_net, (bars_x0 - 2.5) * SS, y_center * SS, WHITE)),
+        )
         return img
 
-    # Full height (36x26 or 40x27) — leave clean room for label on the left
-    if w >= 40:
-        bar_w, gap, pad_r = 4, 2, 2
-    else:
-        bar_w, gap, pad_r = 3, 2, 2
-    bars = bar_geometry(w - pad_r, y_bottom, max_h, bar_w, gap, 4)
-    draw_bars_pixel_crisp(img, bars, level)
+    w = max(w, 48 if roaming or len(label_text) >= 2 else 44)
+    img = Image.new("RGBA", (w, h), TRANSPARENT)
+    bar_w, gap, pad_r = 3, 3, 3
+    bars = bar_geometry_5(w - pad_r, y_bottom, max_h, bar_w, gap)
+    draw_bars_crisp(img, bars, level)
     bars_x0 = bars[0][0]
 
     def _draw_full(d):
-        if w >= 40:
-            f_sz = 8.8 if len(label_text) >= 2 else 11.2
-            f_net = load_font(FONT_BOLD, round(f_sz * SS))
-            draw_text_left_top(d, label_text, f_net, 1.0 * SS, y_top * SS, WHITE)
-            if roaming:
-                f_r = load_font(FONT_BOLD, round(7.4 * SS))
-                rx = (13.6 if len(label_text) >= 2 else 10.2) * SS
-                draw_text_left_top(d, "R", f_r, rx, (y_top + 0.3) * SS, WHITE)
-        else:
-            f_sz = 8.4 if len(label_text) >= 2 else 10.6
-            f_net = load_font(FONT_BOLD, round(f_sz * SS))
-            draw_text_left_top(d, label_text, f_net, 1.0 * SS, y_top * SS, WHITE)
+        f_sz = 8.4 if len(label_text) >= 2 else 10.2
+        f_net = load_font(FONT_SEMI, round(f_sz * SS))
+        draw_text_right_top(d, label_text, f_net, (bars_x0 - 2.5) * SS, (y_top - 0.3) * SS, WHITE)
+        if roaming:
+            f_r = load_font(FONT_SEMI, round(6.8 * SS))
+            draw_text_left_top(d, "R", f_r, 1.0 * SS, (y_top + 0.0) * SS, WHITE)
 
     img = Image.alpha_composite(img, draw_text_layer(w, h, _draw_full))
     return img
 
 
-def make_sim_badge(w, h, sim_idx, ref, accent=False):
-    """Minimal WP 8.1 SIM digit badge centered vertically on Pin's center_y."""
-    _, _, _, y_center = target_vertical_band(h, ref)
-    color = WP_CYAN if accent else WHITE
-
+def make_standalone_data(w, h, label, rtl=False):
+    """Crisp straight WP 8.1 standalone data glyph (G, E, 3G, H, H+, 4G, 1X, LTE, R)."""
+    text = label.upper()
     def _draw(d):
-        f = load_font(FONT_SEMI, round(16.5 * SS))
-        draw_text_centered(d, str(sim_idx), f, (w / 2.0) * SS, y_center * SS, color)
+        if h <= 13:
+            f_sz = 8.2 if len(text) >= 2 else 9.8
+            f = load_font(FONT_SEMI, round(f_sz * SS))
+            draw_text_centered(d, text, f, (w / 2.0) * SS, (h / 2.0) * SS, WHITE)
+        else:
+            _, _, max_h, y_center = target_vertical_band(h)
+            f_sz = min(max_h * 0.82, 13.0 if len(text) <= 2 else 10.2)
+            f = load_font(FONT_SEMI, round(f_sz * SS))
+            draw_text_centered(d, text, f, (w / 2.0) * SS, y_center * SS, WHITE)
+    img = draw_text_layer(w, h, _draw)
+    if rtl:
+        img = img.transpose(Image.FLIP_LEFT_RIGHT)
+    return img
 
-    return draw_text_layer(w, h, _draw)
+
+def make_sim_badge(w, h, sim_idx, accent=False):
+    _, _, _, y_center = target_vertical_band(h)
+    color = WP_CYAN if accent else WHITE
+    f = load_font(FONT_REG, round(15.5 * SS))
+    return draw_text_layer(w, h, lambda d: draw_text_centered(d, str(sim_idx), f, (w / 2.0) * SS, y_center * SS, color))
 
 
-def make_wifi_icon(w, h, level, ref, is_null=False, is_no_network=False, badge=None):
-    """
-    Authentic Windows Phone 8.1 concentric Wi-Fi fan icon:
-    - Solid dot at bottom + 3 smooth concentric arcs
-    - Strictly aligned so top outer edge, bottom dot edge, and center_y match
-      Pin and Signal bars (e.g. y_top=5, y_bottom=21, height=16, center_y=13.0 on 30x26).
-    """
-    y_top, y_bottom, max_h, _ = target_vertical_band(h, ref)
+# ---------------------------------------------------------------------------
+# Wi-Fi Icon (4 concentric ~92° arcs + bottom dot, exact OPTICAL_H & Y_BOTTOM)
+# ---------------------------------------------------------------------------
+
+def make_wifi_icon(w, h, level, is_null=False, is_no_network=False, badge=None):
+    y_top, y_bottom, max_h, _ = target_vertical_band(h)
     canvas = Image.new("RGBA", (w * SS, h * SS), TRANSPARENT)
     d = ImageDraw.Draw(canvas)
 
-    # Scale fan geometry cleanly from the target height so top & bottom hit exact baseline
     scale = max_h / 16.0
     cx = (w / 2.0) * SS
-    # Keep exact vertical band (avoid fractional bleed into row y_bottom)
-    dot_r = 1.85 * scale * SS
-    thick = 1.95 * scale * SS
-    cy = (y_bottom - 1.9 * scale) * SS
-    ring_radii = [5.05 * scale * SS, 8.95 * scale * SS, 12.85 * scale * SS]
-    arc_half_deg = 50.0
+    dot_r = 1.25 * scale * SS
+    thick = 1.48 * scale * SS
+    cy = (y_bottom - 1.35 * scale) * SS
+    # 4 concentric crisp WP 8.1 arcs + bottom dot spanning exactly OPTICAL_H!
+    ring_radii = [
+        4.15 * scale * SS,
+        7.35 * scale * SS,
+        10.55 * scale * SS,
+        13.75 * scale * SS,
+    ]
+    arc_half_deg = 46.0  # ~92° total opening
     start_deg = 270.0 - arc_half_deg
     end_deg = 270.0 + arc_half_deg
 
@@ -420,7 +453,7 @@ def make_wifi_icon(w, h, level, ref, is_null=False, is_no_network=False, badge=N
             a = math.radians(start_deg + (end_deg - start_deg) * i / steps)
             pts.append((cx + r_in * math.cos(a), cy + r_in * math.sin(a)))
         d.polygon(pts, fill=color)
-        cap_r = thickness / 2.0 * 0.98
+        cap_r = thickness / 2.0 * 0.96
         for deg in (start_deg, end_deg):
             a = math.radians(deg)
             px = cx + r_center * math.cos(a)
@@ -432,136 +465,392 @@ def make_wifi_icon(w, h, level, ref, is_null=False, is_no_network=False, badge=N
     d.ellipse((cx - dot_r, cy - dot_r, cx + dot_r, cy + dot_r), fill=WHITE if dot_active else DIM)
 
     for idx, r_c in enumerate(ring_radii):
-        arc_active = (not all_dim) and (level >= idx + 2)
+        arc_active = (not all_dim) and (level >= idx + 1)
         draw_arc_band(r_c, thick, WHITE if arc_active else DIM)
 
     img = canvas.resize((w, h), Image.BOX)
 
     if is_null:
-        x_cx = 5.4 * (w / 30.0)
-        x_cy = y_top + 3.2 * scale
-        x_layer = draw_x_overlay(w, h, x_cx, x_cy, 2.3 * scale, 1.5 * scale, WHITE)
-        img = Image.alpha_composite(img, x_layer)
+        img = Image.alpha_composite(
+            img,
+            draw_x_overlay(w, h, 5.2 * (w / 30.0), y_top + 3.2 * scale, 2.2 * scale, 1.45 * scale, WHITE),
+        )
     elif badge == "?":
-        def _draw_q(dq):
-            f_q = load_font(FONT_BOLD, round(13.5 * scale * SS))
-            draw_text_centered(dq, "?", f_q, (w / 2.0) * SS, ((y_top + y_bottom) / 2.0) * SS, WHITE)
-        img = Image.alpha_composite(img, draw_text_layer(w, h, _draw_q))
+        f_q = load_font(FONT_BOLD, round(13.0 * scale * SS))
+        img = Image.alpha_composite(
+            img,
+            draw_text_layer(w, h, lambda dq: draw_text_centered(dq, "?", f_q, (w / 2.0) * SS, ((y_top + y_bottom) / 2.0) * SS, WHITE)),
+        )
+    return img
+
+
+# ---------------------------------------------------------------------------
+# Battery & Charging Plug (Authentic Lumia WP 8.1)
+# ---------------------------------------------------------------------------
+
+def make_wp81_battery(w, h, level, charging=False):
+    """
+    Authentic WP 8.1 horizontal battery icon (32x26, strictly aligned to y=5..21, OPTICAL_H=16):
+    - Sharp 0dp corners, 2px white frame, small positive cap on right, 1px air-gap to inner fill
+    - Smooth fill 0..100% (WP red <=15% when not charging)
+    - Charging: crisp flat white 2-prong electric plug DEAD-CENTERED on (body_cx, body_cy)
+      with a sharp 1px transparent cutout halo so it pops cleanly even at 100% full white fill!
+    """
+    y_top, y_bottom, max_h, y_center = target_vertical_band(h)
+    img = Image.new("RGBA", (w, h), TRANSPARENT)
+    d = ImageDraw.Draw(img)
+
+    # Outer frame coordinates (strict integer pixels, 0dp sharp corners)
+    scale = max_h / 16.0
+    border = max(2, round(2.0 * scale))
+    gap_in = max(1, round(1.0 * scale))
+    cap_w = max(3, round(3.0 * scale))
+    bx0 = max(1, round(2.0 * scale))
+    bx1 = w - cap_w - max(1, round(2.0 * scale))  # for w=32 -> bx1=27
+    by0 = y_top
+    by1 = y_bottom - 1  # inclusive bottom row = 20 (height = 16px exactly: rows 5..20)
+
+    is_low = (not charging) and (level <= 15)
+    frame_color = LOW_RED if (level <= 4 and not charging) else WHITE
+    fill_color = LOW_RED if is_low else WHITE
+
+    # Right positive terminal nub (centered vertically on battery body)
+    body_cy = (by0 + by1) / 2.0
+    cap_half = max(3, round(max_h * 0.24))
+    cap_top = int(round(body_cy - cap_half)) + 1
+    cap_bot = int(round(body_cy + cap_half))
+    d.rectangle((bx1 + 1, cap_top, bx1 + cap_w, cap_bot), fill=frame_color)
+
+    # Crisp 2px outer frame
+    d.rectangle((bx0, by0, bx1, by1), outline=frame_color, width=border)
+
+    # 1px transparent air-gap inside border -> inner fill box
+    ix0 = bx0 + border + gap_in
+    ix1 = bx1 - border - gap_in
+    iy0 = by0 + border + gap_in
+    iy1 = by1 - border - gap_in
+    inner_w = ix1 - ix0 + 1
+
+    if level > 0 and inner_w > 0:
+        fw = max(1, round(inner_w * min(100, level) / 100.0))
+        d.rectangle((ix0, iy0, ix0 + fw - 1, iy1), fill=fill_color)
+
+    if charging:
+        # Authentic Lumia WP 8.1 2-prong wall plug DEAD-CENTERED on the rectangular battery body
+        plug_layer = Image.new("RGBA", (w * SS, h * SS), TRANSPARENT)
+        pd = ImageDraw.Draw(plug_layer)
+        halo = Image.new("L", (w * SS, h * SS), 0)
+        hd = ImageDraw.Draw(halo)
+
+        body_cx = (bx0 + bx1 + 1) / 2.0  # for bx0=2, bx1=27 -> exact center 15.0 (half-open [2..28))
+        px = body_cx * SS
+        ps = scale * SS
+
+        prong_w = 1.45 * ps
+        prong_off = 2.0 * ps
+        p1x = px - prong_off
+        p2x = px + prong_off
+
+        # Vertical bounds stay strictly inside [y_top .. y_bottom] (exact OPTICAL_H=16, Y_BOTTOM=21)
+        prong_top = (y_top + 0.05 * scale) * SS
+        body_t = (y_top + 4.2 * scale) * SS
+        body_b = (y_top + 10.6 * scale) * SS
+        shoulder_b = (y_top + 12.1 * scale) * SS
+        cord_b = (y_bottom - 0.15 * scale) * SS
+
+        body_hw = 3.85 * ps
+        shoulder_hw = 2.2 * ps
+        cord_hw = 0.9 * ps
+
+        # Crisp 1px transparent cutout border around every part of the plug
+        cut_pad = 1.0 * ps
+        hd.rectangle((p1x - prong_w / 2.0 - cut_pad, prong_top - cut_pad, p1x + prong_w / 2.0 + cut_pad, body_t + cut_pad), fill=255)
+        hd.rectangle((p2x - prong_w / 2.0 - cut_pad, prong_top - cut_pad, p2x + prong_w / 2.0 + cut_pad, body_t + cut_pad), fill=255)
+        hd.rectangle((px - body_hw - cut_pad, body_t - cut_pad, px + body_hw + cut_pad, body_b + cut_pad), fill=255)
+        hd.rectangle((px - shoulder_hw - cut_pad, body_b - cut_pad, px + shoulder_hw + cut_pad, shoulder_b + cut_pad), fill=255)
+        hd.rectangle((px - cord_hw - cut_pad, shoulder_b - cut_pad, px + cord_hw + cut_pad, cord_b + cut_pad), fill=255)
+
+        halo_1x = halo.resize((w, h), Image.BOX)
+        inv = halo_1x.point(lambda v: 0 if v >= 85 else 255 - round(v * 255 / 85))
+        img.putalpha(ImageChops.multiply(img.split()[3], inv))
+
+        # Draw flat white Lumia WP 8.1 plug silhouette (dead-centered on body_cx, body_cy)
+        pd.rectangle((p1x - prong_w / 2.0, prong_top, p1x + prong_w / 2.0, body_t + 0.5 * ps), fill=WHITE)
+        pd.rectangle((p2x - prong_w / 2.0, prong_top, p2x + prong_w / 2.0, body_t + 0.5 * ps), fill=WHITE)
+        pd.rectangle((px - body_hw, body_t, px + body_hw, body_b), fill=WHITE)
+        pd.rectangle((px - shoulder_hw, body_b - 0.3 * ps, px + shoulder_hw, shoulder_b), fill=WHITE)
+        pd.rectangle((px - cord_hw, shoulder_b - 0.3 * ps, px + cord_hw, cord_b), fill=WHITE)
+
+        img = Image.alpha_composite(img, plug_layer.resize((w, h), Image.BOX))
 
     return img
 
 
 def make_fw_vertical_battery(w, h, level, charging=False, unknown=False):
-    """
-    Clean flat WP 8.1 vertical battery icon for framework-res (preserving exact 15x32 or 22x38 WxH).
-    """
     img = Image.new("RGBA", (w, h), TRANSPARENT)
     d = ImageDraw.Draw(img)
-
     margin_x = 2 if w <= 16 else 3
     margin_y = 2
     cap_h = 2 if h <= 32 else 3
     cap_w = max(5, w - 2 * margin_x - 6)
-    body_x0 = margin_x
-    body_x1 = w - margin_x - 1
-    body_y0 = margin_y + cap_h
-    body_y1 = h - margin_y - 1
-
-    # Top battery terminal cap
+    bx0, bx1 = margin_x, w - margin_x - 1
+    by0, by1 = margin_y + cap_h, h - margin_y - 1
     cap_x0 = (w - cap_w) // 2
-    cap_x1 = cap_x0 + cap_w - 1
     outline_color = LOW_RED if (not unknown and not charging and level == 0) else WHITE
-    d.rectangle((cap_x0, margin_y, cap_x1, body_y0 - 1), fill=outline_color)
-
-    # Crisp 2px flat rectangular outline
-    stroke = 2
-    d.rectangle((body_x0, body_y0, body_x1, body_y1), outline=outline_color, width=stroke)
-
-    inner_x0 = body_x0 + stroke + 1
-    inner_x1 = body_x1 - stroke - 1
-    inner_y0 = body_y0 + stroke + 1
-    inner_y1 = body_y1 - stroke - 1
-    inner_h = inner_y1 - inner_y0 + 1
-
+    d.rectangle((cap_x0, margin_y, cap_x0 + cap_w - 1, by0 - 1), fill=outline_color)
+    d.rectangle((bx0, by0, bx1, by1), outline=outline_color, width=2)
+    ix0, ix1, iy0, iy1 = bx0 + 3, bx1 - 3, by0 + 3, by1 - 3
     if unknown:
-        def _draw_q(dq):
-            f = load_font(FONT_BOLD, round((w * 0.65) * SS))
-            draw_text_centered(dq, "?", f, (w / 2.0) * SS, ((body_y0 + body_y1 + 1) / 2.0) * SS, WHITE)
-        img = Image.alpha_composite(img, draw_text_layer(w, h, _draw_q))
+        f = load_font(FONT_BOLD, round((w * 0.65) * SS))
+        img = Image.alpha_composite(img, draw_text_layer(w, h, lambda dq: draw_text_centered(dq, "?", f, (w / 2.0) * SS, ((by0 + by1 + 1) / 2.0) * SS, WHITE)))
         return img
-
     if level > 0:
-        fill_color = LOW_RED if (not charging and level <= 15) else WHITE
-        fill_h = max(2, round(inner_h * min(100, level) / 100.0))
-        d.rectangle((inner_x0, inner_y1 - fill_h + 1, inner_x1, inner_y1), fill=fill_color)
-
-    if charging:
-        # Crisp WP 8.1 cyan lightning bolt centered inside the body
-        bolt_layer = Image.new("RGBA", (w * SS, h * SS), TRANSPARENT)
-        bd = ImageDraw.Draw(bolt_layer)
-        cx = (w / 2.0) * SS
-        cy = ((body_y0 + body_y1 + 1) / 2.0) * SS
-        bw = (body_x1 - body_x0) * 0.36 * SS
-        bh = (body_y1 - body_y0) * 0.40 * SS
-        pts = [
-            (cx + bw * 0.25, cy - bh),
-            (cx - bw * 0.85, cy + bh * 0.08),
-            (cx - bw * 0.05, cy + bh * 0.08),
-            (cx - bw * 0.25, cy + bh),
-            (cx + bw * 0.85, cy - bh * 0.08),
-            (cx + bw * 0.05, cy - bh * 0.08),
-        ]
-        bd.polygon(pts, fill=WP_CYAN, outline=(0, 0, 0, 220))
-        img = Image.alpha_composite(img, bolt_layer.resize((w, h), Image.BOX))
-
+        fc = LOW_RED if (not charging and level <= 15) else WHITE
+        fh = max(2, round((iy1 - iy0 + 1) * min(100, level) / 100.0))
+        d.rectangle((ix0, iy1 - fh + 1, ix1, iy1), fill=fc)
     return img
 
 
-def classify_systemui(path, ref):
-    """Return rendered PIL.Image for a matched SystemUI status icon path, or None."""
+# ---------------------------------------------------------------------------
+# Secondary Status Icons (Uniform OPTICAL_H & Y_BOTTOM, flat white WP 8.1)
+# ---------------------------------------------------------------------------
+
+def make_bluetooth(w, h, connected=False):
+    m = render_mdl2_glyph(w, h, "bt")
+    if m is not None:
+        return m
+    y_top, y_bottom, max_h, y_center = target_vertical_band(h)
+    canvas = Image.new("RGBA", (w * SS, h * SS), TRANSPARENT)
+    d = ImageDraw.Draw(canvas)
+    cx = (w / 2.0) * SS
+    half_h = (max_h / 2.0 - 0.9) * SS
+    rw = min(w * 0.25, max_h * 0.29) * SS
+    sw = max(1, round(1.5 * (max_h / 16.0) * SS))
+    top_y = y_center * SS - half_h
+    bot_y = y_center * SS + half_h
+    mid_y = y_center * SS
+    pts = [
+        (cx - rw * 0.95, mid_y - half_h * 0.48),
+        (cx + rw, mid_y + half_h * 0.48),
+        (cx, bot_y),
+        (cx, top_y),
+        (cx + rw, mid_y - half_h * 0.48),
+        (cx - rw * 0.95, mid_y + half_h * 0.48),
+    ]
+    d.line(pts, fill=WHITE, width=sw)
+    if connected:
+        dr = 1.35 * (max_h / 16.0) * SS
+        d.ellipse((cx - rw * 1.55 - dr, mid_y - dr, cx - rw * 1.55 + dr, mid_y + dr), fill=WHITE)
+        d.ellipse((cx + rw * 1.55 - dr, mid_y - dr, cx + rw * 1.55 + dr, mid_y + dr), fill=WHITE)
+    return canvas.resize((w, h), Image.BOX)
+
+
+def make_airplane(w, h):
+    m = render_mdl2_glyph(w, h, "airplane")
+    if m is not None:
+        return m
+    y_top, y_bottom, max_h, y_center = target_vertical_band(h)
+    canvas = Image.new("RGBA", (w * SS, h * SS), TRANSPARENT)
+    d = ImageDraw.Draw(canvas)
+    cx = (w / 2.0) * SS
+    cy = y_center * SS
+    s = (max_h / 16.0) * SS
+    # Authentic WP 8.1 Lumia status bar airplane pointing RIGHT spanning exact OPTICAL_H (top..bottom)
+    pts = [
+        (cx + 8.0 * s, cy),            # nose tip (right)
+        (cx + 6.2 * s, cy + 1.35 * s),
+        (cx + 2.0 * s, cy + 1.35 * s),
+        (cx - 1.8 * s, cy + 7.95 * s), # bottom wing tip
+        (cx - 3.5 * s, cy + 7.95 * s),
+        (cx - 1.3 * s, cy + 1.35 * s),
+        (cx - 5.2 * s, cy + 1.2 * s),
+        (cx - 6.8 * s, cy + 3.7 * s),  # bottom tail
+        (cx - 8.0 * s, cy + 3.7 * s),
+        (cx - 6.9 * s, cy),
+        (cx - 8.0 * s, cy - 3.7 * s),  # top tail
+        (cx - 6.8 * s, cy - 3.7 * s),
+        (cx - 5.2 * s, cy - 1.2 * s),
+        (cx - 1.3 * s, cy - 1.35 * s),
+        (cx - 3.5 * s, cy - 7.95 * s), # top wing tip
+        (cx - 1.8 * s, cy - 7.95 * s),
+        (cx + 2.0 * s, cy - 1.35 * s),
+        (cx + 6.2 * s, cy - 1.35 * s),
+    ]
+    d.polygon(pts, fill=WHITE)
+    return canvas.resize((w, h), Image.BOX)
+
+
+def make_vibrate(w, h):
+    m = render_mdl2_glyph(w, h, "vibrate")
+    if m is not None:
+        return m
+    y_top, y_bottom, max_h, y_center = target_vertical_band(h)
+    canvas = Image.new("RGBA", (w * SS, h * SS), TRANSPARENT)
+    d = ImageDraw.Draw(canvas)
+    cx = (w / 2.0) * SS
+    cy = y_center * SS
+    s = (max_h / 16.0) * SS
+    d.rectangle((cx - 4.0 * s, y_top * SS, cx + 4.0 * s, (y_bottom - 0.4) * SS), outline=WHITE, width=max(1, round(1.5 * s)))
+    sw = max(1, round(1.4 * s))
+    for sign in (-1, 1):
+        d.line((cx + sign * 6.4 * s, cy - 4.4 * s, cx + sign * 6.4 * s, cy + 4.4 * s), fill=WHITE, width=sw)
+        d.line((cx + sign * 9.0 * s, cy - 2.6 * s, cx + sign * 9.0 * s, cy + 2.6 * s), fill=WHITE, width=sw)
+    return canvas.resize((w, h), Image.BOX)
+
+
+def make_silent(w, h):
+    """Crisp flat WP 8.1 crossed-out bell."""
+    m = render_mdl2_glyph(w, h, "silent")
+    if m is not None:
+        return m
+    y_top, y_bottom, max_h, y_center = target_vertical_band(h)
+    canvas = Image.new("RGBA", (w * SS, h * SS), TRANSPARENT)
+    d = ImageDraw.Draw(canvas)
+    cx = (w / 2.0) * SS
+    cy = y_center * SS
+    s = (max_h / 16.0) * SS
+    d.pieslice((cx - 4.9 * s, y_top * SS, cx + 4.9 * s, (y_top + 9.8 * (max_h / 16.0)) * SS), start=180, end=360, fill=WHITE)
+    d.rectangle((cx - 4.9 * s, cy - 3.2 * s, cx + 4.9 * s, cy + 3.4 * s), fill=WHITE)
+    d.rectangle((cx - 6.6 * s, cy + 3.2 * s, cx + 6.6 * s, cy + 4.8 * s), fill=WHITE)
+    d.ellipse((cx - 1.7 * s, cy + 4.5 * s, cx + 1.7 * s, (y_bottom - 0.5) * SS), fill=WHITE)
+    mask_erase(canvas, lambda cd: cd.line((cx - 6.6 * s, cy - 6.2 * s, cx + 6.6 * s, cy + 6.2 * s), fill=255, width=max(1, round(3.2 * s))))
+    d.line((cx - 6.4 * s, cy - 6.2 * s, cx + 6.4 * s, cy + 6.2 * s), fill=WHITE, width=max(1, round(1.5 * s)))
+    return canvas.resize((w, h), Image.BOX)
+
+
+def make_alarm(w, h):
+    """Crisp flat WP 8.1 alarm clock aligned strictly to OPTICAL_H & Y_BOTTOM."""
+    m = render_mdl2_glyph(w, h, "alarm")
+    if m is not None:
+        return m
+    y_top, y_bottom, max_h, y_center = target_vertical_band(h)
+    canvas = Image.new("RGBA", (w * SS, h * SS), TRANSPARENT)
+    d = ImageDraw.Draw(canvas)
+    cx = (w / 2.0) * SS
+    s = (max_h / 16.0) * SS
+    r_out = 6.2 * s
+    r_in = 4.65 * s
+    cy = (y_bottom - 0.45) * SS - r_out
+    d.ellipse((cx - r_out, cy - r_out, cx + r_out, cy + r_out), fill=WHITE)
+    mask_erase(canvas, lambda cd: cd.ellipse((cx - r_in, cy - r_in, cx + r_in, cy + r_in), fill=255))
+    sw = max(1, round(1.55 * s))
+    d.line((cx - 6.6 * s, cy - 4.0 * s, cx - 3.3 * s, (y_top + 0.6) * SS), fill=WHITE, width=sw)
+    d.line((cx + 3.3 * s, (y_top + 0.6) * SS, cx + 6.6 * s, cy - 4.0 * s), fill=WHITE, width=sw)
+    hs = max(1, round(1.35 * s))
+    d.line((cx, cy, cx, cy - 3.6 * s), fill=WHITE, width=hs)
+    d.line((cx, cy, cx + 2.7 * s, cy + 1.1 * s), fill=WHITE, width=hs)
+    return canvas.resize((w, h), Image.BOX)
+
+
+def make_gps(w, h):
+    """Crisp flat WP 8.1 GPS location pin aligned strictly to OPTICAL_H & Y_BOTTOM."""
+    m = render_mdl2_glyph(w, h, "gps")
+    if m is not None:
+        return m
+    y_top, y_bottom, max_h, y_center = target_vertical_band(h)
+    canvas = Image.new("RGBA", (w * SS, h * SS), TRANSPARENT)
+    d = ImageDraw.Draw(canvas)
+    cx = (w / 2.0) * SS
+    s = (max_h / 16.0) * SS
+    top_y = (y_top + 0.1) * SS
+    bot_y = (y_bottom - 0.5) * SS
+    r = 5.4 * s
+    d.ellipse((cx - r, top_y, cx + r, top_y + 2 * r), fill=WHITE)
+    d.polygon([(cx - 4.7 * s, top_y + r * 1.38), (cx, bot_y), (cx + 4.7 * s, top_y + r * 1.38)], fill=WHITE)
+    mask_erase(canvas, lambda cd: cd.ellipse((cx - 2.3 * s, top_y + r - 2.3 * s, cx + 2.3 * s, top_y + r + 2.3 * s), fill=255))
+    return canvas.resize((w, h), Image.BOX)
+
+
+def make_headset(w, h):
+    """Crisp flat WP 8.1 headphones aligned strictly to OPTICAL_H & Y_BOTTOM."""
+    m = render_mdl2_glyph(w, h, "headset")
+    if m is not None:
+        return m
+    y_top, y_bottom, max_h, y_center = target_vertical_band(h)
+    canvas = Image.new("RGBA", (w * SS, h * SS), TRANSPARENT)
+    d = ImageDraw.Draw(canvas)
+    cx = (w / 2.0) * SS
+    s = (max_h / 16.0) * SS
+    top_y = (y_top + 0.1) * SS
+    bot_y = (y_bottom - 0.5) * SS
+    r_out = 7.4 * s
+    r_in = 5.6 * s
+    d.pieslice((cx - r_out, top_y, cx + r_out, top_y + 2 * r_out), start=180, end=360, fill=WHITE)
+    mask_erase(canvas, lambda cd: cd.ellipse((cx - r_in, top_y + (r_out - r_in), cx + r_in, top_y + r_out + r_in), fill=255))
+    d.rectangle((cx - r_out, top_y + r_out, cx - r_out + 2.7 * s, bot_y), fill=WHITE)
+    d.rectangle((cx + r_out - 2.7 * s, top_y + r_out, cx + r_out, bot_y), fill=WHITE)
+    return canvas.resize((w, h), Image.BOX)
+
+
+def make_sync(w, h, error=False):
+    m = render_mdl2_glyph(w, h, "sync", fill=LOW_RED if error else WHITE)
+    if m is not None:
+        return m
+    y_top, y_bottom, max_h, y_center = target_vertical_band(h)
+    canvas = Image.new("RGBA", (w * SS, h * SS), TRANSPARENT)
+    d = ImageDraw.Draw(canvas)
+    cx = (w / 2.0) * SS
+    cy = y_center * SS
+    s = (max_h / 16.0) * SS
+    r_out, r_in = 7.4 * s, 5.4 * s
+    d.ellipse((cx - r_out, cy - r_out, cx + r_out, cy + r_out), fill=LOW_RED if error else WHITE)
+    mask_erase(canvas, lambda cd: (
+        cd.ellipse((cx - r_in, cy - r_in, cx + r_in, cy + r_in), fill=255),
+        cd.polygon([(cx, cy), (cx + 9 * s, cy - 2 * s), (cx + 5 * s, cy - 9 * s)], fill=255),
+        cd.polygon([(cx, cy), (cx - 9 * s, cy + 2 * s), (cx - 5 * s, cy + 9 * s)], fill=255),
+    ))
+    c_fill = LOW_RED if error else WHITE
+    d.polygon([(cx + 3.4 * s, cy - 5.5 * s), (cx + 0.6 * s, cy - 8.0 * s), (cx + 2.1 * s, cy - 3.3 * s)], fill=c_fill)
+    d.polygon([(cx - 3.4 * s, cy + 5.5 * s), (cx - 0.6 * s, cy + 8.0 * s), (cx - 2.1 * s, cy + 3.3 * s)], fill=c_fill)
+    return canvas.resize((w, h), Image.BOX)
+
+
+# ---------------------------------------------------------------------------
+# Dispatcher for SystemUI, Keyguard, and framework-res
+# ---------------------------------------------------------------------------
+
+def classify_systemui(path):
     dirname = os.path.basename(os.path.dirname(path))
     fname = os.path.basename(path)
     rtl = "ldrtl" in dirname
 
-    # Never touch SystemUI battery icons (they are our single source of truth!)
-    if "battery" in fname or "batt" in fname:
-        return None
-
     with Image.open(path) as orig:
         w, h = orig.size
 
-    # 1. Dual-SIM combined signal + network icons (supports G/E/3G/H/H+)
+    # 1. SystemUI Battery & Charging Plug (WP 8.1)
+    m = re.fullmatch(r"stat_sys_battery_(\d+)\.png", fname)
+    if m:
+        return make_wp81_battery(w, h, int(m.group(1)), charging=False)
+    m = re.fullmatch(r"stat_sys_battery_charge_anim(\d+)\.png", fname)
+    if m:
+        return make_wp81_battery(w, h, int(m.group(1)), charging=True)
+    if fname == "n_status_batterycharging_done.png":
+        return make_wp81_battery(w, h, 100, charging=True)
+
+    # 2. Dual-SIM 5-bar signal + network label
     m = re.fullmatch(r"stat_sys_(r_)?signal_([0-4])(?:_fully)?_sim([12])_(3g|g|e|h|hplus|h_plus)\.png", fname)
     if m:
         roaming = bool(m.group(1))
         level = int(m.group(2))
         sim_idx = int(m.group(3))
-        net_raw = m.group(4)
-        net = "H+" if net_raw in ("hplus", "h_plus") else net_raw
-        return make_dual_sim_signal(w, h, level, sim_idx, net, ref, roaming=roaming)
+        net = "H+" if m.group(4) in ("hplus", "h_plus") else m.group(4)
+        return make_dual_sim_signal(w, h, level, sim_idx, net, roaming=roaming)
 
-    # 2. Plain signal bars
+    # 3. Plain 5-bar signal
     m = re.fullmatch(r"(?:stat_sys|ic_sysbar)_signal_([0-4])(?:_fully)?\.png", fname)
     if m:
-        return make_plain_signal(w, h, int(m.group(1)), ref, rtl=rtl)
+        return make_plain_signal(w, h, int(m.group(1)), rtl=rtl)
 
-    # 3. Network-labeled single-slot signal bars
+    # 4. Network-labeled single-slot 5-bar signal
     m = re.fullmatch(r"stat_sys_signal_([0-4])_(1x_only|3g_default|1x|3g|g|e|h|hplus)(?:_fully)?(_roam)?\.png", fname)
     if m:
         level = int(m.group(1))
         net_raw = m.group(2)
         roaming = bool(m.group(3))
-        if "1x" in net_raw:
-            net = "1X"
-        elif "3g" in net_raw:
-            net = "3G"
-        elif net_raw == "hplus":
-            net = "H+"
-        else:
-            net = net_raw.upper()
-        return make_net_signal(w, h, level, net, ref, roaming=roaming)
+        net = "1X" if "1x" in net_raw else ("3G" if "3g" in net_raw else ("H+" if net_raw == "hplus" else net_raw.upper()))
+        return make_net_signal(w, h, level, net, roaming=roaming)
 
-    # 4. Null / No-SIM / Offline signal icons
+    # 5. Null / No-SIM / Offline 5-bar signal with '×'
     if fname in (
         "stat_sys_signal_null.png",
         "ic_sysbar_signal_null.png",
@@ -570,78 +859,90 @@ def classify_systemui(path, ref):
         "status_nosim.png",
         "status_sim_offline.png",
     ):
-        return make_null_signal(w, h, ref, sim_idx=None, rtl=rtl)
-
+        return make_null_signal(w, h, sim_idx=None, rtl=rtl)
     m = re.fullmatch(r"(?:stat_sys_signal_null_sim|stat_sys_no_sim)([12])(?:_new)?\.png", fname)
     if m:
-        return make_null_signal(w, h, ref, sim_idx=int(m.group(1)), rtl=rtl)
+        return make_null_signal(w, h, sim_idx=int(m.group(1)), rtl=rtl)
 
-    # 5. Standalone SIM 1 / SIM 2 status badges
+    # 6. Standalone SIM 1/2 badges
     m = re.fullmatch(r"status_sim(one|two)(_accent)?\.png", fname)
     if m:
-        sim_idx = 1 if m.group(1) == "one" else 2
-        return make_sim_badge(w, h, sim_idx, ref, accent=bool(m.group(2)))
+        return make_sim_badge(w, h, 1 if m.group(1) == "one" else 2, accent=bool(m.group(2)))
 
-    # 6. Wi-Fi signal icons
+    # 7. Standalone Data glyphs (G / E / 3G / H / 4G / LTE / 1X / R)
+    m = re.fullmatch(r"stat_sys_data_(?:fully_)?connected_(g|e|3g|h|4g|1x|lte|roam)\.png", fname)
+    if m:
+        lbl = "R" if m.group(1) == "roam" else m.group(1).upper()
+        return make_standalone_data(w, h, lbl, rtl=rtl)
+
+    # 8. Concentric 4-arc WP 8.1 Wi-Fi fan
     m = re.fullmatch(r"(?:stat_sys|ic_sysbar)_wifi_signal_([0-4])(?:_fully)?\.png", fname)
     if m:
-        return make_wifi_icon(w, h, int(m.group(1)), ref)
-
+        return make_wifi_icon(w, h, int(m.group(1)))
     if fname in ("stat_sys_wifi_signal_null.png", "ic_sysbar_wifi_signal_null.png"):
-        return make_wifi_icon(w, h, 0, ref, is_null=True)
-
+        return make_wifi_icon(w, h, 0, is_null=True)
     if fname == "stat_sys_wifi_signal_no_network.png":
-        return make_wifi_icon(w, h, 0, ref, is_no_network=True)
-
+        return make_wifi_icon(w, h, 0, is_no_network=True)
     if fname == "stat_sys_wifi_signal_sign_in.png":
-        return make_wifi_icon(w, h, 0, ref, badge="?")
+        return make_wifi_icon(w, h, 0, badge="?")
+
+    # 9. Secondary flat white WP 8.1 status icons (uniform OPTICAL_H & Y_BOTTOM)
+    if fname == "stat_sys_data_bluetooth.png":
+        return make_bluetooth(w, h, connected=False)
+    if fname == "stat_sys_data_bluetooth_connected.png":
+        return make_bluetooth(w, h, connected=True)
+    if fname == "stat_sys_signal_flightmode.png":
+        return make_airplane(w, h)
+    if fname == "stat_sys_ringer_vibrate.png":
+        return make_vibrate(w, h)
+    if fname == "stat_sys_ringer_silent.png":
+        return make_silent(w, h)
+    if fname == "stat_sys_alarm.png":
+        return make_alarm(w, h)
+    if fname == "stat_sys_gps_acquiring.png":
+        return make_gps(w, h)
+    if fname == "stat_sys_headset.png":
+        return make_headset(w, h)
+    if fname == "stat_sys_sync.png":
+        return make_sync(w, h, error=False)
+    if fname == "stat_sys_sync_error.png":
+        return make_sync(w, h, error=True)
 
     return None
 
 
 def sync_keyguard_battery():
-    """Copy SystemUI's WP 8.1 battery & charging icons directly into Keyguard Lockscreen."""
     updated = []
     if not os.path.isdir(KEYGUARD_HDPI):
         return updated
-
     sys_levels = [0, 15, 28, 43, 57, 71, 85, 100]
-    src_dir = os.path.join(SYSTEMUI_RES, "drawable-hdpi-v4")
     for idx, lvl in enumerate(sys_levels):
-        src = os.path.join(src_dir, f"stat_sys_battery_{lvl}.png")
-        dst = os.path.join(KEYGUARD_HDPI, f"status_battery_{idx}.png")
-        if os.path.isfile(src) and os.path.isfile(dst):
-            shutil.copy2(src, dst)
-            updated.append(os.path.relpath(dst, ROOT))
-
-        src_c = os.path.join(src_dir, f"stat_sys_battery_charge_anim{lvl}.png")
-        dst_c = os.path.join(KEYGUARD_HDPI, f"status_batterycharging_{idx}.png")
-        if os.path.isfile(src_c) and os.path.isfile(dst_c):
-            shutil.copy2(src_c, dst_c)
-            updated.append(os.path.relpath(dst_c, ROOT))
-
-    src_done = os.path.join(src_dir, "stat_sys_battery_charge_anim100.png")
+        for s_pat, d_pat in (
+            (f"stat_sys_battery_{lvl}.png", f"status_battery_{idx}.png"),
+            (f"stat_sys_battery_charge_anim{lvl}.png", f"status_batterycharging_{idx}.png"),
+        ):
+            src = os.path.join(SYSTEMUI_HDPI, s_pat)
+            dst = os.path.join(KEYGUARD_HDPI, d_pat)
+            if os.path.isfile(src) and os.path.isfile(dst):
+                shutil.copy2(src, dst)
+                updated.append(os.path.relpath(dst, ROOT))
+    src_done = os.path.join(SYSTEMUI_HDPI, "stat_sys_battery_charge_anim100.png")
     dst_done = os.path.join(KEYGUARD_HDPI, "status_batterycharging_done.png")
     if os.path.isfile(src_done) and os.path.isfile(dst_done):
         shutil.copy2(src_done, dst_done)
         updated.append(os.path.relpath(dst_done, ROOT))
-
     return updated
 
 
-def sync_framework_res(ref):
-    """Update framework-res battery, CDMA/EVDO/WiMAX signal, and Wi-Fi icons preserving exact WxH."""
+def sync_framework_res():
     updated = []
     fw_pngs = sorted(glob.glob(os.path.join(FRAMEWORK_RES, "drawable-*", "*.png")))
     charge_frame_map = {1: 15, 2: 35, 3: 55, 4: 75, 5: 95}
-
     for p in fw_pngs:
         fname = os.path.basename(p)
         with Image.open(p) as orig:
             w, h = orig.size
-
         out_img = None
-
         m = re.fullmatch(r"stat_sys_battery_(\d+)\.png", fname)
         if m:
             out_img = make_fw_vertical_battery(w, h, int(m.group(1)), charging=False)
@@ -651,282 +952,229 @@ def sync_framework_res(ref):
             m = re.fullmatch(r"stat_sys_battery_charge_anim(\d+)\.png", fname)
             if m:
                 val = int(m.group(1))
-                lvl = charge_frame_map.get(val, val)
-                out_img = make_fw_vertical_battery(w, h, lvl, charging=True)
-
+                out_img = make_fw_vertical_battery(w, h, charge_frame_map.get(val, val), charging=True)
         if out_img is None:
             m = re.fullmatch(r"stat_sys_(r_|ra_)?signal_([0-4])_cdma\.png", fname)
             if m:
-                kind = m.group(1)
-                lvl = int(m.group(2))
-                if kind == "ra_":
-                    out_img = make_cdma_roam_signal(w, h, lvl, ref, tag="A")
-                elif kind == "r_":
-                    out_img = make_cdma_roam_signal(w, h, lvl, ref, tag="R")
-                else:
-                    out_img = make_plain_signal(w, h, lvl, ref)
-
+                kind, lvl = m.group(1), int(m.group(2))
+                out_img = make_cdma_roam_signal(w, h, lvl, tag="A" if kind == "ra_" else "R") if kind else make_plain_signal(w, h, lvl)
         if out_img is None:
             m = re.fullmatch(r"stat_sys_signal_evdo_([0-4])\.png", fname)
             if m:
-                out_img = make_plain_signal(w, h, int(m.group(1)), ref)
-
+                out_img = make_plain_signal(w, h, int(m.group(1)))
         if out_img is None:
-            if fname == "stat_sys_data_wimax_signal_3_fully.png":
-                out_img = make_wifi_icon(w, h, 4, ref)
+            if fname in ("stat_sys_data_wimax_signal_3_fully.png", "stat_sys_tether_wifi.png"):
+                out_img = make_wifi_icon(w, h, 4)
             elif fname == "stat_sys_data_wimax_signal_disconnected.png":
-                out_img = make_wifi_icon(w, h, 0, ref, is_null=True)
+                out_img = make_wifi_icon(w, h, 0, is_null=True)
             elif fname == "stat_notify_wifi_in_range.png":
-                out_img = make_wifi_icon(w, h, 0, ref, badge="?")
-            elif fname == "stat_sys_tether_wifi.png":
-                out_img = make_wifi_icon(w, h, 4, ref)
-
+                out_img = make_wifi_icon(w, h, 0, badge="?")
         if out_img is not None:
-            assert out_img.size == (w, h), f"Size mismatch for {p}: {out_img.size} != {(w, h)}"
+            allow_wider = any(k in fname for k in ("signal_", "no_sim", "nosim"))
+            if allow_wider:
+                assert out_img.size[1] == h and out_img.size[0] >= w, f"Unexpected resize {p}: {out_img.size} vs {(w, h)}"
+            else:
+                assert out_img.size == (w, h), f"Size mismatch {p}: {out_img.size} != {(w, h)}"
             out_img.save(p, format="PNG", optimize=True)
             updated.append(os.path.relpath(p, ROOT))
-
     return updated
 
 
-def build_preview(preview_map, ref):
+def load_hdpi(fname):
+    with Image.open(os.path.join(SYSTEMUI_HDPI, fname)) as im:
+        return im.convert("RGBA").copy()
+
+
+def build_preview():
     """
     Export assets/preview_status_icons.png:
-    - Top Hero Section: [Wi-Fi] [Dual-SIM Signal] [Battery] side-by-side horizontally
-      with both clean view and shared center_y / top / bottom guide-line overlay.
-    - Lower Section: 4x zoomed contact sheet of representative status icons.
+    1) Full realistic WP 8.1 status bar mockup on #000000 (both 1x and 3x zoomed)
+    2) 6x zoomed guide-line alignment strip proving shared Y_TOP / CENTER_Y / Y_BOTTOM
+    3) Individual status icon contact sheet (4x zoom)
     """
-    with Image.open(BATTERY_REF_PATH) as bim:
-        batt_100 = bim.convert("RGBA").copy()
-    chg_path = os.path.join(SYSTEMUI_RES, "drawable-hdpi-v4", "stat_sys_battery_charge_anim100.png")
-    with Image.open(chg_path) as cim:
-        batt_chg = cim.convert("RGBA").copy()
-
-    hero_scale = 6
-    hero_rows = [
-        (
-            "Clean: [Wi-Fi] [Dual-SIM H] [Battery] (6x)",
-            False,
-            [
-                preview_map["drawable-hdpi-v4/stat_sys_wifi_signal_4.png"],
-                preview_map["drawable-hdpi-v4/stat_sys_signal_4_sim1_h.png"],
-                batt_100,
-            ],
-        ),
-        (
-            "Guides: [Wi-Fi] [Dual-SIM 3G] [No SIM1] [Battery] — top/center/bottom aligned",
-            True,
-            [
-                preview_map["drawable-hdpi-v4/stat_sys_wifi_signal_4.png"],
-                preview_map["drawable-hdpi-v4/stat_sys_signal_3_sim1_3g.png"],
-                preview_map["drawable-hdpi-v4/stat_sys_no_sim1_new.png"],
-                batt_100,
-            ],
-        ),
-        (
-            "Guides: [Wi-Fi Null] [Dual-SIM G] [Battery Charging] (6x)",
-            True,
-            [
-                preview_map["drawable-hdpi-v4/stat_sys_wifi_signal_null.png"],
-                preview_map["drawable-hdpi-v4/stat_sys_signal_2_sim2_g.png"],
-                batt_chg,
-            ],
-        ),
-    ]
-
-    wanted = [
-        "drawable-hdpi-v4/stat_sys_signal_0.png",
-        "drawable-hdpi-v4/stat_sys_signal_1.png",
-        "drawable-hdpi-v4/stat_sys_signal_2.png",
-        "drawable-hdpi-v4/stat_sys_signal_3.png",
-        "drawable-hdpi-v4/stat_sys_signal_4.png",
-        "drawable-hdpi-v4/stat_sys_signal_null.png",
-        "drawable-hdpi-v4/stat_sys_no_sim1_new.png",
-        "drawable-hdpi-v4/stat_sys_no_sim2_new.png",
-        "drawable-hdpi-v4/stat_sys_signal_null_sim1.png",
-        "drawable-hdpi-v4/stat_sys_signal_null_sim2.png",
-        "drawable-hdpi-v4/stat_sys_no_sim.png",
-        "drawable-hdpi-v4/stat_sys_nosim.png",
-        "drawable-hdpi-v4/status_nosim.png",
-        "drawable-hdpi-v4/status_sim_offline.png",
-        "drawable-hdpi-v4/status_simone.png",
-        "drawable-hdpi-v4/status_simtwo.png",
-        "drawable-hdpi-v4/stat_sys_signal_0_sim1_3g.png",
-        "drawable-hdpi-v4/stat_sys_signal_3_sim1_3g.png",
-        "drawable-hdpi-v4/stat_sys_signal_4_sim1_h.png",
-        "drawable-hdpi-v4/stat_sys_signal_2_sim2_g.png",
-        "drawable-hdpi-v4/stat_sys_r_signal_3_sim1_3g.png",
-        "drawable-hdpi-v4/stat_sys_r_signal_4_sim2_h.png",
-        "drawable-hdpi-v4/stat_sys_signal_3_3g_default.png",
-        "drawable-hdpi-v4/stat_sys_signal_4_1x_only.png",
-        "drawable-hdpi-v4/stat_sys_signal_3_g.png",
-        "drawable-hdpi-v4/stat_sys_signal_3_3g.png",
-        "drawable-hdpi-v4/stat_sys_signal_2_1x.png",
-        "drawable-hdpi-v4/stat_sys_signal_4_3g_default_roam.png",
-        "drawable-hdpi-v4/stat_sys_wifi_signal_0.png",
-        "drawable-hdpi-v4/stat_sys_wifi_signal_1.png",
-        "drawable-hdpi-v4/stat_sys_wifi_signal_2.png",
-        "drawable-hdpi-v4/stat_sys_wifi_signal_3.png",
-        "drawable-hdpi-v4/stat_sys_wifi_signal_4.png",
-        "drawable-hdpi-v4/stat_sys_wifi_signal_4_fully.png",
-        "drawable-hdpi-v4/stat_sys_wifi_signal_no_network.png",
-        "drawable-hdpi-v4/stat_sys_wifi_signal_null.png",
-        "drawable-ldrtl-hdpi-v4/stat_sys_signal_3.png",
-        "drawable-ldrtl-hdpi-v4/stat_sys_signal_null.png",
-        "drawable-sw720dp-hdpi-v13/ic_sysbar_signal_3.png",
-        "drawable-sw720dp-hdpi-v13/ic_sysbar_wifi_signal_4.png",
-    ]
-    preview_items = [
-        (os.path.basename(k) if "ldrtl" not in k else "ldrtl/" + os.path.basename(k), preview_map[k])
-        for k in wanted
-        if k in preview_map
-    ]
-
-    scale = 4
-    cols = 4
-    cell_w = 340
-    cell_h = 180
-    sheet_w = cols * cell_w
-    hero_top = 56
-    hero_row_h = 240
-    grid_top = hero_top + len(hero_rows) * hero_row_h + 24
-    rows = (len(preview_items) + cols - 1) // cols
-    sheet_h = grid_top + rows * cell_h + 24
-
-    sheet = Image.new("RGB", (sheet_w, sheet_h), (0, 0, 0))
-    d = ImageDraw.Draw(sheet)
-
     f_title = load_font(FONT_SEMI, 22)
     f_sub = load_font(FONT_SEMI, 15)
     f_label = load_font(FONT_REG, 13)
+    f_clock = load_font(FONT_REG, 20)
 
-    d.text(
-        (20, 14),
-        f"WP 8.1 Status Icons — Aligned to Pin ref {ref['canvas_w']}x{ref['canvas_h']} "
-        f"bbox={ref['bbox']} center_y={ref['center_y']:.1f}",
-        font=f_title,
-        fill=(255, 255, 255),
-    )
+    sheet_w = 1360
+    sheet_h = 1120
+    sheet = Image.new("RGB", (sheet_w, sheet_h), (12, 12, 12))
+    d = ImageDraw.Draw(sheet)
 
-    for ridx, (caption, draw_guides, imgs) in enumerate(hero_rows):
-        ry = hero_top + ridx * hero_row_h
-        d.rectangle((16, ry, sheet_w - 16, ry + hero_row_h - 14), outline=(45, 50, 62), fill=(0, 0, 0))
-        d.text((28, ry + 10), caption, font=f_sub, fill=(195, 210, 230))
+    d.text((24, 16), "WP 8.1 Status Bar Icons — Unified OPTICAL_H (16px/26px, 22px/36px) & Shared Y_BOTTOM", font=f_title, fill=(255, 255, 255))
 
-        # Place icons horizontally adjacent on shared pixel row y=0 baseline (since all share center_y=13.0)
-        base_y = ry + 36
-        max_ih = max(im.size[1] for im in imgs)
-        gap_px = 36
-        x_cur = 36
-        for im in imgs:
-            iw, ih = im.size
-            up = im.resize((iw * hero_scale, ih * hero_scale), Image.NEAREST)
-            iy = base_y + (max_ih - ih) // 2 * 0  # shared top=0 -> exact center_y=13.0
-            if draw_guides:
-                d.rectangle((x_cur - 1, iy - 1, x_cur + iw * hero_scale, iy + ih * hero_scale), outline=(55, 62, 76))
-            sheet.paste(up, (x_cur, iy), up)
-            bb = im.convert("RGBA").getbbox()
-            cy = (bb[1] + bb[3]) / 2.0 if bb else -1
-            d.text((x_cur, base_y + max_ih * hero_scale + 10), f"{iw}x{ih} cy={cy:.1f}", font=f_label, fill=(175, 190, 210))
-            x_cur += iw * hero_scale + gap_px
+    # 1) Full realistic WP 8.1 Status Bar Mockup (480px wide -> rendered at 2.5x = 1200px)
+    bar_w, bar_h = 480, 34
+    bar = Image.new("RGBA", (bar_w, bar_h), (0, 0, 0, 255))
+    bd = ImageDraw.Draw(bar)
 
-        if draw_guides:
-            line_x0 = 24
-            line_x1 = max(x_cur, 700)
-            y_top_g = base_y + round(ref["top"] * hero_scale)
-            y_cy_g = base_y + round(ref["center_y"] * hero_scale)
-            y_bot_g = base_y + round(ref["bottom"] * hero_scale) - 1
-            # Subtle dashed guides for top/bottom and bright cyan center_y guide
-            for x in range(line_x0, line_x1, 12):
-                d.line((x, y_top_g, min(x + 6, line_x1), y_top_g), fill=(110, 195, 110), width=1)
-                d.line((x, y_bot_g, min(x + 6, line_x1), y_bot_g), fill=(110, 195, 110), width=1)
-            d.line((line_x0, y_cy_g, line_x1, y_cy_g), fill=(27, 161, 226), width=1)
-            d.text((line_x1 + 8, y_top_g - 7), f"top={ref['top']}", font=f_label, fill=(110, 195, 110))
-            d.text((line_x1 + 8, y_cy_g - 7), f"center_y={ref['center_y']:.1f}", font=f_label, fill=(27, 161, 226))
-            d.text((line_x1 + 8, y_bot_g - 7), f"bottom={ref['bottom']}", font=f_label, fill=(110, 195, 110))
+    def paste_centered(img, x, target_cy=17):
+        w, h = img.size
+        if h > 27:
+            # Scale 36x36 icons down to 26px display band (like SystemUI status_bar_icon_size)
+            nw = round(w * 26 / h)
+            im2 = img.resize((nw, 26), Image.Resampling.LANCZOS)
+        else:
+            im2 = img
+        bar.alpha_composite(im2, (x, int(round(target_cy - im2.height / 2))))
+        return x + im2.width
 
-    d.text((20, grid_top - 22), "Individual Status Icons (4x Zoom on #000000)", font=f_sub, fill=(195, 210, 230))
-    for i, (label, im) in enumerate(preview_items):
+    # LEFT cluster: [SIM1 5-bar H] [SIM2 5-bar 3G] [Wi-Fi 4-arc]
+    cx = 8
+    cx = paste_centered(load_hdpi("stat_sys_signal_4_sim1_h.png"), cx) + 5
+    cx = paste_centered(load_hdpi("stat_sys_signal_3_sim2_3g.png"), cx) + 7
+    cx = paste_centered(load_hdpi("stat_sys_wifi_signal_4.png"), cx) + 5
+
+    # RIGHT cluster: [BT] [Vibrate] [Alarm] [GPS] [Battery 85%] [85%] [12:30]
+    rx = bar_w - 8
+    clock_str = "12:30"
+    cb = bd.textbbox((0, 0), clock_str, font=f_clock)
+    cw = cb[2] - cb[0]
+    rx -= cw
+    bd.text((rx - cb[0], 17 - (cb[3] - cb[1]) / 2 - cb[1]), clock_str, font=f_clock, fill=WHITE)
+    rx -= 8
+
+    pct_str = "85%"
+    f_pct = load_font(FONT_REG, 17)
+    pb = bd.textbbox((0, 0), pct_str, font=f_pct)
+    rx -= (pb[2] - pb[0])
+    bd.text((rx - pb[0], 17 - (pb[3] - pb[1]) / 2 - pb[1]), pct_str, font=f_pct, fill=WHITE)
+    rx -= 6
+
+    for fn in [
+        "stat_sys_battery_85.png",
+        "stat_sys_gps_acquiring.png",
+        "stat_sys_alarm.png",
+        "stat_sys_ringer_vibrate.png",
+        "stat_sys_data_bluetooth_connected.png",
+    ]:
+        im = load_hdpi(fn)
+        if im.height > 27:
+            im = im.resize((round(im.width * 26 / im.height), 26), Image.Resampling.LANCZOS)
+        rx -= im.width
+        bar.alpha_composite(im, (rx, int(round(17 - im.height / 2))))
+        rx -= 6
+
+    # Paste 1x & 2.6x mockup
+    d.text((24, 62), "Full WP 8.1 Status Bar Mockup (Left: SIM1/SIM2/Data/Wi-Fi  |  Right: BT/Vibrate/Alarm/GPS/Battery/%/Clock)", font=f_sub, fill=(195, 210, 230))
+    bar_up = bar.resize((1200, round(bar_h * 1200 / bar_w)), Image.NEAREST)
+    d.rectangle((22, 86, 1226, 86 + bar_up.height + 4), outline=(70, 70, 70))
+    sheet.paste(bar_up, (24, 88), bar_up)
+
+    # 2) Zoomed 4x Alignment Guide Strip (fits every hero icon cleanly inside sheet_w)
+    d.text((24, 200), "4x Alignment Audit — Shared Y_TOP (green), CENTER_Y (cyan), Y_BOTTOM (green)", font=f_sub, fill=(195, 210, 230))
+    guide_names = [
+        ("Wi-Fi 4", "stat_sys_wifi_signal_4.png"),
+        ("5-Bar", "stat_sys_signal_4.png"),
+        ("No SIM1", "stat_sys_no_sim1_new.png"),
+        ("No SIM2", "stat_sys_no_sim2_new.png"),
+        ("SIM1 H", "stat_sys_signal_4_sim1_h.png"),
+        ("Batt 85%", "stat_sys_battery_85.png"),
+        ("Plug 0%", "stat_sys_battery_charge_anim0.png"),
+        ("Plug 71%", "stat_sys_battery_charge_anim71.png"),
+        ("Plug 100%", "stat_sys_battery_charge_anim100.png"),
+        ("BT", "stat_sys_data_bluetooth.png"),
+        ("Plane", "stat_sys_signal_flightmode.png"),
+        ("Vibrate", "stat_sys_ringer_vibrate.png"),
+        ("Silent", "stat_sys_ringer_silent.png"),
+    ]
+    base_y = 236
+    scale = 3
+    x_cur = 28
+    for lbl, fn in guide_names:
+        im = load_hdpi(fn)
+        up = im.resize((im.width * scale, im.height * scale), Image.NEAREST)
+        sheet.paste(up, (x_cur, base_y), up)
+        d.text((x_cur, base_y + 27 * scale + 8), lbl, font=f_label, fill=(190, 200, 215))
+        x_cur += up.width + 12
+
+    for gx in range(20, x_cur, 10):
+        d.line((gx, base_y + 5 * scale, min(gx + 5, x_cur), base_y + 5 * scale), fill=(80, 210, 110), width=1)
+        d.line((gx, base_y + 21 * scale - 1, min(gx + 5, x_cur), base_y + 21 * scale - 1), fill=(80, 210, 110), width=1)
+    d.line((20, base_y + 13 * scale, x_cur, base_y + 13 * scale), fill=(0, 180, 255), width=1)
+
+    # 3) Contact Sheet (4x Zoom)
+    grid_items = [
+        "stat_sys_signal_0.png", "stat_sys_signal_1.png", "stat_sys_signal_2.png", "stat_sys_signal_3.png", "stat_sys_signal_4.png",
+        "stat_sys_no_sim1_new.png", "stat_sys_no_sim2_new.png", "stat_sys_signal_null.png", "stat_sys_signal_4_sim1_3g.png", "stat_sys_signal_4_sim2_g.png",
+        "stat_sys_wifi_signal_0.png", "stat_sys_wifi_signal_1.png", "stat_sys_wifi_signal_2.png", "stat_sys_wifi_signal_3.png", "stat_sys_wifi_signal_4.png",
+        "stat_sys_battery_0.png", "stat_sys_battery_15.png", "stat_sys_battery_57.png", "stat_sys_battery_100.png", "stat_sys_battery_charge_anim0.png",
+        "stat_sys_battery_charge_anim57.png", "stat_sys_battery_charge_anim100.png", "stat_sys_data_bluetooth.png", "stat_sys_data_bluetooth_connected.png", "stat_sys_signal_flightmode.png",
+        "stat_sys_ringer_vibrate.png", "stat_sys_ringer_silent.png", "stat_sys_alarm.png", "stat_sys_gps_acquiring.png", "stat_sys_wifi_signal_null.png",
+    ]
+    cols = 5
+    cell_w, cell_h = 264, 110
+    grid_y = 430
+    d.text((24, grid_y - 28), "Individual Status Icons (3x Zoom on #000000)", font=f_sub, fill=(195, 210, 230))
+    for i, fn in enumerate(grid_items):
         r, c = divmod(i, cols)
-        x0 = c * cell_w + 20
-        y0 = grid_top + r * cell_h + 10
-        w, h = im.size
-        up = im.resize((w * scale, h * scale), Image.NEAREST)
-        d.rectangle((x0 - 1, y0 - 1, x0 + w * scale, y0 + h * scale), outline=(45, 50, 60), fill=(0, 0, 0))
-        sheet.paste(up, (x0, y0), up)
-        bb = im.convert("RGBA").getbbox()
-        cy = (bb[1] + bb[3]) / 2.0 if bb else -1
-        d.text((x0, y0 + h * scale + 8), f"{label} ({w}x{h}) cy={cy:.1f}", font=f_label, fill=(190, 200, 215))
+        x0 = 24 + c * cell_w
+        y0 = grid_y + r * cell_h
+        d.rectangle((x0, y0, x0 + cell_w - 10, y0 + cell_h - 10), fill=(0, 0, 0), outline=(42, 42, 42))
+        im = load_hdpi(fn)
+        sc = 3 if im.height <= 27 else 2
+        up = im.resize((im.width * sc, im.height * sc), Image.NEAREST)
+        sheet.paste(up, (x0 + 12, y0 + (cell_h - 28 - up.height) // 2 + 2), up)
+        bb = im.getbbox()
+        bh = (bb[3] - bb[1]) if bb else 0
+        d.text((x0 + 8, y0 + cell_h - 28), f"{fn.replace('stat_sys_', '').replace('.png', '')} h={bh}", font=f_label, fill=(175, 185, 200))
 
     os.makedirs(os.path.dirname(PREVIEW_PATH), exist_ok=True)
     sheet.save(PREVIEW_PATH)
 
 
 def main():
-    ref = measure_battery_reference()
-    print(
-        f"=== BATTERY REFERENCE ===\n"
-        f"  {os.path.relpath(BATTERY_REF_PATH, ROOT)}: "
-        f"size=({ref['canvas_w']}, {ref['canvas_h']}), "
-        f"content_bbox={ref['bbox']}, content_h={ref['content_h']}, "
-        f"center_y={ref['center_y']:.2f}"
-    )
-
     all_sys_pngs = sorted(glob.glob(os.path.join(SYSTEMUI_RES, "drawable-*", "*.png")))
     updated = []
-    preview_map = {}
-
     for p in all_sys_pngs:
-        out_img = classify_systemui(p, ref)
+        out_img = classify_systemui(p)
         if out_img is None:
             continue
         with Image.open(p) as orig:
             orig_size = orig.size
-        assert out_img.size == orig_size, f"Size mismatch for {p}: {out_img.size} != {orig_size}"
+        fname = os.path.basename(p)
+        allow_wider = any(k in fname for k in ("signal_", "no_sim", "nosim", "status_sim"))
+        if allow_wider:
+            assert out_img.size[1] == orig_size[1] and out_img.size[0] >= orig_size[0], (
+                f"Unexpected resize {p}: {out_img.size} vs {orig_size}"
+            )
+        else:
+            assert out_img.size == orig_size, f"Size mismatch {p}: {out_img.size} != {orig_size}"
         out_img.save(p, format="PNG", optimize=True)
         updated.append(os.path.relpath(p, ROOT))
-        key = os.path.basename(os.path.dirname(p)) + "/" + os.path.basename(p)
-        preview_map[key] = out_img
 
-    kg_updated = sync_keyguard_battery()
-    fw_updated = sync_framework_res(ref)
-    updated.extend(kg_updated)
-    updated.extend(fw_updated)
+    updated.extend(sync_keyguard_battery())
+    updated.extend(sync_framework_res())
+    build_preview()
 
-    build_preview(preview_map, ref)
-
-    by_dir = {}
-    for rel in updated:
-        d = os.path.dirname(rel)
-        by_dir[d] = by_dir.get(d, 0) + 1
-    print("\n=== UPDATED STATUS ICONS BY DIRECTORY ===")
-    for d in sorted(by_dir):
-        print(f"  {d}: {by_dir[d]} PNGs")
     print(f"TOTAL UPDATED: {len(updated)} PNGs")
     print(f"PREVIEW SAVED: {os.path.relpath(PREVIEW_PATH, ROOT)}")
 
-    # Print exact alignment audit of hero icons
-    print("\n=== ALIGNMENT VERIFICATION (TARGET center_y = {:.2f}) ===".format(ref["center_y"]))
-    check_files = [
-        ("Battery 100%", BATTERY_REF_PATH),
-        ("Battery Charge 100%", os.path.join(SYSTEMUI_RES, "drawable-hdpi-v4", "stat_sys_battery_charge_anim100.png")),
-        ("Keyguard Batt 7", os.path.join(KEYGUARD_HDPI, "status_battery_7.png")),
-        ("Keyguard Charge 7", os.path.join(KEYGUARD_HDPI, "status_batterycharging_7.png")),
-        ("Wi-Fi 4", os.path.join(SYSTEMUI_RES, "drawable-hdpi-v4", "stat_sys_wifi_signal_4.png")),
-        ("Wi-Fi Null", os.path.join(SYSTEMUI_RES, "drawable-hdpi-v4", "stat_sys_wifi_signal_null.png")),
-        ("Plain Signal 4", os.path.join(SYSTEMUI_RES, "drawable-hdpi-v4", "stat_sys_signal_4.png")),
-        ("Dual-SIM 1 H 4", os.path.join(SYSTEMUI_RES, "drawable-hdpi-v4", "stat_sys_signal_4_sim1_h.png")),
-        ("Dual-SIM 1 3G 4", os.path.join(SYSTEMUI_RES, "drawable-hdpi-v4", "stat_sys_signal_4_sim1_3g.png")),
-        ("Dual-SIM 2 G 4", os.path.join(SYSTEMUI_RES, "drawable-hdpi-v4", "stat_sys_signal_4_sim2_g.png")),
-        ("No SIM1 New", os.path.join(SYSTEMUI_RES, "drawable-hdpi-v4", "stat_sys_no_sim1_new.png")),
-        ("No SIM2 New", os.path.join(SYSTEMUI_RES, "drawable-hdpi-v4", "stat_sys_no_sim2_new.png")),
-    ]
-    for label, fp in check_files:
-        with Image.open(fp) as im:
-            im = im.convert("RGBA")
-            bb = im.getbbox()
-            cy = (bb[1] + bb[3]) / 2.0 if bb else -1
-            print(f"  {label:22s}: size={im.size}, bbox={bb}, h={bb[3]-bb[1]}, center_y={cy:.2f}")
+    # Print exact alignment audit
+    print("\n=== ALIGNMENT AUDIT ===")
+    print(f"  FONT SOURCE: {'segmdl2.ttf' if HAS_SEGMDL2 else '8x supersampled WP 8.1 vectors'}")
+    for fn in [
+        "stat_sys_battery_100.png",
+        "stat_sys_battery_charge_anim0.png",
+        "stat_sys_battery_charge_anim71.png",
+        "stat_sys_battery_charge_anim100.png",
+        "stat_sys_wifi_signal_4.png",
+        "stat_sys_signal_4.png",
+        "stat_sys_signal_4_sim1_h.png",
+        "stat_sys_no_sim1_new.png",
+        "stat_sys_data_bluetooth.png",
+        "stat_sys_signal_flightmode.png",
+        "stat_sys_ringer_vibrate.png",
+        "stat_sys_ringer_silent.png",
+        "stat_sys_alarm.png",
+        "stat_sys_gps_acquiring.png",
+        "stat_sys_headset.png",
+        "stat_sys_sync.png",
+    ]:
+        im = load_hdpi(fn)
+        bb = im.getbbox()
+        print(f"  {fn:36s} size={str(im.size):9s} bbox={str(bb):18s} h={bb[3]-bb[1]:2d} cy={(bb[1]+bb[3])/2:.1f}")
 
 
 if __name__ == "__main__":

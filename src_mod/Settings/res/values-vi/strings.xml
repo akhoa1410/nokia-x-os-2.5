@@ -225,7 +225,7 @@
     <string name="sd_card_settings_label">Thẻ SD</string>
     <string name="proxy_settings_label">Proxy settings</string>
     <string name="cancel">Hủy</string>
-    <string name="settings_label">Cài đặt</string>
+    <string name="settings_label">cài đặt</string>
     <string name="settings_label_launcher">Cài đặt</string>
     <string name="settings_shortcut">Phím tắt cài đặt</string>
     <string name="airplane_mode">Ch.độ m.bay</string>
@@ -1348,7 +1348,7 @@ Nếu điện thoại có nhiều người dùng, sử dụng phím tắt này t
     <string name="menu_stats_last_unplugged">Thời gian tháo lần cuối trong %1$s</string>
     <string name="menu_stats_total">Tổng số</string>
     <string name="menu_stats_refresh">Làm mới</string>
-    <string name="process_kernel_label">Nokia X2 OS 2.5 Update 2</string>
+    <string name="process_kernel_label">Nokia X2 OS 2.5 Final</string>
     <string name="process_mediaserver_label">Máy chủ media</string>
     <string name="voice_input_output_settings">Nhập liệu bằng giọng nói &amp; đầu ra bằng giọng nói</string>
     <string name="voice_input_output_settings_title">Cài đặt nhập liệu bằng giọng nói &amp; đầu ra bằng giọng nói</string>
@@ -2069,13 +2069,24 @@ Kiểm tra UPIN và thử lại."</string>
     <string name="wifi_wapi_certification_dont_exist">The network password you typed is not correct. Please try again.</string>
     <string name="wifi_wapi_user_cert">Ch.chỉ thuê bao</string>
     <string name="rom_maintainer_title">Phát triển / Bản dựng</string>
-    <string name="rom_maintainer_summary">akhoa1410 (Unofficial)</string>
+    <string name="rom_maintainer_summary">akhoa1410</string>
     <string name="rom_changelog_title">Nhật ký thay đổi (Changelog)</string>
-    <string name="rom_changelog_summary">Xem nâng cấp Nokia X2 OS 2.5 Update 2 &amp; thông tin bản dựng</string>
+    <string name="rom_changelog_summary">Ghi chú phát hành Nokia X2 OS 2.5 Final &amp; thông tin bản dựng</string>
     <string name="rom_changelog_cat_build">Thông tin bản dựng</string>
-    <string name="rom_changelog_build_title">Nokia X2 OS 2.5 Update 2 — RM-1013</string>
-    <string name="rom_changelog_build_summary">Phát triển: akhoa1410 (Unofficial) · Nền: Stock 2.1.0.11</string>
-    <string name="rom_changelog_cat_u2">2.5 Update 2</string>
+    <string name="rom_changelog_build_title">Nokia X2 OS 2.5 Final — RM-1013</string>
+    <string name="rom_changelog_build_summary">Phát triển: akhoa1410 · Nền: Stock 2.1.0.11 (Android 4.3 API 18)</string>
+    <string name="rom_changelog_cat_u4">2.5 Final</string>
+    <string name="rom_changelog_u4_summary">1. Sửa triệt để đồng hồ Glance Screen mất phút (bố cục dọc 104dp, chuẩn HH/h + mm).\n2. Đồng bộ định dạng ngày số dd/MM/yyyy trên cả Keyguard &amp; Glance Screen.\n3. Phóng to cân đối icon Pin Màn hình khóa (~+25%, fitCenter) và thêm icon Wi-Fi WP 8.1 kế bên.\n4. Nới rộng cân bằng 2 cột sóng SIM (vạch 3px / khe 3px, chung Y_BOTTOM=21, tách thoáng × và số 1/2).\n5. Hoàn thiện bộ 4 âm thanh WP 8.1 (Khóa, Mở khóa, Cắm sạc, Pin yếu) và bật âm thanh cắm sạc USB/AC trong PowerUI.\n6. Thanh chỉnh độ sáng mượt trong Action Center kèm dấu tích Tự động.\n7. Chốt nhận diện, Thông tin &amp; Nhật ký thay đổi lên Nokia X2 OS 2.5 Final.</string>
+    <string name="rom_changelog_cat_u3">Launcher &amp; Action Center</string>
+    <string name="rom_changelog_u3_launcher_title">Folder 2x2 ghép khít, Footer chân trang &amp; hiệu ứng WP 8.1</string>
+    <string name="rom_changelog_u3_launcher_summary">Bỏ hẳn khe 3px bên trong Folder Tile 2x2 để ghép khít liền khối, dời cụm 2 nút tròn viền trắng mảnh (→ App List và Đa nhiệm) vào chân trang cuộn không che Tile, thêm chuyển cảnh Turnstile/Zoom mượt API 18 và tinh chỉnh đường cong 140ms.</string>
+    <string name="rom_changelog_u3_applist_title">App List, thanh tìm kiếm phẳng &amp; công tắc tắt Fastlane</string>
+    <string name="rom_changelog_u3_applist_summary">Làm lại trang Danh sách ứng dụng nền đen tuyền #000000, thanh tìm kiếm phẳng 0dp kèm kính lúp mảnh sắc nét, ô chữ cái viền accent #1BA1E2 và hỗ trợ tắt tab Gần đây (nokia_disable_fastlane).</string>
+    <string name="rom_changelog_u3_actioncenter_title">Action Center chuẩn Windows Phone 8.1 (SystemUI)</string>
+    <string name="rom_changelog_u3_actioncenter_summary">Thiết kế lại bảng thông báo kéo xuống nền đen #000000 với 1 hàng 5 ô Quick Actions phẳng (Wi-Fi, Bluetooth, Dữ liệu, Vị trí, Im lặng; #1BA1E2 BẬT / #1F1F1F TẮT), thanh Cài đặt &amp; Xóa tất cả gọn gàng, thẻ thông báo tối phẳng; giữ nguyên icon thanh trạng thái sắc nét và % pin tức thì.</string>
+    <string name="rom_changelog_u3_settings_title">Cài đặt Metro WP 8.1 &amp; tùy chọn đồng hồ màn hình khóa</string>
+    <string name="rom_changelog_u3_settings_summary">Áp dụng giao diện đen tuyền Metro xuyên suốt Cài đặt và các mục con (chữ lớn thanh mảnh, bỏ đường kẻ phân cách, công tắc chữ nhật phẳng), bổ sung công tắc tắt Fastlane và tùy chọn kiểu đồng hồ màn hình khóa WP 8.1 kèm ngày đầy đủ.</string>
+    <string name="rom_changelog_cat_u2">Thanh trạng thái &amp; Folder</string>
     <string name="rom_changelog_u2_status_title">Giãn tự nhiên sóng 2 SIM, căn thẳng tâm &amp; đồng bộ Màn hình khóa</string>
     <string name="rom_changelog_u2_status_summary">Thiết kế lại toàn bộ icon sóng 2 SIM và no_sim thoáng tự nhiên chuẩn WP 8.1, căn thẳng tâm dọc và đường chân Wi-Fi / Sóng / Pin khớp tuyệt đối theo mốc Pin, đồng nhất layout_gravity thanh trạng thái và đồng bộ 100% icon Màn hình khóa (Keyguard) cùng framework-res.</string>
     <string name="rom_changelog_u2_batt_title">Công tắc hiển thị phần trăm pin tức thì</string>
@@ -2086,7 +2097,7 @@ Kiểm tra UPIN và thử lại."</string>
     <string name="rom_changelog_u2_home_btns_summary">Dời 2 nút tròn viền trắng mảnh chuẩn WP 8.1 (→ mở Danh sách ứng dụng và nút Đa nhiệm) xuống góc dưới cùng bên phải, thêm paddingBottom 76dp kèm clipToPadding=false để cuộn thoáng hoàn toàn hàng ứng dụng cuối cùng.</string>
     <string name="rom_changelog_u2_changelog_title">Trang Changelog cuộn toàn văn không cắt chữ</string>
     <string name="rom_changelog_u2_changelog_summary">Làm mới hoàn toàn trang Nhật ký thay đổi bằng ScrollView riêng với TextView đa dòng không giới hạn maxLines, hiển thị trọn vẹn 100% nội dung trên Android 4.3.</string>
-    <string name="rom_changelog_cat_u1">2.5 Update 1</string>
+    <string name="rom_changelog_cat_u1">Font chữ &amp; Biểu tượng</string>
     <string name="rom_changelog_fonts_title">Font WP 8.1 toàn hệ thống</string>
     <string name="rom_changelog_fonts_summary">Bộ font Static TrueType (Open Sans) đủ 100% dấu tiếng Việt ánh xạ NokiaPure, Roboto và DroidSans; giữ nguyên system_fonts.xml gốc ổn định libskia.so.</string>
     <string name="rom_changelog_icons_title">Icon 2 SIM, không SIM, Wi-Fi &amp; Pin WP 8.1</string>
@@ -2095,13 +2106,19 @@ Kiểm tra UPIN và thử lại."</string>
     <string name="rom_changelog_tiles_summary">Cố định lưới 4 cột chuẩn, kéo thả chồng tâm để tự tạo hoặc thêm vào nhóm ứng dụng lưu DB bền vững, lệch cạnh đổi chỗ mượt 140ms.</string>
     <string name="rom_changelog_home_btn_title">Nút Đa nhiệm gọn chỉ icon ở đáy Home</string>
     <string name="rom_changelog_home_btn_summary">Bỏ chữ "Đa nhiệm", chỉ giữ biểu tượng căn giữa sắc nét với vùng bấm thoải mái, không che Tile cuối.</string>
-    <string name="rom_changelog_cat_rc1">2.5 RC1</string>
+    <string name="rom_changelog_cat_rc1">Hệ thống &amp; Hiệu năng</string>
     <string name="rom_changelog_recents_title">Trình đa nhiệm vuốt mượt &amp; Xóa tất cả báo RAM</string>
     <string name="rom_changelog_recents_summary">Vuốt dọc nhạy đóng từng thẻ, hoạt ảnh 140–150ms, hiển thị RAM trống/tổng và nút Xóa tất cả kèm Toast báo dung lượng RAM đã giải phóng.</string>
     <string name="rom_changelog_perf_title">Tối ưu hiệu năng 1 GB RAM</string>
     <string name="rom_changelog_perf_summary">Tinh chỉnh WindowManager, hoạt ảnh framework-res 150–180ms và Dalvik VM mượt mà trên Snapdragon 200 (1 GB RAM).</string>
     <string name="rom_changelog_settings_title">Nhận diện mới &amp; Changelog độc lập</string>
-    <string name="rom_changelog_settings_summary">Cập nhật nhận diện Nokia X2 OS 2.5 Update 1, thông tin tác giả akhoa1410 và tách Nhật ký thay đổi thành mục độc lập ngay trong trang chính Cài đặt.</string>
+    <string name="rom_changelog_settings_summary">Cập nhật nhận diện Nokia X2 OS 2.5 Final, thông tin tác giả akhoa1410 và mục Nhật ký thay đổi độc lập trong Cài đặt.</string>
     <string name="show_battery_percent_title">Hiển thị phần trăm pin</string>
     <string name="show_battery_percent_summary">Hiển thị mức pin dạng số cạnh biểu tượng pin trên thanh trạng thái</string>
+    <string name="disable_fastlane_title">Tắt tab Gần đây (Fastlane)</string>
+    <string name="disable_fastlane_summary">Ẩn trang Gần đây khi vuốt trái từ màn hình chính; áp dụng khi quay lại Home</string>
+    <string name="lockscreen_clock_category_title">Đồng hồ màn hình khóa (WP 8.1)</string>
+    <string name="lockscreen_clock_style_title">Kiểu đồng hồ</string>
+    <string name="lockscreen_full_date_title">Hiện đầy đủ Thứ, Ngày/Tháng/Năm</string>
+    <string name="lockscreen_full_date_summary">Hiển thị đầy đủ Thứ và Ngày/Tháng/Năm bên dưới đồng hồ màn hình khóa</string>
 </resources>

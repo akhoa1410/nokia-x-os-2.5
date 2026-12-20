@@ -6267,7 +6267,15 @@
 
     .line 436
     .local v3, "mSimSignalCluster":Lcom/android/systemui/statusbar/MSimSignalClusterView;
-    invoke-virtual {v4, v3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+    new-instance v11, Landroid/widget/LinearLayout$LayoutParams;
+
+    const/4 v12, -0x2
+
+    const/4 v1, -0x1
+
+    invoke-direct {v11, v12, v1}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+
+    invoke-virtual {v4, v3, v11}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 437
     const/4 v1, 0x0

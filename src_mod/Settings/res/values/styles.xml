@@ -271,11 +271,12 @@
         <item name="android:actionBarStyle">@style/KeyguardWidgetActionBarStyle</item>
     </style>
     <style name="KeyguardWidgetActionBarStyle" parent="@android:style/Widget.Nokia.ActionBar">
-        <item name="android:background">@android:color/transparent</item>
+        <item name="android:background">#ff000000</item>
         <item name="android:titleTextStyle">@style/KeyguardWidgetActionBarTitleStyle</item>
     </style>
     <style name="KeyguardWidgetActionBarTitleStyle" parent="@android:style/TextAppearance.Nokia.Title">
         <item name="android:textColor">@color/actionbar_title_color</item>
+        <item name="android:fontFamily">sans-serif-light</item>
     </style>
     <style name="Widget.Toggle.Sim1" parent="@android:style/Widget">
         <item name="android:disabledAlpha">1.0</item>

@@ -14,6 +14,10 @@
 # instance fields
 .field private mDisplaySize:Landroid/graphics/Point;
 
+.field private mDownX:F
+
+.field private mFastlaneDisabled:Z
+
 .field private final mInEditMode:[Z
 
 .field private mIsStaticWallpaper:Z
@@ -270,6 +274,8 @@
 
     :goto_0
     iput-boolean v1, p0, Lcom/nokia/homescreen/HomescreenViewPager;->mIsStaticWallpaper:Z
+
+    invoke-virtual {p0}, Lcom/nokia/homescreen/HomescreenViewPager;->refreshFastlaneSetting()V
 
     .line 56
     return-void
@@ -567,6 +573,158 @@
     return-void
 .end method
 
+.method private isSwipeTowardFastlaneBlocked(Landroid/view/MotionEvent;)Z
+    .locals 3
+    .param p1, "ev"    # Landroid/view/MotionEvent;
+
+    .prologue
+    const/4 v0, 0x0
+
+    iget-boolean v1, p0, Lcom/nokia/homescreen/HomescreenViewPager;->mFastlaneDisabled:Z
+
+    if-nez v1, :cond_check
+
+    return v0
+
+    :cond_check
+    if-nez p1, :cond_ev_ok
+
+    return v0
+
+    :cond_ev_ok
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
+
+    move-result v1
+
+    and-int/lit16 v1, v1, 0xff
+
+    if-nez v1, :cond_not_down
+
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
+
+    move-result v1
+
+    iput v1, p0, Lcom/nokia/homescreen/HomescreenViewPager;->mDownX:F
+
+    return v0
+
+    :cond_not_down
+    const/4 v2, 0x2
+
+    if-ne v1, v2, :cond_done
+
+    invoke-virtual {p0}, Landroid/support/v4/view/ViewPager;->getCurrentItem()I
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    if-gt v1, v2, :cond_done
+
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
+
+    move-result v1
+
+    iget v2, p0, Lcom/nokia/homescreen/HomescreenViewPager;->mDownX:F
+
+    cmpl-float v1, v1, v2
+
+    if-lez v1, :cond_done
+
+    const/4 v0, 0x1
+
+    :cond_done
+    return v0
+.end method
+
+.method public isFastlaneDisabled()Z
+    .locals 1
+
+    .prologue
+    iget-boolean v0, p0, Lcom/nokia/homescreen/HomescreenViewPager;->mFastlaneDisabled:Z
+
+    return v0
+.end method
+
+.method public refreshFastlaneSetting()V
+    .locals 4
+
+    .prologue
+    const/4 v0, 0x0
+
+    :try_start_0
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_set
+
+    invoke-virtual {v1}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_set
+
+    const-string v2, "nokia_disable_fastlane"
+
+    const/4 v3, 0x0
+
+    invoke-static {v1, v2, v3}, Landroid/provider/Settings$System;->getInt(Landroid/content/ContentResolver;Ljava/lang/String;I)I
+
+    move-result v1
+    :try_end_0
+    .catch Ljava/lang/Throwable; {:try_start_0 .. :try_end_0} :catch_0
+
+    const/4 v2, 0x1
+
+    if-ne v1, v2, :cond_set
+
+    const/4 v0, 0x1
+
+    :cond_set
+    :goto_0
+    iput-boolean v0, p0, Lcom/nokia/homescreen/HomescreenViewPager;->mFastlaneDisabled:Z
+
+    return-void
+
+    :catch_0
+    move-exception v1
+
+    goto :goto_0
+.end method
+
+.method public scrollTo(II)V
+    .locals 2
+    .param p1, "x"    # I
+    .param p2, "y"    # I
+
+    .prologue
+    iget-boolean v0, p0, Lcom/nokia/homescreen/HomescreenViewPager;->mFastlaneDisabled:Z
+
+    if-eqz v0, :cond_super
+
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+
+    move-result v0
+
+    if-lez v0, :cond_super
+
+    invoke-virtual {p0}, Landroid/support/v4/view/ViewPager;->getPageMargin()I
+
+    move-result v1
+
+    add-int/2addr v0, v1
+
+    if-ge p1, v0, :cond_super
+
+    move p1, v0
+
+    :cond_super
+    invoke-super {p0, p1, p2}, Landroid/view/View;->scrollTo(II)V
+
+    return-void
+.end method
+
 .method public onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
     .locals 1
     .param p1, "ev"    # Landroid/view/MotionEvent;
@@ -577,16 +735,21 @@
 
     move-result v0
 
-    if-eqz v0, :cond_0
+    if-nez v0, :cond_0
 
-    .line 80
+    invoke-direct {p0, p1}, Lcom/nokia/homescreen/HomescreenViewPager;->isSwipeTowardFastlaneBlocked(Landroid/view/MotionEvent;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    :cond_0
     const/4 v0, 0x0
 
-    .line 83
     :goto_0
     return v0
 
-    :cond_0
+    :cond_1
     invoke-super {p0, p1}, Lcom/nokia/homescreen/views/BounceViewPager;->onInterceptTouchEvent(Landroid/view/MotionEvent;)Z
 
     move-result v0
@@ -604,16 +767,21 @@
 
     move-result v0
 
-    if-eqz v0, :cond_0
+    if-nez v0, :cond_0
 
-    .line 89
+    invoke-direct {p0, p1}, Lcom/nokia/homescreen/HomescreenViewPager;->isSwipeTowardFastlaneBlocked(Landroid/view/MotionEvent;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    :cond_0
     const/4 v0, 0x0
 
-    .line 92
     :goto_0
     return v0
 
-    :cond_0
+    :cond_1
     invoke-super {p0, p1}, Lcom/nokia/homescreen/views/BounceViewPager;->onTouchEvent(Landroid/view/MotionEvent;)Z
 
     move-result v0

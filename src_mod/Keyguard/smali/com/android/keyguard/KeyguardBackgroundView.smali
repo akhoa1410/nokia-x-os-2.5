@@ -896,13 +896,16 @@
 
     move-result-object v0
 
+    if-eqz v0, :cond_24h
+
     invoke-static {v0}, Landroid/text/format/DateFormat;->is24HourFormat(Landroid/content/Context;)Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    const-string v0, "kk:mm"
+    :cond_24h
+    const-string v0, "HH:mm"
 
     :goto_0
     iput-object v0, p0, Lcom/android/keyguard/KeyguardBackgroundView;->mFormat:Ljava/lang/String;
@@ -912,7 +915,7 @@
 
     .line 376
     :cond_0
-    const-string v0, "hh:mm"
+    const-string v0, "h:mm"
 
     goto :goto_0
 .end method
@@ -922,8 +925,24 @@
 
     .prologue
     .line 381
+    iget-object v1, p0, Lcom/android/keyguard/KeyguardBackgroundView;->mSmallClockTextView:Landroid/widget/TextView;
+
+    if-nez v1, :cond_tv_ok
+
+    return-void
+
+    :cond_tv_ok
     iget-object v1, p0, Lcom/android/keyguard/KeyguardBackgroundView;->mCalendar:Ljava/util/Calendar;
 
+    if-nez v1, :cond_cal_ok
+
+    invoke-static {}, Ljava/util/Calendar;->getInstance()Ljava/util/Calendar;
+
+    move-result-object v1
+
+    iput-object v1, p0, Lcom/android/keyguard/KeyguardBackgroundView;->mCalendar:Ljava/util/Calendar;
+
+    :cond_cal_ok
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v2
@@ -933,6 +952,17 @@
     .line 382
     iget-object v1, p0, Lcom/android/keyguard/KeyguardBackgroundView;->mFormat:Ljava/lang/String;
 
+    if-nez v1, :cond_fmt_ok
+
+    invoke-direct {p0}, Lcom/android/keyguard/KeyguardBackgroundView;->setDateFormat()V
+
+    iget-object v1, p0, Lcom/android/keyguard/KeyguardBackgroundView;->mFormat:Ljava/lang/String;
+
+    if-nez v1, :cond_fmt_ok
+
+    const-string v1, "HH:mm"
+
+    :cond_fmt_ok
     iget-object v2, p0, Lcom/android/keyguard/KeyguardBackgroundView;->mCalendar:Ljava/util/Calendar;
 
     invoke-static {v1, v2}, Landroid/text/format/DateFormat;->format(Ljava/lang/CharSequence;Ljava/util/Calendar;)Ljava/lang/CharSequence;

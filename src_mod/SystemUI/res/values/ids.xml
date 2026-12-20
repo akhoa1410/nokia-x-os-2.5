@@ -265,4 +265,5 @@
     <item type="id" name="recents_footer" />
     <item type="id" name="recents_ram_info" />
     <item type="id" name="recents_clear_all" />
+    <item type="id" name="battery_percent_text" />
 </resources>

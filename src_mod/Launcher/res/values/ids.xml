@@ -94,4 +94,5 @@
     <item type="id" name="menu_add_widget" />
     <item type="id" name="menu_set_wallpaper" />
     <item type="id" name="home_recents_btn" />
+    <item type="id" name="home_applist_btn" />
 </resources>

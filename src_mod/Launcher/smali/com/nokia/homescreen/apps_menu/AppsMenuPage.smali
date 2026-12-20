@@ -299,17 +299,22 @@
 .end method
 
 .method public onClick(Landroid/view/View;)V
-    .locals 3
+    .locals 4
     .param p1, "v"    # Landroid/view/View;
 
     .prologue
+    if-nez p1, :cond_v_ok
+
+    return-void
+
+    :cond_v_ok
     invoke-virtual {p1}, Landroid/view/View;->getId()I
 
     move-result v1
 
     const v2, 0x7f08005d
 
-    if-ne v1, v2, :cond_0
+    if-ne v1, v2, :cond_check_applist
 
     .line 1
     :try_start_0
@@ -341,8 +346,44 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
+    goto :goto_0
+
+    :cond_check_applist
+    invoke-virtual {p1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    const-string v2, "home_applist_btn"
+
+    const-string v3, "id"
+
+    const-string p1, "com.nokia.homescreen"
+
+    invoke-virtual {v0, v2, v3, p1}, Landroid/content/res/Resources;->getIdentifier(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
+
+    move-result v0
+
+    if-lez v0, :cond_0
+
+    if-ne v1, v0, :cond_0
+
+    invoke-virtual {p0}, Landroid/support/v4/app/Fragment;->getActivity()Landroid/support/v4/app/FragmentActivity;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    instance-of v1, v0, Lcom/nokia/homescreen/LauncherActivity;
+
+    if-eqz v1, :cond_0
+
+    check-cast v0, Lcom/nokia/homescreen/LauncherActivity;
+
+    invoke-virtual {v0}, Lcom/nokia/homescreen/LauncherActivity;->openAppList()V
+
     .line 5
-    .end local v0    # "intent":Landroid/content/Intent;
     :cond_0
     :goto_0
     return-void
@@ -419,6 +460,37 @@
     invoke-virtual {v2, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     :cond_recents_skip
+    iget-object v2, p0, Lcom/nokia/homescreen/apps_menu/AppsMenuPage;->mPageAppsMenu:Landroid/view/View;
+
+    if-eqz v2, :cond_applist_skip
+
+    invoke-virtual {v2}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_applist_skip
+
+    const-string v4, "home_applist_btn"
+
+    const-string v5, "id"
+
+    const-string v0, "com.nokia.homescreen"
+
+    invoke-virtual {v3, v4, v5, v0}, Landroid/content/res/Resources;->getIdentifier(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
+
+    move-result v3
+
+    if-lez v3, :cond_applist_skip
+
+    invoke-virtual {v2, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_applist_skip
+
+    invoke-virtual {v2, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    :cond_applist_skip
     .line 142
     iget-object v2, p0, Lcom/nokia/homescreen/apps_menu/AppsMenuPage;->mPageAppsMenu:Landroid/view/View;
 

@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">Faka ikhodi ye-PIN</string>
+    <string name="keyguard_password_enter_puk_code">Faka i-PUK nephinikhodi entsha</string>
+    <string name="keyguard_password_enter_puk_prompt">Ikhodi le-PUK</string>
+    <string name="keyguard_password_enter_pin_prompt">Iphinikhodi entsha</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">Thinta ukubhala iphasiwedi</font></string>
+    <string name="keyguard_password_enter_password_code">Bhala iphasiwedi ukuze kuvuleke</string>
+    <string name="keyguard_password_enter_pin_password_code">Faka i-PIN ukuvula</string>
+    <string name="keyguard_password_wrong_pin_code">Ikhodi ye-PIN engalungile!</string>
+    <string name="keyguard_label_text">Ukuvula, chofoza Menyu bese 0.</string>
+    <string name="lockscreen_carrier_default">Ayikho isevisi</string>
+    <string name="lockscreen_screen_locked">Isikrini sivaliwe.</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">Chofoza Menyu ukuvula noma ukwenza ikholi ephuthumayo.</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">Chofoza Menyu ukuvula.</string>
+    <string name="lockscreen_pattern_instructions">Dweba iphathini ukuvula</string>
+    <string name="lockscreen_emergency_call">Ikholi ephuthumayo</string>
+    <string name="lockscreen_return_to_call">Buyela ekholini</string>
+    <string name="lockscreen_pattern_correct">Lungile!</string>
+    <string name="lockscreen_pattern_wrong">Zama futhi</string>
+    <string name="lockscreen_password_wrong">Zama futhi</string>
+    <string name="faceunlock_multiple_failures">Ukuzama Kokuvula Ubuso Okuningi kudluliwe</string>
+    <string name="lockscreen_plugged_in">Iyashaja (%d%%)</string>
+    <string name="lockscreen_charged">Kushajiwe</string>
+    <string name="lockscreen_battery_short">%d%%</string>
+    <string name="lockscreen_low_battery">Xhuma ishaja yakho.</string>
+    <string name="lockscreen_missing_sim_message_short">Alikho ikhadi le-SIM.</string>
+    <string name="lockscreen_missing_sim_message">Alikho ikhadi le-SIM efonini.</string>
+    <string name="lockscreen_missing_sim_instructions">Faka ikhadi le-SIM.</string>
+    <string name="lockscreen_missing_sim_instructions_long">Ikhadi le-SIM alitholakali noma alifundeki. Sicela ufake ikhadi le-SIM.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">Ikhadi le-SIM elingasetshenzisiwe.</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"I-SIM khadi ykho isiyenziwe ukuthi ingasebenzi unomphela.
+ Xhumana nomhlinzeki wakho wokuxhumana okungenazintambo ukuze uthole enye i-SIM khadi."</string>
+    <string name="lockscreen_transport_prev_description">Inkinombo yengoma yangaphambilini</string>
+    <string name="lockscreen_transport_next_description">Inkinobho yengoma elandelayo</string>
+    <string name="lockscreen_transport_pause_description">Inkinobho yokukuma kancane</string>
+    <string name="lockscreen_transport_play_description">Inkinobho yokudlala.</string>
+    <string name="lockscreen_transport_stop_description">Misa inkinombo</string>
+    <string name="emergency_calls_only">Amakholi aphuthumayo kuphela</string>
+    <string name="lockscreen_network_locked_message">Inethiwekhi ivaliwe</string>
+    <string name="lockscreen_sim_puk_locked_message">Ikhadi le-SIM livalwe nge-PUK.</string>
+    <string name="lockscreen_sim_puk_locked_instructions">Sicela ubone Isiqondisi Somsebenzisi noma xhumana Nokunakekela Ikhasimende</string>
+    <string name="lockscreen_sim_locked_message">Ikhadi le-SIM livaliwe.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Ivula ikhadi le-SIM...</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"Udwebe iphathini yakho yokuvula ngendlela engafanele izinkathi ezingu-%d. 
+
+ Zama futhi emuva kwamasekhondi angu-%d"</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"Ubhale iphasiwedi yakho ngendlela engafanele %d izikhathi. 
+
+Zama futhi %d imizuzwna."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"Ubhale i-PIN ykho ngendlela engafanele %d izikhathi. 
+
+Zama futhi emuva kwamasekhondi angu-%d."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Ukulayisha ungenisa iphathini yakho yokuvula ngendlela engalungile izikhathi ezingu-%d Emumva kweminye imizamo engu-%d, uzocelwa ukuvula ifoni yakho usebenzisa ukungena ngemvume ku-Google
+
+ Zame futhi emuva kwamasekhondi angu- %d"</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">Uzame ngokusebenzisa indlela engafanele ukuvula izikhathi %d zocingo. Ngemuva %d kokuzama kaningana ngaphandle kwempumelelo, ucingo luzobiyiselwa kwizimiso zasembonini futhi yonke imininingo yomsebenzisi izolahleka.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">Uzame ukuvula ngendlela engafanele izikhathi %d zocingo. Ucingo manje seyizosethwa kabusha ibe yizimiso zasembonini.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">Zama futhi emasekhondini angu-%d.</string>
+    <string name="lockscreen_forgot_pattern_button_text">Ukhohlwe iphethini?</string>
+    <string name="lockscreen_glogin_forgot_pattern">Ukuvulwa kwe-akhawunti</string>
+    <string name="lockscreen_glogin_too_many_attempts">Kunemizamo eminingi kakhulu yephathini!</string>
+    <string name="lockscreen_glogin_instructions">Ukuvula, ngena ngemvumekwi-akhawunti ye-Google</string>
+    <string name="lockscreen_glogin_username_hint">Igama lomsebenzisi (i-imeyli)</string>
+    <string name="lockscreen_glogin_password_hint">Iphasiwedi</string>
+    <string name="lockscreen_glogin_submit_button">Ngena</string>
+    <string name="lockscreen_glogin_invalid_input">Igama lomsebezisi elingalungile noma iphasiwedi.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">"Ukhohlwe igama lomsebenzisi noma iphasiwedi?
+Vakashela"<b>google.com/accounts/recovery</b></string>
+    <string name="lockscreen_glogin_checking_password">Iyahlola...</string>
+    <string name="lockscreen_unlock_label">Vula</string>
+    <string name="lockscreen_sound_on_label">Umsindo uvuliwe</string>
+    <string name="lockscreen_sound_off_label">Umsindo uvaliwe</string>
+    <string name="lockscreen_access_pattern_start">Kuqalwe iphethini</string>
+    <string name="lockscreen_access_pattern_cleared">Iphethini isusiwe</string>
+    <string name="lockscreen_access_pattern_cell_added">Kwengezwe</string>
+    <string name="lockscreen_access_pattern_detected">Iphethini isiphelile</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. iwijethi %2$d ye-%3$d.</string>
+    <string name="keyguard_accessibility_add_widget">Engeza iwijethi.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Akunalutho</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">Indawo yokuvula inwetshisiwe.</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">Indawo yokuvula inciphisiwe.</string>
+    <string name="keyguard_accessibility_widget">%1$s iwijethi.</string>
+    <string name="keyguard_accessibility_user_selector">Isikhethi somsebenzisi</string>
+    <string name="keyguard_accessibility_status">Isimo</string>
+    <string name="keyguard_accessibility_camera">Ikhamera</string>
+    <string name="keygaurd_accessibility_media_controls">Izilawuli zemidiya</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Ukuhlelwa kabusha kwewijethi kuqalile</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Ukuhlelwa kabusha kwewijethi kuphelile.</string>
+    <string name="keyguard_accessibility_widget_deleted">Iwijethi %1$s isusiwe.</string>
+    <string name="keyguard_accessibility_expand_lock_area">Nwebisa indawo yokuvula.</string>
+    <string name="keyguard_accessibility_slide_unlock">Ukuvula ngokuslayida.</string>
+    <string name="keyguard_accessibility_pattern_unlock">Ukuvula ngephethini.</string>
+    <string name="keyguard_accessibility_face_unlock">Vula ngobuso</string>
+    <string name="keyguard_accessibility_pin_unlock">Ukuvula ngephinikhodi.</string>
+    <string name="keyguard_accessibility_password_unlock">Ukuvula ngephasiwedi.</string>
+    <string name="keyguard_accessibility_pattern_area">Indawo yephethini.</string>
+    <string name="keyguard_accessibility_slide_area">Indawo yokushelelisa.</string>
+    <string name="description_direction_down">Shelelisela ngezansi ku-%s.</string>
+    <string name="kg_emergency_call_label">Ucingo lwezimo eziphuthumayo</string>
+    <string name="kg_forgot_pattern_button_text">Ukhohlwe iphethini?</string>
+    <string name="kg_wrong_pattern">Iphatheni engalungile</string>
+    <string name="kg_wrong_password">Iphasiwedi engalungile</string>
+    <string name="kg_wrong_pin">Iphinikhodi engalungile</string>
+    <string name="kg_too_many_failed_attempts_countdown">Zama futhi emasekhondini angu-%d.</string>
+    <string name="kg_pattern_instructions">Dweba iphethini</string>
+    <string name="kg_sim_pin_instructions">Faka iphinikhodi ye-SIM</string>
+    <string name="kg_pin_instructions">Faka iphinikhodi</string>
+    <string name="kg_password_instructions">Faka iphasiwedi</string>
+    <string name="kg_puk_enter_puk_hint">I-SIM manje ikhutshaziwe. Faka ikhodi ye-PUK ukuze uqhubeke. Xhumana nenkampani yenethiwekhi ngemininingwane.</string>
+    <string name="kg_puk_enter_pin_hint">Faka iphinikhodi oyithandayo</string>
+    <string name="kg_enter_confirm_pin_hint">Qiniseka iphinikhodi oyithandayo</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Ivula ikhadi le-SIM...</string>
+    <string name="kg_password_wrong_pin_code">Iphinikhodi engalungile.</string>
+    <string name="kg_invalid_sim_pin_hint">Thayipha iphinikhodi enezinombolo ezingu-4 kuya kwezingu-8.</string>
+    <string name="kg_invalid_sim_puk_hint">Ikhodi ye-PUK kufanele ibe yizinombolo ezingu-8 noma eziningi.</string>
+    <string name="kg_invalid_puk">Faka kabusha ikhodi ye-PUK elungile. Imizamo ephindiwe izokhubaza unaphakade i-SIM.</string>
+    <string name="kg_invalid_confirm_pin_hint">Iphinikhodi ayifani</string>
+    <string name="kg_login_too_many_attempts">Kunemizamo eminingi kakhulu yephathini</string>
+    <string name="kg_login_instructions">Ukuvula, ngena ngemvume kwi-akhawunti ye-Google</string>
+    <string name="kg_login_username_hint">Igama lomsebenzisi (i-imeyli)</string>
+    <string name="kg_login_password_hint">Iphasiwedi</string>
+    <string name="kg_login_submit_button">Ngena ngemvume</string>
+    <string name="kg_login_invalid_input">Igama lomsebezisi elingalungile noma iphasiwedi.</string>
+    <string name="kg_login_account_recovery_hint">"Ukhohlwe igama lomsebenzisi noma iphasiwedi?
+Vakashela"<b>google.com/accounts/recovery</b></string>
+    <string name="kg_login_checking_password">Ukuhlola i-akhawunti…</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Ubhale iphinikhodi ykho ngendlela engafanele izikhathi ezingu-%d. 
+
+Zama futhi emasekhondini angu-%d."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Ubhale iphasiwedi yakho ngendlela engafanele %d izikhathi. 
+
+Zama futhi emasekhondini angu-%d."</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"Udwebe iphathini yakho yokuvula ngendlela engafanele-%d. 
+
+ Zama futhi emasekhondini angu-%d"</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Uzame ngokusebenzisa indlela engafanele ukuvula ifoni izikhathi ezingu-%d. Ngemuva kokuzama ngaphandle kwempumelelo okungu-%d, ifoni izobuyiselwa kwizimiso zasembonini futhi yonke imininingwane yomsebenzisi izolahleka.</string>
+    <string name="kg_failed_attempts_now_wiping">Uzame ukuvula ngendlela engafanele ifoni izikhathi ezingu-%d. Ifoni manje isizosethwa kabusha ibe yizimiso ezizenzakalelayo.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Ukulayisha ungenisa iphathini yakho yokuvula ngendlela engalungile izikhathi ezi-%d Emva kweminye imizamo engu-%d, uzocelwa ukuvula ifoni yakho usebenzisa ukungena ngemvume ku-Google
+
+ Zame futhi emumva kwengu- %d amasekhondi."</string>
+    <string name="kg_text_message_separator">" — "</string>
+    <string name="kg_reordering_delete_drop_target_text">Susa</string>
+    <string name="keyboardview_keycode_delete">Susa</string>
+    <string name="keyboardview_keycode_enter">Faka</string>
+    <string name="keyboardview_keycode_cancel">Khansela</string>
+    <string name="description_direction_up">Shelelisela ngenhla ku-%s.</string>
+    <string name="description_direction_left">Shelelisela ngakwesokunxele ku-%s.</string>
+    <string name="description_direction_right">Shelelisela ngakwesokudla ku-%s.</string>
+    <string name="description_target_unlock">Vula</string>
+    <string name="description_target_camera">Ikhamera</string>
+    <string name="description_target_silent">Thulile</string>
+    <string name="description_target_soundon">Umsindo uvuliwe</string>
+    <string name="description_target_search">Sesha</string>
+    <string name="keyboard_headset_required_to_hear_password">Plaka ku-headset ukuze uzwe okhiye bephasiwedi ezindlebeni zakho bezwakala kakhulu.</string>
+    <string name="keyboard_password_character_no_headset">Icashazi.</string>
+    <string name="user_switched">Umsebenzisi wamanje %1$s.</string>
+</resources>

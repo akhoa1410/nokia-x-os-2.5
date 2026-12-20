@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">PIN kodunu yazın</string>
+    <string name="keyguard_password_enter_puk_code">PUK ve yeni PIN kodunu yazın</string>
+    <string name="keyguard_password_enter_puk_prompt">PUK kodu</string>
+    <string name="keyguard_password_enter_pin_prompt">Yeni PIN kodu</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">Şifre yazmak için dokunun</font></string>
+    <string name="keyguard_password_enter_password_code">Kilidi açmak için şifreyi yazın</string>
+    <string name="keyguard_password_enter_pin_password_code">Kilidi açmak için PIN kodunu yazın</string>
+    <string name="keyguard_password_wrong_pin_code">Yanlış PIN kodu.</string>
+    <string name="keyguard_password_pin_failed">SIM ile ilgili sorun</string>
+    <string name="keyguard_password_puk_failed">PUK kilidi açılamıyor</string>
+    <string name="keyguard_label_text">"Kilidi açmak için önce Menü'ye, sonra 0'a basın."</string>
+    <string name="lockscreen_carrier_default">Servis yok</string>
+    <string name="lockscreen_screen_locked">Ekran kilitli.</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">"Kilidi açmak veya acil çağrı yapmak için Menü'ye basın."</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">"Kilidi açmak için Menü'ye basın."</string>
+    <string name="lockscreen_pattern_instructions">Kilit açmak için deseni çizin</string>
+    <string name="lockscreen_emergency_call">Acil durum çağrısı</string>
+    <string name="lockscreen_return_to_call">Çağrıya dön</string>
+    <string name="lockscreen_pattern_correct">Doğru!</string>
+    <string name="lockscreen_pattern_wrong">Tekrar deneyin</string>
+    <string name="lockscreen_password_wrong">Tekrar deneyin</string>
+    <string name="faceunlock_multiple_failures">Yüz Tanıma Kilidi için maksimum deneme sayısı aşıldı</string>
+    <string name="lockscreen_plugged_in">Şarj oluyor (%%%d)</string>
+    <string name="lockscreen_charged">Şarj oldu</string>
+    <string name="lockscreen_battery_short">%%%d</string>
+    <string name="lockscreen_low_battery">Şarj cihazınızı takın.</string>
+    <string name="lockscreen_missing_sim_message_short">SIM kart yok</string>
+    <string name="lockscreen_missing_sim_message">Telefonda SIM kart yok.</string>
+    <string name="lockscreen_missing_sim_instructions">SIM kartı takın.</string>
+    <string name="lockscreen_missing_sim_instructions_long">SIM kart yok veya okunamıyor. Bir SIM kart takın.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">Kullanılamayan SIM kartı</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"SIM kartınız kalıcı olarak devre dışı bırakıldı.
+ Başka bir SIM kart için kablosuz servis sağlayıcınıza başvurun."</string>
+    <string name="lockscreen_transport_prev_description">Önceki parça düğmesi</string>
+    <string name="lockscreen_transport_next_description">Sonraki parça düğmesi</string>
+    <string name="lockscreen_transport_pause_description">Duraklatma düğmesi</string>
+    <string name="lockscreen_transport_play_description">Oynat dğmsi</string>
+    <string name="lockscreen_transport_stop_description">Durdur düğmesi</string>
+    <string name="emergency_calls_only">Yalnızca acil aramalar</string>
+    <string name="lockscreen_network_locked_message">Ağ kilitli</string>
+    <string name="lockscreen_sim_puk_locked_message">SIM kart PUK kilidi devrede.</string>
+    <string name="lockscreen_sim_puk_locked_instructions">"Kullanıcı Rehberi'ne bakın veya Müşteri Hizmetleri'ne başvurun."</string>
+    <string name="lockscreen_sim_locked_message">SIM kart kilitli.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">SIM kld açlyr</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"Kilit açma deseninizi %d kez yanlış çizdiniz. 
+
+%d saniye içinde tekrar deneyin."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"Şifrenizi %d kez yanlış yazdınız. 
+
+%d saniye içinde tekrar deneyin."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"PIN kodunuzu %d kez yanlış girdiniz. 
+
+%d saniye içinde tekrar deneyin."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Kilit açma şeklinizi %dkez yanlış çizdiniz. %d yanlış denemeden sonra, telefonunuzu hesabınızı kullanarak açmanız istenir.
+
+ %d saniye içinde yeniden deneyin."</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">Telefonun kilidini %d defa yanlış bir şekilde açmaya çalıştınız. %d defa daha başarısız deneme yapılırsa, telefon fabrika varsayılanına sıfırlanır ve tüm kullanıcı verileri kaybedilir.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">Telefon kilidini %d defa yanlış bir şekilde açmaya çalıştınız. Telefon şimdi fabrika varsayılanına sıfırlanacak.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">%d saniye içinde yeniden deneyin.</string>
+    <string name="lockscreen_forgot_pattern_button_text">Deseni unuttunuz mu?</string>
+    <string name="lockscreen_glogin_forgot_pattern">Hesap kilidini açma</string>
+    <string name="lockscreen_glogin_too_many_attempts">Çok fazla sayıda desen denemesi yapıldı</string>
+    <string name="lockscreen_glogin_instructions">Kilidi açmak için hesabınıza giriş yapın.</string>
+    <string name="lockscreen_glogin_username_hint">Kullanıcı adı (e-posta)</string>
+    <string name="lockscreen_glogin_password_hint">Şifre</string>
+    <string name="lockscreen_glogin_submit_button">Oturum aç</string>
+    <string name="lockscreen_glogin_invalid_input">Geçersiz kullanıcı adı veya şifre.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Kullanıcı adınız veya şifrenizi unutsun mu?</string>
+    <string name="lockscreen_glogin_checking_password">Denetleniyor…</string>
+    <string name="lockscreen_unlock_label">Kilit Aç</string>
+    <string name="lockscreen_sound_on_label">Sesi aç</string>
+    <string name="lockscreen_sound_off_label">Sesi kapat</string>
+    <string name="lockscreen_access_pattern_start">Desen başlatıldı</string>
+    <string name="lockscreen_access_pattern_cleared">Desen temizlendi</string>
+    <string name="lockscreen_access_pattern_cell_added">Hücre eklendi</string>
+    <string name="lockscreen_access_pattern_detected">Desen tamamlandı</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. Widget %2$d / %3$d.</string>
+    <string name="keyguard_accessibility_add_widget">Widget ekle.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Boş</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">Kilit açma alanı genişletildi.</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">Kilit açma alanı daraltıldı.</string>
+    <string name="keyguard_accessibility_widget">%1$s widget</string>
+    <string name="keyguard_accessibility_user_selector">"Kullanıcı seçme widget'ı"</string>
+    <string name="keyguard_accessibility_status">Durum</string>
+    <string name="keyguard_accessibility_camera">Kamera</string>
+    <string name="keygaurd_accessibility_media_controls">Medya denetimleri</string>
+    <string name="keyguard_accessibility_widget_reorder_start">"Widget'ları yeniden sıralama işlemi başladı."</string>
+    <string name="keyguard_accessibility_widget_reorder_end">"Widget'lar yeniden sıralandı"</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s widget silindi</string>
+    <string name="keyguard_accessibility_expand_lock_area">Kilit açma alanını genişletin.</string>
+    <string name="keyguard_accessibility_slide_unlock">Kaydırarak kilidi aç</string>
+    <string name="keyguard_accessibility_pattern_unlock">Desenle kilit açma.</string>
+    <string name="keyguard_accessibility_face_unlock">Yüzle kilit açma.</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN açma kilidi</string>
+    <string name="keyguard_accessibility_password_unlock">Şifre kilidini açma</string>
+    <string name="keyguard_accessibility_pattern_area">Desen alanı.</string>
+    <string name="keyguard_accessibility_slide_area">Kaydırma alanı.</string>
+    <string name="keyguard_accessibility_show_bouncer">Kilidi açarak devam et</string>
+    <string name="keyguard_accessibility_hide_bouncer">Başlatma iptal edildi</string>
+    <string name="description_direction_down">%s için aşağı kaydırın.</string>
+    <string name="kg_emergency_call_label">Acil durum çağrısı</string>
+    <string name="kg_forgot_pattern_button_text">Deseni Unuttunuz mu?</string>
+    <string name="kg_wrong_pattern">Yanlış Desen</string>
+    <string name="kg_wrong_password">Yanlış güvenlik kodu</string>
+    <string name="kg_wrong_pin">Yanlış PIN</string>
+    <string name="kg_too_many_failed_attempts_countdown">%d saniye içinde yeniden dene</string>
+    <string name="kg_pattern_instructions">Deseninizi çizin</string>
+    <string name="kg_sim_pin_instructions">SIM PIN kodunu girin</string>
+    <string name="kg_pin_instructions">Kilit kodunu gir</string>
+    <string name="kg_password_instructions">Kilit kodunu gir</string>
+    <string name="kg_puk_enter_puk_hint">SIM kart artık devre dışı bırakıldı. Devam etmek için PUK kodunu girin. Ayrıntılı bilgi için operatörle bağlantı kurun.</string>
+    <string name="kg_puk_enter_pin_hint">Yni SIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">"Yni PIN'i onyla"</string>
+    <string name="kg_sim_unlock_progress_dialog_message">SIM kld açlyr</string>
+    <string name="kg_password_wrong_pin_code">Ynlş PIN</string>
+    <string name="kg_invalid_sim_pin_hint">4 - 8 sayıdan oluşan bir PIN girin</string>
+    <string name="kg_invalid_sim_puk_hint">PUK kodu 8 veya daha fazla sayı olmalı</string>
+    <string name="kg_invalid_puk">Ynlş PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">"PIN'ler eşleşmiyor"</string>
+    <string name="kg_login_too_many_attempts">Çok fazla sayıda desen denemesi yapıldı</string>
+    <string name="kg_login_instructions">Kilidi açmak için hesabınıza giriş yapın.</string>
+    <string name="kg_login_username_hint">Kul ad (e-posta)</string>
+    <string name="kg_login_password_hint">Kilit kodu</string>
+    <string name="kg_login_submit_button">Giriş yap</string>
+    <string name="kg_login_invalid_input">Yanlış kullanıcı adı veya şifre</string>
+    <string name="kg_login_account_recovery_hint">Kullanıcı adınız veya şifrenizi unutsun mu?</string>
+    <string name="kg_login_checking_password">Hesap denetleniyor</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"PIN'i %d kez yanlış girdiniz.
+
+%d saniye içinde yeniden deneyin.
+"</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"PIN'i %d kez yanlış girdiniz.
+
+%d saniye içinde yeniden deneyin.
+"</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"Kilit açma deseninizi %d kez yanlış çizdiniz. 
+
+%d saniye içinde tekrar deneyin."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Telefonunuzun kilidini %d kez açmaya çalıştınız. %d deneme daha yaptığınız takdirde, fabrika ayarları yüklenir ve tüm kullanıcı verileri silinir.</string>
+    <string name="kg_failed_attempts_now_wiping">Güvenlik kodunu %d kez yanlış girdiniz. Telefonun fabrika ayarları geri yüklenmeyecek.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Kilit açma şeklinizi %dkez yanlış çizdiniz. %d yanlış denemeden sonra, telefonunuzu hesabınızı kullanarak açmanız istenir.
+
+ %d saniye içinde yeniden deneyin."</string>
+    <string name="kg_text_message_separator">" — "</string>
+    <string name="kg_reordering_delete_drop_target_text">Kaldır</string>
+    <string name="keyboardview_keycode_delete">Sil</string>
+    <string name="keyboardview_keycode_enter">Giriş</string>
+    <string name="keyboardview_keycode_cancel">İptal</string>
+    <string name="pinpuk_attempts">deneme kaldı</string>
+    <string name="description_direction_up">%s için yukarı kaydırın.</string>
+    <string name="description_direction_left">%s için sola kaydırın.</string>
+    <string name="description_direction_right">%s için sağa kaydırın.</string>
+    <string name="description_target_unlock">Kilidi aç</string>
+    <string name="description_target_camera">Kamera</string>
+    <string name="description_target_silent">Sessiz</string>
+    <string name="description_target_soundon">Ses açık</string>
+    <string name="description_target_search">Ara</string>
+    <string name="keyboard_headset_required_to_hear_password">Bastığınız tuşların sesini duymak için kulaklığı takın</string>
+    <string name="keyboard_password_character_no_headset">Nokta</string>
+    <string name="user_switched">Geçerli kullanıcı: %1$s</string>
+    <string name="accessibility_battery_level">Pil yüzdesi: %d.</string>
+    <string name="cancel_msg">İptal</string>
+    <string name="keyguard_password_enter_default">Kilit kodunu gir</string>
+    <string name="keyguard_password_upuk_failed">UPUK kilidi açılmıyor</string>
+    <string name="keyguard_perso_lock_enter_default">Kilit açma kodunu girin</string>
+    <string name="keyguard_perso_lock_message">"Telefonunuzu kullanmak için SIM1 olarak doğru SIM'i kullandığınızdan emin olmalı veya SIM kilit açma kodu kullanarak kilidini açmalısınız. Bu kodu operatörünüzden alabilirsiniz. Telefonunuz yeniden başlatılacaktır."</string>
+    <string name="keyguard_perso_lock_wrong_code">Yanlış kod</string>
+    <string name="keyguard_pin_enter_default">"SIM PIN'i gir"</string>
+    <string name="keyguard_puk_enter_default">PUK kodunu gir</string>
+    <string name="keyguard_sim_locked">SIM kilitli</string>
+    <string name="keyguard_upin_enter_default">"SIM UPIN'i gir"</string>
+    <string name="keyguard_upuk_enter_default">UPUK kodunu gir</string>
+    <string name="keyguard_wrong_pin_code">Ynlş PIN</string>
+    <string name="keyguard_wrong_security_code">Yanlış güvenlik kodu</string>
+    <string name="keyguard_wrong_upin_code">Yanlış UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">"Yeni UPIN'i onaylayın"</string>
+    <string name="kg_invalid_confirm_upin_hint">"UPIN'ler eşleşmiyor"</string>
+    <string name="kg_invalid_sim_upin_hint">4 - 8 sayıdan oluşan bir UPIN girin</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK kodu 8 veya daha fazla sayı olmalı</string>
+    <string name="kg_invalid_upuk">Yanlış UPUK</string>
+    <string name="kg_puk_enter_upin_hint">Yeni SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">Güvenlik kodunu yanlış girerseniz, telefonunuzdaki tüm kişisel içerik silinecek.</string>
+    <string name="lockscreen_general_warning_title">Kilit açılamadı</string>
+    <string name="lockscreen_wipe_warning_text">Güvenlik kodunu birkaç kez yanlış girdiniz. Bir kere daha denemek istiyorsanız lütfen şu metni girin: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Yanlış şifre</string>
+    <string name="no_network_access">Şebeke erişimi yok</string>
+    <string name="ok_msg">OK</string>
+</resources>

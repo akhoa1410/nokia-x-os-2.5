@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">Problem with SIM</string>
+    <string name="keyguard_password_puk_failed">"Can't unlock PUK"</string>
+    <string name="lockscreen_carrier_default">No service</string>
+    <string name="lockscreen_transport_prev_description">Previous track button</string>
+    <string name="lockscreen_transport_next_description">Next track button</string>
+    <string name="lockscreen_transport_pause_description">Pause button</string>
+    <string name="lockscreen_transport_play_description">Play button</string>
+    <string name="lockscreen_transport_stop_description">Stop button</string>
+    <string name="emergency_calls_only">Emergency calls only</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Unlocking SIM</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"You have incorrectly drawn your unlock pattern %d times. After %d more unsuccessful attempts, you will be asked to unlock your phone using your account.
+
+Try again in %d seconds."</string>
+    <string name="lockscreen_glogin_instructions">To unlock, sign in with your account.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Forgot your username or password?</string>
+    <string name="keyguard_accessibility_add_widget">Add widget.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Empty</string>
+    <string name="keyguard_accessibility_widget">%1$s widget</string>
+    <string name="keyguard_accessibility_user_selector">User selector widget</string>
+    <string name="keyguard_accessibility_status">Status</string>
+    <string name="keyguard_accessibility_camera">Camera</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Widget reordering started.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Widgets reordered</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s widget deleted</string>
+    <string name="keyguard_accessibility_slide_unlock">Swipe to unlock</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN unlock</string>
+    <string name="keyguard_accessibility_password_unlock">Password unlock</string>
+    <string name="keyguard_accessibility_show_bouncer">Unlock to continue</string>
+    <string name="keyguard_accessibility_hide_bouncer">Launch canceled</string>
+    <string name="kg_wrong_password">Wrong security code</string>
+    <string name="kg_too_many_failed_attempts_countdown">Try again in %d seconds</string>
+    <string name="kg_pin_instructions">Enter security code</string>
+    <string name="kg_password_instructions">Enter security code</string>
+    <string name="kg_puk_enter_pin_hint">New SIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">Confirm new PIN</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Unlocking SIM</string>
+    <string name="kg_password_wrong_pin_code">Wrong PIN</string>
+    <string name="kg_invalid_sim_pin_hint">Enter a PIN that is 4 to 8 numbers</string>
+    <string name="kg_invalid_sim_puk_hint">PUK code should be 8 numbers or more</string>
+    <string name="kg_invalid_puk">Wrong PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">"PINs don't match"</string>
+    <string name="kg_login_instructions">To unlock, sign in with your account.</string>
+    <string name="kg_login_username_hint">Username (email)</string>
+    <string name="kg_login_password_hint">Security code</string>
+    <string name="kg_login_submit_button">Sign in</string>
+    <string name="kg_login_invalid_input">Wrong username or password</string>
+    <string name="kg_login_account_recovery_hint">Forgot your username or password?</string>
+    <string name="kg_login_checking_password">Checking account</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"You've entered the wrong security code %d times.
+
+Try again in %d seconds."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"You've entered the wrong security code %d times.
+
+Try again in %d seconds."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">"You've attempted to unlock your phone %d times. After %d more tries, factory settings will be restored and all user data will be lost."</string>
+    <string name="kg_failed_attempts_now_wiping">"You've entered the wrong security code %d times. The phone's factory settings will now be restored."</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"You have incorrectly drawn your unlock pattern %d times. After %d more unsuccessful attempts, you will be asked to unlock your phone using your account.
+
+Try again in %d seconds."</string>
+    <string name="keyboardview_keycode_delete">Delete</string>
+    <string name="pinpuk_attempts">tries left</string>
+    <string name="keyboard_headset_required_to_hear_password">Put in some headphones to hear the keys aloud as you press them</string>
+    <string name="keyboard_password_character_no_headset">Dot</string>
+    <string name="user_switched">Current user is %1$s</string>
+    <string name="accessibility_battery_level">Battery is at %d percent.</string>
+    <string name="cancel_msg">Cancel</string>
+    <string name="keyguard_password_enter_default">Enter security code</string>
+    <string name="keyguard_password_upuk_failed">"Can't unlock UPUK"</string>
+    <string name="keyguard_perso_lock_enter_default">Enter unlock code</string>
+    <string name="keyguard_perso_lock_message">"To use your phone, check that you're using the right SIM as SIM1, or unlock it with the SIM unlock code. You can get this from your operator. Your phone will restart."</string>
+    <string name="keyguard_perso_lock_wrong_code">Wrong code</string>
+    <string name="keyguard_pin_enter_default">Enter SIM PIN</string>
+    <string name="keyguard_puk_enter_default">Enter PUK code</string>
+    <string name="keyguard_sim_locked">SIM is locked</string>
+    <string name="keyguard_upin_enter_default">Enter SIM UPIN</string>
+    <string name="keyguard_upuk_enter_default">Enter UPUK code</string>
+    <string name="keyguard_wrong_pin_code">Wrong PIN</string>
+    <string name="keyguard_wrong_security_code">Wrong security code</string>
+    <string name="keyguard_wrong_upin_code">Wrong UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">Confirm new UPIN</string>
+    <string name="kg_invalid_confirm_upin_hint">"UPINs don't match"</string>
+    <string name="kg_invalid_sim_upin_hint">Enter a UPIN that is 4 to 8 numbers</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK code should be 8 numbers or more</string>
+    <string name="kg_invalid_upuk">Wrong UPUK</string>
+    <string name="kg_puk_enter_upin_hint">New SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">If you enter the wrong security code this time, all the personal content on your phone will be deleted.</string>
+    <string name="lockscreen_general_warning_title">"Couldn't unlock"</string>
+    <string name="lockscreen_wipe_warning_text">You have entered the wrong security code several times. If you want one more try, please enter this text: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Wrong password</string>
+    <string name="no_network_access">No network access</string>
+    <string name="ok_msg">OK</string>
+</resources>

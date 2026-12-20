@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">Zadejte kód PIN</string>
+    <string name="keyguard_password_enter_puk_code">Zadejte kód PUK a nový kód PIN.</string>
+    <string name="keyguard_password_enter_puk_prompt">Kód PUK</string>
+    <string name="keyguard_password_enter_pin_prompt">Nový kód PIN</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">Dotykem zadáte heslo</font></string>
+    <string name="keyguard_password_enter_password_code">Zadejte heslo pro odemknutí</string>
+    <string name="keyguard_password_enter_pin_password_code">Zadejte kód PIN pro odemknutí</string>
+    <string name="keyguard_password_wrong_pin_code">Nesprávný kód PIN.</string>
+    <string name="keyguard_password_pin_failed">Potíže se SIM kartou</string>
+    <string name="keyguard_password_puk_failed">Kód PUK nelze odemknout</string>
+    <string name="keyguard_label_text">Chcete-li telefon odemknout, stiskněte Menu a poté 0.</string>
+    <string name="lockscreen_carrier_default">Žádná služba</string>
+    <string name="lockscreen_screen_locked">Obrazovka uzamčena.</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">Chcete-li odemknout telefon nebo provést tísňové volání, stiskněte Menu.</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">Telefon odemknete stisknutím tlačítka Menu.</string>
+    <string name="lockscreen_pattern_instructions">Odblokujte pomocí gesta</string>
+    <string name="lockscreen_emergency_call">Tísňové volání</string>
+    <string name="lockscreen_return_to_call">Zavolat zpět</string>
+    <string name="lockscreen_pattern_correct">Správně!</string>
+    <string name="lockscreen_pattern_wrong">Zkusit znovu</string>
+    <string name="lockscreen_password_wrong">Zkusit znovu</string>
+    <string name="faceunlock_multiple_failures">Překročili jste maximální povolený počet pokusů o odemknutí obličejem.</string>
+    <string name="lockscreen_plugged_in">Nabíjení - %d %%</string>
+    <string name="lockscreen_charged">Nabito</string>
+    <string name="lockscreen_battery_short">%d %%</string>
+    <string name="lockscreen_low_battery">Připojte dobíjecí zařízení.</string>
+    <string name="lockscreen_missing_sim_message_short">Není vložena SIM karta</string>
+    <string name="lockscreen_missing_sim_message">V telefonu není žádná SIM karta.</string>
+    <string name="lockscreen_missing_sim_instructions">Vložte SIM kartu.</string>
+    <string name="lockscreen_missing_sim_instructions_long">SIM karta chybí nebo je nečitelná. Vložte SIM kartu.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">Nepoužitelná karta SIM.</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"Vaše SIM karta byla natrvalo zablokována.
+ Požádejte svého poskytovatele bezdrátových služeb o další SIM kartu."</string>
+    <string name="lockscreen_transport_prev_description">Tlačítko předchozí skladby</string>
+    <string name="lockscreen_transport_next_description">Tlačítko další skladby</string>
+    <string name="lockscreen_transport_pause_description">Tlačítko Pauza</string>
+    <string name="lockscreen_transport_play_description">Tlačítko Přehrát</string>
+    <string name="lockscreen_transport_stop_description">Tlačítko Stop</string>
+    <string name="emergency_calls_only">Pouze tísňová volání</string>
+    <string name="lockscreen_network_locked_message">Síť je blokována</string>
+    <string name="lockscreen_sim_puk_locked_message">SIM karta je zablokována pomocí kódu PUK.</string>
+    <string name="lockscreen_sim_puk_locked_instructions">Další informace naleznete v uživatelské příručce; nebo kontaktujte zákaznickou podporu.</string>
+    <string name="lockscreen_sim_locked_message">SIM karta je zablokována.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Odemykání SIM</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"Již %dkrát jste použili nesprávné bezpečnostní gesto. 
+
+Zkuste to znovu za %d s."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"Již %dkrát jste nesprávně zadali heslo. 
+
+Zkuste to znovu za %d s."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"Již %dkrát jste nesprávně zadali kód PIN. 
+
+Zkuste to znovu za %d s."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"%dx jste nakreslili nesprávný odemykací tvar. Po dalších %d neúspěšných pokusech vás telefon požádá o odemknutí přes účet.
+
+Pokračujte za %d s."</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">Telefon jste se pokusili nesprávným způsobem odemknout %dkrát. Po %d dalších neúspěšných pokusech se v telefonu obnoví tovární nastavení a veškerá uživatelská data budou ztracena.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">Telefon jste se pokusili nesprávným způsobem odemknout %dkrát. V telefonu se nyní obnoví výchozí tovární nastavení.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">Sekundy zbývající do dalšího pokusu: %d.</string>
+    <string name="lockscreen_forgot_pattern_button_text">Zapomněli jste gesto?</string>
+    <string name="lockscreen_glogin_forgot_pattern">Odemčení účtu</string>
+    <string name="lockscreen_glogin_too_many_attempts">Příliš mnoho pokusů o nakreslení gesta</string>
+    <string name="lockscreen_glogin_instructions">Pro odemknutí se přihlaste ke svému účtu.</string>
+    <string name="lockscreen_glogin_username_hint">Uživatelské jméno (e-mail)</string>
+    <string name="lockscreen_glogin_password_hint">Heslo</string>
+    <string name="lockscreen_glogin_submit_button">Přihlásit se</string>
+    <string name="lockscreen_glogin_invalid_input">Neplatné uživatelské jméno nebo heslo.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Zapomněli jste uživatelské jméno nebo heslo?</string>
+    <string name="lockscreen_glogin_checking_password">Kontrola...</string>
+    <string name="lockscreen_unlock_label">Odemknout</string>
+    <string name="lockscreen_sound_on_label">Zapnout zvuk</string>
+    <string name="lockscreen_sound_off_label">Vypnout zvuk</string>
+    <string name="lockscreen_access_pattern_start">Bezpečnostní gesto zahájeno</string>
+    <string name="lockscreen_access_pattern_cleared">Bezpečnostní gesto vymazáno</string>
+    <string name="lockscreen_access_pattern_cell_added">Buňka přidána</string>
+    <string name="lockscreen_access_pattern_detected">Bezpečnostní gesto dokončeno</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. Widget %2$d z %3$d.</string>
+    <string name="keyguard_accessibility_add_widget">Přidat widget.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Prázdné</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">Oblast odemknutí byla rozšířena.</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">Oblast odemknutí byla sbalena.</string>
+    <string name="keyguard_accessibility_widget">Widget %1$s</string>
+    <string name="keyguard_accessibility_user_selector">Widget výběru uživatelů</string>
+    <string name="keyguard_accessibility_status">Stav</string>
+    <string name="keyguard_accessibility_camera">Fotoaparát</string>
+    <string name="keygaurd_accessibility_media_controls">Ovládání médií</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Začala změna uspořádání widgetů.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Uspořádání widgetů bylo změněno</string>
+    <string name="keyguard_accessibility_widget_deleted">Widget %1$s byl odstraněn</string>
+    <string name="keyguard_accessibility_expand_lock_area">Rozšířit oblast odemknutí</string>
+    <string name="keyguard_accessibility_slide_unlock">Odblokování přejetím</string>
+    <string name="keyguard_accessibility_pattern_unlock">Odemknutí gestem.</string>
+    <string name="keyguard_accessibility_face_unlock">Odemknutí obličejem.</string>
+    <string name="keyguard_accessibility_pin_unlock">Odemknutí kódem PIN</string>
+    <string name="keyguard_accessibility_password_unlock">Odemknutí heslem</string>
+    <string name="keyguard_accessibility_pattern_area">Oblast pro zadání bezpečnostního gesta.</string>
+    <string name="keyguard_accessibility_slide_area">Oblast pro přejetí prstem.</string>
+    <string name="keyguard_accessibility_show_bouncer">Před pokračováním odblokujte</string>
+    <string name="keyguard_accessibility_hide_bouncer">Spuštění bylo zrušeno</string>
+    <string name="description_direction_down">Přejeďte prstem dolů: %s</string>
+    <string name="kg_emergency_call_label">Tísňové volání</string>
+    <string name="kg_forgot_pattern_button_text">Zapomenuté gesto</string>
+    <string name="kg_wrong_pattern">Nesprávné gesto</string>
+    <string name="kg_wrong_password">Nesprávný kód zámku</string>
+    <string name="kg_wrong_pin">Nesprávný kód PIN</string>
+    <string name="kg_too_many_failed_attempts_countdown">Opakujte akci za %d s</string>
+    <string name="kg_pattern_instructions">Nakreslete gesto</string>
+    <string name="kg_sim_pin_instructions">Zadejte kód PIN SIM karty</string>
+    <string name="kg_pin_instructions">Zadejte bezpečnostní kód</string>
+    <string name="kg_password_instructions">Zadejte bezpečnostní kód</string>
+    <string name="kg_puk_enter_puk_hint">SIM karta byla deaktivována. Chcete-li pokračovat, je třeba zadat kód PUK. Podrobné informace získáte od operátora.</string>
+    <string name="kg_puk_enter_pin_hint">Nový kód PIN pro SIM kartu</string>
+    <string name="kg_enter_confirm_pin_hint">Potvrdit nový PIN</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Odemykání SIM</string>
+    <string name="kg_password_wrong_pin_code">Nesprávný kód PIN</string>
+    <string name="kg_invalid_sim_pin_hint">Zadejte PIN se 4 až 8 číslicemi</string>
+    <string name="kg_invalid_sim_puk_hint">Kód PUK musí mít nejméně osm míst</string>
+    <string name="kg_invalid_puk">Nesprávný kód PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">Kódy PIN se neshodují</string>
+    <string name="kg_login_too_many_attempts">Příliš mnoho pokusů o nakreslení gesta</string>
+    <string name="kg_login_instructions">Pro odemknutí se přihlaste ke svému účtu.</string>
+    <string name="kg_login_username_hint">Uživatelské jméno (e-mail)</string>
+    <string name="kg_login_password_hint">Kód zámku</string>
+    <string name="kg_login_submit_button">Přihlásit se</string>
+    <string name="kg_login_invalid_input">Nesprávné uživ. jméno nebo heslo</string>
+    <string name="kg_login_account_recovery_hint">Zapomněli jste uživatelské jméno nebo heslo?</string>
+    <string name="kg_login_checking_password">Kontrola účtu</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"
+ %dx jste zadali nesprávný PIN.
+
+Zkuste se přihlásit za %d s.
+"</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"
+ %dx jste zadali nesprávný PIN.
+
+Zkuste se přihlásit za %d s.
+"</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"Již %dkrát jste zadali nesprávné bezpečnostní gesto. 
+
+Zkuste to znovu za %d s."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Pokusili jste se %dkrát odemknout telefon. Po %d dalších pokusech bude obnoveno nastavení z výroby a tratíte všechna uživatelská data.</string>
+    <string name="kg_failed_attempts_now_wiping">"
+ %dx jste zadali nesprávný kód zámku. Nyní bude obnoveno nastavení telefonu z výroby."</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"%dx jste nakreslili nesprávný odemykací tvar. Po dalších %d neúspěšných pokusech vás telefon požádá o odemknutí přes účet.
+
+Pokračujte za %d s."</string>
+    <string name="kg_text_message_separator">" – "</string>
+    <string name="kg_reordering_delete_drop_target_text">Odebrat</string>
+    <string name="keyboardview_keycode_delete">Odstranit</string>
+    <string name="keyboardview_keycode_enter">Enter</string>
+    <string name="keyboardview_keycode_cancel">Zrušit</string>
+    <string name="pinpuk_attempts">Zbývající pokusy:</string>
+    <string name="description_direction_up">Přejeďte prstem nahoru: %s</string>
+    <string name="description_direction_left">Přejeďte prstem doleva: %s</string>
+    <string name="description_direction_right">Přejeďte prstem doprava: %s</string>
+    <string name="description_target_unlock">Odemknout</string>
+    <string name="description_target_camera">Fotoaparát</string>
+    <string name="description_target_silent">Tichý</string>
+    <string name="description_target_soundon">Zapnout zvuk</string>
+    <string name="description_target_search">Vyhledávání</string>
+    <string name="keyboard_headset_required_to_hear_password">Chcete-li slyšet hlasité tóny stisknutých tlačítek, nasaďte si nějaká sluchátka</string>
+    <string name="keyboard_password_character_no_headset">Tečka</string>
+    <string name="user_switched">Aktuální uživatel je: %1$s</string>
+    <string name="accessibility_battery_level">Baterie je nabita na %d procent.</string>
+    <string name="cancel_msg">Zrušit</string>
+    <string name="keyguard_password_enter_default">Zadejte bezpečnostní kód</string>
+    <string name="keyguard_password_upuk_failed">Kód UPUK nelze odemknout</string>
+    <string name="keyguard_perso_lock_enter_default">Zadejte kód pro odemknutí</string>
+    <string name="keyguard_perso_lock_message">Chcete-li telefon používat, zkontrolujte, zda na pozici SIM1 používáte správnou SIM kartu nebo ji odemknout kódem pro odemknutí SIM karty. Ten získáte od operátora. Telefon se restartuje.</string>
+    <string name="keyguard_perso_lock_wrong_code">Nesprávný kód</string>
+    <string name="keyguard_pin_enter_default">Zadejte PIN SIM karty</string>
+    <string name="keyguard_puk_enter_default">Zadejte kód PUK</string>
+    <string name="keyguard_sim_locked">SIM karta je zamknuta</string>
+    <string name="keyguard_upin_enter_default">Zadejte kód UPIN SIM karty</string>
+    <string name="keyguard_upuk_enter_default">Zadejte kód UPUK</string>
+    <string name="keyguard_wrong_pin_code">Nesprávný kód PIN</string>
+    <string name="keyguard_wrong_security_code">Nesprávný kód zámku</string>
+    <string name="keyguard_wrong_upin_code">Nesprávný kód UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">Potvrďte nový kód UPIN</string>
+    <string name="kg_invalid_confirm_upin_hint">Kódy UPIN se neshodují</string>
+    <string name="kg_invalid_sim_upin_hint">Zadejte kód UPIN se 4 až 8 číslicemi</string>
+    <string name="kg_invalid_sim_upuk_hint">Kód UPUK musí mít nejméně osm míst</string>
+    <string name="kg_invalid_upuk">Nesprávný kód UPUK</string>
+    <string name="kg_puk_enter_upin_hint">Nový kód UPIN pro SIM kartu</string>
+    <string name="lockscreen_final_wipe_warning_text">Pokud teď zadáte nesprávný bezpečnostní kód, bude odstraněn veškerý soukromý obsah telefonu.</string>
+    <string name="lockscreen_general_warning_title">Odemknutí není možné</string>
+    <string name="lockscreen_wipe_warning_text">Několikrát jste zadali nesprávný bezpečnostní kód. Pokud chcete využít ještě jeden pokus, zadejte tento text: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Nesprávné heslo</string>
+    <string name="no_network_access">Není přístup k síti</string>
+    <string name="ok_msg">OK</string>
+</resources>

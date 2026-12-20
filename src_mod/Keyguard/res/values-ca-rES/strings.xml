@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">Problema amb la targeta SIM</string>
+    <string name="keyguard_password_puk_failed">PUK no desbloquejat</string>
+    <string name="lockscreen_carrier_default">Sense servei</string>
+    <string name="lockscreen_transport_prev_description">Botó de pista anterior</string>
+    <string name="lockscreen_transport_next_description">Botó de pista següent</string>
+    <string name="lockscreen_transport_pause_description">Botó de pausa</string>
+    <string name="lockscreen_transport_play_description">Botó de reproducció</string>
+    <string name="lockscreen_transport_stop_description">Botó aturar</string>
+    <string name="emergency_calls_only">"Només trucades d'emergència"</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">"S'està desbloquejant la SIM"</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Has introduït incorrectament un patró de desbloqueig %d vegades. Si fas %d intents més incorrectes, se't demanarà que desbloquegis el telèfon amb el teu compte.
+
+Torna-ho a provar d'aquí a %d segons."</string>
+    <string name="lockscreen_glogin_instructions">Per desbloquejar, inicia la sessió amb el teu compte.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">"T'has oblidat del nom d'usuari o la contrasenya?"</string>
+    <string name="keyguard_accessibility_add_widget">Afegeix un giny.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Buit</string>
+    <string name="keyguard_accessibility_widget">Giny %1$s</string>
+    <string name="keyguard_accessibility_user_selector">"Giny del selector d'usuaris"</string>
+    <string name="keyguard_accessibility_status">Estat</string>
+    <string name="keyguard_accessibility_camera">Càmera</string>
+    <string name="keyguard_accessibility_widget_reorder_start">"S'ha iniciat la reordenació dels ginys."</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Ginys reordenats</string>
+    <string name="keyguard_accessibility_widget_deleted">Giny %1$s suprimit</string>
+    <string name="keyguard_accessibility_slide_unlock">Llisca per desbloquejar</string>
+    <string name="keyguard_accessibility_pin_unlock">Desbloqueig de PIN</string>
+    <string name="keyguard_accessibility_password_unlock">Desbloqueig de contrasenya</string>
+    <string name="keyguard_accessibility_show_bouncer">Desbloqueja per continuar</string>
+    <string name="keyguard_accessibility_hide_bouncer">Inici cancel·lat</string>
+    <string name="kg_wrong_password">Codi incorrecte</string>
+    <string name="kg_too_many_failed_attempts_countdown">"Torna-ho a provar d'aquí a %d segons"</string>
+    <string name="kg_pin_instructions">Introd. el codi de seguretat</string>
+    <string name="kg_password_instructions">Introd. el codi de seguretat</string>
+    <string name="kg_puk_enter_pin_hint">PIN SIM nou</string>
+    <string name="kg_enter_confirm_pin_hint">Confirma el PIN nou</string>
+    <string name="kg_sim_unlock_progress_dialog_message">"S'està desbloquejant la SIM"</string>
+    <string name="kg_password_wrong_pin_code">PIN incorrecte</string>
+    <string name="kg_invalid_sim_pin_hint">Escriu un PIN de 4 o 8 números</string>
+    <string name="kg_invalid_sim_puk_hint">Codi PUK ha de tenir 8 números o més</string>
+    <string name="kg_invalid_puk">PUK incorrecte</string>
+    <string name="kg_invalid_confirm_pin_hint">Els PIN no coincideixen</string>
+    <string name="kg_login_instructions">Per desbloquejar, inicia la sessió amb el teu compte.</string>
+    <string name="kg_login_username_hint">"Nom d'usuari (correu)"</string>
+    <string name="kg_login_password_hint">Codi de seguretat</string>
+    <string name="kg_login_submit_button">Inicia sessió</string>
+    <string name="kg_login_invalid_input">"Nom d'usuari o contrasenya incorrectes"</string>
+    <string name="kg_login_account_recovery_hint">"T'has oblidat del nom d'usuari o la contrasenya?"</string>
+    <string name="kg_login_checking_password">Comprovant el compte</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Has introduït un PIN incorrecte %d vegades.
+
+Torna-ho a provar d'aquí a %d segons."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Has introduït un PIN incorrecte %d vegades.
+
+Torna-ho a provar d'aquí a %d segons."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">"Heu provat de desbloquejar el telèfon %d vegades. Si ho proveu %d vegades més, es restaurarà la configuració de fàbrica i totes les dades d'usuari es perdran."</string>
+    <string name="kg_failed_attempts_now_wiping">Has introduït un codi de seguretat incorrecte %d vegades. Es restaurarà la configuració de fàbrica del telèfon.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Has introduït incorrectament un patró de desbloqueig %d vegades. Si fas %d intents més incorrectes, se't demanarà que desbloquegis el telèfon amb el teu compte.
+
+Torna-ho a provar d'aquí a %d segons."</string>
+    <string name="keyboardview_keycode_delete">Suprimeix</string>
+    <string name="pinpuk_attempts">intents addicionals</string>
+    <string name="keyboard_headset_required_to_hear_password">"Posa't auriculars per escoltar les tecles quan les premis"</string>
+    <string name="keyboard_password_character_no_headset">Punt</string>
+    <string name="user_switched">"L'usuari actual és %1$s"</string>
+    <string name="accessibility_battery_level">La bateria està al %d per cent.</string>
+    <string name="cancel_msg">Cancel·la</string>
+    <string name="keyguard_password_enter_default">Introd. el codi de seguretat</string>
+    <string name="keyguard_password_upuk_failed">"No es pot desbloquejar l'UPUK"</string>
+    <string name="keyguard_perso_lock_enter_default">Introduïu el codi de desbloqueig.</string>
+    <string name="keyguard_perso_lock_message">Per fer servir el telèfon, comprova que utilitzes la targeta SIM correcta com a SIM1 o desbloqueja-la amb el codi de desbloqueig de la SIM. Pots obtenir-lo del teu operador. El telèfon es reiniciarà.</string>
+    <string name="keyguard_perso_lock_wrong_code">Codi incorrecte</string>
+    <string name="keyguard_pin_enter_default">Introdueix el PIN de la SIM</string>
+    <string name="keyguard_puk_enter_default">Introdueix el codi PUK</string>
+    <string name="keyguard_sim_locked">SIM bloquejada</string>
+    <string name="keyguard_upin_enter_default">"Introdueix l'UPIN de la SIM"</string>
+    <string name="keyguard_upuk_enter_default">Introdueix el codi UPUK</string>
+    <string name="keyguard_wrong_pin_code">PIN incorrecte</string>
+    <string name="keyguard_wrong_security_code">Codi incorrecte</string>
+    <string name="keyguard_wrong_upin_code">El codi UPUK és incorrecte</string>
+    <string name="kg_enter_confirm_upin_hint">Confirma el UPIN nou</string>
+    <string name="kg_invalid_confirm_upin_hint">Els UPIN no coincideixen</string>
+    <string name="kg_invalid_sim_upin_hint">Introdueix un UPIN que tingui entre 4 i 8 números</string>
+    <string name="kg_invalid_sim_upuk_hint">El codi UPUK ha de tenir 8 números o més</string>
+    <string name="kg_invalid_upuk">UPUK incorrecte</string>
+    <string name="kg_puk_enter_upin_hint">UPIN de la SIM nou</string>
+    <string name="lockscreen_final_wipe_warning_text">Si introdueixes un codi de seguretat incorrecte aquesta vegada, se suprimirà tot el contingut personal del telèfon.</string>
+    <string name="lockscreen_general_warning_title">"No s'ha pogut desbloquejar"</string>
+    <string name="lockscreen_wipe_warning_text">Has introduït un codi de seguretat incorrecte diverses vegades. Si vols provar una vegada més, introdueix aquest text: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Contrasenya incorrecta</string>
+    <string name="no_network_access">Sense accés a la xarxa</string>
+    <string name="ok_msg">OK</string>
+</resources>

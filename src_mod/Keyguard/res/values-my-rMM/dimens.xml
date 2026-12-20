@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="kg_status_clock_start_padding">7.0dip</dimen>
+    <dimen name="kg_status_clock_bottom_padding">48.0dip</dimen>
+    <item type="dimen" name="kg_status_clock_line_spacing">0.8</item>
+    <dimen name="keyguard_status_top_padding">0.0dip</dimen>
+</resources>

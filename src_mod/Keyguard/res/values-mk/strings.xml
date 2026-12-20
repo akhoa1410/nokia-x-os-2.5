@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">Проблем со SIM-картичката</string>
+    <string name="keyguard_password_puk_failed">Не отклуч. PUK</string>
+    <string name="lockscreen_carrier_default">Нема мрежа</string>
+    <string name="lockscreen_transport_prev_description">Копче ва претходната песна</string>
+    <string name="lockscreen_transport_next_description">Копче за следна песна</string>
+    <string name="lockscreen_transport_pause_description">Копче за пауза</string>
+    <string name="lockscreen_transport_play_description">Копче за репродукција</string>
+    <string name="lockscreen_transport_stop_description">Прекини</string>
+    <string name="emergency_calls_only">Само итни повици</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Отклучување SIM</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Нацртавте погрешна шема за отклучување %d-пати. После уште %d неуспешни обиди, ќе ви биде побарано да го отклучите телефонот со вашата сметка.
+
+Обидете се повторно за %d секунди."</string>
+    <string name="lockscreen_glogin_instructions">За отклучување, пријавете се со вашата сметка.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Го заборавивте корисничкото име или лозинката?</string>
+    <string name="keyguard_accessibility_add_widget">Додај направа.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Празно</string>
+    <string name="keyguard_accessibility_widget">%1$s направа</string>
+    <string name="keyguard_accessibility_user_selector">Направа за корисничко селектирање</string>
+    <string name="keyguard_accessibility_status">Статус</string>
+    <string name="keyguard_accessibility_camera">Камера</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Започна преуредувањето направи.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Сменет редослед на направите</string>
+    <string name="keyguard_accessibility_widget_deleted">Направата %1$s е избришана</string>
+    <string name="keyguard_accessibility_slide_unlock">Лизгајте за отклучување</string>
+    <string name="keyguard_accessibility_pin_unlock">Отклучување со PIN</string>
+    <string name="keyguard_accessibility_password_unlock">Отклучување со лозинка</string>
+    <string name="keyguard_accessibility_show_bouncer">Отклучете за да продолжите</string>
+    <string name="keyguard_accessibility_hide_bouncer">Отворањето е откажано</string>
+    <string name="kg_wrong_password">Погрешен заштитен код</string>
+    <string name="kg_too_many_failed_attempts_countdown">Обиди се пак за %d секунди</string>
+    <string name="kg_pin_instructions">Внеси заштитен код</string>
+    <string name="kg_password_instructions">Внеси заштитен код</string>
+    <string name="kg_puk_enter_pin_hint">Нов PIN за SIM</string>
+    <string name="kg_enter_confirm_pin_hint">Потврди нов PIN</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Отклучување SIM</string>
+    <string name="kg_password_wrong_pin_code">Погрешен PIN</string>
+    <string name="kg_invalid_sim_pin_hint">Внесете PIN долг 4-8 бројки</string>
+    <string name="kg_invalid_sim_puk_hint">PUK треба да има 8 бројки или повеќе</string>
+    <string name="kg_invalid_puk">Погрешен PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">Кодовите PIN не се совпаѓаат</string>
+    <string name="kg_login_instructions">За отклучување, пријавете се со вашата сметка.</string>
+    <string name="kg_login_username_hint">Корисничко име (е-пошта)</string>
+    <string name="kg_login_password_hint">Безбедносен код</string>
+    <string name="kg_login_submit_button">Пријава</string>
+    <string name="kg_login_invalid_input">Непр. кор. име или лозинка</string>
+    <string name="kg_login_account_recovery_hint">Го заборавивте корисничкото име или лозинката?</string>
+    <string name="kg_login_checking_password">Проверка на сметка</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Внесовте неправилен заштитен код %d-пати.
+
+Обидете се повторно за %d секунди."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Внесовте неправилен заштитен код %d-пати.
+
+Обидете се повторно за %d секунди."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Се обидовте да го отклучите телефонот %d пати. После уште %d обиди, ќе се вратат фабричките параметри и корисничките податоци ќе се изгубат.</string>
+    <string name="kg_failed_attempts_now_wiping">Внесовте неправилен заштитен код %d-пати. Сега ќе се вратат фабричките параметри на телефонот.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Нацртавте погрешна шема за отклучување %d-пати. После уште %d неуспешни обиди, ќе ви биде побарано да го отклучите телефонот со вашата сметка.
+
+Обидете се повторно за %d секунди."</string>
+    <string name="keyboardview_keycode_delete">Бриши</string>
+    <string name="pinpuk_attempts">останати обиди</string>
+    <string name="keyboard_headset_required_to_hear_password">Ставете слушалки да го слушате притискањето на копчињата</string>
+    <string name="keyboard_password_character_no_headset">Точка</string>
+    <string name="user_switched">Тековниот корисник е %1$s</string>
+    <string name="accessibility_battery_level">Батеријата има уште %d проценти.</string>
+    <string name="cancel_msg">Откажи</string>
+    <string name="keyguard_password_enter_default">Внеси заштитен код</string>
+    <string name="keyguard_password_upuk_failed">Не може да се отклучи UPUK</string>
+    <string name="keyguard_perso_lock_enter_default">Внесете код за отклучување</string>
+    <string name="keyguard_perso_lock_message">За да го користите телефонот, проверете дали ја користите правилната SIM-картичката како SIM1 или отклучете ја со кодот за отклучување SIM. Кодот може да го добиете од операторот. Телефонот ќе се рестартира.</string>
+    <string name="keyguard_perso_lock_wrong_code">Погрешен код</string>
+    <string name="keyguard_pin_enter_default">Внеси SIM PIN</string>
+    <string name="keyguard_puk_enter_default">Внеси PUK-код</string>
+    <string name="keyguard_sim_locked">Картичката SIM е заклучена</string>
+    <string name="keyguard_upin_enter_default">Внеси UPIN за SIM</string>
+    <string name="keyguard_upuk_enter_default">Внеси UPUK-код</string>
+    <string name="keyguard_wrong_pin_code">Погрешен PIN</string>
+    <string name="keyguard_wrong_security_code">Погрешен заштитен код</string>
+    <string name="keyguard_wrong_upin_code">Погрешен UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">Потврди нов UPIN</string>
+    <string name="kg_invalid_confirm_upin_hint">Кодовите UPIN не се совпаѓаат</string>
+    <string name="kg_invalid_sim_upin_hint">Внесете UPIN долг 4-8 бројки</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK треба да има 8 бројки или повеќе</string>
+    <string name="kg_invalid_upuk">Погрешен UPUK</string>
+    <string name="kg_puk_enter_upin_hint">Нов UPIN за SIM</string>
+    <string name="lockscreen_final_wipe_warning_text">Ако внесете неправилен безбедносен код овојпат, целата лична содржина на телефонот ќе се избрише.</string>
+    <string name="lockscreen_general_warning_title">Не може да отклучи</string>
+    <string name="lockscreen_wipe_warning_text">Внесовте неправилен безбедносен код неколкупати. Ако сакате да се обидете уште еднаш, внесете го овој текст: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Погрешна лозинка</string>
+    <string name="no_network_access">Нема мрежен прис.</string>
+    <string name="ok_msg">OК</string>
+</resources>

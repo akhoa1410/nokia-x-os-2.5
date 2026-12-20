@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -e
 BASE=~/nokia-x-os-2.5
-VER="${1:-v2.5-update1}"
+VER="${1:-v2.5-update2}"
 TMP="$BASE/full_out/tmp_rom"
 STAGE="$BASE/full_out/system_stage"
 
@@ -30,7 +30,7 @@ ZIPFILE=$3
 ui_print() { echo -e "ui_print $1\nui_print" > /proc/self/fd/$OUTFD; }
 
 ui_print "============================================="
-ui_print "  Nokia X2 OS 2.5 Update 1 - FULL ROM        "
+ui_print "  Nokia X2 OS 2.5 Update 2 - FULL ROM        "
 ui_print "  Device: Nokia X2 (RM-1013, Android 4.3)    "
 ui_print "  Maintainer: akhoa1410 (Unofficial)         "
 ui_print "============================================="
@@ -39,7 +39,7 @@ mount /system 2>/dev/null || /sbin/busybox mount /system 2>/dev/null || true
 ui_print "Dang don sach phan vung /system cu..."
 rm -rf /system/*
 
-ui_print "Dang giai nen Nokia X2 OS 2.5 Update 1..."
+ui_print "Dang giai nen Nokia X2 OS 2.5 Update 2..."
 unzip -p "$ZIPFILE" system.tar.gz | tar -xzf - -C /system
 
 ui_print "Dang dat lai quyen he thong..."
@@ -57,14 +57,14 @@ fi
 sync
 umount /system 2>/dev/null || /sbin/busybox umount /system 2>/dev/null || true
 ui_print "Cai dat Full ROM hoan tat!"
-ui_print "Khoi dong lai de trai nghiem Nokia X2 OS 2.5 Update 1."
+ui_print "Khoi dong lai de trai nghiem Nokia X2 OS 2.5 Update 2."
 exit 0
 SCRIPT
 
 chmod +x "$UB"
 touch "$TMP/META-INF/com/google/android/updater-script"
 
-OUT="$BASE/full_out/NokiaX2_OS_2.5_Update1_FullROM_${VER}_RM1013_akhoa1410.zip"
+OUT="$BASE/full_out/NokiaX2_OS_2.5_Update2_FullROM_${VER}_RM1013_akhoa1410.zip"
 rm -f "$OUT"
 cd "$TMP" && zip -r0 "$OUT" META-INF system.tar.gz boot.img
 sha256sum "$OUT" > "${OUT}.sha256"

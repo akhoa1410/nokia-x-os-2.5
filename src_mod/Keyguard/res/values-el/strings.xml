@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">Πληκτρολογήστε τον κωδικό αριθμό PIN</string>
+    <string name="keyguard_password_enter_puk_code">Πληκτρολογήστε τον κωδικό PUK και τον νέο κωδικό PIN</string>
+    <string name="keyguard_password_enter_puk_prompt">Κωδικός PUK</string>
+    <string name="keyguard_password_enter_pin_prompt">Νέος κωδικός PIN</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">Αγγίξτε για εισαγ. κωδ. πρόσβ.</font></string>
+    <string name="keyguard_password_enter_password_code">Πληκτρολογήστε τον κωδικό πρόσβασης για ξεκλείδωμα</string>
+    <string name="keyguard_password_enter_pin_password_code">Πληκτρολογήστε τον αριθμό PIN για ξεκλείδωμα</string>
+    <string name="keyguard_password_wrong_pin_code">Εσφαλμένος κωδικός PIN.</string>
+    <string name="keyguard_label_text">Για ξεκλείδωμα, πατήστε το πλήκτρο Menu και, στη συνέχεια, το πλήκτρο 0.</string>
+    <string name="lockscreen_carrier_default">Καμία υπηρεσία.</string>
+    <string name="lockscreen_screen_locked">Η οθόνη κλειδώθηκε.</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">Πατήστε \"Menu\" για ξεκλείδωμα ή για κλήση έκτακτης ανάγκης.</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">Πατήστε \"Μενού\" για ξεκλείδωμα.</string>
+    <string name="lockscreen_pattern_instructions">Σχεδιασμός μοτίβου για ξεκλείδωμα</string>
+    <string name="lockscreen_emergency_call">Κλήση έκτακτης ανάγκης</string>
+    <string name="lockscreen_return_to_call">Επιστροφή στην κλήση</string>
+    <string name="lockscreen_pattern_correct">Σωστό!</string>
+    <string name="lockscreen_pattern_wrong">Προσπαθήστε ξανά</string>
+    <string name="lockscreen_password_wrong">Προσπαθήστε ξανά</string>
+    <string name="faceunlock_multiple_failures">Έγινε υπέρβαση του μέγιστου αριθμού προσπαθειών Face Unlock</string>
+    <string name="lockscreen_plugged_in">Φόρτιση, %d%%</string>
+    <string name="lockscreen_charged">Μπαταρία πλήρης</string>
+    <string name="lockscreen_battery_short">%d%%</string>
+    <string name="lockscreen_low_battery">Συνδέστε τον φορτιστή.</string>
+    <string name="lockscreen_missing_sim_message_short">Δεν υπάρχει κάρτα SIM</string>
+    <string name="lockscreen_missing_sim_message">Δεν υπάρχει κάρτα SIM στο τηλέφωνο.</string>
+    <string name="lockscreen_missing_sim_instructions">Τοποθετήστε μια κάρτα SIM.</string>
+    <string name="lockscreen_missing_sim_instructions_long">Η κάρτα SIM δεν υπάρχει ή δεν είναι δυνατή η ανάγνωσή της. Τοποθετήστε μια κάρτα SIM.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">Η κάρτα SIM δεν μπορεί να χρησιμοποιηθεί.</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"Η κάρτα SIM έχει απενεργοποιηθεί οριστικά.
+ Επικοινωνήστε με τον παροχέα υπηρεσιών ασύρματου δικτύου για να λάβετε μια νέα κάρτα SIM."</string>
+    <string name="lockscreen_transport_prev_description">Κουμπί προηγούμενου κομματιού</string>
+    <string name="lockscreen_transport_next_description">Κουμπί επόμενου κομματιού</string>
+    <string name="lockscreen_transport_pause_description">Κουμπί παύσης</string>
+    <string name="lockscreen_transport_play_description">Κουμπί αναπαραγωγής</string>
+    <string name="lockscreen_transport_stop_description">Κουμπί διακοπής</string>
+    <string name="emergency_calls_only">Μόνο κλήσεις έκτακτης ανάγκης</string>
+    <string name="lockscreen_network_locked_message">Το δίκτυο κλειδώθηκε</string>
+    <string name="lockscreen_sim_puk_locked_message">Η κάρτα SIM είναι κλειδωμένη με κωδικό PUK.</string>
+    <string name="lockscreen_sim_puk_locked_instructions">Ανατρέξτε στον Οδηγό χρήσης ή επικοινωνήστε με την Εξυπηρέτηση πελατών.</string>
+    <string name="lockscreen_sim_locked_message">Η κάρτα SIM είναι κλειδωμένη.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Ξεκλείδωμα κάρτας SIM...</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"Σχεδιάσατε εσφαλμένα το μοτίβο ξεκλειδώματος%d φορές. 
+
+Προσπαθήστε ξανά σε %d δευτερόλεπτα."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"Έχετε πληκτρολογήσει τον κωδικό πρόσβασης εσφαλμένα %d φορές. 
+
+Προσπαθήστε ξανά σε %d δευτερόλεπτα."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"Έχετε πληκτρολογήσει τον αριθμό σας PIN εσφαλμένα %d φορές. 
+
+Προσπαθήστε ξανά σε %d δευτερόλεπτα."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Σχεδιάσατε το μοτίβο ξεκλειδώματος εσφαλμένα %d φορές. Μετά από %d ανεπιτυχείς προσπάθειες ακόμη, θα σας ζητηθεί να ξεκλειδώσετε το τηλέφωνό σας με τη χρήση της σύνδεσής σας Google.
+
+ Προσπαθήστε ξανά σε %d δευτερόλεπτα."</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">Προσπαθήσατε να ξεκλειδώσετε εσφαλμένα το τηλέφωνο %d φορές. Μετά από %d προσπάθειες, το τηλέφωνο θα επαναφερθεί στις εργοστασιακές ρυθμίσεις και όλα τα δεδομένα χρήστη θα χαθούν.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">Προσπαθήσατε να ξεκλειδώσετε εσφαλμένα το τηλέφωνο %d φορές. Το τηλέφωνο θα επαναφερθεί στην εργοστασιακή προεπιλογή.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">Προσπαθήστε ξανά σε %d δευτερόλεπτα.</string>
+    <string name="lockscreen_forgot_pattern_button_text">Ξεχάσατε το μοτίβο;</string>
+    <string name="lockscreen_glogin_forgot_pattern">Ξεκλείδωμα λογαριασμού</string>
+    <string name="lockscreen_glogin_too_many_attempts">Πάρα πολλές προσπάθειες μοτίβου!</string>
+    <string name="lockscreen_glogin_instructions">Για ξεκλείδωμα, συνδεθείτε με τον λογαριασμό σας Google.</string>
+    <string name="lockscreen_glogin_username_hint">Όνομα χρήστη (διεύθυνση ηλεκτρονικού ταχυδρομείου)</string>
+    <string name="lockscreen_glogin_password_hint">Κωδικός πρόσβασης</string>
+    <string name="lockscreen_glogin_submit_button">Σύνδεση</string>
+    <string name="lockscreen_glogin_invalid_input">Μη έγκυρο όνομα χρήστη ή κωδικός πρόσβασης.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">"Ξεχάσατε το όνομα χρήστη ή τον κωδικό πρόσβασής σας;
+Επισκεφτείτε τη διεύθυνση "<b>google.com/accounts/recovery</b>.</string>
+    <string name="lockscreen_glogin_checking_password">Έλεγχος...</string>
+    <string name="lockscreen_unlock_label">Ξεκλείδωμα</string>
+    <string name="lockscreen_sound_on_label">Ενεργοποίηση ήχου</string>
+    <string name="lockscreen_sound_off_label">Απενεργοποίηση ήχου</string>
+    <string name="lockscreen_access_pattern_start">Ξεκίνησε η δημιουργία μοτίβου</string>
+    <string name="lockscreen_access_pattern_cleared">Το μοτίβο απαλείφθηκε</string>
+    <string name="lockscreen_access_pattern_cell_added">Προστέθηκε κελί</string>
+    <string name="lockscreen_access_pattern_detected">Το μοτίβο ολοκληρώθηκε</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. Γραφικό στοιχείο %2$d από %3$d.</string>
+    <string name="keyguard_accessibility_add_widget">Προσθήκη γραφικού στοιχείου</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Κενή</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">Ανάπτυξη της περιοχής ξεκλειδώματος.</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">Σύμπτυξη της περιοχής ξεκλειδώματος.</string>
+    <string name="keyguard_accessibility_widget">Γραφικό στοιχείο %1$s.</string>
+    <string name="keyguard_accessibility_user_selector">Επιλογέας χρήστη</string>
+    <string name="keyguard_accessibility_status">Κατάσταση</string>
+    <string name="keyguard_accessibility_camera">Φωτογραφική μηχανή</string>
+    <string name="keygaurd_accessibility_media_controls">Στοιχεία ελέγχου μέσων</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Έχει ξεκινήσει η αναδιάταξη των γραφικών στοιχείων.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Έχει ολοκληρωθεί η αναδιάταξη των γραφικών στοιχείων.</string>
+    <string name="keyguard_accessibility_widget_deleted">Το γραφικό στοιχείο %1$s έχει διαγραφεί.</string>
+    <string name="keyguard_accessibility_expand_lock_area">Ανάπτυξη περιοχής ξεκλειδώματος.</string>
+    <string name="keyguard_accessibility_slide_unlock">Ξεκλείδωμα ολίσθησης.</string>
+    <string name="keyguard_accessibility_pattern_unlock">Ξεκλείδωμα μοτίβου.</string>
+    <string name="keyguard_accessibility_face_unlock">Face unlock.</string>
+    <string name="keyguard_accessibility_pin_unlock">Ξεκλείδωμα κωδικού ασφαλείας</string>
+    <string name="keyguard_accessibility_password_unlock">Ξεκλείδωμα κωδικού πρόσβασης.</string>
+    <string name="keyguard_accessibility_pattern_area">Περιοχή μοτίβου.</string>
+    <string name="keyguard_accessibility_slide_area">Περιοχή ολίσθησης</string>
+    <string name="description_direction_down">Κύλιση προς τα κάτω για %s.</string>
+    <string name="kg_emergency_call_label">Κλήσεις επείγουσας ανάγκης</string>
+    <string name="kg_forgot_pattern_button_text">Ξεχάσατε το μοτίβο</string>
+    <string name="kg_wrong_pattern">Εσφαλμένο μοτίβο</string>
+    <string name="kg_wrong_password">Εσφαλμένος κωδικός πρόσβασης</string>
+    <string name="kg_wrong_pin">Εσφαλμένος κωδικός PIN</string>
+    <string name="kg_too_many_failed_attempts_countdown">Δοκιμάστε ξανά σε %d δευτερόλεπτα.</string>
+    <string name="kg_pattern_instructions">Σχεδιάστε το μοτίβο σας</string>
+    <string name="kg_sim_pin_instructions">Εισαγωγή PIN SIM</string>
+    <string name="kg_pin_instructions">Πληκτρολογήστε το PIN</string>
+    <string name="kg_password_instructions">Εισαγάγετε κωδικό πρόσβασης</string>
+    <string name="kg_puk_enter_puk_hint">Η κάρτα SIM είναι απενεργοποιημένη αυτή τη στιγμή. Εισαγάγετε τον κωδικό PUK για να συνεχίσετε. Επικοινωνήστε με την εταιρεία κινητής τηλεφωνίας σας για λεπτομέρειες.</string>
+    <string name="kg_puk_enter_pin_hint">Εισαγάγετε τον απαιτούμενο κωδικό PIN</string>
+    <string name="kg_enter_confirm_pin_hint">Επιβεβαιώστε τον απαιτούμενο κωδικό PIN</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Ξεκλείδωμα κάρτας SIM...</string>
+    <string name="kg_password_wrong_pin_code">Εσφαλμένος κωδικός PIN.</string>
+    <string name="kg_invalid_sim_pin_hint">Πληκτρολογήστε έναν αριθμό PIN που να αποτελείται από 4 έως 8 αριθμούς.</string>
+    <string name="kg_invalid_sim_puk_hint">Ο κωδικός PUK θα πρέπει να περιέχει τουλάχιστον 8 αριθμούς.</string>
+    <string name="kg_invalid_puk">Εισαγάγετε ξανά τον κωδικό PUK. Οι επαναλαμβανόμενες προσπάθειες θα απενεργοποιήσουν οριστικά την κάρτα SIM.</string>
+    <string name="kg_invalid_confirm_pin_hint">Δεν υπάρχει αντιστοιχία των κωδικών PIN</string>
+    <string name="kg_login_too_many_attempts">Πάρα πολλές προσπάθειες μοτίβου</string>
+    <string name="kg_login_instructions">Για ξεκλείδωμα, συνδεθείτε με τον λογαριασμό σας Google.</string>
+    <string name="kg_login_username_hint">Όνομα χρήστη (διεύθυνση ηλεκτρονικού ταχυδρομείου)</string>
+    <string name="kg_login_password_hint">Κωδικός πρόσβασης</string>
+    <string name="kg_login_submit_button">Σύνδεση</string>
+    <string name="kg_login_invalid_input">Μη έγκυρο όνομα χρήστη ή κωδικός πρόσβασης.</string>
+    <string name="kg_login_account_recovery_hint">"Ξεχάσατε το όνομα χρήστη ή τον κωδικό πρόσβασής σας;
+Επισκεφτείτε τη διεύθυνση "<b>google.com/accounts/recovery</b>.</string>
+    <string name="kg_login_checking_password">Έλεγχος λογαριασμού…</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Έχετε πληκτρολογήσει εσφαλμένα τον κωδικό σας PIN %d φορές. 
+
+Δοκιμάστε ξανά σε %d δευτερόλεπτα."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Έχετε πληκτρολογήσει τον κωδικό πρόσβασης εσφαλμένα %d φορές. 
+
+Δοκιμάστε ξανά σε %d δευτερόλεπτα."</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"Σχεδιάσατε εσφαλμένα το μοτίβο ξεκλειδώματος %d φορές. 
+
+Δοκιμάστε ξανά σε %d δευτερόλετπα."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Προσπαθήσατε να ξεκλειδώσετε εσφαλμένα το τηλέφωνο %d φορές. Μετά από %d προσπάθειες, το τηλέφωνο θα επαναφερθεί στις εργοστασιακές ρυθμίσεις και όλα τα δεδομένα χρήστη θα χαθούν.</string>
+    <string name="kg_failed_attempts_now_wiping">Προσπαθήσατε να ξεκλειδώσετε εσφαλμένα το τηλέφωνο %d φορές. Το τηλέφωνο θα επαναφερθεί στις εργοστασιακές ρυθμίσεις.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Σχεδιάσατε το μοτίβο ξεκλειδώματος εσφαλμένα %d φορές. Μετά από %d ανεπιτυχείς προσπάθειες ακόμη, θα σας ζητηθεί να ξεκλειδώσετε το τηλέφωνό σας με τη χρήση ενός λογαριασμού ηλεκτρονικού ταχυδρομείου.
+
+ Δοκιμάστε ξανά σε %d δευτερόλεπτα."</string>
+    <string name="kg_text_message_separator">" — "</string>
+    <string name="kg_reordering_delete_drop_target_text">Κατάργηση</string>
+    <string name="keyboardview_keycode_delete">Διαγραφή</string>
+    <string name="keyboardview_keycode_enter">Enter</string>
+    <string name="keyboardview_keycode_cancel">Ακύρωση</string>
+    <string name="description_direction_up">Κύλιση προς τα επάνω για %s.</string>
+    <string name="description_direction_left">Κύλιση προς τα αριστερά για %s.</string>
+    <string name="description_direction_right">Κύλιση προς τα δεξιά για %s.</string>
+    <string name="description_target_unlock">Ξεκλείδωμα</string>
+    <string name="description_target_camera">Φωτογραφική μηχανή</string>
+    <string name="description_target_silent">Αθόρυβο</string>
+    <string name="description_target_soundon">Ενεργοποίηση ήχου</string>
+    <string name="description_target_search">Αναζήτηση</string>
+    <string name="keyboard_headset_required_to_hear_password">Συνδέστε ακουστικά για να ακούσετε τα πλήκτρα του κωδικού πρόσβασης να εκφωνούνται.</string>
+    <string name="keyboard_password_character_no_headset">Τελεία.</string>
+    <string name="user_switched">Τρέχων χρήστης %1$s.</string>
+</resources>

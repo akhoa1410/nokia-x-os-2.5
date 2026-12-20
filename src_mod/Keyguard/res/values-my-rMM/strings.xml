@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">SIM ျဖင့္အဆင္မေျပပါ</string>
+    <string name="keyguard_password_puk_failed">PUK မဖြင့္ႏိုင္ပါ</string>
+    <string name="lockscreen_carrier_default">ဆားဗစ္မ႐ွိပါ</string>
+    <string name="lockscreen_transport_prev_description">ၿပီးခဲ့ေသာေျခရာခံခလုပ္</string>
+    <string name="lockscreen_transport_next_description">ေနာက္ထပ္ ႐ွာေဖြေရးခလုတ္</string>
+    <string name="lockscreen_transport_pause_description">ခဏရပ္ျခင္းခလုတ္</string>
+    <string name="lockscreen_transport_play_description">Play ခလုပ္</string>
+    <string name="lockscreen_transport_stop_description">ရပ္သည့္ခလုပ္</string>
+    <string name="emergency_calls_only">အေရးေပၚေခၚဆိုမႈသာ</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">SIMကို Unlock လုပ္သည္</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"သင္သည္ေလာ့မခ်ေရးပုံစံကိုမွားယြင္းစြာဆြဲခဲ့ၿပီး %d ႀကိမ္ %dမေအာင္ျမင္ေသာအားထုတ္မႈမ်ားၿပီးေနာက္ သင္ကိုသင့္အေကာင့္ကိုသုံးၿပီးဖုန္းကိုေလာ့မခ်ရန္ေျပာလိမ့္မည္။
+
+ %d စကၠန္႔ တြင္ထပ္လုပ္ပါ။"</string>
+    <string name="lockscreen_glogin_instructions">ျပန္ဖြင့္ရန္သင္အေကာင့္ကို၀င္ပါ။</string>
+    <string name="lockscreen_glogin_account_recovery_hint">သင့္အသုံးႁပုသူအမည္ႏွင့္စကားဝွက္ကိုေမ့သြားလား?</string>
+    <string name="keyguard_accessibility_add_widget">ေဝးဂ်က္ထည့္ပါ</string>
+    <string name="keyguard_accessibility_widget_empty_slot">မ႐ွိ</string>
+    <string name="keyguard_accessibility_widget">%1$s ကိရိယာ</string>
+    <string name="keyguard_accessibility_user_selector">သုံးႁပုသူေ႐ြးေသာကိရိယာ</string>
+    <string name="keyguard_accessibility_status">စေတးတပ္</string>
+    <string name="keyguard_accessibility_camera">ကင္မရာ</string>
+    <string name="keyguard_accessibility_widget_reorder_start">၀စ္ဂ်က္ျပန္စီျခင္းစတင္သည္။</string>
+    <string name="keyguard_accessibility_widget_reorder_end">အကူအညီေပးကိရိယာမ်ားကိုျပန္စီပါ</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s widget ကိုဖ်က္ၿပီး</string>
+    <string name="keyguard_accessibility_slide_unlock">ေလာ့ဖြင့္ရန္ လႊဲ႐ိုက္ပါ</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN ေလာ့ဖြင့္ပါ</string>
+    <string name="keyguard_accessibility_password_unlock">စကားဝွက္ဖြင့္ထားပါ</string>
+    <string name="keyguard_accessibility_show_bouncer">ဆက္လုပ္ရန္ေလာ့ဖြင့္ပါ</string>
+    <string name="keyguard_accessibility_hide_bouncer">လႊင့္ထုတ္ျခင္းပယ္ဖ်က္လိုက္သည္</string>
+    <string name="kg_wrong_password">ကုဒ္မွားေနသည္</string>
+    <string name="kg_too_many_failed_attempts_countdown">ျပန္လုပ္ပါ %d စကၠန္႔</string>
+    <string name="kg_pin_instructions">ကုဒ္ထည့္ပါ</string>
+    <string name="kg_password_instructions">ကုဒ္ထည့္ပါ</string>
+    <string name="kg_puk_enter_pin_hint">SIM PIN အသစ္</string>
+    <string name="kg_enter_confirm_pin_hint">PIN အသစ္ကို အတည္ႁပု</string>
+    <string name="kg_sim_unlock_progress_dialog_message">SIMကို Unlock လုပ္သည္</string>
+    <string name="kg_password_wrong_pin_code">PIN မွားေနသည္</string>
+    <string name="kg_invalid_sim_pin_hint">PIN သည္ ဂဏန္း 4 ခုမွ 8 ခုအတြင္း႐ွိရမည္</string>
+    <string name="kg_invalid_sim_puk_hint">PUK ကုဒ္သည္ဂဏန္း 8 ခုႏွင့္အထက္ျဖစ္ရမည္</string>
+    <string name="kg_invalid_puk">PUK မွားေနသည္</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN မ်ားမတူညီ</string>
+    <string name="kg_login_instructions">ျပန္ဖြင့္ရန္သင္အေကာင့္ကို၀င္ပါ။</string>
+    <string name="kg_login_username_hint">အမည္(အီးေမး)</string>
+    <string name="kg_login_password_hint">လုံႁခုံေရး ကုဒ္နံပါတ္</string>
+    <string name="kg_login_submit_button">ဆိုင္းအင္လုပ္ပါ</string>
+    <string name="kg_login_invalid_input">သုံးသူအမည္ (သို႔) စကားဝွက္မွားေနသည္</string>
+    <string name="kg_login_account_recovery_hint">သင့္အသုံးႁပုသူအမည္ႏွင့္စကားဝွက္ကိုေမ့သြားလား?</string>
+    <string name="kg_login_checking_password">အေကာင့္စစ္ေဆးျခင္း</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"သင္သည္မွားေသာလုံႁခုံေရးကုဒ္ကိုထည့္ခဲ့သည္ %d အႀကိမ္မ်ား
+
+ျပန္လုပ္ပါ %d စကၠန္႔"</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"သင္သည္မွားေသာလုံႁခုံေရးကုဒ္ကိုထည့္ခဲ့သည္ %d အႀကိမ္မ်ား
+
+ျပန္လုပ္ပါ %d စကၠန္႔"</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">သင့္ဖုန္းကို ဖြင့္ရန္ႄကိုးစားၿပီးၿပီ %d ႀကိမ္၊ ၿပီးေနာက %d ႀကိမ္ ပိုႄကိုးစားျခင္းမ်ား၊ မူရင္းအေျခအေနျပန္ထားရန္ ဆက္တင္သည္ ျပန္သိမ္းယူၿပီး အသုံးႁပုသူအခ်က္အလက္မ်ား အားလုံးေပ်ာက္သြားလိမ့္မည္။</string>
+    <string name="kg_failed_attempts_now_wiping">ကုဒ္အမွားကို %dႀကိမ္ မွားထည့္ေသာေၾကာင့္ ဖုန္း၏အစမွဆက္တင္သို႔ျပန္ေျပာင္းမည္</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"သင္သည္ေလာ့မခ်ေရးပုံစံကိုမွားယြင္းစြာဆြဲခဲ့ၿပီး %d ႀကိမ္ %dမေအာင္ျမင္ေသာအားထုတ္မႈမ်ားၿပီးေနာက္ သင္ကိုသင့္အေကာင့္ကိုသုံးၿပီးဖုန္းကိုေလာ့မခ်ရန္ေျပာလိမ့္မည္။
+
+ %d စကၠန္႔ တြင္ထပ္လုပ္ပါ။"</string>
+    <string name="keyboardview_keycode_delete">ဖ်က္သည္</string>
+    <string name="pinpuk_attempts">ႄကိုးစားျခင္းက်န္ေသး</string>
+    <string name="keyboard_headset_required_to_hear_password">သင္ႏွိပ္ေသာအခါ ကီးမ်ားကိုၾကားရရန္ နားၾကပ္မ်ား တပ္ထားပါ။</string>
+    <string name="keyboard_password_character_no_headset">အစက္</string>
+    <string name="user_switched">လက္႐ွိသုံးသူသည္ %1$s</string>
+    <string name="accessibility_battery_level">ဘက္ထရီသည္ %d ရာခိုင္ႏႈန္းတြင္႐ွိ</string>
+    <string name="cancel_msg">ပယ္ဖ်က္</string>
+    <string name="keyguard_password_enter_default">ကုဒ္ထည့္ပါ</string>
+    <string name="keyguard_password_upuk_failed">UPUK ကိုေလာ့မခ်ႏိုင္ပါ</string>
+    <string name="keyguard_perso_lock_enter_default">ေလာ့ဖြင့္ေသာကုဒ္ ႐ိုက္ထည့္ပါ</string>
+    <string name="keyguard_perso_lock_message">သင့္ဖုန္းကိုသုံးရန္ SIM1 ကဲ့သို႔ SIM အမွန္ကိုသုံးေနျခင္းကို စစ္ျခင္း သို႔မဟုတ္ SIM ဖြင့္ကုဒ္ျဖင့္ျပန္ဖြင့္ပါ။ သင္သည္ သင့္ေအာ္ပေရတာမွ ၄င္းကိုရႏိုင္သည္။ သင့္ဖုန္းကိုပိတ္ဖြင့္လုပ္ပါ။</string>
+    <string name="keyguard_perso_lock_wrong_code">ကုဒ္အမွား</string>
+    <string name="keyguard_pin_enter_default">SIM PIN ထည့္ပါ</string>
+    <string name="keyguard_puk_enter_default">PUK ကုဒ္ထည့္ပါ</string>
+    <string name="keyguard_sim_locked">SIM ေလာ့က်ေနသည္</string>
+    <string name="keyguard_upin_enter_default">SIM UPIN ထည့္ပါ</string>
+    <string name="keyguard_upuk_enter_default">UPUK ကုဒ္ထည့္ပါ</string>
+    <string name="keyguard_wrong_pin_code">PIN မွားေနသည္</string>
+    <string name="keyguard_wrong_security_code">ကုဒ္မွားေနသည္</string>
+    <string name="keyguard_wrong_upin_code">UPIN အမွား</string>
+    <string name="kg_enter_confirm_upin_hint">UPIN အသစ္အတည္ႁပုပါ</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN မ်ားမကိုက္ညီပါ</string>
+    <string name="kg_invalid_sim_upin_hint">၄ မွ ၈ အထိ နံပါတ္႐ွိေသာ UPIN တစ္ခုထည့္ပါ</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK ကုဒ္သည္ နံပါတ္ ၈ လုံး (သို႔)အထက္ျဖစ္သင့္သည္</string>
+    <string name="kg_invalid_upuk">မွားယြင္းေသာ UPUK</string>
+    <string name="kg_puk_enter_upin_hint">SIM အသစ္ UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">သင္သည္ဒီတစ္ႀကိမ္ လုံႁခုံေရးကုဒ္အမွား ကိုထည့္လွ်င္ သင့္ဖုန္း႐ွိကိုယ္ေရး အေၾကာင္းအားလုံး ပ်က္သြားမည္။</string>
+    <string name="lockscreen_general_warning_title">ေလာ့မခ်ႏိုင္ပါ</string>
+    <string name="lockscreen_wipe_warning_text">သင္သည္ လုံႁခုံေရးကုဒ္အမွားကိုအႀကိမ္မ်ားစြာထည့္ၿပီးၿပီ။ သင္တစ္ႀကိမ္ထပ္ထည့္ခ်င္လွ်င္ ထိုစာသားကို ေက်းဇူးႁပုၿပီးထည့္ပါ: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">ပါး(စ္)ဝတ္မွားသည္</string>
+    <string name="no_network_access">ကြန္ရက္ရယူမႈမ႐ွိပါ</string>
+    <string name="ok_msg">အိုေက</string>
+</resources>

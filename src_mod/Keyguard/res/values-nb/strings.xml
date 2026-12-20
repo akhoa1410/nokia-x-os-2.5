@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">Skriv inn PIN-kode</string>
+    <string name="keyguard_password_enter_puk_code">Skriv inn PUK-kode og ny personlig kode</string>
+    <string name="keyguard_password_enter_puk_prompt">PUK-kode</string>
+    <string name="keyguard_password_enter_pin_prompt">Ny PIN-kode</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">Trykk for å skrive inn passord</font></string>
+    <string name="keyguard_password_enter_password_code">Skriv inn passord for å låse opp</string>
+    <string name="keyguard_password_enter_pin_password_code">Skriv inn PIN-kode for å låse opp</string>
+    <string name="keyguard_password_wrong_pin_code">Feil personlig kode.</string>
+    <string name="keyguard_label_text">For å låse opp, trykk på menyknappen og deretter 0.</string>
+    <string name="lockscreen_carrier_default">Ingen tjeneste.</string>
+    <string name="lockscreen_screen_locked">Skjermen er låst</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">Trykk på menyknappen for å låse opp eller ringe et nødnummer.</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">Trykk på menyknappen for å låse opp.</string>
+    <string name="lockscreen_pattern_instructions">Tegn mønster for å låse opp</string>
+    <string name="lockscreen_emergency_call">Nødanrop</string>
+    <string name="lockscreen_return_to_call">Tilbake til samtale</string>
+    <string name="lockscreen_pattern_correct">Riktig!</string>
+    <string name="lockscreen_pattern_wrong">Prøv på nytt</string>
+    <string name="lockscreen_password_wrong">Prøv på nytt</string>
+    <string name="faceunlock_multiple_failures">Du har overskredet grensen for opplåsingsforsøk med Ansiktslås</string>
+    <string name="lockscreen_plugged_in">Lader, %d%%</string>
+    <string name="lockscreen_charged">Oppladet</string>
+    <string name="lockscreen_battery_short">%d %%</string>
+    <string name="lockscreen_low_battery">Koble til en batterilader.</string>
+    <string name="lockscreen_missing_sim_message_short">SIM-kortet mangler</string>
+    <string name="lockscreen_missing_sim_message">Ikke noe SIM-kort i telefonen.</string>
+    <string name="lockscreen_missing_sim_instructions">Sett inn et SIM-kort.</string>
+    <string name="lockscreen_missing_sim_instructions_long">SIM-kort mangler eller er uleselig. Sett inn et SIM-kort.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">Ubrukelige SIM-kort.</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"SIM-kortet er deaktivert permanent.
+Ta kontakt med leverandøren av trådløstjenesten for å få et nytt SIM-kort."</string>
+    <string name="lockscreen_transport_prev_description">Knapp for forrige sang</string>
+    <string name="lockscreen_transport_next_description">Knapp for neste sang</string>
+    <string name="lockscreen_transport_pause_description">Pause-knappen</string>
+    <string name="lockscreen_transport_play_description">Avspillingsknappen</string>
+    <string name="lockscreen_transport_stop_description">Stopp-knappen</string>
+    <string name="emergency_calls_only">Bare nødanrop</string>
+    <string name="lockscreen_network_locked_message">Nettverk ikke tillatt</string>
+    <string name="lockscreen_sim_puk_locked_message">SIM-kortet er PUK-låst.</string>
+    <string name="lockscreen_sim_puk_locked_instructions">Les i brukerhåndboken eller kontakt brukerstøtten.</string>
+    <string name="lockscreen_sim_locked_message">SIM-kortet er låst.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Låser opp SIM-kort…</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"Du har oppgitt feil opplåsingsmønster %d ganger.
+
+Prøv på nytt om %d sekunder."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"Du har skrevet inn feil passord %d ganger.
+
+Prøv på nytt om %d sekunder."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"Du har skrevet inn feil PIN-kode %d ganger.
+
+Prøv på nytt om %d sekunder."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Du har tegnet inn feil opplåsingsmønster %d ganger. Etter ytterligere %d mislykkede forsøk, blir du bedt om å låse opp telefonen ved hjelp av Google-påloggingsinformasjonen din.
+
+Prøv på nytt om %d sekunder."</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">Du har foretatt %d mislykkede opplåsinger av telefonen. Etter %d flere mislykkede forsøk, blir telefonen tilbakestilt til fabrikkinnstillingene, og alle brukerdata går tapt.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">Du har foretatt %d mislykkede opplåsinger av telefonen. Telefonen blir nå tilbakestilt til fabrikkinnstillingene.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">Prøv igjen om %d sekunder.</string>
+    <string name="lockscreen_forgot_pattern_button_text">Glemt mønsteret?</string>
+    <string name="lockscreen_glogin_forgot_pattern">Opplåsing av konto</string>
+    <string name="lockscreen_glogin_too_many_attempts">For mange forsøk på tegning av mønster</string>
+    <string name="lockscreen_glogin_instructions">Logg deg på med Google-kontoen din for å låse opp.</string>
+    <string name="lockscreen_glogin_username_hint">Brukernavn (e-post)</string>
+    <string name="lockscreen_glogin_password_hint">Passord</string>
+    <string name="lockscreen_glogin_submit_button">Logg på</string>
+    <string name="lockscreen_glogin_invalid_input">Ugyldig brukernavn eller passord.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">"Har du glemt brukernavnet eller passordet ditt?
+Gå til "<b>google.com/accounts/recovery</b>.</string>
+    <string name="lockscreen_glogin_checking_password">Kontrollerer …</string>
+    <string name="lockscreen_unlock_label">Lås opp</string>
+    <string name="lockscreen_sound_on_label">Lyd på</string>
+    <string name="lockscreen_sound_off_label">Lyd av</string>
+    <string name="lockscreen_access_pattern_start">Mønsteret er påbegynt</string>
+    <string name="lockscreen_access_pattern_cleared">Mønsteret er slettet</string>
+    <string name="lockscreen_access_pattern_cell_added">Celle er lagt til</string>
+    <string name="lockscreen_access_pattern_detected">Mønsteret er fullført</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. Modul %2$d av %3$d.</string>
+    <string name="keyguard_accessibility_add_widget">Legg til modul.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Tom</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">Opplåsingsfeltet vises.</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">Opplåsingsfeltet skjules.</string>
+    <string name="keyguard_accessibility_widget">%1$s-modul.</string>
+    <string name="keyguard_accessibility_user_selector">Brukervelgeren</string>
+    <string name="keyguard_accessibility_status">Status</string>
+    <string name="keyguard_accessibility_camera">Kamera</string>
+    <string name="keygaurd_accessibility_media_controls">Mediekontroll</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Endring av modulplasseringen har startet.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Endringen av modulplasseringen er ferdig.</string>
+    <string name="keyguard_accessibility_widget_deleted">Modulen %1$s ble slettet.</string>
+    <string name="keyguard_accessibility_expand_lock_area">Vis opplåsingsfeltet.</string>
+    <string name="keyguard_accessibility_slide_unlock">Opplåsning ved å dra med fingeren.</string>
+    <string name="keyguard_accessibility_pattern_unlock">Mønsteropplåsning.</string>
+    <string name="keyguard_accessibility_face_unlock">Ansiktsopplåsning.</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN-opplåsning.</string>
+    <string name="keyguard_accessibility_password_unlock">Passordopplåsning.</string>
+    <string name="keyguard_accessibility_pattern_area">Mønsterområde.</string>
+    <string name="keyguard_accessibility_slide_area">Dra-felt.</string>
+    <string name="description_direction_down">Dra ned for å %s.</string>
+    <string name="kg_emergency_call_label">Nødnummer</string>
+    <string name="kg_forgot_pattern_button_text">Har du glemt mønsteret?</string>
+    <string name="kg_wrong_pattern">Feil mønster</string>
+    <string name="kg_wrong_password">Feil passord</string>
+    <string name="kg_wrong_pin">Feil PIN-kode</string>
+    <string name="kg_too_many_failed_attempts_countdown">Prøv på nytt om %d sekunder.</string>
+    <string name="kg_pattern_instructions">Tegn mønsteret ditt</string>
+    <string name="kg_sim_pin_instructions">Skriv inn PIN-koden for SIM-kortet</string>
+    <string name="kg_pin_instructions">Skriv inn PIN-koden</string>
+    <string name="kg_password_instructions">Skriv inn passordet</string>
+    <string name="kg_puk_enter_puk_hint">SIM-kortet er nå deaktivert. Skriv inn PUK-koden for å fortsette. Ta kontakt med operatøren for mer informasjon.</string>
+    <string name="kg_puk_enter_pin_hint">Tast inn ønsket PIN-kode</string>
+    <string name="kg_enter_confirm_pin_hint">Bekreft ønsket PIN-kode</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Låser opp SIM-kortet ...</string>
+    <string name="kg_password_wrong_pin_code">Feil PIN-kode.</string>
+    <string name="kg_invalid_sim_pin_hint">Skriv inn en PIN-kode på fire til åtte sifre.</string>
+    <string name="kg_invalid_sim_puk_hint">PUK-koden skal være på åtte eller flere siffer.</string>
+    <string name="kg_invalid_puk">Skriv inn den korrekte PUK-koden på nytt. Gjentatte forsøk kommer til å deaktivere SIM-kortet.</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN-kodene stemmer ikke overens</string>
+    <string name="kg_login_too_many_attempts">For mange forsøk på tegning av mønster</string>
+    <string name="kg_login_instructions">Logg deg på med Google-kontoen din for å låse opp.</string>
+    <string name="kg_login_username_hint">Brukernavn (e-postadresse)</string>
+    <string name="kg_login_password_hint">Passord</string>
+    <string name="kg_login_submit_button">Logg på</string>
+    <string name="kg_login_invalid_input">Ugyldig brukernavn eller passord.</string>
+    <string name="kg_login_account_recovery_hint">"Har du glemt brukernavnet eller passordet?
+Gå til "<b>google.com/accounts/recovery</b>.</string>
+    <string name="kg_login_checking_password">Sjekker kontoen ...</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Du har oppgitt feil PIN-kode %d ganger. 
+
+Prøv på nytt om %d sekunder."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Du har tastet inn passordet ditt feil %d ganger. 
+
+Prøv på nytt om %d sekunder."</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"Du har tegnet opplåsningsmønsteret ditt feil %d ganger. 
+
+Prøv på nytt om %d sekunder."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Du har oppgitt feil opplåsningspassord for telefonen %d ganger. Etter ytterligere %d gale forsøk, tilbakestilles telefonen til fabrikkstandard og all data går tapt.</string>
+    <string name="kg_failed_attempts_now_wiping">Du har oppgitt feil opplåsningspassord for telefonen %d ganger. Telefonen tilbakestilles nå til fabrikkstandard.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Du har tegnet opplåsningsmønsteret feil %d ganger. Etter ytterligere %d gale forsøk, blir du bedt om å låse opp telefonen via en e-postkonto.
+
+ Prøv på nytt om %d sekunder."</string>
+    <string name="kg_text_message_separator">" — "</string>
+    <string name="kg_reordering_delete_drop_target_text">Fjern</string>
+    <string name="keyboardview_keycode_delete">Slett</string>
+    <string name="keyboardview_keycode_enter">Enter</string>
+    <string name="keyboardview_keycode_cancel">Avbryt</string>
+    <string name="description_direction_up">Dra opp for å %s.</string>
+    <string name="description_direction_left">Dra til venstre for å %s.</string>
+    <string name="description_direction_right">Dra til høyre for å %s.</string>
+    <string name="description_target_unlock">Lås opp</string>
+    <string name="description_target_camera">Kamera</string>
+    <string name="description_target_silent">Stille</string>
+    <string name="description_target_soundon">Lyd på</string>
+    <string name="description_target_search">Søk</string>
+    <string name="keyboard_headset_required_to_hear_password">Koble til hodetelefoner for å høre opplesing av bokstavene i passordet.</string>
+    <string name="keyboard_password_character_no_headset">Punktum.</string>
+    <string name="user_switched">Gjeldende bruker: %1$s.</string>
+</resources>

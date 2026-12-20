@@ -1,4 +1,4 @@
-# Nokia X2 OS 2.5 Update 1 (RM-1013 Stock 2.1 Base) — Tiến độ dự án
+# Nokia X2 OS 2.5 Update 2 (RM-1013 Stock 2.1 Base) — Tiến độ dự án
 
 ## Trạng thái tổng quan
 - **Pha 0 — Khảo sát & bung mã nguồn nền Stock 2.1 đã Deodex**: **Hoàn thành**
@@ -11,7 +11,12 @@
 - **Pha U1-3A — Gỡ tùy chọn lưới 6 cột & bỏ chữ "Đa nhiệm" ở đáy Home (`Settings` + `Launcher`)**: **Hoàn thành**
 - **Pha U1-3B — Kéo-thả tự gộp nhóm ứng dụng (`AppsMenuFolder`) lưu DB bền vững (`Launcher`)**: **Hoàn thành**
 - **Pha U1-4 — Rebrand `Nokia X2 OS 2.5 Update 1` & tách Changelog ra trang chính Cài đặt**: **Hoàn thành**
-- **Lưu ý quy trình**: Tệp `AGENTS.md` chưa tồn tại trong thư mục gốc repository; toàn bộ thao tác chỉ xử lý cục bộ trên mã nguồn ROM đã giải nén (chưa build lại APK hay `git push` trong đợt Update 1).
+- **Pha U2-1 — Giãn sóng 2 SIM, căn tâm dọc Wi-Fi/Sóng/Pin & đồng bộ 100% Màn hình khóa (`SystemUI` + `Keyguard` + `framework-res`)**: **Hoàn thành**
+- **Pha U2-2 — Công tắc hiển thị phần trăm pin tức thì (`Settings` + `SystemUI`)**: **Hoàn thành**
+- **Pha U2-3 — Vá lỗi FC gộp nhóm, Folder 2×2 sát mép WP 8.1 & kéo-thả app từ nhóm ra Home (`Launcher`)**: **Hoàn thành**
+- **Pha U2-4 — Cụm 2 nút tròn nổi góc dưới phải (`→` App List + Đa nhiệm) & cuộn không che Tile cuối (`Launcher`)**: **Hoàn thành**
+- **Pha U2-5 — Trang Changelog `ScrollView` toàn văn & nâng nhận diện `Nokia X2 OS 2.5 Update 2` (`Settings` + `build.prop`)**: **Hoàn thành**
+- **Lưu ý quy trình**: Tệp `AGENTS.md` chưa tồn tại trong thư mục gốc repository; toàn bộ thao tác Update 2 chỉ xử lý cục bộ trên mã nguồn đã giải nén (chưa build lại APK hay `git push`).
 
 ---
 
@@ -196,3 +201,30 @@
   - Đổi `process_kernel_label` sang `Nokia X2 OS 2.5 Update 1` (Anh/Việt).
   - Gỡ `rom_changelog` khỏi `res/xml/device_info_settings.xml`.
   - Tách **Nhật ký thay đổi (Changelog)** thành mục độc lập trên trang chính Cài đặt (`res/xml/settings_headers.xml` → `com.android.settings.ChangelogSettings` + `res/xml/rom_changelog_settings.xml`, không sửa `AndroidManifest.xml`), trình bày đầy đủ từ `2.5 Update 1` đến `2.5 RC1` (song ngữ Anh/Việt, sửa ghi chú font chính xác là Open Sans).
+
+---
+
+## Nokia X2 OS 2.5 Update 2 (Maintainer: `akhoa1410 (Unofficial)`)
+
+### Pha U2-1: Giãn tự nhiên sóng 2 SIM, căn tâm dọc & đồng bộ Màn hình khóa
+- Nâng cấp `scripts/gen_wp81_status_icons.py`: đo động mốc chuẩn `stat_sys_battery_100.png` (`32×26`, `bbox=(1, 5, 29, 21)`, `h=16`, `center_y=13.00`), dùng `Image.BOX` triệt tiêu viền mờ Lanczos.
+- Thiết kế lại icon sóng 2 SIM (`59×27`, `77×27`), `no_sim` (`26×27`, `18×27`, `20×26`, `36×26`, `38×27`) và Wi-Fi (`30×26`) đạt `top=5, bottom=21, center_y=13.00` khớp tuyệt đối mốc Pin.
+- Đồng bộ `android:layout_gravity="center_vertical"` trong `signal_cluster_view.xml`, `status_bar.xml`, `msim_status_bar.xml` (xóa `paddingTop="4.0dip"` ở `wifi_combo_ex`), và `msim_signal_cluster_view.xml`.
+- Xuất **367 PNG** đúng `WxH`: `SystemUI` (`299`), `Keyguard` (`17` pin/sạc màn hình khóa), `framework-res` (`51` pin dọc, CDMA/EVDO, Wi-Fi/WiMAX). Cập nhật `assets/preview_status_icons.png` với dải gióng tâm ngang `[Wi-Fi] [Sóng 2 SIM] [Pin]`.
+
+### Pha U2-2: Hiển thị phần trăm pin tùy chọn tức thì (`Settings` + `SystemUI`)
+- `Settings`: thêm `CheckBoxPreference` (`show_battery_percent`) vào `display_settings.xml` và `DisplaySettings.smali`, lưu `Settings.System` khóa `nokia_show_battery_percent` (`0`/`1`).
+- `SystemUI`: thêm `TextView` `@id/battery_percent_text` sát trái icon Pin trong `status_bar.xml` & `msim_status_bar.xml`; gắn `BatteryController$PercentObserver` (`ContentObserver`) trong `BatteryController.smali` và `attachPercentView` trong `NokiaBaseStatusBar.smali` / `PhoneStatusBar.smali` (cập nhật ngay cả màn hình chính lẫn màn hình khóa).
+
+### Pha U2-3: Vá lỗi FC gộp nhóm, Folder 2×2 sát mép WP 8.1 & kéo-thả ra màn hình chính (`Launcher`)
+- Phân tích `logs/launcher_fc.txt`: vá lỗi `NullPointerException` tại `ViewGroup.dispatchDraw(ViewGroup.java:2930)` bằng cách reset `activeItemIndex = -1` trước `removeView`, thêm kiểm tra biên `getChildDrawingOrder` & `removeRow` trong `MenuGridView.smali`, và xác minh `type` trực tiếp trong DB ở `AppsMenuContent.mergeIntoFolder`.
+- Làm lại `view_item_folder.xml` & `AppsMenuFolder.drawFolderThumbnails`: lưới 2×2 (và 3×2 tile rộng) bung kín sát mép với khe mảnh `3px` chuẩn WP 8.1, xử lý sạch 1–3 app.
+- Thêm `AppsMenuContent.extractFromFolderToHome` và kéo-thả vượt khung `FolderPopup.smali` ra thẳng màn hình chính (lưu DB bền vững, tự giải thể nhóm nếu chỉ còn 1 app).
+
+### Pha U2-4: Cụm 2 nút tròn nổi WP 8.1 & cuộn không che Tile cuối (`Launcher`)
+- Đổi `page_apps_menu.xml` sang `RelativeLayout` với 2 nút tròn `38×38dp` nổi góc dưới phải (`home_recents_btn_bg.xml` `<shape android:shape="oval">` API 18): nút trái `→` (`ic_home_applist.png`) gọi `LauncherActivity.openAppList()` mở mượt `AppsListFragment`, nút phải mở Đa nhiệm.
+- Đặt `paddingBottom="76.0dip"` và `clipToPadding="false"` trên `CustomScrollView` trong `view_folder.xml` để hàng Tile cuối cuộn thoáng hoàn toàn trên 2 nút tròn.
+
+### Pha U2-5: Trang Changelog cuộn toàn văn & nhận diện `Nokia X2 OS 2.5 Update 2`
+- Tạo `decompiled/Settings/res/layout/rom_changelog_view.xml` (`ScrollView` + `TextView` đa dòng không cắt chữ) và sửa `ChangelogSettings.smali` kế thừa `android.app.Fragment`, inflate trực tiếp layout mới (không đụng `AndroidManifest.xml`).
+- Cập nhật song ngữ Anh/Việt (`strings.xml`, `values-vi/strings.xml`) và `patch_out/ready/build.prop` sang `Nokia X2 OS 2.5 Update 2`, giữ đầy đủ lịch sử `2.5 Update 1` và `2.5 RC1`.

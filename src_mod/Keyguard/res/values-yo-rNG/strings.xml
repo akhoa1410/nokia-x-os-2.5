@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">Wàhálà pẹ̀lú SIM</string>
+    <string name="keyguard_password_puk_failed">Kò lè ṣí PUK</string>
+    <string name="lockscreen_carrier_default">Kò sí iṣẹ́</string>
+    <string name="lockscreen_transport_prev_description">Dènà mọ́ bọ́tìnì títọpasẹ̀</string>
+    <string name="lockscreen_transport_next_description">Bọ́tìnì títọpasẹ̀ àtẹ̀lé</string>
+    <string name="lockscreen_transport_pause_description">Dá bọ́tìnì dúró fún ìgbà díẹ̀</string>
+    <string name="lockscreen_transport_play_description">Btìn ìmṣiṣẹ</string>
+    <string name="lockscreen_transport_stop_description">Bọtìnì ìdró</string>
+    <string name="emergency_calls_only">Ìpè pàjáwìrì nìkan</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Ńṣí SIM</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"O ti ya ètò ìṣẹ̀ṣọ́ ṣíṣí rẹ ní ìgbà %d láìtọ́. Lẹ́yìn ìgbìyànjú %d mìíràn síi tí kò yọrí sí rere, a ó ò ní kí o ṣí fóònù rẹ nípa lílo ibi ìpamọ́ rẹ.
+
+Gbìyànjú lẹ́ẹ̀kansíi ní ìṣẹ́jú-àáyá %d."</string>
+    <string name="lockscreen_glogin_instructions">Láti ṣíi, buwọ́lù wọlé pẹ̀lú ibi ìpamọ́ rẹ.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">O ti gbàgbé orúkọ olùmúlò tàbí ọ̀rọ̀ ìgbaniwọlé rẹ bí?</string>
+    <string name="keyguard_accessibility_add_widget">Fi widget kún un.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Ṣófo</string>
+    <string name="keyguard_accessibility_widget">Widget %1$s</string>
+    <string name="keyguard_accessibility_user_selector">Widget aṣàṣàyàn olùmúlò</string>
+    <string name="keyguard_accessibility_status">Ipò</string>
+    <string name="keyguard_accessibility_camera">Kamẹra</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Ti bẹ̀rẹ̀ àtúntò widget.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Ti tùn awọn widget tò</string>
+    <string name="keyguard_accessibility_widget_deleted">Ti pa %1$s widget rẹ́</string>
+    <string name="keyguard_accessibility_slide_unlock">Fọwọ́nùú láti ṣíi</string>
+    <string name="keyguard_accessibility_pin_unlock">Ṣíṣí PIN</string>
+    <string name="keyguard_accessibility_password_unlock">Ṣíṣí ọ̀rọ̀ ìgbaniwọlé</string>
+    <string name="keyguard_accessibility_show_bouncer">Ṣíi láti tẹ̀síwájú</string>
+    <string name="keyguard_accessibility_hide_bouncer">Ti fagilé bíbẹ̀rẹ̀ iṣẹ́</string>
+    <string name="kg_wrong_password">Kóòdù ààbò àìtọ̀nà</string>
+    <string name="kg_too_many_failed_attempts_countdown">Gbìyànjú síi ní ìṣẹjú-àáyá %d</string>
+    <string name="kg_pin_instructions">Tẹ kóòdù ààbò wọlé</string>
+    <string name="kg_password_instructions">Tẹ kóòdù ààbò wọlé</string>
+    <string name="kg_puk_enter_pin_hint">PIN SIM tit</string>
+    <string name="kg_enter_confirm_pin_hint">Jẹris PIN titun</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Ńṣí SIM</string>
+    <string name="kg_password_wrong_pin_code">PIN àìtọ́</string>
+    <string name="kg_invalid_sim_pin_hint">Tẹ PIN kn wlé èyí tó jẹ nmb 4 sí 8</string>
+    <string name="kg_invalid_sim_puk_hint">Kdù PUK gbdọ jẹ nọmbà 8 tbí jù bẹ lọ</string>
+    <string name="kg_invalid_puk">PUK àìtọ́</string>
+    <string name="kg_invalid_confirm_pin_hint">Awọn PIN kò dọ́gba</string>
+    <string name="kg_login_instructions">Láti ṣíi, buwọ́lù wọlé pẹ̀lú ibi ìpamọ́ rẹ.</string>
+    <string name="kg_login_username_hint">Orkọ olò (í-mlì)</string>
+    <string name="kg_login_password_hint">Kóòdù ààbò</string>
+    <string name="kg_login_submit_button">Buwọ́lù wọlé</string>
+    <string name="kg_login_invalid_input">Orúkọ olùmúlò tàbí ọ̀rọ̀ ìgbaniwọlé àìtọ́</string>
+    <string name="kg_login_account_recovery_hint">O ti gbàgbé orúkọ olùmúlò tàbí ọ̀rọ̀ ìgbaniwọlé rẹ bí?</string>
+    <string name="kg_login_checking_password">Nṣàyẹ̀wò ibi ìpamọ́</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"O ti tẹ PIN àìtọ́ wọlé nígbà %d.
+
+Gbìyànjú síi ní ìṣẹ́jú àáyá %d."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"O ti tẹ PIN àìtọ́ wọlé nígbà %d.
+
+Gbìyànjú síi ní ìṣẹ́jú àáyá %d."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">O ti gbìyànjú láti ṣí fóònù rẹ ní ìgbà %d. Lẹyìn ìgbìyànjú %d síi, a ó mú awọn ètò ilé-iṣẹ́ padà, gbogbo data olùmúlò yóò sì sọnù.</string>
+    <string name="kg_failed_attempts_now_wiping">O ti tẹ kóòdù ààbò àìtọ́ wọlé nígbà %d. Ètò ilé-iṣẹ́ fóònù ni a ó dá padà báyìí.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"O ti ya ètò ìṣẹ̀ṣọ́ ṣíṣí rẹ ní ìgbà %d láìtọ́. Lẹ́yìn ìgbìyànjú %d mìíràn síi tí kò yọrí sí rere, a ó ò ní kí o ṣí fóònù rẹ nípa lílo ibi ìpamọ́ rẹ.
+
+Gbìyànjú lẹ́ẹ̀kansíi ní ìṣẹ́jú-àáyá %d."</string>
+    <string name="keyboardview_keycode_delete">Párẹ́</string>
+    <string name="pinpuk_attempts">ìgbìyànjú tó kù</string>
+    <string name="keyboard_headset_required_to_hear_password">Fi ẹ̀rọ agbékarí sórí láti gbọ́ dídún síta kọ́kọ́rọ́ bí o tí ntẹ̀ẹ́</string>
+    <string name="keyboard_password_character_no_headset">Ààmì ìdánudúró</string>
+    <string name="user_switched">Olùmúlò ìsìnyí ni %1$s</string>
+    <string name="accessibility_battery_level">Batiri wà ní ìpín %d nínú ọgọrun.</string>
+    <string name="cancel_msg">Fagilé</string>
+    <string name="keyguard_password_enter_default">Tẹ kóòdù ààbò wọlé</string>
+    <string name="keyguard_password_upuk_failed">Kò lè ṣí UPUK</string>
+    <string name="keyguard_perso_lock_enter_default">Tẹ kóòdù ṣíṣí síi</string>
+    <string name="keyguard_perso_lock_message">Láti lo fóònù rẹ, ṣàyẹ̀wò pé ìwọ nlo SIM tí ó tọ́ gẹ́gẹ́ bíi SIM1, tàbí kí o ṣíi pẹlú kóòdù ṣíṣí SIM. O lè gba èyí láti ọwọ́ oníṣẹ́-ẹ̀rọ rẹ. Fóònù rẹ yóò tàn padà.</string>
+    <string name="keyguard_perso_lock_wrong_code">Kóòdù àìtọ́</string>
+    <string name="keyguard_pin_enter_default">Tẹ PIN SIM wl</string>
+    <string name="keyguard_puk_enter_default">Tẹ kdù PUK wlé</string>
+    <string name="keyguard_sim_locked">SIM wà ní títìpa</string>
+    <string name="keyguard_upin_enter_default">Tẹ UPIN SIM síi</string>
+    <string name="keyguard_upuk_enter_default">Tẹ kóòdù UPUK síi</string>
+    <string name="keyguard_wrong_pin_code">PIN àìtọ́</string>
+    <string name="keyguard_wrong_security_code">Kóòdù ààbò àìtọ̀nà</string>
+    <string name="keyguard_wrong_upin_code">UPIN àìtọ́</string>
+    <string name="kg_enter_confirm_upin_hint">Jẹrisi UPIN titun</string>
+    <string name="kg_invalid_confirm_upin_hint">Awọn UPIN kò dọ́gba</string>
+    <string name="kg_invalid_sim_upin_hint">Tẹ UPIN tí ó jẹ́ nọmba 4 sí 8 síi</string>
+    <string name="kg_invalid_sim_upuk_hint">Kóòdù UPUK gbọ́dọ̀ jẹ́ nọmba 8 tàbí jù bẹ́ẹ̀</string>
+    <string name="kg_invalid_upuk">UPUK àìtọ́</string>
+    <string name="kg_puk_enter_upin_hint">UPIN SIM titun</string>
+    <string name="lockscreen_final_wipe_warning_text">Bí o bá tẹ kóòdù ààbò tí kò tọ́ síi nísìyí, gbogbo awọn àkóónú tí ó jẹ́ ti ara ẹni lórí fóònù rẹ ní yóò parẹ́.</string>
+    <string name="lockscreen_general_warning_title">Kò lè ṣíi</string>
+    <string name="lockscreen_wipe_warning_text">O ti tẹ kóòdù ààbò tí kò tọ́ síi nígbà púpọ̀. Bí o bá nfẹ́ ìgbìyànjú kan síi, jọ̀wọ́ tẹ ọ̀rọ̀ yìí síi: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Ọrọ ìgbaniwọlé àìtọnà</string>
+    <string name="no_network_access">Kò sí wíwọlé sí nẹtiwọki</string>
+    <string name="ok_msg">Ó dára</string>
+</resources>

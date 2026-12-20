@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/keyguard_basic_numbers" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:androidprv="http://schemas.android.com/apk/res/com.android.keyguard">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <view android:id="@id/key1" android:layout_width="@dimen/lockscreen_key_width" android:layout_height="@dimen/lockscreen_key_height" androidprv:digit="1" androidprv:textView="@id/pinEntry" class="com.android.keyguard.NumPadKey" style="@style/NumPadKey" />
+        <view android:id="@id/key2" android:layout_width="@dimen/lockscreen_key_width" android:layout_height="@dimen/lockscreen_key_height" androidprv:digit="2" androidprv:textView="@id/pinEntry" class="com.android.keyguard.NumPadKey" style="@style/NumPadKey" />
+        <view android:id="@id/key3" android:layout_width="@dimen/lockscreen_key_width" android:layout_height="@dimen/lockscreen_key_height" androidprv:digit="3" androidprv:textView="@id/pinEntry" class="com.android.keyguard.NumPadKey" style="@style/NumPadKey" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <view android:id="@id/key4" android:layout_width="@dimen/lockscreen_key_width" android:layout_height="@dimen/lockscreen_key_height" androidprv:digit="4" androidprv:textView="@id/pinEntry" class="com.android.keyguard.NumPadKey" style="@style/NumPadKey" />
+        <view android:id="@id/key5" android:layout_width="@dimen/lockscreen_key_width" android:layout_height="@dimen/lockscreen_key_height" androidprv:digit="5" androidprv:textView="@id/pinEntry" class="com.android.keyguard.NumPadKey" style="@style/NumPadKey" />
+        <view android:id="@id/key6" android:layout_width="@dimen/lockscreen_key_width" android:layout_height="@dimen/lockscreen_key_height" androidprv:digit="6" androidprv:textView="@id/pinEntry" class="com.android.keyguard.NumPadKey" style="@style/NumPadKey" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <view android:id="@id/key7" android:layout_width="@dimen/lockscreen_key_width" android:layout_height="@dimen/lockscreen_key_height" androidprv:digit="7" androidprv:textView="@id/pinEntry" class="com.android.keyguard.NumPadKey" style="@style/NumPadKey" />
+        <view android:id="@id/key8" android:layout_width="@dimen/lockscreen_key_width" android:layout_height="@dimen/lockscreen_key_height" androidprv:digit="8" androidprv:textView="@id/pinEntry" class="com.android.keyguard.NumPadKey" style="@style/NumPadKey" />
+        <view android:id="@id/key9" android:layout_width="@dimen/lockscreen_key_width" android:layout_height="@dimen/lockscreen_key_height" androidprv:digit="9" androidprv:textView="@id/pinEntry" class="com.android.keyguard.NumPadKey" style="@style/NumPadKey" />
+    </LinearLayout>
+</LinearLayout>

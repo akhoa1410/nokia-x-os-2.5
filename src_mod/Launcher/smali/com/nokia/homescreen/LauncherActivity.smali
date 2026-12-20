@@ -1382,6 +1382,24 @@
     goto :goto_0
 .end method
 
+.method public openAppList()V
+    .locals 2
+
+    .prologue
+    iget-object v0, p0, Lcom/nokia/homescreen/LauncherActivity;->mPager:Lcom/nokia/homescreen/HomescreenViewPager;
+
+    if-eqz v0, :cond_0
+
+    const/4 v0, 0x2
+
+    const/4 v1, 0x1
+
+    invoke-direct {p0, v0, v1}, Lcom/nokia/homescreen/LauncherActivity;->setCurrentPage(IZ)V
+
+    :cond_0
+    return-void
+.end method
+
 .method public setPageChangeAllowed(Z)V
     .locals 1
     .param p1, "allowed"    # Z

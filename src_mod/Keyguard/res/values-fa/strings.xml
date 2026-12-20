@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">پین کد را وارد کنید</string>
+    <string name="keyguard_password_enter_puk_code">PUK و پین کد جدید را تایپ کنید</string>
+    <string name="keyguard_password_enter_puk_prompt">کد PUK</string>
+    <string name="keyguard_password_enter_pin_prompt">پین کد جدید</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">برای تایپ گذرواژه لمس کنید</font></string>
+    <string name="keyguard_password_enter_password_code">برای بازکردن قفل، گذرواژه را وارد کنید</string>
+    <string name="keyguard_password_enter_pin_password_code">برای بازکردن قفل، پین را تایپ کنید</string>
+    <string name="keyguard_password_wrong_pin_code">پین کد اشتباه است.</string>
+    <string name="keyguard_password_pin_failed">مشکل سیم کارت</string>
+    <string name="keyguard_password_puk_failed">بازگشایی PUK ممکن نیست</string>
+    <string name="keyguard_label_text">برای بازگشایی قفل، منو را فشار دهید و سپس 0 را فشار دهید.</string>
+    <string name="lockscreen_carrier_default">بدون سرویس</string>
+    <string name="lockscreen_screen_locked">صفحه قفل شد.</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">برای بازگشایی قفل یا انجام تماس اضطراری روی منو فشار دهید.</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">برای بازگشایی قفل روی منو فشار دهید.</string>
+    <string name="lockscreen_pattern_instructions">الگو را بکشید تا قفل آن باز شود</string>
+    <string name="lockscreen_emergency_call">تماس اضطراری</string>
+    <string name="lockscreen_return_to_call">بازگشت به تماس</string>
+    <string name="lockscreen_pattern_correct">صحیح است!</string>
+    <string name="lockscreen_pattern_wrong">دوباره امتحان کنید</string>
+    <string name="lockscreen_password_wrong">دوباره امتحان کنید</string>
+    <string name="faceunlock_multiple_failures">دفعات تلاش برای Face Unlock از حداکثر مجاز بیشتر شد</string>
+    <string name="lockscreen_plugged_in">در حال شارژ، %d%%</string>
+    <string name="lockscreen_charged">شارژ شد</string>
+    <string name="lockscreen_battery_short">%d%%</string>
+    <string name="lockscreen_low_battery">شارژر خود را متصل کنید.</string>
+    <string name="lockscreen_missing_sim_message_short">سیم کارت موجود نیست</string>
+    <string name="lockscreen_missing_sim_message">سیم کارت درون تلفن نیست.</string>
+    <string name="lockscreen_missing_sim_instructions">سیم کارت را وارد کنید.</string>
+    <string name="lockscreen_missing_sim_instructions_long">سیم کارت موجود نیست یا قابل خواندن نیست. یک سیم کارت وارد کنید.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">سیم کارت غیرقابل استفاده است.</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"سیم کارت شما به طور دائم غیر فعال شده است. 
+برای داشتن سیم کارت دیگر با ارائه‎دهنده سرویس بی‎سیم خود تماس بگیرید."</string>
+    <string name="lockscreen_transport_prev_description">دکمه آهنگ قبلی</string>
+    <string name="lockscreen_transport_next_description">دکمه آهنگ بعدی</string>
+    <string name="lockscreen_transport_pause_description">دکمه توقف موقت</string>
+    <string name="lockscreen_transport_play_description">دکمه پخش</string>
+    <string name="lockscreen_transport_stop_description">دکمه توقف</string>
+    <string name="emergency_calls_only">فقط تماس های اضطراری</string>
+    <string name="lockscreen_network_locked_message">شبکه قفل شد</string>
+    <string name="lockscreen_sim_puk_locked_message">سیم کارت با PUK قفل شده است.</string>
+    <string name="lockscreen_sim_puk_locked_instructions">لطفاً به راهنمای کاربر مراجعه کرده یا با مرکز پشتیبانی از مشتریان تماس بگیرید.</string>
+    <string name="lockscreen_sim_locked_message">سیم کارت قفل شد.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">بازگشایی SIM</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"الگوی بازگشایی قفل خود را %d بار اشتباه کشیده‎اید. 
+
+لطفاً پس از %d ثانیه دوباره امتحان کنید."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"گذرواژهٔ خود را %d بار اشتباه تایپ کرده‌اید. 
+
+پس از %d ثانیه دوباره امتحان کنید."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"پین را%d بار اشتباه تایپ کرده‎اید. 
+
+پس از %d ثانیه دوباره امتحان کنید."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"الگوی بازگشایی را %d بار اشتباه کشیده اید. بعد از %d تلاش اشتباه بیشتر، از شما خواسته می شود تلفن خود را با استفاده از حساب خود بازگشایی کنید.
+
+بعد از %d ثانیه دوباره تلاش کنید."</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">شما به اشتباه %d بار اقدام به باز کردن قفل تلفن کرده‌اید. پس از%d تلاش ناموفق دیگر، تلفن به پیش‌فرض کارخانه بازنشانی می‌شود و تمام داده‌های کاربر از دست خواهد رفت.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">شما به اشتباه %d بار اقدام به باز کردن قفل تلفن کرده‌اید. این تلفن در حال حاضر به پیش‌فرض کارخانه بازنشانی می‌شود.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">در %d ثانیه دوباره امتحان کنید.</string>
+    <string name="lockscreen_forgot_pattern_button_text">الگو را فراموش کرده‌اید؟</string>
+    <string name="lockscreen_glogin_forgot_pattern">بازگشایی قفل حساب</string>
+    <string name="lockscreen_glogin_too_many_attempts">تلاش‎های زیادی برای کشیدن الگو صورت گرفته است</string>
+    <string name="lockscreen_glogin_instructions">برای بازگشایی، با حساب خود وارد شوید.</string>
+    <string name="lockscreen_glogin_username_hint">نام کاربری (ایمیل)</string>
+    <string name="lockscreen_glogin_password_hint">رمز ورود</string>
+    <string name="lockscreen_glogin_submit_button">ورود به سیستم</string>
+    <string name="lockscreen_glogin_invalid_input">نام کاربر یا رمز ورود نامعتبر است.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">نام کاربری یا رمز ورود را فراموش کردید؟</string>
+    <string name="lockscreen_glogin_checking_password">در حال بررسی...</string>
+    <string name="lockscreen_unlock_label">بازگشایی قفل</string>
+    <string name="lockscreen_sound_on_label">صدا روشن</string>
+    <string name="lockscreen_sound_off_label">صدا خاموش</string>
+    <string name="lockscreen_access_pattern_start">الگو شروع شد</string>
+    <string name="lockscreen_access_pattern_cleared">الگو پاک شد</string>
+    <string name="lockscreen_access_pattern_cell_added">سلول اضافه شد</string>
+    <string name="lockscreen_access_pattern_detected">الگو تکمیل شد</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. ابزارک %2$d از %3$d.</string>
+    <string name="keyguard_accessibility_add_widget">افزودن ویجت.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">خالی</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">منطقه بازگشایی گسترده شد.</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">منطقه بازگشایی کوچک شد.</string>
+    <string name="keyguard_accessibility_widget">%1$s ویجت</string>
+    <string name="keyguard_accessibility_user_selector">ویجت انتخابگر کاربر</string>
+    <string name="keyguard_accessibility_status">وضعیت</string>
+    <string name="keyguard_accessibility_camera">دوربین</string>
+    <string name="keygaurd_accessibility_media_controls">کنترل‌های رسانه</string>
+    <string name="keyguard_accessibility_widget_reorder_start">ترتیب بندی ابزارک ها شروع شد.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">ویجت ها دوباره مرتب شدند</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s ویجت حذف شد</string>
+    <string name="keyguard_accessibility_expand_lock_area">گسترده کردن منطقه بازگشایی شده.</string>
+    <string name="keyguard_accessibility_slide_unlock">برای باز کردن قفل انگشت بکشید</string>
+    <string name="keyguard_accessibility_pattern_unlock">باز کردن قفل با الگو.</string>
+    <string name="keyguard_accessibility_face_unlock">باز کردن قفل با چهره.</string>
+    <string name="keyguard_accessibility_pin_unlock">بازگشایی با PIN</string>
+    <string name="keyguard_accessibility_password_unlock">بازگشایی با رمز ورود</string>
+    <string name="keyguard_accessibility_pattern_area">ناحیه الگو.</string>
+    <string name="keyguard_accessibility_slide_area">ناحیه کشیدن انگشت روی صفحه.</string>
+    <string name="keyguard_accessibility_show_bouncer">بازگشایی برای ادامه</string>
+    <string name="keyguard_accessibility_hide_bouncer">راه اندازی لغو شد</string>
+    <string name="description_direction_down">لغزاندن به پایین برای %s.</string>
+    <string name="kg_emergency_call_label">تماس اضطراری</string>
+    <string name="kg_forgot_pattern_button_text">الگو را فراموش کرده‌اید</string>
+    <string name="kg_wrong_pattern">الگوی اشتباه</string>
+    <string name="kg_wrong_password">کد امنیتی اشتباه</string>
+    <string name="kg_wrong_pin">پین اشتباه</string>
+    <string name="kg_too_many_failed_attempts_countdown">تا %d ثانیه بعد مجدد امتحان کنید</string>
+    <string name="kg_pattern_instructions">الگوی خود را رسم کنید</string>
+    <string name="kg_sim_pin_instructions">پین سیم کارت را وارد کنید</string>
+    <string name="kg_pin_instructions">وارد کردن کد امنیتی</string>
+    <string name="kg_password_instructions">وارد کردن کد امنیتی</string>
+    <string name="kg_puk_enter_puk_hint">اکنون سیم کارت غیرفعال است. پین کد را برای ادامه وارد کنید. برای جزئیات با شرکت مخابراتی خود تماس بگیرید.</string>
+    <string name="kg_puk_enter_pin_hint">‏PIN سیم نو</string>
+    <string name="kg_enter_confirm_pin_hint">تأیید PIN جدید</string>
+    <string name="kg_sim_unlock_progress_dialog_message">بازگشایی SIM</string>
+    <string name="kg_password_wrong_pin_code">‏PIN اشتباه</string>
+    <string name="kg_invalid_sim_pin_hint">‏PIN با 4 تا 8 نویسه را وارد کنید</string>
+    <string name="kg_invalid_sim_puk_hint">کد PUK باید 8 نویسه یا بیشتر باشد</string>
+    <string name="kg_invalid_puk">‏PUK اشتباه</string>
+    <string name="kg_invalid_confirm_pin_hint">‏PIN با هم مطابقت ندارند</string>
+    <string name="kg_login_too_many_attempts">تلاش‎های زیادی برای کشیدن الگو صورت گرفته است</string>
+    <string name="kg_login_instructions">برای بازگشایی، با حساب خود وارد شوید.</string>
+    <string name="kg_login_username_hint">نام کاربر (ایمیل)</string>
+    <string name="kg_login_password_hint">کد امنیتی</string>
+    <string name="kg_login_submit_button">ورود به سیستم</string>
+    <string name="kg_login_invalid_input">نام کاربر یا رمز ورود اشتباه</string>
+    <string name="kg_login_account_recovery_hint">نام کاربری یا رمز ورود را فراموش کردید؟</string>
+    <string name="kg_login_checking_password">در حال بررسی حساب کاربری</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"کد امنیتی را %d بار اشتباه وارد کرده اید.
+
+بعد از %d ثانیه دوباره تلاش کنید."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"کد امنیتی را %d بار اشتباه وارد کرده اید.
+
+بعد از %d ثانیه دوباره تلاش کنید."</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"الگوی بازگشایی قفل خود را %d بار اشتباه کشیدید. 
+
+لطفاً پس از %d ثانیه دوباره امتحان کنید."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">شما %d سعی در باز کردن تلفن همراه خود کرده اید. پس از %d تلاش بیشتر، تنظیمات کارخانه بازنشانی خواهند شد و داده های کاربر از بین خواهند رفت.</string>
+    <string name="kg_failed_attempts_now_wiping">کد امنیتی را %d بار اشتباه وارد کرده اید. اکنون تنظیمات کارخانه تلفن بازیابی می شوند.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"الگوی بازگشایی را %d بار اشتباه کشیده اید. بعد از %d تلاش اشتباه بیشتر، از شما خواسته می شود تلفن خود را با استفاده از حساب خود بازگشایی کنید.
+
+بعد از %d ثانیه دوباره تلاش کنید."</string>
+    <string name="kg_text_message_separator">" — "</string>
+    <string name="kg_reordering_delete_drop_target_text">حذف</string>
+    <string name="keyboardview_keycode_delete">حذف</string>
+    <string name="keyboardview_keycode_enter">Enter</string>
+    <string name="keyboardview_keycode_cancel">لغو</string>
+    <string name="pinpuk_attempts">دفعه باقیمانده</string>
+    <string name="description_direction_up">لغزاندن به بالا برای %s.</string>
+    <string name="description_direction_left">لغزاندن به چپ برای %s.</string>
+    <string name="description_direction_right">لغزاندن به راست برای %s.</string>
+    <string name="description_target_unlock">بازکردن قفل</string>
+    <string name="description_target_camera">دوربین</string>
+    <string name="description_target_silent">ساکت</string>
+    <string name="description_target_soundon">صدا روشن</string>
+    <string name="description_target_search">جستجو</string>
+    <string name="keyboard_headset_required_to_hear_password">هدفون را روی گوش خود بگذارید تا صدای کلیدها را زمان فشار بشنوید</string>
+    <string name="keyboard_password_character_no_headset">نقطه</string>
+    <string name="user_switched">کاربر فعلی %1$s است</string>
+    <string name="accessibility_battery_level">باتری در %d درصد است.</string>
+    <string name="cancel_msg">لغو</string>
+    <string name="keyguard_password_enter_default">وارد کردن کد امنیتی</string>
+    <string name="keyguard_password_upuk_failed">بازگشایی UPUK ممکن نیست</string>
+    <string name="keyguard_perso_lock_enter_default">کد بازگشایی را وارد کنید</string>
+    <string name="keyguard_perso_lock_message">برای استفاده از تلفن خود مطمئن گردید که سیم کارت درست را بعنوان SIM1 قرار داده اید یا آن را با یک کد بازگشایی قفل سیم کارت باز کنید. می توانید این کد را از اپراتور خود دریافت کنید. تلفن شما راه اندازی مجدد می شود.</string>
+    <string name="keyguard_perso_lock_wrong_code">کد اشتباه</string>
+    <string name="keyguard_pin_enter_default">‏PIN سیم کارت را وارد کنید</string>
+    <string name="keyguard_puk_enter_default">کد PUK را وارد کنید</string>
+    <string name="keyguard_sim_locked">‏SIM قفل شد</string>
+    <string name="keyguard_upin_enter_default">‏UPIN سیم کارت را وارد کنید</string>
+    <string name="keyguard_upuk_enter_default">کد UPUK را وارد کنید</string>
+    <string name="keyguard_wrong_pin_code">‏PIN اشتباه</string>
+    <string name="keyguard_wrong_security_code">کد امنیتی اشتباه</string>
+    <string name="keyguard_wrong_upin_code">‏UPIN اشتباه</string>
+    <string name="kg_enter_confirm_upin_hint">تأیید UPIN جدید</string>
+    <string name="kg_invalid_confirm_upin_hint">‏UPIN ها با هم تطابق ندارند</string>
+    <string name="kg_invalid_sim_upin_hint">‏UPIN با 4 تا 8 نویسه را وارد کنید</string>
+    <string name="kg_invalid_sim_upuk_hint">کد UPUK باید 8 نویسه یا بیشتر باشد</string>
+    <string name="kg_invalid_upuk">UPUK اشتباه</string>
+    <string name="kg_puk_enter_upin_hint">‏UPIN سیم جدید</string>
+    <string name="lockscreen_final_wipe_warning_text">اگر این بار کد امنیتی را نادرست وارد کنید، همه محتوای شخصی در تلفن شما حذف خواهد شد.</string>
+    <string name="lockscreen_general_warning_title">بازگشایی انجام نشد</string>
+    <string name="lockscreen_wipe_warning_text">چندین بار کد امنیتی را نادرست وارد کرده اید. اگر می خواهید یک بار دیگر امتحان کنید، لطفاً این نوشتار را وارد کنید: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">رمز ورود اشتباه</string>
+    <string name="no_network_access">بدون دسترسی شبکه</string>
+    <string name="ok_msg">تأیید</string>
+</resources>

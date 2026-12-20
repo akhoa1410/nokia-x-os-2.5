@@ -11016,10 +11016,102 @@
     .catchall {:try_start_0 .. :try_end_0} :catchall_outer
 
     :try_start_1
+    # Safety check: dragged item must exist and be a shortcut (type = 1)
+    const-string v3, "SELECT type FROM content WHERE _id = ?"
+
+    const/4 v4, 0x1
+
+    new-array v4, v4, [Ljava/lang/String;
+
+    const/4 v6, 0x0
+
+    invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    aput-object v7, v4, v6
+
+    invoke-virtual {v0, v3, v4}, Landroid/database/sqlite/SQLiteDatabase;->rawQuery(Ljava/lang/String;[Ljava/lang/String;)Landroid/database/Cursor;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_end_tx_only
+
+    invoke-interface {v2}, Landroid/database/Cursor;->moveToFirst()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_end_tx_only
+
+    const/4 v3, 0x0
+
+    invoke-interface {v2, v3}, Landroid/database/Cursor;->getInt(I)I
+
+    move-result v3
+
+    invoke-interface {v2}, Landroid/database/Cursor;->close()V
+
+    const/4 v2, 0x0
+
+    const/4 v4, 0x1
+
+    if-eq v3, v4, :cond_drag_type_ok
+
+    const/4 v5, -0x1
+
+    goto/16 :goto_end_tx
+
+    :cond_drag_type_ok
     const/4 v3, 0x5
 
     if-ne p3, v3, :cond_check_shortcut
 
+    # Verify target folder exists and is type 5
+    const-string v3, "SELECT type FROM content WHERE _id = ?"
+
+    const/4 v4, 0x1
+
+    new-array v4, v4, [Ljava/lang/String;
+
+    const/4 v6, 0x0
+
+    invoke-static {p2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    aput-object v7, v4, v6
+
+    invoke-virtual {v0, v3, v4}, Landroid/database/sqlite/SQLiteDatabase;->rawQuery(Ljava/lang/String;[Ljava/lang/String;)Landroid/database/Cursor;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_end_tx_only
+
+    invoke-interface {v2}, Landroid/database/Cursor;->moveToFirst()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_end_tx_only
+
+    const/4 v3, 0x0
+
+    invoke-interface {v2, v3}, Landroid/database/Cursor;->getInt(I)I
+
+    move-result v3
+
+    invoke-interface {v2}, Landroid/database/Cursor;->close()V
+
+    const/4 v2, 0x0
+
+    const/4 v4, 0x5
+
+    if-eq v3, v4, :cond_folder_ok
+
+    const/4 v5, -0x1
+
+    goto/16 :goto_end_tx
+
+    :cond_folder_ok
     # Case A: drop app onto existing AppsMenuFolder (type = 5)
     new-instance v1, Landroid/content/ContentValues;
 
@@ -11476,4 +11568,450 @@
     const/4 v5, -0x1
 
     return v5
+.end method
+
+.method public extractFromFolderToHome(Lcom/nokia/homescreen/apps_menu/items/ItemStructure;I)Z
+    .locals 12
+    .param p1, "item"    # Lcom/nokia/homescreen/apps_menu/items/ItemStructure;
+    .param p2, "folderId"    # I
+
+    .prologue
+    const/4 v11, 0x0
+
+    if-eqz p1, :cond_ret_false
+
+    iget v0, p1, Lcom/nokia/homescreen/apps_menu/items/ItemStructure;->id:I
+
+    if-lez v0, :cond_ret_false
+
+    if-lez p2, :cond_ret_false
+
+    const/4 v0, 0x1
+
+    iput v0, p1, Lcom/nokia/homescreen/apps_menu/items/ItemStructure;->width:I
+
+    iput v0, p1, Lcom/nokia/homescreen/apps_menu/items/ItemStructure;->height:I
+
+    invoke-virtual {p0, p1}, Lcom/nokia/homescreen/apps_menu/AppsMenuContent;->setPositionForPinnedItem(Lcom/nokia/homescreen/apps_menu/items/ItemStructure;)V
+
+    monitor-enter p0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    :try_start_0
+    invoke-virtual {p0}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
+
+    move-result-object v1
+
+    if-nez v1, :cond_db_ok
+
+    monitor-exit p0
+
+    return v11
+
+    :cond_db_ok
+    invoke-virtual {v1}, Landroid/database/sqlite/SQLiteDatabase;->beginTransaction()V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_outer
+    .catchall {:try_start_0 .. :try_end_0} :catchall_outer
+
+    :try_start_1
+    # 1. Remove extracted app from folderitems
+    const-string v4, "folderitems"
+
+    const-string v5, "app_id = ?"
+
+    const/4 v6, 0x1
+
+    new-array v6, v6, [Ljava/lang/String;
+
+    iget v7, p1, Lcom/nokia/homescreen/apps_menu/items/ItemStructure;->id:I
+
+    invoke-static {v7}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    aput-object v7, v6, v11
+
+    invoke-virtual {v1, v4, v5, v6}, Landroid/database/sqlite/SQLiteDatabase;->delete(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)I
+
+    # 2. Place extracted app onto home screen DB row (persisted across reboot)
+    new-instance v4, Landroid/content/ContentValues;
+
+    invoke-direct {v4}, Landroid/content/ContentValues;-><init>()V
+
+    const-string v5, "pos_x"
+
+    iget v6, p1, Lcom/nokia/homescreen/apps_menu/items/ItemStructure;->posX:I
+
+    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v6
+
+    invoke-virtual {v4, v5, v6}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v5, "pos_y"
+
+    iget v6, p1, Lcom/nokia/homescreen/apps_menu/items/ItemStructure;->posY:I
+
+    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v6
+
+    invoke-virtual {v4, v5, v6}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v5, "row"
+
+    iget v6, p1, Lcom/nokia/homescreen/apps_menu/items/ItemStructure;->row:I
+
+    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v6
+
+    invoke-virtual {v4, v5, v6}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v5, "w"
+
+    const/4 v6, 0x1
+
+    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v6
+
+    invoke-virtual {v4, v5, v6}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v5, "h"
+
+    invoke-virtual {v4, v5, v6}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v5, "parent"
+
+    invoke-static {v11}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v6
+
+    invoke-virtual {v4, v5, v6}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v5, "content"
+
+    const-string v6, "_id = ?"
+
+    const/4 v7, 0x1
+
+    new-array v7, v7, [Ljava/lang/String;
+
+    iget v8, p1, Lcom/nokia/homescreen/apps_menu/items/ItemStructure;->id:I
+
+    invoke-static {v8}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v8
+
+    aput-object v8, v7, v11
+
+    invoke-virtual {v1, v5, v4, v6, v7}, Landroid/database/sqlite/SQLiteDatabase;->update(Ljava/lang/String;Landroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/String;)I
+
+    # 3. Check how many apps remain in this folder
+    const-string v4, "SELECT app_id FROM folderitems WHERE folder_id = ?"
+
+    const/4 v5, 0x1
+
+    new-array v5, v5, [Ljava/lang/String;
+
+    invoke-static {p2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v6
+
+    aput-object v6, v5, v11
+
+    invoke-virtual {v1, v4, v5}, Landroid/database/sqlite/SQLiteDatabase;->rawQuery(Ljava/lang/String;[Ljava/lang/String;)Landroid/database/Cursor;
+
+    move-result-object v2
+
+    const/4 v4, 0x0
+
+    const/4 v5, -0x1
+
+    if-eqz v2, :cond_after_remain
+
+    invoke-interface {v2}, Landroid/database/Cursor;->getCount()I
+
+    move-result v4
+
+    const/4 v6, 0x1
+
+    if-ne v4, v6, :cond_close_rem
+
+    invoke-interface {v2}, Landroid/database/Cursor;->moveToFirst()Z
+
+    move-result v6
+
+    if-eqz v6, :cond_close_rem
+
+    invoke-interface {v2, v11}, Landroid/database/Cursor;->getInt(I)I
+
+    move-result v5
+
+    :cond_close_rem
+    invoke-interface {v2}, Landroid/database/Cursor;->close()V
+
+    const/4 v2, 0x0
+
+    :cond_after_remain
+    const/4 v6, 0x1
+
+    if-gt v4, v6, :cond_tx_done
+
+    # Dissolve folder when 0 or 1 app remains
+    if-lez v5, :cond_del_folder
+
+    const-string v4, "SELECT parent, pos_x, pos_y, row FROM content WHERE _id = ?"
+
+    const/4 v6, 0x1
+
+    new-array v6, v6, [Ljava/lang/String;
+
+    invoke-static {p2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    aput-object v7, v6, v11
+
+    invoke-virtual {v1, v4, v6}, Landroid/database/sqlite/SQLiteDatabase;->rawQuery(Ljava/lang/String;[Ljava/lang/String;)Landroid/database/Cursor;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_del_folder
+
+    invoke-interface {v3}, Landroid/database/Cursor;->moveToFirst()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_close_fpos
+
+    new-instance v4, Landroid/content/ContentValues;
+
+    invoke-direct {v4}, Landroid/content/ContentValues;-><init>()V
+
+    const-string v6, "parent"
+
+    invoke-interface {v3, v11}, Landroid/database/Cursor;->getInt(I)I
+
+    move-result v7
+
+    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v7
+
+    invoke-virtual {v4, v6, v7}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v6, "pos_x"
+
+    const/4 v7, 0x1
+
+    invoke-interface {v3, v7}, Landroid/database/Cursor;->getInt(I)I
+
+    move-result v7
+
+    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v7
+
+    invoke-virtual {v4, v6, v7}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v6, "pos_y"
+
+    const/4 v7, 0x2
+
+    invoke-interface {v3, v7}, Landroid/database/Cursor;->getInt(I)I
+
+    move-result v7
+
+    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v7
+
+    invoke-virtual {v4, v6, v7}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v6, "row"
+
+    const/4 v7, 0x3
+
+    invoke-interface {v3, v7}, Landroid/database/Cursor;->getInt(I)I
+
+    move-result v7
+
+    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v7
+
+    invoke-virtual {v4, v6, v7}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v6, "w"
+
+    const/4 v7, 0x1
+
+    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v7
+
+    invoke-virtual {v4, v6, v7}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v6, "h"
+
+    invoke-virtual {v4, v6, v7}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string v6, "content"
+
+    const-string v7, "_id = ?"
+
+    const/4 v8, 0x1
+
+    new-array v8, v8, [Ljava/lang/String;
+
+    invoke-static {v5}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v9
+
+    aput-object v9, v8, v11
+
+    invoke-virtual {v1, v6, v4, v7, v8}, Landroid/database/sqlite/SQLiteDatabase;->update(Ljava/lang/String;Landroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/String;)I
+
+    :cond_close_fpos
+    invoke-interface {v3}, Landroid/database/Cursor;->close()V
+
+    const/4 v3, 0x0
+
+    :cond_del_folder
+    const-string v4, "folderitems"
+
+    const-string v5, "folder_id = ?"
+
+    const/4 v6, 0x1
+
+    new-array v6, v6, [Ljava/lang/String;
+
+    invoke-static {p2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    aput-object v7, v6, v11
+
+    invoke-virtual {v1, v4, v5, v6}, Landroid/database/sqlite/SQLiteDatabase;->delete(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)I
+
+    const-string v4, "content"
+
+    const-string v5, "_id = ?"
+
+    invoke-virtual {v1, v4, v5, v6}, Landroid/database/sqlite/SQLiteDatabase;->delete(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)I
+
+    :cond_tx_done
+    invoke-virtual {v1}, Landroid/database/sqlite/SQLiteDatabase;->setTransactionSuccessful()V
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_tx
+    .catchall {:try_start_1 .. :try_end_1} :catchall_tx
+
+    :try_start_2
+    invoke-virtual {v1}, Landroid/database/sqlite/SQLiteDatabase;->endTransaction()V
+
+    monitor-exit p0
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_outer
+
+    const/4 v0, 0x3
+
+    const/4 v1, -0x1
+
+    invoke-virtual {p0, v0, v1}, Lcom/nokia/homescreen/apps_menu/AppsMenuContent;->notifyChanged(II)V
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :catch_tx
+    move-exception v4
+
+    if-eqz v2, :cond_e1
+
+    :try_start_3
+    invoke-interface {v2}, Landroid/database/Cursor;->close()V
+    :try_end_3
+    .catch Ljava/lang/Throwable; {:try_start_3 .. :try_end_3} :catch_i1
+
+    :catch_i1
+    :cond_e1
+    if-eqz v3, :cond_e2
+
+    :try_start_4
+    invoke-interface {v3}, Landroid/database/Cursor;->close()V
+    :try_end_4
+    .catch Ljava/lang/Throwable; {:try_start_4 .. :try_end_4} :catch_i2
+
+    :catch_i2
+    :cond_e2
+    :try_start_5
+    invoke-virtual {v1}, Landroid/database/sqlite/SQLiteDatabase;->endTransaction()V
+    :try_end_5
+    .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_outer
+    .catchall {:try_start_5 .. :try_end_5} :catchall_outer
+
+    monitor-exit p0
+
+    return v11
+
+    :catchall_tx
+    move-exception v4
+
+    if-eqz v2, :cond_e3
+
+    :try_start_6
+    invoke-interface {v2}, Landroid/database/Cursor;->close()V
+    :try_end_6
+    .catch Ljava/lang/Throwable; {:try_start_6 .. :try_end_6} :catch_i3
+
+    :catch_i3
+    :cond_e3
+    if-eqz v3, :cond_e4
+
+    :try_start_7
+    invoke-interface {v3}, Landroid/database/Cursor;->close()V
+    :try_end_7
+    .catch Ljava/lang/Throwable; {:try_start_7 .. :try_end_7} :catch_i4
+
+    :catch_i4
+    :cond_e4
+    :try_start_8
+    invoke-virtual {v1}, Landroid/database/sqlite/SQLiteDatabase;->endTransaction()V
+    :try_end_8
+    .catch Ljava/lang/Exception; {:try_start_8 .. :try_end_8} :catch_outer
+    .catchall {:try_start_8 .. :try_end_8} :catchall_outer
+
+    throw v4
+
+    :catch_outer
+    move-exception v4
+
+    :try_start_9
+    const-string v5, "AppsMenuContent"
+
+    const-string v6, "extractFromFolderToHome failed"
+
+    invoke-static {v5, v6, v4}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    monitor-exit p0
+
+    return v11
+
+    :catchall_outer
+    move-exception v4
+
+    monitor-exit p0
+
+    throw v4
+    :try_end_9
+    .catchall {:try_start_9 .. :try_end_9} :catchall_outer
+
+    :cond_ret_false
+    return v11
 .end method

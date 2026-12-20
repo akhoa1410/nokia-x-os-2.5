@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">輸入 PIN 碼</string>
+    <string name="keyguard_password_enter_puk_code">輸入 PUK 碼和新 PIN 碼</string>
+    <string name="keyguard_password_enter_puk_prompt">PUK 碼</string>
+    <string name="keyguard_password_enter_pin_prompt">新 PIN 碼</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">輕觸即可輸入密碼</font></string>
+    <string name="keyguard_password_enter_password_code">輸入密碼即可解鎖</string>
+    <string name="keyguard_password_enter_pin_password_code">輸入 PIN 即可解鎖</string>
+    <string name="keyguard_password_wrong_pin_code">PIN 碼不正確。</string>
+    <string name="keyguard_password_pin_failed">SIM卡發生問題</string>
+    <string name="keyguard_password_puk_failed">無法將PUK解鎖</string>
+    <string name="keyguard_label_text">如要解鎖，請按 Menu 鍵，然後按 0。</string>
+    <string name="lockscreen_carrier_default">沒有服務</string>
+    <string name="lockscreen_screen_locked">螢幕已鎖定。</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">按下 [Menu] 解鎖或撥打緊急電話。</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">按下 Menu 鍵解鎖。</string>
+    <string name="lockscreen_pattern_instructions">畫出解鎖圖形</string>
+    <string name="lockscreen_emergency_call">緊急電話</string>
+    <string name="lockscreen_return_to_call">返回通話</string>
+    <string name="lockscreen_pattern_correct">正確！</string>
+    <string name="lockscreen_pattern_wrong">再試一次</string>
+    <string name="lockscreen_password_wrong">再試一次</string>
+    <string name="faceunlock_multiple_failures">已超過人臉解鎖嘗試次數上限</string>
+    <string name="lockscreen_plugged_in">充電中 (%d%%)</string>
+    <string name="lockscreen_charged">充電完成</string>
+    <string name="lockscreen_battery_short">%d%%</string>
+    <string name="lockscreen_low_battery">請連接充電器。</string>
+    <string name="lockscreen_missing_sim_message_short">找不到 SIM 卡</string>
+    <string name="lockscreen_missing_sim_message">手機未插入 SIM 卡。</string>
+    <string name="lockscreen_missing_sim_instructions">插入 SIM 卡。</string>
+    <string name="lockscreen_missing_sim_instructions_long">找不到或無法讀取 SIM 卡。請插入 SIM 卡。</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">SIM 卡無法使用。</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"您的 SIM 卡已遭永久停用。
+請與您的無線網路服務供應商聯絡，以取得其他 SIM 卡。"</string>
+    <string name="lockscreen_transport_prev_description">上一首曲目按鈕</string>
+    <string name="lockscreen_transport_next_description">下一首曲目按鈕</string>
+    <string name="lockscreen_transport_pause_description">暫停按鈕</string>
+    <string name="lockscreen_transport_play_description">播放按鈕</string>
+    <string name="lockscreen_transport_stop_description">停止按鈕</string>
+    <string name="emergency_calls_only">只能撥出緊急通話</string>
+    <string name="lockscreen_network_locked_message">網路已鎖定</string>
+    <string name="lockscreen_sim_puk_locked_message">SIM 的 PUK 已鎖定。</string>
+    <string name="lockscreen_sim_puk_locked_instructions">參閱《使用者指南》或與客戶服務中心聯絡。</string>
+    <string name="lockscreen_sim_locked_message">SIM 卡已鎖定。</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">正在將SIM卡解鎖</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"您的解鎖圖形已畫錯 %d 次。
+
+請在 %d 秒後再試一次。"</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"您的密碼已輸錯 %d 次。
+
+請在 %d 秒後再試一次。"</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"您的 PIN 已輸錯 %d 次。
+
+請在 %d 秒後再試一次。"</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"畫出的解鎖圖案已錯誤%d次。再%d次失敗嘗試後，系統將要求您使用帳號將手機解鎖。
+
+請在%d秒後再試一次。"</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">您嘗試解除這支手機的鎖定已失敗 %d 次，目前還剩 %d 次機會。如果失敗次數超過限制，手機將恢復原廠設定，所有使用者資料都會遺失。</string>
+    <string name="lockscreen_failed_attempts_now_wiping">您嘗試解除這支手機的鎖定已失敗 %d 次，手機現在將恢復原廠設定。</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">%d 秒後再試一次。</string>
+    <string name="lockscreen_forgot_pattern_button_text">忘記解鎖圖形？</string>
+    <string name="lockscreen_glogin_forgot_pattern">帳戶解鎖</string>
+    <string name="lockscreen_glogin_too_many_attempts">圖形嘗試次數過多</string>
+    <string name="lockscreen_glogin_instructions">若要解鎖，請登入您的帳號。</string>
+    <string name="lockscreen_glogin_username_hint">使用者名稱 (電子郵件)</string>
+    <string name="lockscreen_glogin_password_hint">密碼</string>
+    <string name="lockscreen_glogin_submit_button">登入</string>
+    <string name="lockscreen_glogin_invalid_input">使用者名稱或密碼錯誤。</string>
+    <string name="lockscreen_glogin_account_recovery_hint">忘記您的使用者名稱或密碼嗎？</string>
+    <string name="lockscreen_glogin_checking_password">檢查中…</string>
+    <string name="lockscreen_unlock_label">解除封鎖</string>
+    <string name="lockscreen_sound_on_label">開啟音效</string>
+    <string name="lockscreen_sound_off_label">關閉音效</string>
+    <string name="lockscreen_access_pattern_start">已開始繪製解鎖圖形</string>
+    <string name="lockscreen_access_pattern_cleared">已清除解鎖圖形</string>
+    <string name="lockscreen_access_pattern_cell_added">已加入 1 格</string>
+    <string name="lockscreen_access_pattern_detected">已畫出解鎖圖形</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s。第 %2$d 個小工具，共 %3$d 個。</string>
+    <string name="keyguard_accessibility_add_widget">增加Widget。</string>
+    <string name="keyguard_accessibility_widget_empty_slot">空白</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">解鎖區域已展開。</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">解鎖區域已收合。</string>
+    <string name="keyguard_accessibility_widget">%1$s Widget</string>
+    <string name="keyguard_accessibility_user_selector">使用者選取器Widget</string>
+    <string name="keyguard_accessibility_status">狀態</string>
+    <string name="keyguard_accessibility_camera">相機</string>
+    <string name="keygaurd_accessibility_media_controls">媒體控制項</string>
+    <string name="keyguard_accessibility_widget_reorder_start">已開始重新排列Widget。</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Widget已重新排列</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s Widget已刪除</string>
+    <string name="keyguard_accessibility_expand_lock_area">展開解鎖區域。</string>
+    <string name="keyguard_accessibility_slide_unlock">滑動以解鎖</string>
+    <string name="keyguard_accessibility_pattern_unlock">圖形解鎖。</string>
+    <string name="keyguard_accessibility_face_unlock">人臉解鎖。</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN解鎖</string>
+    <string name="keyguard_accessibility_password_unlock">密碼解鎖</string>
+    <string name="keyguard_accessibility_pattern_area">圖形區域。</string>
+    <string name="keyguard_accessibility_slide_area">滑動區域。</string>
+    <string name="keyguard_accessibility_show_bouncer">解鎖以繼續</string>
+    <string name="keyguard_accessibility_hide_bouncer">啟動已取消</string>
+    <string name="description_direction_down">向下滑動即可%s。</string>
+    <string name="kg_emergency_call_label">緊急電話</string>
+    <string name="kg_forgot_pattern_button_text">忘記圖形</string>
+    <string name="kg_wrong_pattern">圖形錯誤</string>
+    <string name="kg_wrong_password">安全密碼錯誤</string>
+    <string name="kg_wrong_pin">PIN 錯誤</string>
+    <string name="kg_too_many_failed_attempts_countdown">%d秒後再試一次</string>
+    <string name="kg_pattern_instructions">畫出圖形</string>
+    <string name="kg_sim_pin_instructions">輸入 SIM PIN</string>
+    <string name="kg_pin_instructions">輸入安全密碼</string>
+    <string name="kg_password_instructions">輸入安全密碼</string>
+    <string name="kg_puk_enter_puk_hint">SIM 卡已遭停用，必須輸入 PUK 碼才能繼續使用。詳情請洽您的行動通訊業者。</string>
+    <string name="kg_puk_enter_pin_hint">新SIM卡PIN</string>
+    <string name="kg_enter_confirm_pin_hint">確認新的PIN</string>
+    <string name="kg_sim_unlock_progress_dialog_message">正在將SIM卡解鎖</string>
+    <string name="kg_password_wrong_pin_code">PIN錯誤</string>
+    <string name="kg_invalid_sim_pin_hint">請輸入4到8碼的PIN</string>
+    <string name="kg_invalid_sim_puk_hint">PUK碼必須為8碼以上</string>
+    <string name="kg_invalid_puk">PUK錯誤</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN不符</string>
+    <string name="kg_login_too_many_attempts">圖形嘗試次數過多</string>
+    <string name="kg_login_instructions">若要解鎖，請登入您的帳號。</string>
+    <string name="kg_login_username_hint">使用者名稱(電子郵件)</string>
+    <string name="kg_login_password_hint">安全密碼</string>
+    <string name="kg_login_submit_button">登入</string>
+    <string name="kg_login_invalid_input">使用者名稱或密碼錯誤</string>
+    <string name="kg_login_account_recovery_hint">忘記您的使用者名稱或密碼嗎？</string>
+    <string name="kg_login_checking_password">正在檢查帳號</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"輸入的安全密碼已錯誤%d次。
+
+請在%d秒後再試一次。"</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"輸入的安全密碼已錯誤%d次。
+
+請在%d秒後再試一次。"</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"您的解鎖圖形已畫錯 %d 次。
+
+請在 %d 秒後再試一次。"</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">您已經嘗試將手機解鎖%d次。再%d次嘗試後，手機將還原為原廠設定，所有使用者資料都會遺失。</string>
+    <string name="kg_failed_attempts_now_wiping">您已輸入錯誤的安全密碼%d次。手機現在將還原為原廠設定。</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"畫出的解鎖圖案已錯誤%d次。再%d次失敗嘗試後，系統將要求您使用帳號將手機解鎖。
+
+請在%d秒後再試一次。"</string>
+    <string name="kg_text_message_separator">" — "</string>
+    <string name="kg_reordering_delete_drop_target_text">移除</string>
+    <string name="keyboardview_keycode_delete">刪除</string>
+    <string name="keyboardview_keycode_enter">Enter 鍵</string>
+    <string name="keyboardview_keycode_cancel">取消</string>
+    <string name="pinpuk_attempts">次嘗試機會</string>
+    <string name="description_direction_up">向上滑動即可%s。</string>
+    <string name="description_direction_left">向左滑動即可%s。</string>
+    <string name="description_direction_right">向右滑動即可%s。</string>
+    <string name="description_target_unlock">解除鎖定</string>
+    <string name="description_target_camera">相機</string>
+    <string name="description_target_silent">靜音</string>
+    <string name="description_target_soundon">開啟音效</string>
+    <string name="description_target_search">搜尋</string>
+    <string name="keyboard_headset_required_to_hear_password">請插入耳機以便在您按下按鍵時清楚聽到按鍵音</string>
+    <string name="keyboard_password_character_no_headset">點</string>
+    <string name="user_switched">目前的使用者是%1$s</string>
+    <string name="accessibility_battery_level">電池電量剩百分之%d。</string>
+    <string name="cancel_msg">取消</string>
+    <string name="keyguard_password_enter_default">輸入安全密碼</string>
+    <string name="keyguard_password_upuk_failed">無法將UPUK解鎖</string>
+    <string name="keyguard_perso_lock_enter_default">輸入解鎖密碼</string>
+    <string name="keyguard_perso_lock_message">若要使用手機，請確認您將正確的SIM卡當做SIM1卡，或使用SIM卡解鎖密碼解鎖。您可以從電信業者取得此密碼。手機將會重新啟動。</string>
+    <string name="keyguard_perso_lock_wrong_code">密碼錯誤</string>
+    <string name="keyguard_pin_enter_default">輸入SIM卡的PIN</string>
+    <string name="keyguard_puk_enter_default">輸入PUK碼</string>
+    <string name="keyguard_sim_locked">SIM卡已鎖定</string>
+    <string name="keyguard_upin_enter_default">輸入SIM卡的UPIN</string>
+    <string name="keyguard_upuk_enter_default">輸入UPUK碼</string>
+    <string name="keyguard_wrong_pin_code">PIN錯誤</string>
+    <string name="keyguard_wrong_security_code">安全密碼錯誤</string>
+    <string name="keyguard_wrong_upin_code">UPIN錯誤</string>
+    <string name="kg_enter_confirm_upin_hint">確認新的UPIN</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN不符</string>
+    <string name="kg_invalid_sim_upin_hint">請輸入4到8碼的UPIN</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK碼必須為8碼以上</string>
+    <string name="kg_invalid_upuk">UPUK錯誤</string>
+    <string name="kg_puk_enter_upin_hint">新SIM卡UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">如果您這次輸入錯誤的安全密碼，手機上的所有個人內容將會刪除。</string>
+    <string name="lockscreen_general_warning_title">無法解鎖</string>
+    <string name="lockscreen_wipe_warning_text">您已輸入錯誤的安全密碼數次。如果您想再試一次，請輸入此文字：%1$s</string>
+    <string name="lockscreen_wipe_warning_title">密碼錯誤</string>
+    <string name="no_network_access">沒有網路存取</string>
+    <string name="ok_msg">確認</string>
+</resources>

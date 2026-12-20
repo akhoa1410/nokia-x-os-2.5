@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">Introduceţi codul PIN</string>
+    <string name="keyguard_password_enter_puk_code">Introduceţi codul PUK şi noul cod PIN</string>
+    <string name="keyguard_password_enter_puk_prompt">Codul PUK</string>
+    <string name="keyguard_password_enter_pin_prompt">Noul cod PIN</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">Atingeţi şi introduceţi parola</font></string>
+    <string name="keyguard_password_enter_password_code">Introduceţi parola pentru a debloca</string>
+    <string name="keyguard_password_enter_pin_password_code">Introduceţi codul PIN pentru a debloca</string>
+    <string name="keyguard_password_wrong_pin_code">Cod PIN incorect.</string>
+    <string name="keyguard_password_pin_failed">Problemă cu SIM-ul</string>
+    <string name="keyguard_password_puk_failed">Deblocare PUK imposibilă</string>
+    <string name="keyguard_label_text">Pentru a debloca, apăsaţi Meniu, apoi 0.</string>
+    <string name="lockscreen_carrier_default">Fără serviciu</string>
+    <string name="lockscreen_screen_locked">Ecranul este blocat.</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">Apăsaţi Meniu pentru a debloca sau pentru a efectua apeluri de urgenţă.</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">Apăsaţi Meniu pentru deblocare.</string>
+    <string name="lockscreen_pattern_instructions">Desenaţi modelul pentru a debloca</string>
+    <string name="lockscreen_emergency_call">Apel de urgenţă</string>
+    <string name="lockscreen_return_to_call">Reveniţi la apel</string>
+    <string name="lockscreen_pattern_correct">Corect!</string>
+    <string name="lockscreen_pattern_wrong">Încercaţi din nou</string>
+    <string name="lockscreen_password_wrong">Încercaţi din nou</string>
+    <string name="faceunlock_multiple_failures">S-a depăşit numărul maxim de încercări pentru Deblocare facială</string>
+    <string name="lockscreen_plugged_in">Se încarcă, %d%%</string>
+    <string name="lockscreen_charged">Încărcată</string>
+    <string name="lockscreen_battery_short">%d %%</string>
+    <string name="lockscreen_low_battery">Conectaţi încărcătorul.</string>
+    <string name="lockscreen_missing_sim_message_short">Niciun card SIM</string>
+    <string name="lockscreen_missing_sim_message">Telefonul nu are card SIM.</string>
+    <string name="lockscreen_missing_sim_instructions">Introduceţi un card SIM.</string>
+    <string name="lockscreen_missing_sim_instructions_long">Cardul SIM lipseşte sau nu poate fi citit. Introduceţi un card SIM.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">Card SIM inutilizabil.</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"Cardul dvs. SIM este dezactivat definitiv.
+ Contactaţi furnizorul de servicii wireless pentru a obţine un alt card SIM."</string>
+    <string name="lockscreen_transport_prev_description">Buton piesă anterioară</string>
+    <string name="lockscreen_transport_next_description">Buton piesă următoare</string>
+    <string name="lockscreen_transport_pause_description">Buton pauză</string>
+    <string name="lockscreen_transport_play_description">Buton redare</string>
+    <string name="lockscreen_transport_stop_description">Buton stop</string>
+    <string name="emergency_calls_only">Doar apeluri urgenţă</string>
+    <string name="lockscreen_network_locked_message">Reţea blocată</string>
+    <string name="lockscreen_sim_puk_locked_message">Cardul SIM este blocat cu codul PUK.</string>
+    <string name="lockscreen_sim_puk_locked_instructions">Consultaţi Ghidul de utilizare sau contactaţi Serviciul de relaţii cu clienţii.</string>
+    <string name="lockscreen_sim_locked_message">Cardul SIM este blocat.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Deblocare SIM</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"Aţi desenat incorect modelul pentru deblocare de %d ori. 
+
+Încercaţi din nou peste %d (de) secunde."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"Aţi introdus incorect parola de %d ori. 
+
+Încercaţi din nou peste %d (de) secunde."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"Aţi introdus incorect codul PIN de %d ori.
+
+Încercaţi din nou peste %d (de) secunde."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Aţi desenat incorect modelul de deblocare de %d ori. După încă %d încercări nereuşite, vi se va solicita să deblocaţi telefonul utilizând contul.
+
+Reîncercaţi în %d secunde."</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">Aţi efectuat %d încercări incorecte de deblocare a telefonului. După încă %d încercări nereuşite, acesta va fi resetat la setările prestabilite din fabrică, iar toate datele de utilizator vor fi pierdute.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">Aţi efectuat %d încercări incorecte de deblocare a telefonului. Acesta va fi acum resetat la setările prestabilite din fabrică.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">Încercaţi din nou peste %d (de) secunde.</string>
+    <string name="lockscreen_forgot_pattern_button_text">Aţi uitat modelul?</string>
+    <string name="lockscreen_glogin_forgot_pattern">Deblocare cont</string>
+    <string name="lockscreen_glogin_too_many_attempts">Prea multe încercări de desenare a modelului</string>
+    <string name="lockscreen_glogin_instructions">Pentru deblocare, conectaţi-vă cu contul.</string>
+    <string name="lockscreen_glogin_username_hint">Nume de utilizator (e-mail)</string>
+    <string name="lockscreen_glogin_password_hint">Parolă</string>
+    <string name="lockscreen_glogin_submit_button">Conectaţi-vă</string>
+    <string name="lockscreen_glogin_invalid_input">Nume de utilizator sau parolă nevalide.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Aţi uitat numele de utilizator sau parola?</string>
+    <string name="lockscreen_glogin_checking_password">Se verifică...</string>
+    <string name="lockscreen_unlock_label">Deblocaţi</string>
+    <string name="lockscreen_sound_on_label">Sunet activat</string>
+    <string name="lockscreen_sound_off_label">Sunet dezactivat</string>
+    <string name="lockscreen_access_pattern_start">Desenarea modelului a început</string>
+    <string name="lockscreen_access_pattern_cleared">Modelul a fost şters</string>
+    <string name="lockscreen_access_pattern_cell_added">Celulă adăugată</string>
+    <string name="lockscreen_access_pattern_detected">Modelul a fost desenat</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. Widget %2$d din %3$d.</string>
+    <string name="keyguard_accessibility_add_widget">Adăugaţi widget.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Gol</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">Zona de deblocare a fost extinsă.</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">Zona de deblocare a fost restrânsă.</string>
+    <string name="keyguard_accessibility_widget">%1$s widget</string>
+    <string name="keyguard_accessibility_user_selector">Widget selectare utilizator</string>
+    <string name="keyguard_accessibility_status">Stare</string>
+    <string name="keyguard_accessibility_camera">Cameră foto-video</string>
+    <string name="keygaurd_accessibility_media_controls">Comenzi media</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Reordonarea widgeturilor a pornit.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Widgeturi reordonate</string>
+    <string name="keyguard_accessibility_widget_deleted">Widgetul %1$s şters</string>
+    <string name="keyguard_accessibility_expand_lock_area">Extindeţi zona de deblocare.</string>
+    <string name="keyguard_accessibility_slide_unlock">Deplasaţi degetul pentru a debloca</string>
+    <string name="keyguard_accessibility_pattern_unlock">Deblocare cu model.</string>
+    <string name="keyguard_accessibility_face_unlock">Deblocare facială.</string>
+    <string name="keyguard_accessibility_pin_unlock">Deblocare prin PIN</string>
+    <string name="keyguard_accessibility_password_unlock">Deblocare prin parolă</string>
+    <string name="keyguard_accessibility_pattern_area">Zonă model.</string>
+    <string name="keyguard_accessibility_slide_area">Zonă glisare.</string>
+    <string name="keyguard_accessibility_show_bouncer">Deblocaţi pentru a continua</string>
+    <string name="keyguard_accessibility_hide_bouncer">Lansare anulată</string>
+    <string name="description_direction_down">Glisaţi în jos pentru %s.</string>
+    <string name="kg_emergency_call_label">Apel de urgenţă</string>
+    <string name="kg_forgot_pattern_button_text">Model uitat</string>
+    <string name="kg_wrong_pattern">Model greşit</string>
+    <string name="kg_wrong_password">Cod siguranţă greşit</string>
+    <string name="kg_wrong_pin">Cod PIN greşit</string>
+    <string name="kg_too_many_failed_attempts_countdown">Reîncercaţi în %d secunde</string>
+    <string name="kg_pattern_instructions">Desenaţi modelul</string>
+    <string name="kg_sim_pin_instructions">Introduceţi codul PIN al cardului SIM</string>
+    <string name="kg_pin_instructions">Introduceţi codul de siguranţă</string>
+    <string name="kg_password_instructions">Introduceţi codul de siguranţă</string>
+    <string name="kg_puk_enter_puk_hint">Cardul SIM este acum dezactivat. Introduceţi codul PUK pentru a continua. Contactaţi operatorul pentru mai multe detalii.</string>
+    <string name="kg_puk_enter_pin_hint">PIN SIM nou</string>
+    <string name="kg_enter_confirm_pin_hint">Confirm PIN nou</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Deblocare SIM</string>
+    <string name="kg_password_wrong_pin_code">PIN greşit</string>
+    <string name="kg_invalid_sim_pin_hint">Introduceţi un PIN între 4 şi 8 numere</string>
+    <string name="kg_invalid_sim_puk_hint">PUK trebuie să aibă minim 8 numere</string>
+    <string name="kg_invalid_puk">Cod PUK greşit</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN-urile nu se potrivesc</string>
+    <string name="kg_login_too_many_attempts">Prea multe încercări de desenare a modelului</string>
+    <string name="kg_login_instructions">Pentru deblocare, conectaţi-vă cu contul.</string>
+    <string name="kg_login_username_hint">Nume utilizator (e-mail)</string>
+    <string name="kg_login_password_hint">Cod de siguranţă</string>
+    <string name="kg_login_submit_button">Conectare</string>
+    <string name="kg_login_invalid_input">Utilizator sau parolă greşită</string>
+    <string name="kg_login_account_recovery_hint">Aţi uitat numele de utilizator sau parola?</string>
+    <string name="kg_login_checking_password">Verificare cont</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Aţi introdus PIN-ul greşit de %d ori.
+
+Reîncercaţi în %d secunde."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Aţi introdus PIN-ul greşit de %d ori.
+
+Reîncercaţi în %d secunde."</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"Aţi desenat incorect modelul pentru deblocare de %d ori. 
+
+Încercaţi din nou peste %d (de) secunde."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Aţi încercat să deblocaţi telefonul de %d ori. După încă %d încercări, setările din fabrică vor fi restaurate şi toate datele de utilizator se vor pierde.</string>
+    <string name="kg_failed_attempts_now_wiping">Aţi introdus codul de siguranţă greşit de %d ori. Setările din fabrică ale telefonului vor fi restaurate.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Aţi desenat incorect modelul de deblocare de %d ori. După încă %d încercări nereuşite, vi se va solicita să deblocaţi telefonul utilizând contul.
+
+Reîncercaţi în %d secunde."</string>
+    <string name="kg_text_message_separator">" — "</string>
+    <string name="kg_reordering_delete_drop_target_text">Eliminaţi</string>
+    <string name="keyboardview_keycode_delete">Ştergere</string>
+    <string name="keyboardview_keycode_enter">Enter</string>
+    <string name="keyboardview_keycode_cancel">Anulaţi</string>
+    <string name="pinpuk_attempts">încercări</string>
+    <string name="description_direction_up">Glisaţi în sus pentru %s.</string>
+    <string name="description_direction_left">Glisaţi spre stânga pentru %s.</string>
+    <string name="description_direction_right">Glisaţi spre dreapta pentru %s.</string>
+    <string name="description_target_unlock">Deblocaţi</string>
+    <string name="description_target_camera">Cameră foto</string>
+    <string name="description_target_silent">Silenţios</string>
+    <string name="description_target_soundon">Sunet activat</string>
+    <string name="description_target_search">Căutaţi</string>
+    <string name="keyboard_headset_required_to_hear_password">Puneţi o pereche de căşti pentru a auzi sunetul tastelor când le apăsaţi</string>
+    <string name="keyboard_password_character_no_headset">Punct</string>
+    <string name="user_switched">Utilizatorul curent este %1$s</string>
+    <string name="accessibility_battery_level">Bateria este la %d procente.</string>
+    <string name="cancel_msg">Anulare</string>
+    <string name="keyguard_password_enter_default">Introduceţi codul de siguranţă</string>
+    <string name="keyguard_password_upuk_failed">Deblocare UPUK imposibilă</string>
+    <string name="keyguard_perso_lock_enter_default">Introduceţi codul de deblocare</string>
+    <string name="keyguard_perso_lock_message">Pentru a utiliza telefonul, asiguraţi-vă că folosiţi SIM-ul corect ca SIM1 sau deblocaţi-l cu codul de deblocare SIM. Îl puteţi obţine de la operator. Telefonul va reporni.</string>
+    <string name="keyguard_perso_lock_wrong_code">Cod greşit</string>
+    <string name="keyguard_pin_enter_default">Introduceţi codul PIN al cartelei SIM</string>
+    <string name="keyguard_puk_enter_default">Introduceţi codul PUK</string>
+    <string name="keyguard_sim_locked">SIM blocat</string>
+    <string name="keyguard_upin_enter_default">Introduceţi UPIN-ul SIM</string>
+    <string name="keyguard_upuk_enter_default">Introduceţi codul UPUK</string>
+    <string name="keyguard_wrong_pin_code">PIN greşit</string>
+    <string name="keyguard_wrong_security_code">Cod siguranţă greşit</string>
+    <string name="keyguard_wrong_upin_code">UPIN greşit</string>
+    <string name="kg_enter_confirm_upin_hint">Confirmaţi UPIN-ul nou</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN-urile nu corespund</string>
+    <string name="kg_invalid_sim_upin_hint">Introduceţi un UPIN între 4-8 numere</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK trebuie să aibă minim 8 numere</string>
+    <string name="kg_invalid_upuk">UPUK greşit</string>
+    <string name="kg_puk_enter_upin_hint">UPIN SIM nou</string>
+    <string name="lockscreen_final_wipe_warning_text">Dacă introduceţi de data aceasta codul de siguranţă greşit, tot conţinutul personal de pe telefon va fi şters.</string>
+    <string name="lockscreen_general_warning_title">Deblocare imposibilă</string>
+    <string name="lockscreen_wipe_warning_text">Aţi introdus codul de siguranţă greşit de mai multe ori. Dacă doriţi încă o încercare, introduceţi acest text: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Parolă greşită</string>
+    <string name="no_network_access">Lipsă acces reţea</string>
+    <string name="ok_msg">OK</string>
+</resources>

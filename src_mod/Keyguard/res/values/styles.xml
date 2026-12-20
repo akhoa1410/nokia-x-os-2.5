@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Widget.Button.NumPadKey" parent="@android:style/Widget.Button">
+        <item name="android:textSize">34.0dip</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">#ffffffff</item>
+        <item name="android:gravity">left|center</item>
+        <item name="android:background">?android:selectableItemBackground</item>
+        <item name="android:paddingLeft">20.0dip</item>
+        <item name="android:paddingBottom">10.0dip</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+    <style name="TextAppearance.NumPadKey" parent="@android:style/TextAppearance">
+        <item name="android:textSize">46.0dip</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">#ffffffff</item>
+        <item name="android:fontFamily">nokia pure</item>
+    </style>
+    <style name="TextAppearance.NumPadKey.Klondike" parent="@style/TextAppearance.NumPadKey">
+        <item name="android:textSize">20.0dip</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">#80ffffff</item>
+        <item name="android:fontFamily">sans-serif-condensed</item>
+    </style>
+    <style name="NumPadKey">
+        <item name="android:textSize">46.0dip</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/numpad_text</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">#ff000000</item>
+        <item name="android:focusable">true</item>
+        <item name="android:clickable">true</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:fontFamily">nokia pure</item>
+    </style>
+    <style name="NumPadButton">
+        <item name="android:textColor">@color/numpadbtn_text</item>
+        <item name="android:background">@drawable/ic_generic_button</item>
+    </style>
+</resources>

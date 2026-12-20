@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">Мушкилӣ бо SIM</string>
+    <string name="keyguard_password_puk_failed">PUK кушода нашуд</string>
+    <string name="lockscreen_carrier_default">Ягон хидмат нест</string>
+    <string name="lockscreen_transport_prev_description">Тугмаи роҳчаи қаблӣ</string>
+    <string name="lockscreen_transport_next_description">Тугмаи роҳчаи навбатӣ</string>
+    <string name="lockscreen_transport_pause_description">Тугмаи таваққуф</string>
+    <string name="lockscreen_transport_play_description">Тугмаи Пахш кардан</string>
+    <string name="lockscreen_transport_stop_description">Тугмаи Истодан</string>
+    <string name="emergency_calls_only">Танҳо занги таъҷилӣ</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Кушоиши SIM</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Шумо шаклвораи қулфкушоии худро %d бор нодуруст кашидед. Баъд аз кӯшиши номуваффақи %d -ум, шумо барои кушодани қулфи телефон тавассути ҳисоби худ пурсида мешавед.
+
+Баъд аз %d сония аз нав кӯшиш кунед."</string>
+    <string name="lockscreen_glogin_instructions">Барои кушодани қулф, бо ҳисоби худ ворид шавед.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Номи корбар ё паролро фаромӯш кардед?</string>
+    <string name="keyguard_accessibility_add_widget">Илова кардани виҷет.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Холӣ</string>
+    <string name="keyguard_accessibility_widget">%1$s виҷет</string>
+    <string name="keyguard_accessibility_user_selector">Истифодаи виҷети интихобкунанда</string>
+    <string name="keyguard_accessibility_status">Вазъият</string>
+    <string name="keyguard_accessibility_camera">Камера</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Мураттабсозии дубораи виҷетҳо оғоз шуд.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Виҷетҳо мураттаб карда шудаанд</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s виҷет нест шудааст</string>
+    <string name="keyguard_accessibility_slide_unlock">Барои кушоиш зарба занед</string>
+    <string name="keyguard_accessibility_pin_unlock">Кушодани PIN</string>
+    <string name="keyguard_accessibility_password_unlock">Кушодани парол</string>
+    <string name="keyguard_accessibility_show_bouncer">Барои идома кушоед</string>
+    <string name="keyguard_accessibility_hide_bouncer">Оғоз бекор карда шуд</string>
+    <string name="kg_wrong_password">Рамзи амнияти нодуруст</string>
+    <string name="kg_too_many_failed_attempts_countdown">Такрор баъди %d сония</string>
+    <string name="kg_pin_instructions">Вориди рамзи амният</string>
+    <string name="kg_password_instructions">Вориди рамзи амният</string>
+    <string name="kg_puk_enter_pin_hint">SIM PIN нав</string>
+    <string name="kg_enter_confirm_pin_hint">Тасдиқи PIN нав</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Кушоиши SIM</string>
+    <string name="kg_password_wrong_pin_code">PIN ғалат</string>
+    <string name="kg_invalid_sim_pin_hint">PIN-ро бо 4-8 рақам ворид кунед</string>
+    <string name="kg_invalid_sim_puk_hint">Рамзи PUK бояд 8 рақам ё зиёда бошад</string>
+    <string name="kg_invalid_puk">PUK ғалат</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN-ҳо мувофиқат намекунанд</string>
+    <string name="kg_login_instructions">Барои кушодани қулф, бо ҳисоби худ ворид шавед.</string>
+    <string name="kg_login_username_hint">Н-корбар (почта)</string>
+    <string name="kg_login_password_hint">Рамзи амният</string>
+    <string name="kg_login_submit_button">Вуруд</string>
+    <string name="kg_login_invalid_input">Номи корбар ё пароли ғалат</string>
+    <string name="kg_login_account_recovery_hint">Номи корбар ё паролро фаромӯш кардед?</string>
+    <string name="kg_login_checking_password">Санҷиши ҳисоб</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Шумо рамзи амнияти нодурустро %d бор ворид кардед.
+
+Баъд аз %d сония аз нав кӯшиш кунед."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Шумо рамзи амнияти нодурустро %d бор ворид кардед.
+
+Баъд аз %d сония аз нав кӯшиш кунед."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Шумо кушодани қулфи телефони худро %d бор кӯшиш кардед. Баъд аз %d кӯшиши дигар, танзимоти заводӣ барқарор карда мешаванд ва ҳамаи иттилооти корбар гум карда мешавад.</string>
+    <string name="kg_failed_attempts_now_wiping">Шумо рамзи амнияти нодурустро %d бор ворид кардед. Ҳоло танзимоти аслии телефон барқарор мешаванд.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Шумо шаклвораи қулфкушоии худро %d бор нодуруст кашидед. Баъд аз кӯшиши номуваффақи %d -ум, шумо барои кушодани қулфи телефон тавассути ҳисоби худ пурсида мешавед.
+
+Баъд аз %d сония аз нав кӯшиш кунед."</string>
+    <string name="keyboardview_keycode_delete">Нест к</string>
+    <string name="pinpuk_attempts">кӯшиш монд</string>
+    <string name="keyboard_headset_required_to_hear_password">Барои шунидани тугмаҳои зершуда ягон гӯшмонаки телефонро васл кунед</string>
+    <string name="keyboard_password_character_no_headset">Нуқта</string>
+    <string name="user_switched">Корбари ҷорӣ: %1$s</string>
+    <string name="accessibility_battery_level">Баратея бо %d фоизи заряд.</string>
+    <string name="cancel_msg">Бекор</string>
+    <string name="keyguard_password_enter_default">Вориди рамзи амният</string>
+    <string name="keyguard_password_upuk_failed">UPUK кушода нашуд</string>
+    <string name="keyguard_perso_lock_enter_default">Рамзи кушодани қулфро ворид кунед</string>
+    <string name="keyguard_perso_lock_message">Барои истифодаи телефон санҷед, ки шумо корти SIM-и дурустро ҳамчун SIM1 истифода мебаред ё SIM-ро бо рамзи кушодани қулфи SIM кушоед. Шумо метавонед он рамзро аз оператор ба даст оред. Телефони шумо бозоғозӣ мешавад.</string>
+    <string name="keyguard_perso_lock_wrong_code">Рамзи ғалат</string>
+    <string name="keyguard_pin_enter_default">PIN-и SIM-ро ворид кунед</string>
+    <string name="keyguard_puk_enter_default">Вориди рмз PUK</string>
+    <string name="keyguard_sim_locked">SIM қулф шудааст</string>
+    <string name="keyguard_upin_enter_default">UPIN-и SIM-ро ворид кунед</string>
+    <string name="keyguard_upuk_enter_default">Рамзи UPUK-ро ворид кунед</string>
+    <string name="keyguard_wrong_pin_code">PIN ғалат</string>
+    <string name="keyguard_wrong_security_code">Рамзи амнияти нодуруст</string>
+    <string name="keyguard_wrong_upin_code">UPIN-и ғалат</string>
+    <string name="kg_enter_confirm_upin_hint">UPIN-и навро тасдиқ кунед</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN-ҳо мувофиқат намекунанд</string>
+    <string name="kg_invalid_sim_upin_hint">UPIN-ро бо 4 то 8 рақам ворид кунед</string>
+    <string name="kg_invalid_sim_upuk_hint">Рамзи UPUK бояд 8 рақам ё зиёда бошад</string>
+    <string name="kg_invalid_upuk">UPUK-и ғалат</string>
+    <string name="kg_puk_enter_upin_hint">UPIN-и SIM-и нав</string>
+    <string name="lockscreen_final_wipe_warning_text">Агар шумо ин дафъа рамзи амнияти нодурустро ворид кунед, ҳамаи муҳтаво дар телефони шумо нест карда мешавад.</string>
+    <string name="lockscreen_general_warning_title">Кушода нашуд</string>
+    <string name="lockscreen_wipe_warning_text">Шумо рамзи амнияти нодурустро чанд маротиба ворид кардед. Агар хоҳед, ки кӯшиш дигар кунед, лутфан, ин матнро ворид кунед: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Пароли ғалат</string>
+    <string name="no_network_access">Шбк дастрас нест</string>
+    <string name="ok_msg">OK</string>
+</resources>

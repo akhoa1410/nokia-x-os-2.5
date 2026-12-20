@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">Matsa tare da SIM</string>
+    <string name="keyguard_password_puk_failed">Ba za a buɗe PUK</string>
+    <string name="lockscreen_carrier_default">Ba sabis</string>
+    <string name="lockscreen_transport_prev_description">Maɓallin waƙar baya</string>
+    <string name="lockscreen_transport_next_description">Maɓallin waƙa ta gaba</string>
+    <string name="lockscreen_transport_pause_description">Maɓallin tsayarwa</string>
+    <string name="lockscreen_transport_play_description">Maɓallin kunna</string>
+    <string name="lockscreen_transport_stop_description">Maɓallin tsayawa</string>
+    <string name="emergency_calls_only">Kiran gaggawa kawai</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Ana buɗe SIM</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Ka zana samfurin buɗewarka ba daidai ba sau %d. Bayan ƙarin gwaji %d na rashin sa´a, za a tambayeka ka buɗe wayarka ta amfani da asusunka.
+
+Sake gwadawa cikin daƙiƙoƙi %d."</string>
+    <string name="lockscreen_glogin_instructions">Don buɗewa, shiga tare da asusunka.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Ka manta da sunan mai amfani naka ko kalmar sirri?</string>
+    <string name="keyguard_accessibility_add_widget">Ƙara widget.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Fanko</string>
+    <string name="keyguard_accessibility_widget">Widget na %1$s</string>
+    <string name="keyguard_accessibility_user_selector">Widget mai zaɓi na mai-aiki</string>
+    <string name="keyguard_accessibility_status">Matsayi</string>
+    <string name="keyguard_accessibility_camera">Kyamara</string>
+    <string name="keyguard_accessibility_widget_reorder_start">An fara sake jera widget.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">An sake jera windgets</string>
+    <string name="keyguard_accessibility_widget_deleted">An share widget ɗin %1$s</string>
+    <string name="keyguard_accessibility_slide_unlock">Ja don buɗewa</string>
+    <string name="keyguard_accessibility_pin_unlock">Buɗewar PIN</string>
+    <string name="keyguard_accessibility_password_unlock">Buɗewar kalmar sirri</string>
+    <string name="keyguard_accessibility_show_bouncer">Buɗe don ci gaba</string>
+    <string name="keyguard_accessibility_hide_bouncer">An soke ƙaddamarwa</string>
+    <string name="kg_wrong_password">Lambar tsaro ba daidai ba</string>
+    <string name="kg_too_many_failed_attempts_countdown">Sake gwadawa cikin daƙiƙoƙi %d</string>
+    <string name="kg_pin_instructions">Shigar da lambar tsaro</string>
+    <string name="kg_password_instructions">Shigar da lambar tsaro</string>
+    <string name="kg_puk_enter_pin_hint">Sabon SIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">Tabbatar da sabon PIN</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Ana buɗe SIM</string>
+    <string name="kg_password_wrong_pin_code">PIN b d b</string>
+    <string name="kg_invalid_sim_pin_hint">Shigar da PIN mai lambobi 4 zuwa 8</string>
+    <string name="kg_invalid_sim_puk_hint">Lambar PUK za ta zama lambobi 8 ko fiye</string>
+    <string name="kg_invalid_puk">PUK b d b</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN ba su zo ɗaya ba</string>
+    <string name="kg_login_instructions">Don buɗewa, shiga tare da asusunka.</string>
+    <string name="kg_login_username_hint">Sunan mai-aiki (imel)</string>
+    <string name="kg_login_password_hint">Lambar tsaro</string>
+    <string name="kg_login_submit_button">Shiga</string>
+    <string name="kg_login_invalid_input">Sunan mai-aiki ko kalmar sirri ba daidai ba</string>
+    <string name="kg_login_account_recovery_hint">Ka manta da sunan mai amfani naka ko kalmar sirri?</string>
+    <string name="kg_login_checking_password">Ana bincika asusu</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Ka shigar da PIN ba daidai ba sau %d.
+
+Sake gwadawa cikin daƙiƙoƙi %d.
+"</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Ka shigar da PIN ba daidai ba sau %d.
+
+Sake gwadawa cikin daƙiƙoƙi %d.
+"</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Ka yi ƙoƙarin buɗe wayarka sau %d. Bayan ƙarin gwaji %d, za a dawo da saitunan masana´anta kuma za a rasa bayanan mai-aiki.</string>
+    <string name="kg_failed_attempts_now_wiping">Ka shigar da lambar tsaro ba daidai ba sau %d. Za a dawo da saitunan wayar na masana´anta.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Ka zana samfurin buɗewarka ba daidai ba sau %d. Bayan ƙarin gwaji %d na rashin sa´a, za a tambayeka ka buɗe wayarka ta amfani da asusunka.
+
+Sake gwadawa cikin daƙiƙoƙi %d."</string>
+    <string name="keyboardview_keycode_delete">Share</string>
+    <string name="pinpuk_attempts">sauran gwaje-gwaje</string>
+    <string name="keyboard_headset_required_to_hear_password">Sanya wani belun kunne don sauraren maɓallan da ƙarfi a yayin da ka danna su</string>
+    <string name="keyboard_password_character_no_headset">Aya</string>
+    <string name="user_switched">Mai amfani na yanzu shi ne %1$s</string>
+    <string name="accessibility_battery_level">Baturi yana kaso %d.</string>
+    <string name="cancel_msg">Soke</string>
+    <string name="keyguard_password_enter_default">Shigar da lambar tsaro</string>
+    <string name="keyguard_password_upuk_failed">Ba za a iya buɗe UPUK ba</string>
+    <string name="keyguard_perso_lock_enter_default">Shigar da lambar buɗewa</string>
+    <string name="keyguard_perso_lock_message">Don amfani da wayarka, bincika cewa kana amfani da SImda ya dace a zaman SIM1, ko ka buɗe shi tare da lambar buɗe SIM. Za ka iya samun wannan daga mai sarrafawa. Wayarka za ta sake kunnuwa.</string>
+    <string name="keyguard_perso_lock_wrong_code">Lamba ba daidai ba</string>
+    <string name="keyguard_pin_enter_default">Shigar da SIM PIN</string>
+    <string name="keyguard_puk_enter_default">Shigar da lambar PUK</string>
+    <string name="keyguard_sim_locked">An kulle SIM</string>
+    <string name="keyguard_upin_enter_default">Shigar da SIM UPIN</string>
+    <string name="keyguard_upuk_enter_default">Shigar da lambar UPUK</string>
+    <string name="keyguard_wrong_pin_code">PIN b d b</string>
+    <string name="keyguard_wrong_security_code">Lambar tsaro ba daidai ba</string>
+    <string name="keyguard_wrong_upin_code">UPUK ba daidai</string>
+    <string name="kg_enter_confirm_upin_hint">Tabbatar da sabon UPIN</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN ba su zo ɗaya ba</string>
+    <string name="kg_invalid_sim_upin_hint">Shigar da wani UPIN da yake da lambobi 4 zuwa 8</string>
+    <string name="kg_invalid_sim_upuk_hint">Lambar UPUK za ta kasance lambobi takwas ko fiye</string>
+    <string name="kg_invalid_upuk">UPUK ba daidai ba</string>
+    <string name="kg_puk_enter_upin_hint">Sabon SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">Idan ka shigar da lambar tsaro ba daidai ba a wannan lokaci, za a share duk keɓaɓɓen abun ciki a kan wayarka.</string>
+    <string name="lockscreen_general_warning_title">Ba a buɗe ba</string>
+    <string name="lockscreen_wipe_warning_text">Ka shigar da lambar tsaro ba daidai ba sau da dama. Idan kana son ƙara gwadawa, shigar da wannan rubutu: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Kalmar sirri ba daidai ba</string>
+    <string name="no_network_access">Ba damar cibiyar sadarwa</string>
+    <string name="ok_msg">To</string>
+</resources>

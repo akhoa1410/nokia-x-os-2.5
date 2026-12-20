@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -e
 BASE=~/nokia-x-os-2.5
-VER="${1:-v2.5-update1}"
+VER="${1:-v2.5-update2}"
 TMP="$BASE/patch_out/tmp_zip"
 rm -rf "$TMP" && mkdir -p "$TMP/META-INF/com/google/android" "$TMP/system/app" "$TMP/system/framework" "$TMP/system/fonts" "$TMP/system/etc"
 
@@ -20,7 +20,7 @@ ZIPFILE=$3
 ui_print() { echo -e "ui_print $1\nui_print" > /proc/self/fd/$OUTFD; }
 
 ui_print "============================================="
-ui_print "  Nokia X2 OS 2.5 Update 1 - Patch Update    "
+ui_print "  Nokia X2 OS 2.5 Update 2 - Patch Update    "
 ui_print "  Device: Nokia X2 (RM-1013)                 "
 ui_print "  Maintainer: akhoa1410                      "
 ui_print "============================================="
@@ -54,7 +54,7 @@ chmod 0644 /system/build.prop 2>/dev/null || true
 
 sync
 umount /system 2>/dev/null || /sbin/busybox umount /system 2>/dev/null || true
-ui_print "Cai dat Patch Update 1 thanh cong!"
+ui_print "Cai dat Patch Update 2 thanh cong!"
 ui_print "Hay Wipe Cache/Dalvik truoc khi Reboot."
 exit 0
 SCRIPT_END
@@ -62,7 +62,7 @@ SCRIPT_END
 chmod +x "$UB"
 touch "$TMP/META-INF/com/google/android/updater-script"
 
-OUT="$BASE/patch_out/NokiaX2_OS_2.5_Update1_Patch_${VER}.zip"
+OUT="$BASE/patch_out/NokiaX2_OS_2.5_Update2_Patch_${VER}.zip"
 rm -f "$OUT"
 cd "$TMP" && zip -r9 "$OUT" META-INF system
 sha256sum "$OUT" > "${OUT}.sha256"

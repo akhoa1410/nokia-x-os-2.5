@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">I-type ang PIN code</string>
+    <string name="keyguard_password_enter_puk_code">I-type ang PUK at bagong PIN code</string>
+    <string name="keyguard_password_enter_puk_prompt">PUK code</string>
+    <string name="keyguard_password_enter_pin_prompt">Bagong PIN code</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">Pindutin upang i-type password</font></string>
+    <string name="keyguard_password_enter_password_code">I-type ang password upang i-unlock</string>
+    <string name="keyguard_password_enter_pin_password_code">I-type ang PIN upang i-unlock</string>
+    <string name="keyguard_password_wrong_pin_code">Maling PIN code.</string>
+    <string name="keyguard_password_pin_failed">Problema sa SIM</string>
+    <string name="keyguard_password_puk_failed">Di ma-unlock PUK</string>
+    <string name="keyguard_label_text">Upang i-unlock, pindutin ang Menu pagkatapos ay 0.</string>
+    <string name="lockscreen_carrier_default">Walang serbisyo</string>
+    <string name="lockscreen_screen_locked">Naka-lock ang screen.</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">Pindutin ang Menu upang i-unlock o magsagawa ng pang-emergency na tawag.</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">Pindutin ang Menu upang i-unlock.</string>
+    <string name="lockscreen_pattern_instructions">Iguhit ang pattern upang i-unlock</string>
+    <string name="lockscreen_emergency_call">Pang-emergency na tawag</string>
+    <string name="lockscreen_return_to_call">Bumalik sa tawag</string>
+    <string name="lockscreen_pattern_correct">Tama!</string>
+    <string name="lockscreen_pattern_wrong">Subukang muli</string>
+    <string name="lockscreen_password_wrong">Subukang muli</string>
+    <string name="faceunlock_multiple_failures">Nalagpasan na ang maximum na mga pagtatangka sa Face Unlock</string>
+    <string name="lockscreen_plugged_in">Nagcha-charge, %d%%</string>
+    <string name="lockscreen_charged">Siningil</string>
+    <string name="lockscreen_battery_short">%d%%</string>
+    <string name="lockscreen_low_battery">Ikonekta ang iyong charger.</string>
+    <string name="lockscreen_missing_sim_message_short">Walang SIM card</string>
+    <string name="lockscreen_missing_sim_message">Walang SIM card sa telepono.</string>
+    <string name="lockscreen_missing_sim_instructions">Maglagay ng isang SIM card.</string>
+    <string name="lockscreen_missing_sim_instructions_long">Nawawala o hindi nababasa ang SIM card. Maglagay ng isang SIM card.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">Hindi nagagamit na SIM card.</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"Ang iyong SIM card ay permanenteng hindi pinagana.
+ Makipag-ugnay sa iyong wireless service provider para sa isa pang SIM card."</string>
+    <string name="lockscreen_transport_prev_description">Buton ng naunang track</string>
+    <string name="lockscreen_transport_next_description">Buton ng susunod na track</string>
+    <string name="lockscreen_transport_pause_description">Buton ng i-pause</string>
+    <string name="lockscreen_transport_play_description">Bton i-play</string>
+    <string name="lockscreen_transport_stop_description">Buton itgil</string>
+    <string name="emergency_calls_only">Mga emergency na tawag lang</string>
+    <string name="lockscreen_network_locked_message">Naka-lock ang network</string>
+    <string name="lockscreen_sim_puk_locked_message">Naka-PUK-lock ang SIM card.</string>
+    <string name="lockscreen_sim_puk_locked_instructions">Tingnan ang Gabay ng User o makipag-ugnay sa Pangangalaga sa Customer.</string>
+    <string name="lockscreen_sim_locked_message">Naka-lock ang SIM card.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">In-unlock SIM</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"Mali mong naguhit ang iyong pattern sa pag-unlock nang %d (na) beses. 
+
+Subukang muli sa loob ng %d (na) segundo."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"Na-type mo nang mali ang iyong password nang %d (na) beses. 
+
+Subukang muli sa loob ng %d (na) segundo."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"Na-type mo nang mali ang iyong PIN nang %d (na) beses. 
+
+Subukang muli sa loob ng %d (na) segundo."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Mali mong naiguhit ang pattern ng iyong pag-unlock nang %d beses. Pagkatapos ng %d pang hindi matagumpay na pagsubok, hihilingan ka na i-unlock ang iyong telepono gamit ang iyong account.
+
+Subukan muli sa %d (na) segundo."</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">Mali mong tinangkang ma-unlock ang telepono nang %d (na) beses. Pagkatapos ng %d pang mga hindi matagumpay na pagtatangka, mare-reset ang telepono sa factory default at mawawala ang lahat ng data ng user.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">Mali mong tinangkang ma-unlock ang telepono nang %d (na) beses. Mare-reset na ang telepono sa factory default.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">Subukang muli sa loob ng %d (na) segundo.</string>
+    <string name="lockscreen_forgot_pattern_button_text">Nakalimutan ang pattern?</string>
+    <string name="lockscreen_glogin_forgot_pattern">Pag-unlock sa account</string>
+    <string name="lockscreen_glogin_too_many_attempts">Masyadong maraming pagtatangka sa pattern</string>
+    <string name="lockscreen_glogin_instructions">Para i-unlock, mag-sign in gamit ang iyong account.</string>
+    <string name="lockscreen_glogin_username_hint">Username (email)</string>
+    <string name="lockscreen_glogin_password_hint">Password</string>
+    <string name="lockscreen_glogin_submit_button">Mag-sign in</string>
+    <string name="lockscreen_glogin_invalid_input">Di-wastong username o password.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Nakalimutan ang iyong username o password?</string>
+    <string name="lockscreen_glogin_checking_password">Tinitingnan...</string>
+    <string name="lockscreen_unlock_label">I-unlock</string>
+    <string name="lockscreen_sound_on_label">I-on ang tunog</string>
+    <string name="lockscreen_sound_off_label">I-off ang tunog</string>
+    <string name="lockscreen_access_pattern_start">Sinimulan ang pattern</string>
+    <string name="lockscreen_access_pattern_cleared">Na-clear ang pattern</string>
+    <string name="lockscreen_access_pattern_cell_added">Idinagdag ang cell</string>
+    <string name="lockscreen_access_pattern_detected">Nakumpleto ang pattern</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. Widget %2$d ng %3$d.</string>
+    <string name="keyguard_accessibility_add_widget">Magdagdag ng widget.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Alisan ng laman</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">Pinalaki ang bahagi ng pag-unlock.</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">Pinaliit ang bahagi ng pag-unlock.</string>
+    <string name="keyguard_accessibility_widget">%1$s widget</string>
+    <string name="keyguard_accessibility_user_selector">Widget ng pampili ng user</string>
+    <string name="keyguard_accessibility_status">Status</string>
+    <string name="keyguard_accessibility_camera">Kamera</string>
+    <string name="keygaurd_accessibility_media_controls">Mga kontrol ng media</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Sinimulan ang pag-reorder ng widget</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Mga widget na muling in-order</string>
+    <string name="keyguard_accessibility_widget_deleted">Tinanggal ang widget na %1$s</string>
+    <string name="keyguard_accessibility_expand_lock_area">Palakihin ang bahagi ng pag-unlock.</string>
+    <string name="keyguard_accessibility_slide_unlock">Mag-swipe para i-unlock</string>
+    <string name="keyguard_accessibility_pattern_unlock">Pag-unlock ng pattern.</string>
+    <string name="keyguard_accessibility_face_unlock">Face unlock.</string>
+    <string name="keyguard_accessibility_pin_unlock">Unlock ng PIN</string>
+    <string name="keyguard_accessibility_password_unlock">Unlock ng password</string>
+    <string name="keyguard_accessibility_pattern_area">Bahagi ng pattern.</string>
+    <string name="keyguard_accessibility_slide_area">Bahagi ng slide.</string>
+    <string name="keyguard_accessibility_show_bouncer">I-unlock para magpatuloy</string>
+    <string name="keyguard_accessibility_hide_bouncer">Kinansela ang pagsisimula</string>
+    <string name="description_direction_down">Mag-slide pababa para sa %s.</string>
+    <string name="kg_emergency_call_label">Emergency na tawag</string>
+    <string name="kg_forgot_pattern_button_text">Nakalimutan ang Pattern</string>
+    <string name="kg_wrong_pattern">Maling Pattern</string>
+    <string name="kg_wrong_password">Mling security code</string>
+    <string name="kg_wrong_pin">Maling PIN</string>
+    <string name="kg_too_many_failed_attempts_countdown">Ulitin ulit sa %d segundo</string>
+    <string name="kg_pattern_instructions">Iguhit ang iyong pattern</string>
+    <string name="kg_sim_pin_instructions">Ilagay ang SIM PIN</string>
+    <string name="kg_pin_instructions">Ipsok security code</string>
+    <string name="kg_password_instructions">Ipsok security code</string>
+    <string name="kg_puk_enter_puk_hint">Hindi na pinagana ang SIM ngayon. Maglagay ng PUK code upang magpatuloy. Makipag-ugnay sa carrier para sa mga detalye.</string>
+    <string name="kg_puk_enter_pin_hint">Bgo SIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">Kmprma bago PIN</string>
+    <string name="kg_sim_unlock_progress_dialog_message">In-unlock SIM</string>
+    <string name="kg_password_wrong_pin_code">Maling PIN</string>
+    <string name="kg_invalid_sim_pin_hint">Mgpsok PIN na 4 hanggang 8 num</string>
+    <string name="kg_invalid_sim_puk_hint">Dapat 8 numero o marami pa PUK code</string>
+    <string name="kg_invalid_puk">Maling PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">Hindi tumutugma ang mga PIN</string>
+    <string name="kg_login_too_many_attempts">Masyadong maraming pagtatangka sa pattern</string>
+    <string name="kg_login_instructions">Para i-unlock, mag-sign in gamit ang iyong account.</string>
+    <string name="kg_login_username_hint">Username (email)</string>
+    <string name="kg_login_password_hint">Security code</string>
+    <string name="kg_login_submit_button">Mag-sign in</string>
+    <string name="kg_login_invalid_input">Maling username o password</string>
+    <string name="kg_login_account_recovery_hint">Nakalimutan ang iyong username o password?</string>
+    <string name="kg_login_checking_password">Snusuri ang acct</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Naipasok mo ang maling security code nang %d (na) beses.
+
+Subukan muli sa %d (na) segundo."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Naipasok mo ang maling security code nang %d (na) beses.
+
+Subukan muli sa %d (na) segundo."</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"Naguhit mo nang hindi tama ang iyong pattern sa pag-unlock nang %d (na) beses. 
+
+Subukang muli sa loob ng %d (na) segundo."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Tinangka mong i-unlock ang iyong telepono nang %d beses. Pagkatapos ng %d pang pagsubok, ibabalik ang mga setting ng factory at ang lahat ng data ng user ay mawawala.</string>
+    <string name="kg_failed_attempts_now_wiping">Mali ang ipinasok mong security code %d beses. Ibabalik na ngayon ang mga setting ng factory.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Mali mong naiguhit ang pattern ng iyong pag-unlock nang %d beses. Pagkatapos ng %d pang hindi matagumpay na pagsubok, hihilingan ka na i-unlock ang iyong telepono gamit ang iyong account.
+
+Subukan muli sa %d (na) segundo."</string>
+    <string name="kg_text_message_separator">" — "</string>
+    <string name="kg_reordering_delete_drop_target_text">Alisin</string>
+    <string name="keyboardview_keycode_delete">Tanggalin</string>
+    <string name="keyboardview_keycode_enter">Enter</string>
+    <string name="keyboardview_keycode_cancel">Kanselahin</string>
+    <string name="pinpuk_attempts">tirang pagsubok</string>
+    <string name="description_direction_up">Mag-slide pataas para sa %s.</string>
+    <string name="description_direction_left">Mag-slide pakaliwa para sa %s.</string>
+    <string name="description_direction_right">Mag-slide pakanan para sa %s.</string>
+    <string name="description_target_unlock">I-unlock</string>
+    <string name="description_target_camera">Camera</string>
+    <string name="description_target_silent">Tahimik</string>
+    <string name="description_target_soundon">I-on ang tunog</string>
+    <string name="description_target_search">Maghanap</string>
+    <string name="keyboard_headset_required_to_hear_password">Maglagay ng ilang headphone para marinig nang malakas ang mga key habang pinipindot mo ang mga ito</string>
+    <string name="keyboard_password_character_no_headset">Dot</string>
+    <string name="user_switched">Ang kasalukuyang user ay si %1$s</string>
+    <string name="accessibility_battery_level">Ang baterya ay nasa %d porsiyento.</string>
+    <string name="cancel_msg">Ikansela</string>
+    <string name="keyguard_password_enter_default">Ipsok security code</string>
+    <string name="keyguard_password_upuk_failed">Di ma-unlock UPUK</string>
+    <string name="keyguard_perso_lock_enter_default">Ipasok ang unlock code</string>
+    <string name="keyguard_perso_lock_message">Para gamitin ang iyong telepono, suriin na ginagamit mo ang tamang SIM bilang SIM1, o i-unlock ito gamit ang unlock code ng SIM. Makukuha mo ito mula sa iyong operator. Magre-restart ang iyong telepono.</string>
+    <string name="keyguard_perso_lock_wrong_code">Maling code</string>
+    <string name="keyguard_pin_enter_default">Ipsok SIM PIN</string>
+    <string name="keyguard_puk_enter_default">Ipsok PUK code</string>
+    <string name="keyguard_sim_locked">Naka-lock ang SIM</string>
+    <string name="keyguard_upin_enter_default">Ipsok SIM UPIN</string>
+    <string name="keyguard_upuk_enter_default">Ipsok UPUK code</string>
+    <string name="keyguard_wrong_pin_code">Maling PIN</string>
+    <string name="keyguard_wrong_security_code">Mling security code</string>
+    <string name="keyguard_wrong_upin_code">Maling UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">Kumpirmahin ang bagong UPIN</string>
+    <string name="kg_invalid_confirm_upin_hint">Di tugma ang UPIN</string>
+    <string name="kg_invalid_sim_upin_hint">Mgpsok UPIN na 4 hanggang 8 num</string>
+    <string name="kg_invalid_sim_upuk_hint">Dapat 8 numero o marami pa UPUK code</string>
+    <string name="kg_invalid_upuk">Maling UPUK</string>
+    <string name="kg_puk_enter_upin_hint">Bgo SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">Kung ipapasok mo ang maling security code sa oras na ito, lahat ng personal na nilalaman sa iyong telepono ay matatanggal.</string>
+    <string name="lockscreen_general_warning_title">Hindi ma-unlock</string>
+    <string name="lockscreen_wipe_warning_text">Maraming beses mong Ipinasok mo nang maling ang code ng security code. Kung gusto mo pa ng isang pagsubok, mangyaring ipasok ang text na ito: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Maling passw.</string>
+    <string name="no_network_access">Wala netw access</string>
+    <string name="ok_msg">OK</string>
+</resources>

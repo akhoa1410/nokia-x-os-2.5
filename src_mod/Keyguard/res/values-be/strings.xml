@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">Увядзіце PIN-код</string>
+    <string name="keyguard_password_enter_puk_code">Увядзіце PUK-код і новы PIN-код</string>
+    <string name="keyguard_password_enter_puk_prompt">PUK</string>
+    <string name="keyguard_password_enter_pin_prompt">Новы PIN-код</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">Дакраніцеся, каб увесці пароль</font></string>
+    <string name="keyguard_password_enter_password_code">Увядзіце пароль для разблакавання</string>
+    <string name="keyguard_password_enter_pin_password_code">Каб разблакаваць, увядзіце PIN-код</string>
+    <string name="keyguard_password_wrong_pin_code">Няправільны PIN-код.</string>
+    <string name="keyguard_label_text">Каб разблакаваць, націсніце \"Меню\", затым 0.</string>
+    <string name="lockscreen_carrier_default">Не абслугоўваецца</string>
+    <string name="lockscreen_screen_locked">Экран заблакаваны.</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">Націсніце \"Меню\", каб разблакаваць, або зрабіце экстраны выклік.</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">Націсніце \"Меню\", каб разблакаваць.</string>
+    <string name="lockscreen_pattern_instructions">Намалюйце камбінацыю разблакоўкі, каб разблакаваць</string>
+    <string name="lockscreen_emergency_call">Экстраны выклік</string>
+    <string name="lockscreen_return_to_call">Вярнуцца да выкліку</string>
+    <string name="lockscreen_pattern_correct">Правільна!</string>
+    <string name="lockscreen_pattern_wrong">Паспрабуйце яшчэ раз</string>
+    <string name="lockscreen_password_wrong">Паўтарыце спробу</string>
+    <string name="faceunlock_multiple_failures">Перавышана максімальная колькасць спроб разблакоўкі праз Фэйскантроль</string>
+    <string name="lockscreen_plugged_in">Зарадка, %d%%</string>
+    <string name="lockscreen_charged">Зараджаны</string>
+    <string name="lockscreen_battery_short">%d%%</string>
+    <string name="lockscreen_low_battery">Падлучыце зарадную прыладу.</string>
+    <string name="lockscreen_missing_sim_message_short">Няма SIM-карты</string>
+    <string name="lockscreen_missing_sim_message">У тэлефоне няма SIM-карты.</string>
+    <string name="lockscreen_missing_sim_instructions">Усталюйце SIM-карту.</string>
+    <string name="lockscreen_missing_sim_instructions_long">SIM-карта адсутнічае ці не чытаецца. Устаўце SIM-карту.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">SIM-карту немагчыма выкарыстоўваць</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"Ваша SIM-карта была адключана назаўсёды.
+ Звяжыцеся з аператарам бесправадной сувязі, каб атрымаць іншую SIM-карту."</string>
+    <string name="lockscreen_transport_prev_description">Кнопка папярэдняй кампазiцыi</string>
+    <string name="lockscreen_transport_next_description">Кнопка наступнай кампазiцыi</string>
+    <string name="lockscreen_transport_pause_description">Кнопка паўзы</string>
+    <string name="lockscreen_transport_play_description">Кнопка прайгравання</string>
+    <string name="lockscreen_transport_stop_description">Кнопка прыпынку</string>
+    <string name="emergency_calls_only">Толькі экстраныя выклікі</string>
+    <string name="lockscreen_network_locked_message">Сетка заблакаваная</string>
+    <string name="lockscreen_sim_puk_locked_message">SIM-карта заблакавана PUK-кодам.</string>
+    <string name="lockscreen_sim_puk_locked_instructions">Глядзіце \"Інструкцыю для карыстальніка\" або звяжыцеся са службай тэхнiчнай падтрымкі.</string>
+    <string name="lockscreen_sim_locked_message">SIM-карта заблакаваная.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Разблакаванне SIM-карты...</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"Вы няправільна ўвялі графічны ключ разблакавання пэўную колькасць разоў: %d. 
+
+Паўтарыце спробу праз наступную колькасць секунд: %d."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"Вы няправільна ўвялі пароль пэўную колькасць разоў: %d. 
+
+Паўтарыце спробу праз наступную колькасць секунд: %d."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"Вы няправільна ўвялі PIN-код пэўную колькасць разоў: %d. 
+
+Паўтарыце спробу праз наступную колькасць секунд: %d."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Вы няправільна ўвялі графічны ключ разблакавання пэўную колькасць разоў: %d. Пасля яшчэ некалькiх няўдалых спроб (%d) вам будзе прапанавана разблакаваць тэлефон з дапамогай уваходу ў Google.
+
+ Паўтарыце спробу праз наступную колькасць секунд: %d."</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">Вы няправільна спрабавалі разблакаваць планшэт некалькi разоў (%d). Пасля яшчэ некалькiх спробаў (%d) ён будзе скінуты да заводскіх налад i карыстальнiцкiя дадзеныя будуць згубленыя.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">Вы няправільна спрабавалі разблакаваць тэлефон некалькi разоў (%d). Цяпер ён будзе скінуты да заводскіх налад.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">Паўтарыце спробу праз %d с.</string>
+    <string name="lockscreen_forgot_pattern_button_text">Забылі ўзор?</string>
+    <string name="lockscreen_glogin_forgot_pattern">Разблакаванне ўліковага запісу</string>
+    <string name="lockscreen_glogin_too_many_attempts">Занадта шмат спроб паўтарыць шаблон!</string>
+    <string name="lockscreen_glogin_instructions">Каб разблакаваць, увайдзіце ў свой уліковы запіс Google.</string>
+    <string name="lockscreen_glogin_username_hint">Імя карыстальніка (электронная пошта)</string>
+    <string name="lockscreen_glogin_password_hint">Пароль</string>
+    <string name="lockscreen_glogin_submit_button">Увайсці</string>
+    <string name="lockscreen_glogin_invalid_input">Няправільнае імя карыстальніка ці пароль.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">"Забыліся на імя карыстальніка або пароль?
+Наведайце "<b>google.com/accounts/recovery</b></string>
+    <string name="lockscreen_glogin_checking_password">Праверка...</string>
+    <string name="lockscreen_unlock_label">Разблакаваць</string>
+    <string name="lockscreen_sound_on_label">Гук уключаны</string>
+    <string name="lockscreen_sound_off_label">Гук выключаны</string>
+    <string name="lockscreen_access_pattern_start">Ключ пачаты</string>
+    <string name="lockscreen_access_pattern_cleared">Ключ выдалены</string>
+    <string name="lockscreen_access_pattern_cell_added">Сотавы дададзены</string>
+    <string name="lockscreen_access_pattern_detected">Ключ завершаны</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. ВIджэт %2$d з %3$d.</string>
+    <string name="keyguard_accessibility_add_widget">Дадаць віджэт</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Пусты</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">Вобласць разблакіроўкі разгарнута.</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">Вобласць разблакіроўкі згарнута.</string>
+    <string name="keyguard_accessibility_widget">Віджэт %1$s.</string>
+    <string name="keyguard_accessibility_user_selector">Селектар карыстальнiка</string>
+    <string name="keyguard_accessibility_status">Стан</string>
+    <string name="keyguard_accessibility_camera">Камера</string>
+    <string name="keygaurd_accessibility_media_controls">Налады мультымедыя</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Змяненне парадку віджэтаў пачалося.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Змяненне парадку віджэтаў скончылася.</string>
+    <string name="keyguard_accessibility_widget_deleted">Віджэт %1$s выдалены.</string>
+    <string name="keyguard_accessibility_expand_lock_area">Разгарнуць вобласць разблакіроўкі.</string>
+    <string name="keyguard_accessibility_slide_unlock">Разблакiроўка слайда.</string>
+    <string name="keyguard_accessibility_pattern_unlock">Узор разблакiроўкі.</string>
+    <string name="keyguard_accessibility_face_unlock">Фэйскантроль</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN-код разблакiроўкі.</string>
+    <string name="keyguard_accessibility_password_unlock">Пароль разблакiроўкі.</string>
+    <string name="keyguard_accessibility_pattern_area">Вобласць узора.</string>
+    <string name="keyguard_accessibility_slide_area">Вобласць слайда.</string>
+    <string name="description_direction_down">Правядзіце пальцам уніз, каб атрымаць %s.</string>
+    <string name="kg_emergency_call_label">Экстранны выклік</string>
+    <string name="kg_forgot_pattern_button_text">Забылі ключ</string>
+    <string name="kg_wrong_pattern">Няправільна ключ</string>
+    <string name="kg_wrong_password">Няправiльны пароль</string>
+    <string name="kg_wrong_pin">Няправільны PIN-код</string>
+    <string name="kg_too_many_failed_attempts_countdown">Паўтарыце спробу праз %d с.</string>
+    <string name="kg_pattern_instructions">Намалюйце ключ</string>
+    <string name="kg_sim_pin_instructions">Увядзіце PIN-код SIM-карты</string>
+    <string name="kg_pin_instructions">Увядзіце PIN-код</string>
+    <string name="kg_password_instructions">Увядзіце пароль</string>
+    <string name="kg_puk_enter_puk_hint">SIM-карта зараз адключана. Увядзіце PUK-код, каб працягнуць. Звяжыцеся са сваiм аператарам, каб атрымаць дадатковую iнфармацыю.</string>
+    <string name="kg_puk_enter_pin_hint">Увядзіце жаданы PIN-код</string>
+    <string name="kg_enter_confirm_pin_hint">Пацвердзіце жадан PIN-код</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Разблакiроўка SIM-карты...</string>
+    <string name="kg_password_wrong_pin_code">Няправільны PIN-код.</string>
+    <string name="kg_invalid_sim_pin_hint">Увядзіце PIN-код, які змяшчае ад 4 да 8 лічбаў.</string>
+    <string name="kg_invalid_sim_puk_hint">PUK-код павінен утрымлiваць 8 лiчбаў і больш.</string>
+    <string name="kg_invalid_puk">Паўторна увядзіце правільны PUK-код. Неаднаразовыя спробы назаўжды адключаць SIM-карту.</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN-коды не супадаюць</string>
+    <string name="kg_login_too_many_attempts">Занадта шмат спроб паўтарыць шаблон!</string>
+    <string name="kg_login_instructions">Каб разблакiраваць, увайдзіце ў свой уліковы запіс Google.</string>
+    <string name="kg_login_username_hint">Імя карыстальніка (электронная пошта)</string>
+    <string name="kg_login_password_hint">Пароль</string>
+    <string name="kg_login_submit_button">Увайсцi</string>
+    <string name="kg_login_invalid_input">Няправільнае імя карыстальніка ці пароль.</string>
+    <string name="kg_login_account_recovery_hint">"Забыліся на імя карыстальніка або пароль?
+Наведайце "<b>google.com/accounts/recovery</b></string>
+    <string name="kg_login_checking_password">Праверка ўлiковага запiсу...</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Вы няправільна ўвялі PIN-код пэўную колькасць разоў: %d. 
+
+Паўтарыце спробу праз %d с."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Вы няправільна ўвялі пароль пэўную колькасць разоў: %d. 
+
+Паўтарыце спробу праз %d с."</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"Вы няправільна ўвялі графічны ключ разблакiроўкi пэўную колькасць разоў: %d. 
+
+Паўтарыце спробу праз %d с."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Вы няправільна спрабавалі разблакiраваць планшэт некалькi разоў (%d). Пасля яшчэ некалькiх спроб (%d) ён будзе скінуты да завадскіх налад i карыстальнiцкiя дадзеныя будуць згубленыя.</string>
+    <string name="kg_failed_attempts_now_wiping">Вы няправільна спрабавалі разблакiраваць тэлефон некалькi разоў (%d). Цяпер ён будзе скінуты да завадскіх налад.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Вы няправільна ўвялі графічны ключ разблакiроўкi пэўную колькасць разоў: %d. Пасля яшчэ некалькiх няўдалых спроб (%d) вам будзе прапанавана разблакiраваць тэлефон, увайшоўшы ў Google.
+
+ Паўтарыце спробу праз %d с."</string>
+    <string name="kg_text_message_separator">" — "</string>
+    <string name="kg_reordering_delete_drop_target_text">Выдалiць</string>
+    <string name="keyboardview_keycode_delete">Выдаліць</string>
+    <string name="keyboardview_keycode_enter">Enter</string>
+    <string name="keyboardview_keycode_cancel">Адмена</string>
+    <string name="description_direction_up">Правядзіце пальцам уверх, каб атрымаць %s.</string>
+    <string name="description_direction_left">Правядзіце пальцам улева, каб атрымаць %s.</string>
+    <string name="description_direction_right">Правядзіце пальцам управа, каб атрымаць %s.</string>
+    <string name="description_target_unlock">Разблакаваць</string>
+    <string name="description_target_camera">Камера</string>
+    <string name="description_target_silent">Ціхі рэжым</string>
+    <string name="description_target_soundon">Гук уключаны</string>
+    <string name="description_target_search">Пошук</string>
+    <string name="keyboard_headset_required_to_hear_password">Каб праслухаць паролi, падключыце гарнiтуру.</string>
+    <string name="keyboard_password_character_no_headset">Кропка.</string>
+    <string name="user_switched">Бягучы карыстальнік %1$s.</string>
+</resources>

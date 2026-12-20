@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">ፒን ኮድ ተይብ</string>
+    <string name="keyguard_password_enter_puk_code">PUK እና አዲስ ፒን ተይብ</string>
+    <string name="keyguard_password_enter_puk_prompt">የPUK ኮድ</string>
+    <string name="keyguard_password_enter_pin_prompt">አዲስ Pin ኮድ</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">የይለፍ ቃል ለመተየብ ንካ</font></string>
+    <string name="keyguard_password_enter_password_code">ለመክፈት የይለፍ ቃል ተይብ</string>
+    <string name="keyguard_password_enter_pin_password_code">ለመክፈት ፒን ተይብ</string>
+    <string name="keyguard_password_wrong_pin_code">ትክክል ያልሆነ PIN ኮድ።</string>
+    <string name="keyguard_password_pin_failed">ሲም ላይ ችግር አለ</string>
+    <string name="keyguard_password_puk_failed">PUKን መክፈት አልተቻለም</string>
+    <string name="keyguard_label_text">ለመክፈት፣ምናሌ ተጫን ከዛ 0</string>
+    <string name="lockscreen_carrier_default">አገልግሎት የለም</string>
+    <string name="lockscreen_screen_locked">ማሳያ ተቆልፏል።</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">ለመክፈት ምናሌ ተጫንወይም የአደጋ ጊዜ ጥሪ አድርግ።</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">ለመክፈት ምናሌ ተጫን</string>
+    <string name="lockscreen_pattern_instructions">ለመክፈት ስርዓተ ጥለት ሳል</string>
+    <string name="lockscreen_emergency_call">የአደጋ ጊዜ ጥሪ</string>
+    <string name="lockscreen_return_to_call">ወደ ጥሪ ተመለስ</string>
+    <string name="lockscreen_pattern_correct">ትክክል!</string>
+    <string name="lockscreen_pattern_wrong">እንደገና ሞክር</string>
+    <string name="lockscreen_password_wrong">እንደገና ሞክር</string>
+    <string name="faceunlock_multiple_failures">"የመጨረሻውን  የገጽ ክፈት ሙከራዎችን አልፏል"</string>
+    <string name="lockscreen_plugged_in">ኃይል በመሙላት ላይ፣ %d%%</string>
+    <string name="lockscreen_charged">ባትሪ ሞልቷል።</string>
+    <string name="lockscreen_battery_short">%d%%</string>
+    <string name="lockscreen_low_battery">ኃይል መሙያዎን ያያይዙ</string>
+    <string name="lockscreen_missing_sim_message_short">ምንም ሲም ካርድ የለም</string>
+    <string name="lockscreen_missing_sim_message">በስልክ ውስጥ ምንም SIM ካርድ የለም።</string>
+    <string name="lockscreen_missing_sim_instructions">ሲም ካርድ አስገባ፡፡</string>
+    <string name="lockscreen_missing_sim_instructions_long">SIM ካርዱ ጠፍቷል ወይም መነበብ አይችልም።እባክህ SIM ካርድ አስገባ።</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">የማይሰራ ሲም ካርድ።</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"SIM ካርድህ በቋሚነት ቦዝኗል።
+  ለሌላ SIM ካርድ  የገመድ አልባ አገልግሎት አቅራቢህ ጋር ተገናኝ።"</string>
+    <string name="lockscreen_transport_prev_description">የፊተኛው ትራክ ቁልፍ</string>
+    <string name="lockscreen_transport_next_description">የቀጣዩ ትራክ ቁልፍ</string>
+    <string name="lockscreen_transport_pause_description">የማቆሚያ ቁልፍ</string>
+    <string name="lockscreen_transport_play_description">ማጫወቻ ቁልፍ</string>
+    <string name="lockscreen_transport_stop_description">ማስቆሚያ ቁልፍ</string>
+    <string name="emergency_calls_only">የአደጋ ጊዜ ጥሪ ብቻ</string>
+    <string name="lockscreen_network_locked_message">አውታረመረብ ተሸንጉሯል</string>
+    <string name="lockscreen_sim_puk_locked_message">SIM ካርድበPUK ተዘግቷል።</string>
+    <string name="lockscreen_sim_puk_locked_instructions">እባክህ የተጠቃሚ መመሪያን ተመልከት ወይም የደንበኞች አገልግሎትአግኝ።</string>
+    <string name="lockscreen_sim_locked_message">SIM ካርድ ተዘግቷል።</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">ሲሙ እየተከፈተ ነው</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"የመክፈቻ ስርዓተ ጥለቱን %dጊዜ በስህተት ስለውታል።
+
+እባክህ እንደገና ከ%dሰከንዶች በኋላ ሞክር።"</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"%dጊዚያቶች የይለፍ ቃልህን በስህተት ተይበኻል፡፡በ%d ሰኮንዶች ውስጥ 
+
+እንደገና ሞክር፡፡"</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"%dጊዚያቶች ፒንህን በስህተት ተይበኻል፡፡በ
+ሰኮንዶች ውስጥ 
+%dእንደገና ሞክር፡፡"</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"የመክፈቻ እርምጃዎችዎን በተሳሳተ መንገድ ለ %d ጊዜ ሞክረዋል፡፡ ከ %d ተጨማሪ ያልተሳኩ ሙከራዎች በኋላ አካውንትዎን ተጠቅመው ስልክዎን እንዲከፍቱ ይጠየቃሉ፡፡ 
+
+በ %d ሰከንዶች ውስጥ እንደገና ይሞክሩ፡፡"</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">ይህን ስልክ %d ጊዜ ያህል በስህተት ለማስከፈት ሞክረሃል፡፡ ከ %d በላይ ያልተሳኩ ሙከራዎች በኋላ፣ ይህ ስልክ በፋብሪካ ነባሪ ቅንጅት ዳግም ይቀናበርና ሁሉም የተጠቃሚው ውሂብ ይጠፋል፡፡</string>
+    <string name="lockscreen_failed_attempts_now_wiping">ስልኩን %d ጊዜ ያህል በስህተት ለማስከፈት ሞክረሃል፡፡ ስልኩ አሁን በፋብሪካ ነባሪ ቅንጅት ዳግም ይቀናበራል፡፡</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">በ%d ሰከንዶች ውስጥ እንደገና ሞክር።</string>
+    <string name="lockscreen_forgot_pattern_button_text">ስርዓተ ጥለት ረሱ?</string>
+    <string name="lockscreen_glogin_forgot_pattern">መለያ ክፈት</string>
+    <string name="lockscreen_glogin_too_many_attempts">በጣም ብዙ የስርዓተ ጥለት ሙከራዎች</string>
+    <string name="lockscreen_glogin_instructions">ለመክፈት አካውንትዎን ተጠቅመው ይግቡ፡፡</string>
+    <string name="lockscreen_glogin_username_hint">የተጠቃሚ ስም(ኢ-ሜይል)</string>
+    <string name="lockscreen_glogin_password_hint">የይለፍ ቃል</string>
+    <string name="lockscreen_glogin_submit_button">ግባ</string>
+    <string name="lockscreen_glogin_invalid_input">ትክክል ያልሆነየተጠቃሚ ሰም ወይም ይለፍቃል።</string>
+    <string name="lockscreen_glogin_account_recovery_hint">የተጠቃሚ ስምዎን ወይም የይለፍ ቃልዎን ረስተዋል?</string>
+    <string name="lockscreen_glogin_checking_password">በማረጋገጥ ላይ...</string>
+    <string name="lockscreen_unlock_label">ክፈት</string>
+    <string name="lockscreen_sound_on_label">ድምፅ አብራ</string>
+    <string name="lockscreen_sound_off_label">ድምፅ አጥፋ</string>
+    <string name="lockscreen_access_pattern_start">ንድፍ ተጀምሯል</string>
+    <string name="lockscreen_access_pattern_cleared">ንድፍ ጸድቷል</string>
+    <string name="lockscreen_access_pattern_cell_added">ሕዋስ ታክሏል</string>
+    <string name="lockscreen_access_pattern_detected">ንድፍ ተጠናቋል</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s። ምግብር %2$d ከ%3$d።</string>
+    <string name="keyguard_accessibility_add_widget">ዊጀት ይጨመር፡፡</string>
+    <string name="keyguard_accessibility_widget_empty_slot">ባዶ</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">የመክፈቻ አካባቢ ተስፋፍቷል።</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">የመክፈቻ አካባቢ ተሰብስቧል።</string>
+    <string name="keyguard_accessibility_widget">%1$s ዊድጌት</string>
+    <string name="keyguard_accessibility_user_selector">የተጠቃሚ መራጭ ዊድጌት</string>
+    <string name="keyguard_accessibility_status">የሁኔታ መግለጫ</string>
+    <string name="keyguard_accessibility_camera">ካሜራ</string>
+    <string name="keygaurd_accessibility_media_controls">የሚዲያ መቆጣጠሪያዎች</string>
+    <string name="keyguard_accessibility_widget_reorder_start">ትንሽ መሳሪያ መቅዳት ጀምሯል።</string>
+    <string name="keyguard_accessibility_widget_reorder_end">ዊድጌትስ እንደ. ተስተካክ.</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s ዊድጌት ጠፍቷል</string>
+    <string name="keyguard_accessibility_expand_lock_area">የመክፈቻ አካባቢውን አስፋፋ።</string>
+    <string name="keyguard_accessibility_slide_unlock">ለመክፈት ያንሸራትቱ</string>
+    <string name="keyguard_accessibility_pattern_unlock">በስርዓተ-ጥለት መክፈት።</string>
+    <string name="keyguard_accessibility_face_unlock">በፊት መክፈት።</string>
+    <string name="keyguard_accessibility_pin_unlock">ፒን መክፈት</string>
+    <string name="keyguard_accessibility_password_unlock">የይለፍ ቃል መክፈት</string>
+    <string name="keyguard_accessibility_pattern_area">የስርዓተ-ጥለት አካባቢ።</string>
+    <string name="keyguard_accessibility_slide_area">የማንሸራተቻ አካባቢ።</string>
+    <string name="keyguard_accessibility_show_bouncer">ለመቀጠል ይክፈቱ</string>
+    <string name="keyguard_accessibility_hide_bouncer">የማስጀ. ሂደ. ተሰርዝ.</string>
+    <string name="description_direction_down">ለ%s ወደ ታች አንሸራትት።</string>
+    <string name="kg_emergency_call_label">የአደጋ ጊዜ ጥሪ</string>
+    <string name="kg_forgot_pattern_button_text">ስርዓተ ጥለቱን እርሳ</string>
+    <string name="kg_wrong_pattern">የተሳሳተ ስርዓተ ጥለት</string>
+    <string name="kg_wrong_password">የተሳሳተ የሴኪውሪቲ ኮድ</string>
+    <string name="kg_wrong_pin">የተሳሳተ ፒን</string>
+    <string name="kg_too_many_failed_attempts_countdown">ከ%dሰከ. በኋላ እንደገና ይሞክሩ::</string>
+    <string name="kg_pattern_instructions">ስርዓተ ጥለትዎን ይሳሉ</string>
+    <string name="kg_sim_pin_instructions">የሲም ፒን ያስገቡ</string>
+    <string name="kg_pin_instructions">የሴኪውሪቲ ኮድ ያስገቡ</string>
+    <string name="kg_password_instructions">የሴኪውሪቲ ኮድ ያስገቡ</string>
+    <string name="kg_puk_enter_puk_hint">ሲም አሁን ተሰናክሏል። ለመቀጠል የPUK ኮድ ያስገቡ። ለዝርዝር ድምጸ ተያያዥ ሞደምን ያግኙ።</string>
+    <string name="kg_puk_enter_pin_hint">አዲስ የSIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">አዲሱን PIN ያረጋግጡ</string>
+    <string name="kg_sim_unlock_progress_dialog_message">ሲሙ እየተከፈተ ነው</string>
+    <string name="kg_password_wrong_pin_code">የተሳሳተ PIN</string>
+    <string name="kg_invalid_sim_pin_hint">ከ4 እስከ 8 አኃዝ ያለው PIN ያስገቡ</string>
+    <string name="kg_invalid_sim_puk_hint">PUK ኮዱ 8 ቁጥሮችን ወይም ከዚያ በላይ የያዘ መሆን አለበት</string>
+    <string name="kg_invalid_puk">የተሳሳተ PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">PINኖቹ አይመሳሰሉም</string>
+    <string name="kg_login_too_many_attempts">በጣም ብዙ የስርዓተ ጥለት ሙከራዎች</string>
+    <string name="kg_login_instructions">ለመክፈት አካውንትዎን ተጠቅመው ይግቡ፡፡</string>
+    <string name="kg_login_username_hint">የተጠቃሚ ስም (ኢ-ሜል)</string>
+    <string name="kg_login_password_hint">የሴኪውሪቲ ኮድ</string>
+    <string name="kg_login_submit_button">በመለያ ግባ</string>
+    <string name="kg_login_invalid_input">የተሳሳተ የተጠቃሚ ስም ወይም የይለፍ ቃል</string>
+    <string name="kg_login_account_recovery_hint">የተጠቃሚ ስምዎን ወይም የይለፍ ቃልዎን ረስተዋል?</string>
+    <string name="kg_login_checking_password">አካውንት በመፈተሽ ላይ</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"የተሳሳተ የሴኪውሪቲ ኮድ %d ጊዜ አስገብተዋል፡፡
+
+በ %d ደቂቃዎች ውስጥ እንደገና ይሞክሩ፡፡"</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"የተሳሳተ የሴኪውሪቲ ኮድ %d ጊዜ አስገብተዋል፡፡
+
+በ %d ደቂቃዎች ውስጥ እንደገና ይሞክሩ፡፡"</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"የመክፈቻ ስርዓተ ጥለትዎን %d ጊዜ በትክክል አልሳሉትም። 
+
+ ከ%d ሰከንዶች በኋላ እንደገና ይሞክሩ።"</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">ስልክዎን %d ጊዜ ለመክፈት ሞክረዋል፡፡ ከ %d ተጨማሪ ሙከራ በኋላ ወደ ፋብሪካው መቼቶች ይመለሳል እንዲሁም ሁሉም የተጠቃሚ መረጃ ይጠፋል፡፡</string>
+    <string name="kg_failed_attempts_now_wiping">%d ጊዜ ያስገቡት የሴኪውሪቲ ኮድ የተሳሳተ ነው። አሁን የስልኩ የፋብሪካው መቼት እንዲመለስ ይደረጋል።</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"የመክፈቻ እርምጃዎችዎን በተሳሳተ መንገድ ለ %d ጊዜ ሞክረዋል፡፡ ከ %d ተጨማሪ ያልተሳኩ ሙከራዎች በኋላ አካውንትዎን ተጠቅመው ስልክዎን እንዲከፍቱ ይጠየቃሉ፡፡ 
+
+በ %d ሰከንዶች ውስጥ እንደገና ይሞክሩ፡፡"</string>
+    <string name="kg_text_message_separator">" — "</string>
+    <string name="kg_reordering_delete_drop_target_text">አስወግድ</string>
+    <string name="keyboardview_keycode_delete">አጥፋ</string>
+    <string name="keyboardview_keycode_enter">አስገባ</string>
+    <string name="keyboardview_keycode_cancel">ተወው</string>
+    <string name="pinpuk_attempts">የቀሩ ሙከራዎች</string>
+    <string name="description_direction_up">ለ%s ወደ ላይ አንሸራትት።</string>
+    <string name="description_direction_left">ለ%s ወደ ግራ አንሸራትት።</string>
+    <string name="description_direction_right">ለ%s ወደ ቀኝ አንሸራትት።</string>
+    <string name="description_target_unlock">ክፈት</string>
+    <string name="description_target_camera">ካሜራ</string>
+    <string name="description_target_silent">ፀጥታ</string>
+    <string name="description_target_soundon">ድምፅ አብራ</string>
+    <string name="description_target_search">ፈልግ</string>
+    <string name="keyboard_headset_required_to_hear_password">ቁልፎቹን ሲጫኑዋቸው ድምጻቸውን በደንብ መስማት እንዲችሉ የተወሰኑ የጆሮ ማዳመጫዎችን ያስገቡ፡፡</string>
+    <string name="keyboard_password_character_no_headset">Dot</string>
+    <string name="user_switched">የአሁኑ ተጠቃሚ የሚከ. ነው፡- %1$s</string>
+    <string name="accessibility_battery_level">ባትሪው %d በመቶኛ ላይ ነው፡፡</string>
+    <string name="cancel_msg">ሰርዝ</string>
+    <string name="keyguard_password_enter_default">የሴኪውሪቲ ኮድ ያስገቡ</string>
+    <string name="keyguard_password_upuk_failed">UPUK መክፈት አልተቻለም</string>
+    <string name="keyguard_perso_lock_enter_default">የመክፈቻ ኮድን ያስገቡ</string>
+    <string name="keyguard_perso_lock_message">ሥልክዎን ለመጠቀም ትክክለኛውን ሲም እንደ ሲም1 እየተጠቀሙ መሆንዎን ያረጋግጡ፣ ወይም በሲም መክፈቻ ኮዱ ይክፈቱት። ይህን ከአገልግሎት አቅራቢዎ (ከኦፕሬተርዎ) ማግኘት ይችላሉ። ሥልክዎ እንደገና ይጀምራል።</string>
+    <string name="keyguard_perso_lock_wrong_code">የተሳሳተ ኮድ</string>
+    <string name="keyguard_pin_enter_default">የሲሙን PIN ያስገቡ</string>
+    <string name="keyguard_puk_enter_default">PUK ኮድ ያስገቡ</string>
+    <string name="keyguard_sim_locked">SIM ተቆልፏል</string>
+    <string name="keyguard_upin_enter_default">የSIM UPIN ያስገቡ</string>
+    <string name="keyguard_upuk_enter_default">የUPUK ኮድ ያስገቡ</string>
+    <string name="keyguard_wrong_pin_code">የተሳሳተ PIN</string>
+    <string name="keyguard_wrong_security_code">የተሳሳተ የሴኪውሪቲ ኮድ</string>
+    <string name="keyguard_wrong_upin_code">የተሳሳተ UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">አዲሱን UPIN ያረጋግጡ</string>
+    <string name="kg_invalid_confirm_upin_hint">UPINኖቹ አይመሳሰሉም</string>
+    <string name="kg_invalid_sim_upin_hint">ከ4 እስከ 8 ቁጥሮችን የያዘ UPIN ያስገቡ</string>
+    <string name="kg_invalid_sim_upuk_hint">የUPUK ኮድ 8 ቁጥሮችን ወይም ከዚያ በላይ መያዝ ይኖርበታል</string>
+    <string name="kg_invalid_upuk">ስህተት UPUK</string>
+    <string name="kg_puk_enter_upin_hint">አዲስ SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">በዚህ ጊዜ የተሳሳተ የሚስጥር ኮድ፣ ሁሉም በስልክዎ ላይ ያለው የግል ይዘት ይሰረዛል።</string>
+    <string name="lockscreen_general_warning_title">መክፈት አልተቻለም</string>
+    <string name="lockscreen_wipe_warning_text">የተሳሳተ የሚስጥር ኮድ ብዙ ጊዜ አስገብተዋል። አንድ ተጨማሪ ጊዜ መሞከር ከፈለጉ ይህን ጽሑፍ ያስገቡ፦ %1$s</string>
+    <string name="lockscreen_wipe_warning_title">የተሳሳተ የይለፍ ቃል</string>
+    <string name="no_network_access">ኔትወርክ የለም</string>
+    <string name="ok_msg">ይሁን</string>
+</resources>

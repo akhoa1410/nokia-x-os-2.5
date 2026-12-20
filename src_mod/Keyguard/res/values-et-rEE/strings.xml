@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">SIM-kaardi probleem</string>
+    <string name="keyguard_password_puk_failed">PUKi ei saa avada</string>
+    <string name="lockscreen_carrier_default">Teenust pole</string>
+    <string name="lockscreen_transport_prev_description">Eelmise pala nupp</string>
+    <string name="lockscreen_transport_next_description">Järgmise pala nupp</string>
+    <string name="lockscreen_transport_pause_description">Nupp Peata</string>
+    <string name="lockscreen_transport_play_description">Esitusnupp</string>
+    <string name="lockscreen_transport_stop_description">Lõpetusnupp</string>
+    <string name="emergency_calls_only">Ainult hädaabikõned</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">SIM-i avamine</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Olete joonistanud vale avamismustri %d korda. Jäänud on %d katset, pärast mida palutakse teil telefon konto abil avada.
+
+Proovige uuesti %d sekundi pärast."</string>
+    <string name="lockscreen_glogin_instructions">Avamiseks logige enda kontoga sisse.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Kas unustasite kasutajanime või parooli?</string>
+    <string name="keyguard_accessibility_add_widget">Vidina lisamine.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Tühi</string>
+    <string name="keyguard_accessibility_widget">%1$s vidin</string>
+    <string name="keyguard_accessibility_user_selector">Kasutaja valimise vidin</string>
+    <string name="keyguard_accessibility_status">Olek</string>
+    <string name="keyguard_accessibility_camera">Kaamera</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Alustati vidinate ümberjärjestamist.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Vidinate järjestus on muudetud</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s vidin on kustutatud</string>
+    <string name="keyguard_accessibility_slide_unlock">Avamiseks libistage sõrme ekraanil</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN-i avamine</string>
+    <string name="keyguard_accessibility_password_unlock">Parooli avamine</string>
+    <string name="keyguard_accessibility_show_bouncer">Jätkamiseks ava</string>
+    <string name="keyguard_accessibility_hide_bouncer">Käivitamine tühistatud</string>
+    <string name="kg_wrong_password">Vale turvakood</string>
+    <string name="kg_too_many_failed_attempts_countdown">Proovige uuesti %d sekundi pärast</string>
+    <string name="kg_pin_instructions">Sisestage turvakood</string>
+    <string name="kg_password_instructions">Sisestage turvakood</string>
+    <string name="kg_puk_enter_pin_hint">Uus SIM-i PIN</string>
+    <string name="kg_enter_confirm_pin_hint">Kinnita uus PIN</string>
+    <string name="kg_sim_unlock_progress_dialog_message">SIM-i avamine</string>
+    <string name="kg_password_wrong_pin_code">Vale PIN</string>
+    <string name="kg_invalid_sim_pin_hint">Sisestage 4–8-numbriline PIN-kood</string>
+    <string name="kg_invalid_sim_puk_hint">PUK-kood on vähemalt 8-numbriline</string>
+    <string name="kg_invalid_puk">Vale PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN-koodid ei ühti</string>
+    <string name="kg_login_instructions">Avamiseks logige enda kontoga sisse.</string>
+    <string name="kg_login_username_hint">Kasutajanimi (e-post)</string>
+    <string name="kg_login_password_hint">Turbekood</string>
+    <string name="kg_login_submit_button">Logi sisse</string>
+    <string name="kg_login_invalid_input">Vale kasutajanimi/parool</string>
+    <string name="kg_login_account_recovery_hint">Kas unustasite kasutajanime või parooli?</string>
+    <string name="kg_login_checking_password">Konto kontrollimine</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Olete sisestanud vale PIN-koodi %d korda.
+
+Proovige uuesti %d sekundi pärast."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Olete sisestanud vale PIN-koodi %d korda.
+
+Proovige uuesti %d sekundi pärast."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Olete proovinud telefoni avada %d korda. Jäänud on %d katset. Pärast seda taastatakse telefoni algseaded ja kõik kasutajaandmed lähevad kaotsi.</string>
+    <string name="kg_failed_attempts_now_wiping">Olete sisestanud vale turvekoodi %d korda. Nüüd taastatakse telefoni algseaded.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Olete joonistanud vale avamismustri %d korda. Jäänud on %d katset, pärast mida palutakse teil telefon konto abil avada.
+
+Proovige uuesti %d sekundi pärast."</string>
+    <string name="keyboardview_keycode_delete">Kustuta</string>
+    <string name="pinpuk_attempts">katset jäänud</string>
+    <string name="keyboard_headset_required_to_hear_password">Ühendage kõrvaklapid, et kuulata klahvivajutuste helisid</string>
+    <string name="keyboard_password_character_no_headset">Punkt</string>
+    <string name="user_switched">Praegune kasutaja on %1$s</string>
+    <string name="accessibility_battery_level">Aku tase: %d %%.</string>
+    <string name="cancel_msg">Tühista</string>
+    <string name="keyguard_password_enter_default">Sisestage turvakood</string>
+    <string name="keyguard_password_upuk_failed">UPUK-koodi ei saa avada</string>
+    <string name="keyguard_perso_lock_enter_default">Sisestage avamiskood</string>
+    <string name="keyguard_perso_lock_message">Telefoni kasutamiseks veenduge, et kasutate SIM1-na õiget SIM-kaarti või avage see SIM-kaardi avamiskoodi abil. Koodi saate operaatorilt. Teie telefon taaskäivitatakse.</string>
+    <string name="keyguard_perso_lock_wrong_code">Vale kood</string>
+    <string name="keyguard_pin_enter_default">Sisestage SIM-i PIN</string>
+    <string name="keyguard_puk_enter_default">Sisestage PUK</string>
+    <string name="keyguard_sim_locked">SIM on lukus</string>
+    <string name="keyguard_upin_enter_default">Sisestage SIM-i UPIN</string>
+    <string name="keyguard_upuk_enter_default">Sisestage UPUK-kood</string>
+    <string name="keyguard_wrong_pin_code">Vale PIN</string>
+    <string name="keyguard_wrong_security_code">Vale turvakood</string>
+    <string name="keyguard_wrong_upin_code">Vale UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">Kinnita uus UPIN</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN-koodid ei ühti</string>
+    <string name="kg_invalid_sim_upin_hint">Sisestage 4–8 numbri pikkune UPIN-kood</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK-kood peab olema vähemalt 8 numbri pikkune</string>
+    <string name="kg_invalid_upuk">Vale UPUK</string>
+    <string name="kg_puk_enter_upin_hint">Uus SIM-i UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">Kui sisestate praegu vale turbekoodi, kustutatakse telefonist kogu teie isiklik sisu.</string>
+    <string name="lockscreen_general_warning_title">Ei saanud avada</string>
+    <string name="lockscreen_wipe_warning_text">Sisestasite mitu korda vale turbekoodi. Kui soovite veel kord proovida, sisestage järgmine tekst: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Vale parool</string>
+    <string name="no_network_access">Võrguühendust pole</string>
+    <string name="ok_msg">OK</string>
+</resources>

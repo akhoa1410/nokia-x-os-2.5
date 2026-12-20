@@ -2218,6 +2218,18 @@
     .param p1, "index"    # I
 
     .prologue
+    iget-object v2, p0, Lcom/nokia/homescreen/apps_menu/MenuGridView;->mRows:Ljava/util/ArrayList;
+
+    if-eqz v2, :cond_ret
+
+    if-ltz p1, :cond_ret
+
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+
+    move-result v2
+
+    if-ge p1, v2, :cond_ret
+
     .line 330
     add-int/lit8 v0, p1, 0x1
 
@@ -2242,10 +2254,13 @@
 
     .line 332
     .local v1, "temp":Lcom/nokia/homescreen/apps_menu/MenuGridView$Formation;
+    if-eqz v1, :cond_next_row
+
     add-int/lit8 v2, v0, -0x1
 
     invoke-virtual {v1, v2}, Lcom/nokia/homescreen/apps_menu/MenuGridView$Formation;->setIndex(I)V
 
+    :cond_next_row
     .line 330
     add-int/lit8 v0, v0, 0x1
 
@@ -2258,6 +2273,7 @@
 
     invoke-virtual {v2, p1}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
 
+    :cond_ret
     .line 335
     return-void
 .end method
@@ -2512,13 +2528,21 @@
 
     if-eq v0, v1, :cond_0
 
-    .line 782
-    add-int/lit8 v0, p1, -0x1
+    if-ltz v0, :cond_reset
 
-    if-ne p2, v0, :cond_1
+    if-ge v0, p1, :cond_reset
+
+    if-ltz p2, :cond_0
+
+    if-ge p2, p1, :cond_0
+
+    .line 782
+    add-int/lit8 v1, p1, -0x1
+
+    if-ne p2, v1, :cond_1
 
     .line 784
-    iget p2, p0, Lcom/nokia/homescreen/apps_menu/MenuGridView;->activeItemIndex:I
+    move p2, v0
 
     .line 789
     :cond_0
@@ -2527,12 +2551,19 @@
 
     .line 785
     :cond_1
-    iget v0, p0, Lcom/nokia/homescreen/apps_menu/MenuGridView;->activeItemIndex:I
-
     if-lt p2, v0, :cond_0
 
     .line 786
-    add-int/lit8 p2, p2, 0x1
+    add-int/lit8 v1, p2, 0x1
+
+    if-ge v1, p1, :cond_0
+
+    move p2, v1
+
+    goto :goto_0
+
+    :cond_reset
+    iput v1, p0, Lcom/nokia/homescreen/apps_menu/MenuGridView;->activeItemIndex:I
 
     goto :goto_0
 .end method
@@ -3444,6 +3475,24 @@
 
     .line 645
     :cond_d
+    iget-object v9, p0, Lcom/nokia/homescreen/apps_menu/MenuGridView;->mDragItem:Lcom/nokia/homescreen/apps_menu/items/ItemStructure;
+
+    if-eqz v9, :cond_0
+
+    iget-object v9, p0, Lcom/nokia/homescreen/apps_menu/MenuGridView;->mRows:Ljava/util/ArrayList;
+
+    if-eqz v9, :cond_0
+
+    invoke-virtual {v9}, Ljava/util/ArrayList;->size()I
+
+    move-result v9
+
+    if-lez v9, :cond_0
+
+    iget-object v9, p0, Lcom/nokia/homescreen/apps_menu/MenuGridView;->mScroll:Lcom/nokia/homescreen/views/CustomScrollView;
+
+    if-eqz v9, :cond_0
+
     iget v9, p0, Lcom/nokia/homescreen/apps_menu/MenuGridView;->mDragCurrentY:I
 
     iget v10, p0, Lcom/nokia/homescreen/apps_menu/MenuGridView;->mStatusAreaHeight:I
@@ -3716,6 +3765,8 @@
 
     .line 200
     iget-object v1, p0, Lcom/nokia/homescreen/views/ContentView;->mAdapter:Lcom/nokia/homescreen/apps_menu/AppsMenuAdapter;
+
+    if-eqz v1, :cond_0
 
     invoke-virtual {v1}, Landroid/support/v4/widget/CursorAdapter;->getCount()I
 
@@ -4235,12 +4286,18 @@
 
     check-cast v3, Lcom/nokia/homescreen/apps_menu/items/ItemStructure;
 
-    # Skip self
+    # Skip self and invalid IDs
     iget v4, v3, Lcom/nokia/homescreen/apps_menu/items/ItemStructure;->id:I
+
+    if-lez v4, :cond_next
 
     iget-object v5, p0, Lcom/nokia/homescreen/apps_menu/MenuGridView;->mDragItem:Lcom/nokia/homescreen/apps_menu/items/ItemStructure;
 
+    if-eqz v5, :cond_ret_null
+
     iget v5, v5, Lcom/nokia/homescreen/apps_menu/items/ItemStructure;->id:I
+
+    if-lez v5, :cond_ret_null
 
     if-eq v4, v5, :cond_next
 
@@ -4412,6 +4469,12 @@
 
     iget v4, p2, Lcom/nokia/homescreen/apps_menu/items/ItemStructure;->id:I
 
+    if-lez v3, :cond_ret_false
+
+    if-lez v4, :cond_ret_false
+
+    if-eq v3, v4, :cond_ret_false
+
     invoke-virtual {v0, v3, v4, v5, v2}, Lcom/nokia/homescreen/apps_menu/AppsMenuContent;->mergeIntoFolder(IIILjava/lang/String;)I
 
     move-result v1
@@ -4423,9 +4486,36 @@
     return v0
 
     :cond_merge_ok
-    # Remove merged app views BEFORE notifyChanged so updatePositions cannot resurrect them
+    # CRITICAL FC FIX: reset activeItemIndex & drag state BEFORE removeView
+    # so ViewGroup.dispatchDraw/getChildDrawingOrder never accesses a null slot
     const/4 v2, -0x1
 
+    iput v2, p0, Lcom/nokia/homescreen/apps_menu/MenuGridView;->activeItemIndex:I
+
+    const/4 v1, 0x0
+
+    iput-object v1, p0, Lcom/nokia/homescreen/apps_menu/MenuGridView;->mDragItem:Lcom/nokia/homescreen/apps_menu/items/ItemStructure;
+
+    iput-object v1, p0, Lcom/nokia/homescreen/apps_menu/MenuGridView;->mDragTarget:Lcom/nokia/homescreen/apps_menu/MenuGridView$Formation;
+
+    iput v2, p0, Lcom/nokia/homescreen/apps_menu/MenuGridView;->mDragCurrentX:I
+
+    iput v2, p0, Lcom/nokia/homescreen/apps_menu/MenuGridView;->mDragCurrentY:I
+
+    iget-object v1, p0, Lcom/nokia/homescreen/apps_menu/MenuGridView;->mDragOffset:Landroid/graphics/Point;
+
+    if-eqz v1, :cond_no_off_rst
+
+    const/4 v2, 0x0
+
+    iput v2, v1, Landroid/graphics/Point;->x:I
+
+    iput v2, v1, Landroid/graphics/Point;->y:I
+
+    const/4 v2, -0x1
+
+    :cond_no_off_rst
+    # Remove merged app views BEFORE notifyChanged so updatePositions cannot resurrect them
     iput v2, p1, Lcom/nokia/homescreen/apps_menu/items/ItemStructure;->posX:I
 
     iput v2, p1, Lcom/nokia/homescreen/apps_menu/items/ItemStructure;->posY:I
@@ -4457,14 +4547,6 @@
 
     :cond_not_shortcut_target
     invoke-direct {p0}, Lcom/nokia/homescreen/apps_menu/MenuGridView;->removeTempRow()V
-
-    const/4 v3, 0x0
-
-    iput-object v3, p0, Lcom/nokia/homescreen/apps_menu/MenuGridView;->mDragItem:Lcom/nokia/homescreen/apps_menu/items/ItemStructure;
-
-    iput v2, p0, Lcom/nokia/homescreen/apps_menu/MenuGridView;->mDragCurrentX:I
-
-    iput v2, p0, Lcom/nokia/homescreen/apps_menu/MenuGridView;->mDragCurrentY:I
 
     # Reason 3, itemId -1 -> clears adapter cache so folder preview thumbnail rebuilds immediately
     const/4 v3, 0x3

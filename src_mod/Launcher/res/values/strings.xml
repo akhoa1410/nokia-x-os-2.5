@@ -63,4 +63,5 @@ If this doesn't help, try restoring your phone's factory settings."</string>
     <string name="uninstalling">Uninstalling</string>
     <string name="yes">Yes</string>
     <string name="home_recents_button">Recents</string>
+    <string name="home_applist_button">All apps</string>
 </resources>

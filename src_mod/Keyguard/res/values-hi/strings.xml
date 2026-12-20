@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">पिन कोड लिखें</string>
+    <string name="keyguard_password_enter_puk_code">PUK और नया पिन कोड लिखें</string>
+    <string name="keyguard_password_enter_puk_prompt">PUK कोड</string>
+    <string name="keyguard_password_enter_pin_prompt">नया पिन कोड</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">पासवर्ड लिखने के लिए स्पर्श करें</font></string>
+    <string name="keyguard_password_enter_password_code">अनलॉक करने के लिए पासवर्ड लिखें</string>
+    <string name="keyguard_password_enter_pin_password_code">अनलॉक करने के लिए पिन लिखें</string>
+    <string name="keyguard_password_wrong_pin_code">गलत पिन कोड.</string>
+    <string name="keyguard_password_pin_failed">SIM के साथ समस्या</string>
+    <string name="keyguard_password_puk_failed">PUK अनलॉक नहीं हुआ</string>
+    <string name="keyguard_label_text">अनलॉक करने के लिए, मेनू दबाएं और फिर 0 दबाएं.</string>
+    <string name="lockscreen_carrier_default">कोई सेवा नहीं</string>
+    <string name="lockscreen_screen_locked">स्‍क्रीन लॉक की गई है.</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">अनलॉक करने के लिए मेनू दबाएं या आपातलकालीन कॉल करें.</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">अनलॉक करने के लिए मेनू दबाएं.</string>
+    <string name="lockscreen_pattern_instructions">अनलॉक करने के लिए प्रतिमान आरेखित करें</string>
+    <string name="lockscreen_emergency_call">आपातकालीन कॉल</string>
+    <string name="lockscreen_return_to_call">कॉल पर वापस लौटें</string>
+    <string name="lockscreen_pattern_correct">सही!</string>
+    <string name="lockscreen_pattern_wrong">पुनः प्रयास करें</string>
+    <string name="lockscreen_password_wrong">पुनः प्रयास करें</string>
+    <string name="faceunlock_multiple_failures">फेस अनलॉक के अधिकतम प्रयासों की सीमा पार हो गई</string>
+    <string name="lockscreen_plugged_in">चार्ज हो रही है, %d%%</string>
+    <string name="lockscreen_charged">चार्ज हो गया</string>
+    <string name="lockscreen_battery_short">%d%%</string>
+    <string name="lockscreen_low_battery">अपना चार्जर कनेक्‍ट करें.</string>
+    <string name="lockscreen_missing_sim_message_short">कोई सिम कार्ड नहीं है</string>
+    <string name="lockscreen_missing_sim_message">फ़ोन में कोई सिम कार्ड नहीं है.</string>
+    <string name="lockscreen_missing_sim_instructions">कोई सिमकार्ड डालें.</string>
+    <string name="lockscreen_missing_sim_instructions_long">सिम कार्ड गुम है या पढ़ने योग्‍य नहीं है. कोई सिम कार्ड डालें.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">अनुपयोगी SIM कार्ड.</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"आपका सिम कार्ड स्‍थायी रूप से अक्षम कर दिया गया है.
+ दूसरे SIM कार्ड के लिए अपने वायरलेस सेवा प्रदाता से संपर्क करें."</string>
+    <string name="lockscreen_transport_prev_description">पिछला ट्रैक बटन</string>
+    <string name="lockscreen_transport_next_description">अगला ट्रैक बटन</string>
+    <string name="lockscreen_transport_pause_description">रोकें बटन</string>
+    <string name="lockscreen_transport_play_description">चलाएँ बटन</string>
+    <string name="lockscreen_transport_stop_description">रोकें बटन</string>
+    <string name="emergency_calls_only">केवल आपातकालीन कॉल्स</string>
+    <string name="lockscreen_network_locked_message">नेटवर्क लॉक किया गया</string>
+    <string name="lockscreen_sim_puk_locked_message">सिम कार्ड PUK-लॉक किया हुआ है.</string>
+    <string name="lockscreen_sim_puk_locked_instructions">कृपया उपयोगकर्ता मार्गदर्शिका देखें या ग्राहक सहायता से संपर्क करें.</string>
+    <string name="lockscreen_sim_locked_message">सिम कार्ड लॉक किया गया है.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">SIM अनलॉक हो रहा</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"आपने अपना अनलॉक प्रतिमान %d बार गलत बनाया है. 
+
+ %d सेकंड में पुन: प्रयास करें."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"आपने अपना पासवर्ड %d बार गलत तरीके से लिखा है. 
+
+%d सेकंड में पुन: प्रयास करें."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"आपने अपना पिन %d बार गलत तरीके से लिखा है. 
+
+%d सेकंड में पुनः प्रयास करें."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"आपने अपना अनलॉक पैटर्न %d बार गलत तरीके से खींचा है। %d और असफल प्रयासों के बाद, आपसे अपना फ़ोन अपने एकाउंट का उपयोग करके अनलॉक करने को कहा जाएगा।
+
+%d सेकंड में पुनः प्रयास करें।"</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">आप गलत तरीके से फ़ोन को अनलॉक करने का प्रयास %d बार कर चुके हैं. %d और असफल प्रयास के बाद, फ़ोन फ़ैक्‍टरी डिफ़ॉल्‍ट पर रीसेट हो जाएगा और सभी उपयोगकर्ता डेटा खो जाएगा.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">आप फ़ोन को गलत तरीके से %d बार अनलॉक करने का प्रयास कर चुके हैं. फ़ोन अब फ़ैक्‍टरी डिफ़ॉल्‍ट पर रीसेट हो जाएगा.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">%d सेकंड में पुन: प्रयास करें.</string>
+    <string name="lockscreen_forgot_pattern_button_text">प्रतिमान भूल गए?</string>
+    <string name="lockscreen_glogin_forgot_pattern">खाता अनलॉक</string>
+    <string name="lockscreen_glogin_too_many_attempts">बहुत अधिक प्रतिमान प्रयास</string>
+    <string name="lockscreen_glogin_instructions">अनलॉक करने के लिए, अपने एकाउंट से साइन इन करें।</string>
+    <string name="lockscreen_glogin_username_hint">उपयोगकर्ता नाम (ईमेल)</string>
+    <string name="lockscreen_glogin_password_hint">पासवर्ड</string>
+    <string name="lockscreen_glogin_submit_button">साइन इन करें</string>
+    <string name="lockscreen_glogin_invalid_input">अमान्य उपयोगकर्ता नाम या पासवर्ड.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">अपना उपयोगकर्ता नाम या पासवर्ड भूल गए?</string>
+    <string name="lockscreen_glogin_checking_password">जांच रहा है…</string>
+    <string name="lockscreen_unlock_label">अनलॉक करें</string>
+    <string name="lockscreen_sound_on_label">ध्‍वनि चालू करें</string>
+    <string name="lockscreen_sound_off_label">ध्वनि बंद</string>
+    <string name="lockscreen_access_pattern_start">प्रतिमान प्रारंभ किया गया</string>
+    <string name="lockscreen_access_pattern_cleared">प्रतिमान साफ़ किया गया</string>
+    <string name="lockscreen_access_pattern_cell_added">कक्ष जोड़ा गया</string>
+    <string name="lockscreen_access_pattern_detected">प्रतिमान पूरा किया गया</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. %3$d विजेट में से %2$d.</string>
+    <string name="keyguard_accessibility_add_widget">विजेट जोड़ें।</string>
+    <string name="keyguard_accessibility_widget_empty_slot">रिक्त</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">अनलॉक क्षेत्र को विस्तृत कर दिया गया.</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">अनलॉक क्षेत्र को संक्षिप्त कर दिया गया.</string>
+    <string name="keyguard_accessibility_widget">%1$s विजेट</string>
+    <string name="keyguard_accessibility_user_selector">उपयोगकर्ता चयनकर्ता विजेट</string>
+    <string name="keyguard_accessibility_status">स्थिति</string>
+    <string name="keyguard_accessibility_camera">कैमरा</string>
+    <string name="keygaurd_accessibility_media_controls">मीडिया नियंत्रण</string>
+    <string name="keyguard_accessibility_widget_reorder_start">विजेट पुनः क्रमांकन शुरू।</string>
+    <string name="keyguard_accessibility_widget_reorder_end">विजेट रिकॉर्ड किए गए</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s विजेट मिटाया गया</string>
+    <string name="keyguard_accessibility_expand_lock_area">अनलॉक क्षेत्र विस्तृत करें.</string>
+    <string name="keyguard_accessibility_slide_unlock">अनलॉक करने के लिए स्वाइप करें</string>
+    <string name="keyguard_accessibility_pattern_unlock">प्रतिमान अनलॉक.</string>
+    <string name="keyguard_accessibility_face_unlock">फेस अनलॉक.</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN अनलॉक</string>
+    <string name="keyguard_accessibility_password_unlock">पासवर्ड अनलॉक</string>
+    <string name="keyguard_accessibility_pattern_area">प्रतिमान क्षेत्र.</string>
+    <string name="keyguard_accessibility_slide_area">स्लाइड क्षेत्र.</string>
+    <string name="keyguard_accessibility_show_bouncer">जारी रखने के लिए अनलॉक करें</string>
+    <string name="keyguard_accessibility_hide_bouncer">लॉन्च रद्द किया गया</string>
+    <string name="description_direction_down">%s के लिए नीचे स्‍लाइड करें.</string>
+    <string name="kg_emergency_call_label">आपातकालीन कॉल</string>
+    <string name="kg_forgot_pattern_button_text">प्रतिमान भूल गए</string>
+    <string name="kg_wrong_pattern">गलत प्रतिमान</string>
+    <string name="kg_wrong_password">गलत सुरक्षा कोड</string>
+    <string name="kg_wrong_pin">गलत PIN</string>
+    <string name="kg_too_many_failed_attempts_countdown">%d सेकंड में पुनः प्रयास करें</string>
+    <string name="kg_pattern_instructions">अपना प्रतिमान आरेखित करें</string>
+    <string name="kg_sim_pin_instructions">सिम PIN डालें</string>
+    <string name="kg_pin_instructions">सुरक्षा कोड डालें</string>
+    <string name="kg_password_instructions">सुरक्षा कोड डालें</string>
+    <string name="kg_puk_enter_puk_hint">सिम अब अक्षम हो गई है. जारी रखने के लिए PUK कोड डालें. विवरण के लिए कैरियर से संपर्क करें.</string>
+    <string name="kg_puk_enter_pin_hint">नया SIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">नए PIN की पुष्टि करें</string>
+    <string name="kg_sim_unlock_progress_dialog_message">SIM अनलॉक हो रहा</string>
+    <string name="kg_password_wrong_pin_code">गलत PIN</string>
+    <string name="kg_invalid_sim_pin_hint">4 से 8 संख्या वाला PIN डालें</string>
+    <string name="kg_invalid_sim_puk_hint">PUK कोड 8 या अधिक संख्या होनी चाहिए</string>
+    <string name="kg_invalid_puk">गलत PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN मेल नहीं खाते</string>
+    <string name="kg_login_too_many_attempts">बहुत अधिक प्रतिमान प्रयास</string>
+    <string name="kg_login_instructions">अनलॉक करने के लिए, अपने एकाउंट से साइन इन करें।</string>
+    <string name="kg_login_username_hint">उपयोगकर्ता नाम (ईमेल)</string>
+    <string name="kg_login_password_hint">सुरक्षा कोड</string>
+    <string name="kg_login_submit_button">साइन इन</string>
+    <string name="kg_login_invalid_input">गलत उपयोगकर्ता नाम या पासवर्ड</string>
+    <string name="kg_login_account_recovery_hint">अपना उपयोगकर्ता नाम या पासवर्ड भूल गए?</string>
+    <string name="kg_login_checking_password">एकाउंट की जाँच जारी</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"आपने %d बार गलत सुरक्षा कोड डाला है।
+
+%d सेकंड में पुनः प्रयास करें।"</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"आपने %d बार गलत सुरक्षा कोड डाला है।
+
+%d सेकंड में पुनः प्रयास करें।"</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"आपने अपना अनलॉक प्रतिमान %d बार गलत तरीके से आरेखित किया है. 
+
+ %d सेकंड में पुन: प्रयास करें."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">आपने अपना फ़ोन %d बार अनलॉक करने का प्रयास किया है। %d और प्रयासों के बाद, फ़ैक्ट्री सेटिंग्स रीस्टोर हो जाएँगी और समस्त उपयोगकर्ता डेटा खत्म हो जाएगा।</string>
+    <string name="kg_failed_attempts_now_wiping">आपने %d बार गलत सुरक्षा कोड डाला है। अब फ़ोन की फ़ैक्ट्री सेटिंग्स रीस्टोर हो जाएँगी।</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"आपने अपना अनलॉक पैटर्न %d बार गलत तरीके से खींचा है। %d और असफल प्रयासों के बाद, आपसे अपना फ़ोन अपने एकाउंट का उपयोग करके अनलॉक करने को कहा जाएगा।
+
+%d सेकंड में पुनः प्रयास करें।"</string>
+    <string name="kg_text_message_separator">" — "</string>
+    <string name="kg_reordering_delete_drop_target_text">निकालें</string>
+    <string name="keyboardview_keycode_delete">मिटाएँ</string>
+    <string name="keyboardview_keycode_enter">Enter</string>
+    <string name="keyboardview_keycode_cancel">रद्द करें</string>
+    <string name="pinpuk_attempts">प्रयास शेष</string>
+    <string name="description_direction_up">%s के लिए ऊपर स्‍लाइड करें.</string>
+    <string name="description_direction_left">%s के लिए बाएं स्‍लाइड करें.</string>
+    <string name="description_direction_right">%s के लिए दाएं स्‍लाइड करें.</string>
+    <string name="description_target_unlock">अनलॉक करें</string>
+    <string name="description_target_camera">कैमरा</string>
+    <string name="description_target_silent">मौन</string>
+    <string name="description_target_soundon">ध्‍वनि चालू करें</string>
+    <string name="description_target_search">खोजें</string>
+    <string name="keyboard_headset_required_to_hear_password">कुंजियाँ दबाने पर उन्हें ऊँचा सुनने के लिए एक हेडफ़ोन लगाएँ</string>
+    <string name="keyboard_password_character_no_headset">डॉट</string>
+    <string name="user_switched">वर्तमान उपयोगकर्ता %1$s है</string>
+    <string name="accessibility_battery_level">बैटरी %d प्रतिशत पर है।</string>
+    <string name="cancel_msg">रद्द</string>
+    <string name="keyguard_password_enter_default">सुरक्षा कोड डालें</string>
+    <string name="keyguard_password_upuk_failed">UPUK अनलॉक नहीं हुआ</string>
+    <string name="keyguard_perso_lock_enter_default">अनलॉक कोड डालें</string>
+    <string name="keyguard_perso_lock_message">अपने फ़ोन का उपयोग करने के लिए, जाँच करें कि आप SIM1 के रूप में सही SIM का उपयोग कर रहे हैं, या उसे SIM अनलॉक कोड से अनलॉक करें। आप इसे अपने ऑपरेटर से प्राप्त कर सकते हैं। आपका फ़ोन रीस्टार्ट होगा।</string>
+    <string name="keyguard_perso_lock_wrong_code">गलत कोड</string>
+    <string name="keyguard_pin_enter_default">SIM PIN डालें</string>
+    <string name="keyguard_puk_enter_default">PUK कोड डालें</string>
+    <string name="keyguard_sim_locked">SIM लॉक है</string>
+    <string name="keyguard_upin_enter_default">SIM UPIN डालें</string>
+    <string name="keyguard_upuk_enter_default">UPUK कोड डालें</string>
+    <string name="keyguard_wrong_pin_code">गलत PIN</string>
+    <string name="keyguard_wrong_security_code">गलत सुरक्षा कोड</string>
+    <string name="keyguard_wrong_upin_code">गलत UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">नए UPIN की पुष्टि करें</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN मेल नहीं खाते</string>
+    <string name="kg_invalid_sim_upin_hint">4 से 8 संख्या वाला UPIN डालें</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK कोड 8 या अधिक संख्या होनी चाहिए</string>
+    <string name="kg_invalid_upuk">गलत UPUK</string>
+    <string name="kg_puk_enter_upin_hint">नया SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">यदि आप इस बार गलत सुरक्षा कोड डालते हैं, तो आपके फ़ोन पर मौजूद समस्त व्यक्तिगत सामग्री मिट जाएगी।</string>
+    <string name="lockscreen_general_warning_title">अनलॉक नहीं हुआ</string>
+    <string name="lockscreen_wipe_warning_text">आपने कई बार गलत कोड डाला है। यदि आप एक बार और प्रयास करना चाहते हैं, तो कृपया यह टेक्स्ट डालें: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">गलत पासवर्ड</string>
+    <string name="no_network_access">नेटवर्क एक्सेस नहीं</string>
+    <string name="ok_msg">ठीक</string>
+</resources>

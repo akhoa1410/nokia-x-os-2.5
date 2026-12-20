@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">SIM ilə bağlı problem var</string>
+    <string name="keyguard_password_puk_failed">PUK-un kil. açılmır</string>
+    <string name="lockscreen_carrier_default">Xidmət yoxdur</string>
+    <string name="lockscreen_transport_prev_description">Əvvəlki mahnı düyməsi</string>
+    <string name="lockscreen_transport_next_description">Növbəti izləmə düyməsi</string>
+    <string name="lockscreen_transport_pause_description">Fasilə düyməsi</string>
+    <string name="lockscreen_transport_play_description">İfa et düyməsi</string>
+    <string name="lockscreen_transport_stop_description">Dayandır düyməsi</string>
+    <string name="emergency_calls_only">Yalnız fövqəladə zənglər</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">SIM kilidaçıl</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Kilidçama nümunənizi %d dəfə səhv çəkmisiniz. Daha %d uğursuz cəhddən sonra sizdən hesabınızdan istifadə etməklə telefonunuzun kilidini açmaq xahiş ediləcəkdir.
+
+%d saniyəyə yenidən cəhd edin."</string>
+    <string name="lockscreen_glogin_instructions">Kilidi açmaq üçün hesabınızla daxil olun.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">İstifadəçi adı və ya parolunuzu unutmusunuz?</string>
+    <string name="keyguard_accessibility_add_widget">Vicet əlavə edin.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Boş</string>
+    <string name="keyguard_accessibility_widget">%1$s vicet</string>
+    <string name="keyguard_accessibility_user_selector">İstifadəçinin seçici viceti</string>
+    <string name="keyguard_accessibility_status">Vəziyyət</string>
+    <string name="keyguard_accessibility_camera">Kamera</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Vidcetlərin yenidən sıralanmasını başlandı.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Vicetlər yenidən qaydaya salındı</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s vicet silinsi</string>
+    <string name="keyguard_accessibility_slide_unlock">Kilidi açmaq üçün çəkin</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN kilidaçması</string>
+    <string name="keyguard_accessibility_password_unlock">Parol kilidaçması</string>
+    <string name="keyguard_accessibility_show_bouncer">Davam etmək üçün kilidi açın</string>
+    <string name="keyguard_accessibility_hide_bouncer">İşəsalma ləğv edildi</string>
+    <string name="kg_wrong_password">Yanlış təhlüksizlik kodu</string>
+    <string name="kg_too_many_failed_attempts_countdown">%d saniyəyə yenidən cəhd et</string>
+    <string name="kg_pin_instructions">Təhlükəsizlik kodunu daxil edin</string>
+    <string name="kg_password_instructions">Təhlükəsizlik kodunu daxil edin</string>
+    <string name="kg_puk_enter_pin_hint">Yeni SIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">Yeni PİN-i təsdiq et</string>
+    <string name="kg_sim_unlock_progress_dialog_message">SIM kilidaçıl</string>
+    <string name="kg_password_wrong_pin_code">Yanlış PIN</string>
+    <string name="kg_invalid_sim_pin_hint">4-8 rəqəmdən ibarət PIN daxil et</string>
+    <string name="kg_invalid_sim_puk_hint">PUK kodu 8 və ya çox rəqəm olmalıdır</string>
+    <string name="kg_invalid_puk">Yanlış PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN-lər uyğun gəlmir</string>
+    <string name="kg_login_instructions">Kilidi açmaq üçün hesabınızla daxil olun.</string>
+    <string name="kg_login_username_hint">İstifadəçi adı (e-poçt)</string>
+    <string name="kg_login_password_hint">Təhlükəsizlik kodu</string>
+    <string name="kg_login_submit_button">Daxil ol</string>
+    <string name="kg_login_invalid_input">İst. adı və ya parol səhvdir</string>
+    <string name="kg_login_account_recovery_hint">İstifadəçi adı və ya parolunuzu unutmusunuz?</string>
+    <string name="kg_login_checking_password">Hesab yoxlanır</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Siz səhv PIN-i %d dəfə daxil etdiniz.
+
+Yenidən %d saniyədən sonra cəhd edin.
+"</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Siz səhv PIN-i %d dəfə daxil etdiniz.
+
+Yenidən %d saniyədən sonra cəhd edin.
+"</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Telefonunuzun %d dəfə kilidini açmağa cəhd etdiniz. Daha %d cəhddən sonra zavod parametrləri bərpa olunacaq və bütün istifadəçi məlumatları itəcəkdir.</string>
+    <string name="kg_failed_attempts_now_wiping">Səhv təhlükəsizlik kodunu %d dəfə daxil etmisiniz. Telefonun zavod parametrləri indi bərpa ediləcək.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Kilidçama nümunənizi %d dəfə səhv çəkmisiniz. Daha %d uğursuz cəhddən sonra sizdən hesabınızdan istifadə etməklə telefonunuzun kilidini açmaq xahiş ediləcəkdir.
+
+%d saniyəyə yenidən cəhd edin."</string>
+    <string name="keyboardview_keycode_delete">Sil</string>
+    <string name="pinpuk_attempts">qalan cəhdlər</string>
+    <string name="keyboard_headset_required_to_hear_password">Düymələri basdıqca onları ucadan eşitmək üçün bəzi qulaqlıqları taxın</string>
+    <string name="keyboard_password_character_no_headset">Nöqtə</string>
+    <string name="user_switched">Mövcud istifadəçi %1$s-dır</string>
+    <string name="accessibility_battery_level">Batareya %d faizdədir.</string>
+    <string name="cancel_msg">Ləğv et</string>
+    <string name="keyguard_password_enter_default">Təhlükəsizlik kodunu daxil edin</string>
+    <string name="keyguard_password_upuk_failed">UPUK-un kilidini açmaq olmur</string>
+    <string name="keyguard_perso_lock_enter_default">Kilidaçma kodunu daxil edin</string>
+    <string name="keyguard_perso_lock_message">Telefonunuzdan istifadə etmək üçün SIM1 kimi düzgün SIM-dən istifadə edib-etmədiyinizi yoxlayın və ya SIM kilidaçma kodu ilə onun kilidini açın. Siz bunu operatorunuzdan əldə edə bilərsiniz. Telefonunuz yenidən başladılacaqdır.</string>
+    <string name="keyguard_perso_lock_wrong_code">Yanlış kod</string>
+    <string name="keyguard_pin_enter_default">SIM PIN daxil edin</string>
+    <string name="keyguard_puk_enter_default">PUK kodu daxil et</string>
+    <string name="keyguard_sim_locked">SIM kilidlənib</string>
+    <string name="keyguard_upin_enter_default">SIM UPIN-i daxil et</string>
+    <string name="keyguard_upuk_enter_default">UPUK kodunu daxil et</string>
+    <string name="keyguard_wrong_pin_code">Yanlış PIN</string>
+    <string name="keyguard_wrong_security_code">Yanlış təhlüksizlik kodu</string>
+    <string name="keyguard_wrong_upin_code">UPIN səhvdir</string>
+    <string name="kg_enter_confirm_upin_hint">Yeni UPIN-i təsdiqlə</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN-lər uyğun gəlmir</string>
+    <string name="kg_invalid_sim_upin_hint">4-8 rəqəmli UPIN daxil et</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK kodu 8 və ya daha çox rəqəmdən ibarət olmalıdır</string>
+    <string name="kg_invalid_upuk">Yanlış UPUK</string>
+    <string name="kg_puk_enter_upin_hint">Yeni SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">Əgər bu dəfə yanlış təhlükəsizlik kodu daxil etsəniz, telefonunuzdakı bütün şəxsi məzmunlar silinəcəkdir.</string>
+    <string name="lockscreen_general_warning_title">Kilidi açmaq mümkün olmadı</string>
+    <string name="lockscreen_wipe_warning_text">Siz yanlış təhlükəsizlik kodunu bir neçə dəfə daxil etdiniz. Əgər daha bir cəhd istəyirsinizsə, bu mətni daxil edin: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Yanlış parol</string>
+    <string name="no_network_access">Şəbəkə girişi yoxdur</string>
+    <string name="ok_msg">OK</string>
+</resources>

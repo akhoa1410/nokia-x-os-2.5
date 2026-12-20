@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="kg_status_clock_font_size">141.0dip</dimen>
+    <dimen name="kg_status_line_font_size">16.0sp</dimen>
+    <dimen name="kg_status_line_font_right_margin">50.0dip</dimen>
+    <dimen name="kg_clock_top_margin">0.0dip</dimen>
+    <dimen name="keyguard_security_view_margin">12.0dip</dimen>
+    <dimen name="keyguard_muliuser_selector_margin">12.0dip</dimen>
+</resources>

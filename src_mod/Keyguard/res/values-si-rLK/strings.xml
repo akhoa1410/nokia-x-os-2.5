@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">SIM එක ආශ්‍රිත ගැටළුවකි</string>
+    <string name="keyguard_password_puk_failed">PUK අගුළු මිදිය නොහැක</string>
+    <string name="lockscreen_carrier_default">සේවාව නොමැත</string>
+    <string name="lockscreen_transport_prev_description">කළින් ගීත බොත්තම</string>
+    <string name="lockscreen_transport_next_description">ඊළඟ ගීත බොත්තම</string>
+    <string name="lockscreen_transport_pause_description">අත්හිටුවන්න බොත්තම</string>
+    <string name="lockscreen_transport_play_description">වාදනය බොත්තම</string>
+    <string name="lockscreen_transport_stop_description">නවත්වන්න බොත්තම</string>
+    <string name="emergency_calls_only">හදිසි ඇමතුම් පමණයි</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">SIM අගුළු හරින්න</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"ඔබ %d වරක් වැරදි අගුළු මිදීමේ රටාව සිදු කර තිබේ. තව අසාර්ථක උත්සාහයන් %d කට පසු, ඔබේ ඊමේල් ගිණුම භාවිතා කර ඔබේ දුරකථනයේ අගුළු මුදන ලෙස ඔබගෙන් ඉල්ලා සිටිනු ඇත.
+
+තත්පර %d කින් නැවත උත්සාහ කරන්න."</string>
+    <string name="lockscreen_glogin_instructions">අගුළු හැරීමට, ඔබේ ගිණුමෙන් ඇතුළු වන්න.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">ඔබේ භාවිතනම හෝ රහස්වචනය අමතකද?</string>
+    <string name="keyguard_accessibility_add_widget">විජට් එක් කර.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">හිස්</string>
+    <string name="keyguard_accessibility_widget">%1$s විජට්</string>
+    <string name="keyguard_accessibility_user_selector">භාවිතකරු තේරීම් විජට්ටුව</string>
+    <string name="keyguard_accessibility_status">තත්ත්වය</string>
+    <string name="keyguard_accessibility_camera">කැමරාව</string>
+    <string name="keyguard_accessibility_widget_reorder_start">විජට්ටු නැවත පිළියෙල කිරීම ආරම්භ කරන ලදී.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">විජට්ටු පටිගත කරන ලදි</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s විජට්ටුව මකන ලදි</string>
+    <string name="keyguard_accessibility_slide_unlock">අගුළු මිදීමට ස්වයිප් කරන්න</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN අගුළු මිදීම</string>
+    <string name="keyguard_accessibility_password_unlock">රහස් වචන අගුළු මිදීම</string>
+    <string name="keyguard_accessibility_show_bouncer">ඉදිරියට යාමට අගුළු මුදන්න</string>
+    <string name="keyguard_accessibility_hide_bouncer">දියත් කිරීම අවලංගු කරන ලදී</string>
+    <string name="kg_wrong_password">වැරදි ආරක්ෂක කේතය</string>
+    <string name="kg_too_many_failed_attempts_countdown">ත. %d කින් නැවත උත්සාහ ක.</string>
+    <string name="kg_pin_instructions">ආරක්ෂක අංක ඇතුල් කරන්න</string>
+    <string name="kg_password_instructions">ආරක්ෂක අංක ඇතුල් කරන්න</string>
+    <string name="kg_puk_enter_pin_hint">නව SIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">නව PIN තහවුරු කරන්න</string>
+    <string name="kg_sim_unlock_progress_dialog_message">SIM අගුළු හරින්න</string>
+    <string name="kg_password_wrong_pin_code">වැරදි PIN</string>
+    <string name="kg_invalid_sim_pin_hint">ඉලක්කම් 4 සිට 8ක් සහිත PIN ඇතුල් කරන්න</string>
+    <string name="kg_invalid_sim_puk_hint">PUK කේතය ඉලක්කම් 8ක් හෝ වැඩි විය යුතුය</string>
+    <string name="kg_invalid_puk">වැරදි PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">PINs නොගැලපේ</string>
+    <string name="kg_login_instructions">අගුළු හැරීමට, ඔබේ ගිණුමෙන් ඇතුළු වන්න.</string>
+    <string name="kg_login_username_hint">භාවිත නාම (මේල්)</string>
+    <string name="kg_login_password_hint">ආරක්ෂක කේතය</string>
+    <string name="kg_login_submit_button">ඇතුල් වන්න</string>
+    <string name="kg_login_invalid_input">භාවිතනම හෝ රහස්වචනය වැරදි</string>
+    <string name="kg_login_account_recovery_hint">ඔබේ භාවිතනම හෝ රහස්වචනය අමතකද?</string>
+    <string name="kg_login_checking_password">ගිණුම පරී. කෙරෙ.</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"ඔබ %d වරක් වැරදි ආරක්ෂක කේතය ඇතුල් කර තිබේ.
+
+තත්පර %d කින් නැවත උත්සාහ කරන්න."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"ඔබ %d වරක් වැරදි ආරක්ෂක කේතය ඇතුල් කර තිබේ.
+
+තත්පර %d කින් නැවත උත්සාහ කරන්න."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">ඔබ %d වරක් ඔබේ දුරකථනය අගුළු හැරීමට උත්සාහ කර තිබේ. තව %d වරකට පසුව, දුරකථනයේ මූලික පසුතලවලට පත්වනු ඇති අතර සියලු භාවිතකරු දත්ත අහිමි වනු ඇත.</string>
+    <string name="kg_failed_attempts_now_wiping">ඔබ වැරදි ආරක්ෂක කේතය %d වරක් ඇතුළු කර තිබේ. දුරකථනයේ මූලික පසුතලවලට දැන් නැවත පත්වනු ඇත.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"ඔබ %d වරක් වැරදි අගුළු මිදීමේ රටාව සිදු කර තිබේ. තව අසාර්ථක උත්සාහයන් %d කට පසු, ඔබේ ඊමේල් ගිණුම භාවිතා කර ඔබේ දුරකථනයේ අගුළු මුදන ලෙස ඔබගෙන් ඉල්ලා සිටිනු ඇත.
+
+තත්පර %d කින් නැවත උත්සාහ කරන්න."</string>
+    <string name="keyboardview_keycode_delete">මකන්න</string>
+    <string name="pinpuk_attempts">උත්. ඉතිරි</string>
+    <string name="keyboard_headset_required_to_hear_password">ඔබ යතුරු ඔබන අතර ඔබට හඬනඟා ඇසීමට සමහර හෙඩ්ෆෝන් යොදන්න</string>
+    <string name="keyboard_password_character_no_headset">තිත</string>
+    <string name="user_switched">වත්මන් භාවිත නම %1$s</string>
+    <string name="accessibility_battery_level">බැටරිය %d ප්‍රතිශතයෙහි ඇත.</string>
+    <string name="cancel_msg">අවලංගු කරන්න</string>
+    <string name="keyguard_password_enter_default">ආරක්ෂක අංක ඇතුල් කරන්න</string>
+    <string name="keyguard_password_upuk_failed">UPUK අගුළු මිදීම කළ නොහැකිය</string>
+    <string name="keyguard_perso_lock_enter_default">අගුළු මිදීමේ කේතය ඇතුල් කරන්න</string>
+    <string name="keyguard_perso_lock_message">ඔබගේ දුරකථනය භාවිත කිරීමට, ඔබ නිවැරදි SIM එක SIM1 ලෙසින් භාවිත කරමින් සිටින බව පරීක්ෂා කරන්න, නැතිනම් SIM අගුලු මිදීමේ කේතය සමගින් අගුලු මුදන්න. ඔබට මෙය ඔබගේ ක්‍රියාකරු වෙතින් ලබා ගත හැකිය. ඔබගේ දුරකථනය නැවත ආරම්භ කෙරෙනු ඇත.</string>
+    <string name="keyguard_perso_lock_wrong_code">වැරදි කේතය</string>
+    <string name="keyguard_pin_enter_default">SIM PIN ඇතුල් කරන්න</string>
+    <string name="keyguard_puk_enter_default">PUK කේතය ඇතුල් කරන්න</string>
+    <string name="keyguard_sim_locked">SIM අගුළු යොදා ඇත</string>
+    <string name="keyguard_upin_enter_default">SIM UPIN ඇතුල් කරන්න</string>
+    <string name="keyguard_upuk_enter_default">UPUK කේතය ඇතුල් කරන්න</string>
+    <string name="keyguard_wrong_pin_code">වැරදි PIN</string>
+    <string name="keyguard_wrong_security_code">වැරදි ආරක්ෂක කේතය</string>
+    <string name="keyguard_wrong_upin_code">වැරදි UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">නව UPIN එක තහවුරු කරන්න</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN එකිනෙකට නොගැලපේ</string>
+    <string name="kg_invalid_sim_upin_hint">ඉලක්කම් 4 සිට 8 දක්වා ගණනකින් සැදි UPIN එකක් ඇතුල් කරන්න</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK කේතය ඉලක්කම් 8 කින් හෝ වැඩි ගණනකින් යුක්ත විය යුතුය</string>
+    <string name="kg_invalid_upuk">වැරදි UPUK</string>
+    <string name="kg_puk_enter_upin_hint">නව SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">ඔබ මේ වතාවේ වැරදි ආරක්ෂණ කේතය ඇතුල් කළ හොත්, ඔබගේ දුරකථනය මත සියලුම පෞද්ගලික අන්තර්ගතය මැකී යනු ඇත.</string>
+    <string name="lockscreen_general_warning_title">අගුළු මිදිය නොහැකි විය</string>
+    <string name="lockscreen_wipe_warning_text">ඔබ කිහිප වතාවක්ම වැරදි ආරක්ෂණ කේතය ඇතුල් කරන ලද්දෙහිය. ඔබට තව එක් උත්සාහයක් අවශ්‍ය නම්, කරුණාකර මෙම පෙළ ඇතුල් කරන්න: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">රහස් වචනය වැරදියි</string>
+    <string name="no_network_access">ජාල ප්‍රවේශ නොමැත</string>
+    <string name="ok_msg">හරි</string>
+</resources>

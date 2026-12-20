@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">సిమ్‌తో సమస్య</string>
+    <string name="keyguard_password_puk_failed">పియుకె అన్‌లా.చే.లేదు</string>
+    <string name="lockscreen_carrier_default">సర్వీసు లేదు</string>
+    <string name="lockscreen_transport_prev_description">మునుపటి ట్రాక్ బటన్</string>
+    <string name="lockscreen_transport_next_description">తరువాత ట్రాక్ బటన్</string>
+    <string name="lockscreen_transport_pause_description">విరామం బటన్</string>
+    <string name="lockscreen_transport_play_description">ప్లే బటన్</string>
+    <string name="lockscreen_transport_stop_description">ఆపు బటన్</string>
+    <string name="emergency_calls_only">అత్యవసర కాల్‌లు మాత్రమే</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">సిమ్ అన్‌లాక్ చేస్తోంది</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"మీరు మీ అన్‌లాక్ పాటర్న్%d సార్లు తప్పు గీసారు. %d సార్లు విఫలమైన ప్రయత్నాల తరువాత, మీరు మీ ఫోన్‌తో మీ ఖాతా ఉపయోగించి అన్‌లాక్ చేయమని అడగబడతారు.
+
+%d సెకెన్లలో తిరిగి ప్రయత్నించండి."</string>
+    <string name="lockscreen_glogin_instructions">అన్‌లాక్ చేయడానికి, మీ ఖాతాతో సైన్ ఇన్ చెయ్యండి.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">మీ వాడేవారి పేరు లేక వినియోగదారు పేరు మరిచిపోయారా?</string>
+    <string name="keyguard_accessibility_add_widget">విడ్జెట్ చేర్చు.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">ఖాళీ</string>
+    <string name="keyguard_accessibility_widget">%1$s విడ్జెట్</string>
+    <string name="keyguard_accessibility_user_selector">వినియోగదారు ఎంపిక చేసే విడ్జెట్</string>
+    <string name="keyguard_accessibility_status">స్థితి</string>
+    <string name="keyguard_accessibility_camera">కెమెరా</string>
+    <string name="keyguard_accessibility_widget_reorder_start">విడ్జెట్ ను తిరిగిక్రమంలో ఉంచుట ప్రారంభమయింది.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">విడ్జెట్లు తిరిగి ఆర్డర్ చేయబడ్డాయి</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s విడ్జెట్ తొలగించబడింది</string>
+    <string name="keyguard_accessibility_slide_unlock">అన్‌లాక్ చేయడానికి స్పైప్ చెయ్యండి</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN అన్‌లాక్</string>
+    <string name="keyguard_accessibility_password_unlock">పాస్‌వర్డ్ అన్‌లాక్ చెయ్యి</string>
+    <string name="keyguard_accessibility_show_bouncer">కొనసాగడానికి అన్‌లాక్ చెయ్యండి</string>
+    <string name="keyguard_accessibility_hide_bouncer">లాంచ్ రద్దు అయింది</string>
+    <string name="kg_wrong_password">తప్పుడు సురక్ష కోడ్</string>
+    <string name="kg_too_many_failed_attempts_countdown">%d సెకెన్లలో తిరిగి ప్రయత్నించండి</string>
+    <string name="kg_pin_instructions">సురక్ష కోడ్ ఎంటర్ చెయ్యి</string>
+    <string name="kg_password_instructions">సురక్ష కోడ్ ఎంటర్ చెయ్యి</string>
+    <string name="kg_puk_enter_pin_hint">కొత్త సిమ్ పిన్</string>
+    <string name="kg_enter_confirm_pin_hint">కొత్త పిన్ నిర్ధరించండి</string>
+    <string name="kg_sim_unlock_progress_dialog_message">సిమ్ అన్‌లాక్ చేస్తోంది</string>
+    <string name="kg_password_wrong_pin_code">తప్పు పిన్</string>
+    <string name="kg_invalid_sim_pin_hint">4 నుండి 8 నంబర్లు ఉన్న పిన్ ఎంటర్ చెయ్యండి</string>
+    <string name="kg_invalid_sim_puk_hint">PUK కోడ్ 8 నంబర్లు లేక ఎక్కువ ఉండాలి</string>
+    <string name="kg_invalid_puk">తప్పు పియుకె</string>
+    <string name="kg_invalid_confirm_pin_hint">పిన్‌లు మాచ్ అవ్వలేదు</string>
+    <string name="kg_login_instructions">అన్‌లాక్ చేయడానికి, మీ ఖాతాతో సైన్ ఇన్ చెయ్యండి.</string>
+    <string name="kg_login_username_hint">వాడేవారి పేరు (ఈమెయిల్)</string>
+    <string name="kg_login_password_hint">సురక్ష కోడ్</string>
+    <string name="kg_login_submit_button">సైన్ ఇన్</string>
+    <string name="kg_login_invalid_input">తప్. వాడ. పేరు లే. పాస్‌వ.</string>
+    <string name="kg_login_account_recovery_hint">మీ వాడేవారి పేరు లేక వినియోగదారు పేరు మరిచిపోయారా?</string>
+    <string name="kg_login_checking_password">ఖాతా తనిఖీ చేస్తోంది</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"మీరు తప్పుడు పిన్ %d సార్లు ఎంటర్ చేసారు.
+
+%d సెకన్లలో తిరిగి ప్రయత్నించండి.
+"</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"మీరు తప్పుడు పిన్ %d సార్లు ఎంటర్ చేసారు.
+
+%d సెకన్లలో తిరిగి ప్రయత్నించండి.
+"</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">మీరు మీ ఫోన్‌ను %d సార్లు అన్‌లాక్ చేయడానికి ప్రయత్నించారు. %d ప్రయత్నాల తరువాత, ఫాక్టరీ సెట్టింగులు పునరుద్దరించబడతాయి, మరియు వినియోగదారు డాటా అంతా పోతుంది.</string>
+    <string name="kg_failed_attempts_now_wiping">మీరు తప్పుడు సురక్ష కోడ్ %d సార్లు ఎంటర్ చేసారు. ఫోన్ యొక్క ఫాక్టరీ సెట్టింగులు ఇప్పుడు పునరుద్ధరించబడతాయి.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"మీరు మీ అన్‌లాక్ పాటర్న్%d సార్లు తప్పు గీసారు. %d సార్లు విఫలమైన ప్రయత్నాల తరువాత, మీరు మీ ఫోన్‌తో మీ ఖాతా ఉపయోగించి అన్‌లాక్ చేయమని అడగబడతారు.
+
+%d సెకెన్లలో తిరిగి ప్రయత్నించండి."</string>
+    <string name="keyboardview_keycode_delete">తొలగించు</string>
+    <string name="pinpuk_attempts">మిగిలిన ప్రయత్నాలు</string>
+    <string name="keyboard_headset_required_to_hear_password">మీరు నొక్కుతున్నప్పుడు కీలను వినడానికి హెడ్‌ఫోన్లు పెట్టుకోండి</string>
+    <string name="keyboard_password_character_no_headset">చుక్క</string>
+    <string name="user_switched">వీరు ప్రస్తుత వినియోగదారు %1$s</string>
+    <string name="accessibility_battery_level">బ్యాటరీ %d శాతం ఉంది.</string>
+    <string name="cancel_msg">రద్దు చెయ్యి</string>
+    <string name="keyguard_password_enter_default">సురక్ష కోడ్ ఎంటర్ చెయ్యి</string>
+    <string name="keyguard_password_upuk_failed">యుపియుకె అన్‌లాక్ చేయలేదు</string>
+    <string name="keyguard_perso_lock_enter_default">అన్‌లాక్ కోడ్ ఎంటర్ చెయ్యి</string>
+    <string name="keyguard_perso_lock_message">మీ ఫోన్ ఉపయోగించడానికి, మీరు SIM1 వంటి సరైన సిమ్‌ను ఉపయోగిస్తున్నారో లేదో తనిఖీ చేయండి లేదా దానిని సిమ్ అన్‌లాక్ కోడ్‌తో అన్‌లాక్ చేయాలి. దీనిని మీ ఆపరేటర్ నుండి పొందవచ్చు. మీ ఫోన్ పునఃప్రారంభం అవుతుంది.</string>
+    <string name="keyguard_perso_lock_wrong_code">తప్పు కోడ్</string>
+    <string name="keyguard_pin_enter_default">సిమ్ పిన్ ఎంటర్ చెయ్యండి</string>
+    <string name="keyguard_puk_enter_default">పియుకె ఎంటర్ చెయ్యి</string>
+    <string name="keyguard_sim_locked">సిమ్ లాక్ అయింది</string>
+    <string name="keyguard_upin_enter_default">సిమ్ యుపిన్ ఎంటర్ చెయ్యండి</string>
+    <string name="keyguard_upuk_enter_default">యుపియుకె ఎంటర్ చెయ్యండి</string>
+    <string name="keyguard_wrong_pin_code">తప్పు పిన్</string>
+    <string name="keyguard_wrong_security_code">తప్పుడు సురక్ష కోడ్</string>
+    <string name="keyguard_wrong_upin_code">తప్పు యుపిన్</string>
+    <string name="kg_enter_confirm_upin_hint">కొత్త యుపిన్ నిర్ధారించండి</string>
+    <string name="kg_invalid_confirm_upin_hint">యుపిన్‌లు మాచ్ అవ్వలేదు</string>
+    <string name="kg_invalid_sim_upin_hint">4 నుండి 8 నంబర్లు ఉన్న యుపిన్ ఎంటర్ చెయ్యండి</string>
+    <string name="kg_invalid_sim_upuk_hint">యుపియుకె కోడ్ 8 నంబర్లు లేక ఎక్కువ ఉండాలి</string>
+    <string name="kg_invalid_upuk">తప్పు యుపియుకె</string>
+    <string name="kg_puk_enter_upin_hint">కొత్త సిమ్ యుపిన్</string>
+    <string name="lockscreen_final_wipe_warning_text">మీరు ఈ సారి తప్పుడు సురక్ష కోడ్ ఎంటర్ చేస్తే, మీ ఫోన్లో ఉన్న వ్యక్తిగత కంటెంట్ అంతా తొలగిపోతుంది.</string>
+    <string name="lockscreen_general_warning_title">అన్‌లాక్ చేయలేదు</string>
+    <string name="lockscreen_wipe_warning_text">మీరు తప్పుడు సురక్ష కోడ్ చాలా సార్లు ఎంటర్ చేసారు. మీకు మరొక్క ప్రయత్నం కావాలంటే, దయచేసి ఈ వచనం ఎంటర్ చెయ్యండి: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">తప్పు పాస్‌వర్డ్</string>
+    <string name="no_network_access">నెట్‌వ.ప్రాప్య.లేదు</string>
+    <string name="ok_msg">సరే</string>
+</resources>

@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">Введите PIN-код</string>
+    <string name="keyguard_password_enter_puk_code">Введите PUK-код и новый PIN-код</string>
+    <string name="keyguard_password_enter_puk_prompt">PUK-код</string>
+    <string name="keyguard_password_enter_pin_prompt">Новый PIN-код</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">Нажмите для ввода пароля</font></string>
+    <string name="keyguard_password_enter_password_code">Введите пароль</string>
+    <string name="keyguard_password_enter_pin_password_code">Введите PIN-код</string>
+    <string name="keyguard_password_wrong_pin_code">Неверный PIN-код.</string>
+    <string name="keyguard_password_pin_failed">Проблема с SIM-картой</string>
+    <string name="keyguard_password_puk_failed">Невозм. разбл. PUK</string>
+    <string name="keyguard_label_text">Для разблокировки нажмите \"Меню\", а затем 0.</string>
+    <string name="lockscreen_carrier_default">Нет обслужив.</string>
+    <string name="lockscreen_screen_locked">Экран заблокирован.</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">Нажмите \"Меню\", чтобы разблокировать экран или вызвать службу экстренной помощи.</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">Для разблокировки нажмите \"Меню\".</string>
+    <string name="lockscreen_pattern_instructions">Введите графический ключ</string>
+    <string name="lockscreen_emergency_call">Экстренный вызов</string>
+    <string name="lockscreen_return_to_call">Вернуться к вызову</string>
+    <string name="lockscreen_pattern_correct">Правильно!</string>
+    <string name="lockscreen_pattern_wrong">Повторите попытку</string>
+    <string name="lockscreen_password_wrong">Повторите попытку</string>
+    <string name="faceunlock_multiple_failures">Все попытки войти с помощью Фейсконтроля использованы</string>
+    <string name="lockscreen_plugged_in">Идет зарядка (%d%%)</string>
+    <string name="lockscreen_charged">Заряжено</string>
+    <string name="lockscreen_battery_short">%d%%</string>
+    <string name="lockscreen_low_battery">Подключите зарядное устройство</string>
+    <string name="lockscreen_missing_sim_message_short">Нет SIM-карты</string>
+    <string name="lockscreen_missing_sim_message">SIM-карта не установлена.</string>
+    <string name="lockscreen_missing_sim_instructions">Вставьте SIM-карту.</string>
+    <string name="lockscreen_missing_sim_instructions_long">SIM-карта отсутствует или недоступна. Вставьте SIM-карту.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">SIM-карта непригодна к использованию.</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"SIM-карта окончательно заблокирована.
+Чтобы получить новую, обратитесь к своему оператору."</string>
+    <string name="lockscreen_transport_prev_description">Предыдущая композ.</string>
+    <string name="lockscreen_transport_next_description">Следующая композиция</string>
+    <string name="lockscreen_transport_pause_description">Пауза</string>
+    <string name="lockscreen_transport_play_description">Воспроизв.</string>
+    <string name="lockscreen_transport_stop_description">Стоп</string>
+    <string name="emergency_calls_only">Только экстр. вызовы</string>
+    <string name="lockscreen_network_locked_message">Сеть заблокирована</string>
+    <string name="lockscreen_sim_puk_locked_message">SIM-карта заблокирована с помощью кода PUK.</string>
+    <string name="lockscreen_sim_puk_locked_instructions">Ознакомьтесь с руководством пользователя или свяжитесь со службой поддержки.</string>
+    <string name="lockscreen_sim_locked_message">SIM-карта заблокирована</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Разблок. SIM</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"Вы %d раз неверно указали графический ключ. 
+
+Повтор через %d сек."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"Вы %d раз неверно указали пароль. 
+
+Повтор через %d сек."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"Вы %d раз неверно указали PIN-код. 
+
+Повтор через %d сек."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Ключ разблокировки нарисован неправильно %d раз(а). После еще %d ошибок потребуется разблокировать телефон через учетную запись электронной почты.
+
+Повторите попытку через %d сек."</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">Вы %d раз не смогли разблокировать телефон. После %d неверных попыток будут восстановлены заводские настройки, что приведет к удалению всех пользовательских данных.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">Вы %d раз не смогли разблокировать телефон. Будут восстановлены заводские настройки.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">Повторите попытку через %d с.</string>
+    <string name="lockscreen_forgot_pattern_button_text">Забыли графический ключ?</string>
+    <string name="lockscreen_glogin_forgot_pattern">Снятие блокировки аккаунта</string>
+    <string name="lockscreen_glogin_too_many_attempts">Неверный графический ключ</string>
+    <string name="lockscreen_glogin_instructions">Для разблокировки войдите в учетную запись.</string>
+    <string name="lockscreen_glogin_username_hint">Имя пользователя (эл. почта)</string>
+    <string name="lockscreen_glogin_password_hint">Пароль</string>
+    <string name="lockscreen_glogin_submit_button">Вход</string>
+    <string name="lockscreen_glogin_invalid_input">Неверное имя пользователя или пароль.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Забыли имя пользователя или пароль?</string>
+    <string name="lockscreen_glogin_checking_password">Проверка…</string>
+    <string name="lockscreen_unlock_label">Разблокировать</string>
+    <string name="lockscreen_sound_on_label">Вкл. звук</string>
+    <string name="lockscreen_sound_off_label">Откл. звук</string>
+    <string name="lockscreen_access_pattern_start">Ввод графического ключа</string>
+    <string name="lockscreen_access_pattern_cleared">Графический ключ сброшен</string>
+    <string name="lockscreen_access_pattern_cell_added">Ячейка добавлена</string>
+    <string name="lockscreen_access_pattern_detected">Графический ключ введен</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. Виджет %2$d из %3$d.</string>
+    <string name="keyguard_accessibility_add_widget">Добавить виджет</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Пусто</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">Область разблокировки развернута</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">Область разблокировки свернута</string>
+    <string name="keyguard_accessibility_widget">Виджет %1$s</string>
+    <string name="keyguard_accessibility_user_selector">Виджет выбора пользователя</string>
+    <string name="keyguard_accessibility_status">Состояние</string>
+    <string name="keyguard_accessibility_camera">Камера</string>
+    <string name="keygaurd_accessibility_media_controls">Управление блокировкой</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Началось изменение порядка виджетов.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Порядок виджетов изменен</string>
+    <string name="keyguard_accessibility_widget_deleted">Виджет %1$s удален</string>
+    <string name="keyguard_accessibility_expand_lock_area">Развернуть области разблокировки</string>
+    <string name="keyguard_accessibility_slide_unlock">Проведите для разблокировки</string>
+    <string name="keyguard_accessibility_pattern_unlock">Графический ключ</string>
+    <string name="keyguard_accessibility_face_unlock">Фейсконтроль</string>
+    <string name="keyguard_accessibility_pin_unlock">Разблокировка PIN</string>
+    <string name="keyguard_accessibility_password_unlock">Разблокировка пароля</string>
+    <string name="keyguard_accessibility_pattern_area">Область ввода графического ключа</string>
+    <string name="keyguard_accessibility_slide_area">Область слайдера</string>
+    <string name="keyguard_accessibility_show_bouncer">Разблокируйте для продолжения</string>
+    <string name="keyguard_accessibility_hide_bouncer">Запуск отменен</string>
+    <string name="description_direction_down">Проведите вниз, чтобы %s.</string>
+    <string name="kg_emergency_call_label">Экстренный вызов</string>
+    <string name="kg_forgot_pattern_button_text">Забыли графический ключ?</string>
+    <string name="kg_wrong_pattern">Неправильный графический ключ</string>
+    <string name="kg_wrong_password">Неправ. защитн. код</string>
+    <string name="kg_wrong_pin">Неправильный PIN-код</string>
+    <string name="kg_too_many_failed_attempts_countdown">Повторите через %d сек.</string>
+    <string name="kg_pattern_instructions">Введите графический ключ</string>
+    <string name="kg_sim_pin_instructions">Введите PIN-код SIM-карты</string>
+    <string name="kg_pin_instructions">Введите защитный код</string>
+    <string name="kg_password_instructions">Введите защитный код</string>
+    <string name="kg_puk_enter_puk_hint">SIM-карта заблокирована. Чтобы продолжить, введите PUK-код. За подробной информацией обратитесь к своему оператору связи.</string>
+    <string name="kg_puk_enter_pin_hint">Новый PIN SIM</string>
+    <string name="kg_enter_confirm_pin_hint">Подтв. новый PIN</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Разблок. SIM</string>
+    <string name="kg_password_wrong_pin_code">Неправ. PIN</string>
+    <string name="kg_invalid_sim_pin_hint">Введите PIN от 4 до 8 цифр</string>
+    <string name="kg_invalid_sim_puk_hint">PUK должен содержать не менее 8 цифр</string>
+    <string name="kg_invalid_puk">Неправ. PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN-коды не совпад.</string>
+    <string name="kg_login_too_many_attempts">Слишком много попыток ввода графического ключа</string>
+    <string name="kg_login_instructions">Для разблокировки войдите в учетную запись.</string>
+    <string name="kg_login_username_hint">Имя польз. (э/п)</string>
+    <string name="kg_login_password_hint">Защитный код</string>
+    <string name="kg_login_submit_button">Вход</string>
+    <string name="kg_login_invalid_input">Неправ. имя польз./пароль</string>
+    <string name="kg_login_account_recovery_hint">Забыли имя пользователя или пароль?</string>
+    <string name="kg_login_checking_password">Проверка учетной записи</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Защитный код введен неправильно %d раз(а).
+
+Повторите попытку через %d сек."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Защитный код введен неправильно %d раз(а).
+
+Повторите попытку через %d сек."</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"Вы %d раз неверно указали графический ключ.
+
+Повтор через %d сек."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Вы пытались разблокировать телефон %d раз(а). После еще %d попыток будут восстановлены заводские параметры и все данные будут потеряны.</string>
+    <string name="kg_failed_attempts_now_wiping">Защитный код введен неправильно %d раз(а). Будут восстановлены заводские настройки телефона.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Ключ разблокировки нарисован неправильно %d раз(а). После еще %d ошибок потребуется разблокировать телефон через учетную запись электронной почты.
+
+Повторите попытку через %d сек."</string>
+    <string name="kg_text_message_separator">" – "</string>
+    <string name="kg_reordering_delete_drop_target_text">Удалить</string>
+    <string name="keyboardview_keycode_delete">Удалить</string>
+    <string name="keyboardview_keycode_enter">Клавиша ввода</string>
+    <string name="keyboardview_keycode_cancel">Отмена</string>
+    <string name="pinpuk_attempts">попыт. осталось</string>
+    <string name="description_direction_up">Проведите вверх, чтобы %s.</string>
+    <string name="description_direction_left">Проведите влево, чтобы %s.</string>
+    <string name="description_direction_right">Проведите вправо, чтобы %s.</string>
+    <string name="description_target_unlock">Разблокировать</string>
+    <string name="description_target_camera">Камера</string>
+    <string name="description_target_silent">Без звука</string>
+    <string name="description_target_soundon">Включить звук</string>
+    <string name="description_target_search">Поиск</string>
+    <string name="keyboard_headset_required_to_hear_password">Подключите наушники, чтобы слышать звук нажимаемых клавиш</string>
+    <string name="keyboard_password_character_no_headset">Точка</string>
+    <string name="user_switched">Текущий пользователь: %1$s</string>
+    <string name="accessibility_battery_level">Заряд батареи: %d процентов.</string>
+    <string name="cancel_msg">Отмена</string>
+    <string name="keyguard_password_enter_default">Введите защитный код</string>
+    <string name="keyguard_password_upuk_failed">Невозможно разблокировать UPUK</string>
+    <string name="keyguard_perso_lock_enter_default">Введите код разблокировки</string>
+    <string name="keyguard_perso_lock_message">Чтобы пользоваться телефоном, убедитесь, что в качестве SIM1 используется правильная SIM-карта, или разблокируйте карту с помощью кода разблокировки SIM. Узнать код можно у оператора. Телефон перезагрузится.</string>
+    <string name="keyguard_perso_lock_wrong_code">Неправильный код</string>
+    <string name="keyguard_pin_enter_default">Введ. SIM PIN</string>
+    <string name="keyguard_puk_enter_default">Введите PUK</string>
+    <string name="keyguard_sim_locked">SIM заблок.</string>
+    <string name="keyguard_upin_enter_default">Введите UPIN для SIM</string>
+    <string name="keyguard_upuk_enter_default">Введите UPUK-код</string>
+    <string name="keyguard_wrong_pin_code">Неправ. PIN</string>
+    <string name="keyguard_wrong_security_code">Неправ. защитн. код</string>
+    <string name="keyguard_wrong_upin_code">Неправильный UPIN-код</string>
+    <string name="kg_enter_confirm_upin_hint">Подтвердите новый UPIN</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN-коды не совпадают</string>
+    <string name="kg_invalid_sim_upin_hint">Введите UPIN-код от 4 до 8 цифр</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK-код должен содержать не менее 8 цифр</string>
+    <string name="kg_invalid_upuk">Неправильный UPUK-код</string>
+    <string name="kg_puk_enter_upin_hint">Новый UPIN для SIM</string>
+    <string name="lockscreen_final_wipe_warning_text">Если в этот раз ввести неправильный код защиты, все личные данные будут удалены из телефона.</string>
+    <string name="lockscreen_general_warning_title">Не удалось разблокировать</string>
+    <string name="lockscreen_wipe_warning_text">Вы несколько раз ввели неправильный код защиты. Чтобы получить еще одну попытку, введите этот текст: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Неправ. пароль</string>
+    <string name="no_network_access">Нет сети</string>
+    <string name="ok_msg">ОК</string>
+</resources>

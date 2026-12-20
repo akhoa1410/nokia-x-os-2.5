@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">Pincode typen</string>
+    <string name="keyguard_password_enter_puk_code">Geef de PUK-code en de nieuwe pincode op</string>
+    <string name="keyguard_password_enter_puk_prompt">PUK-code</string>
+    <string name="keyguard_password_enter_pin_prompt">Nieuwe pincode</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">Raak aan om wachtwoord in te voeren</font></string>
+    <string name="keyguard_password_enter_password_code">Typ het wachtwoord om te ontgrendelen</string>
+    <string name="keyguard_password_enter_pin_password_code">Typ pincode om te ontgrendelen</string>
+    <string name="keyguard_password_wrong_pin_code">Onjuiste pincode.</string>
+    <string name="keyguard_password_pin_failed">Probleem met de SIM</string>
+    <string name="keyguard_password_puk_failed">Kan PUK niet ontgrend.</string>
+    <string name="keyguard_label_text">"Druk op 'Menu' en vervolgens op 0 om te ontgrendelen."</string>
+    <string name="lockscreen_carrier_default">Geen dienst</string>
+    <string name="lockscreen_screen_locked">Scherm vergrendeld.</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">"Druk op 'Menu' om te ontgrendelen of noodoproep te plaatsen."</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">"Druk op 'Menu' om te ontgrendelen."</string>
+    <string name="lockscreen_pattern_instructions">Patroon tekenen om te ontgrendelen</string>
+    <string name="lockscreen_emergency_call">Noodoproep</string>
+    <string name="lockscreen_return_to_call">Terug naar gesprek</string>
+    <string name="lockscreen_pattern_correct">Juist!</string>
+    <string name="lockscreen_pattern_wrong">Opnieuw proberen</string>
+    <string name="lockscreen_password_wrong">Nogmaals proberen</string>
+    <string name="faceunlock_multiple_failures">Maximaal aantal pogingen voor Ontgrendelen via gezichtsherkenning overschreden</string>
+    <string name="lockscreen_plugged_in">Opladen, %d%%</string>
+    <string name="lockscreen_charged">Opgeladen</string>
+    <string name="lockscreen_battery_short">%d%%</string>
+    <string name="lockscreen_low_battery">Sluit de oplader aan.</string>
+    <string name="lockscreen_missing_sim_message_short">Geen simkaart</string>
+    <string name="lockscreen_missing_sim_message">Geen SIM-kaart in telefoon.</string>
+    <string name="lockscreen_missing_sim_instructions">Plaats een simkaart.</string>
+    <string name="lockscreen_missing_sim_instructions_long">De simkaart ontbreekt of kan niet worden gelezen. Plaats een simkaart.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">Onbruikbare simkaart.</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"Uw simkaart is permanent uitgeschakeld.
+ Neem contact op met uw mobiele serviceprovider voor een nieuwe simkaart."</string>
+    <string name="lockscreen_transport_prev_description">Knop vorige track</string>
+    <string name="lockscreen_transport_next_description">Knop volgende track</string>
+    <string name="lockscreen_transport_pause_description">Onderbrekingsknop</string>
+    <string name="lockscreen_transport_play_description">Afspeelknop</string>
+    <string name="lockscreen_transport_stop_description">Stopknop</string>
+    <string name="emergency_calls_only">Alleen noodoproepen</string>
+    <string name="lockscreen_network_locked_message">Netwerk vergrendeld</string>
+    <string name="lockscreen_sim_puk_locked_message">SIM-kaart is vergrendeld met PUK-code.</string>
+    <string name="lockscreen_sim_puk_locked_instructions">Raadpleeg de gebruikershandleiding of neem contact op met de klantenservice.</string>
+    <string name="lockscreen_sim_locked_message">SIM-kaart is vergrendeld.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">SIM ontgrendelen</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"U heeft uw ontgrendelingspatroon %d keer onjuist getekend. 
+
+Probeer het over %d seconden opnieuw."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"U heeft uw wachtwoord %d keer onjuist getypt. 
+
+Probeer het over %d seconden opnieuw."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"U heeft uw pincode %d keer onjuist getypt. 
+
+Probeer het over %d seconden opnieuw."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"U hebt uw ontgrendelingspatroon %d keer verkeerd getekend. Na nog %d mislukte pogingen wordt u gevraagd uw telefoon met uw account te ontgrendelen.
+
+Probeer het na %d seconden nogmaals."</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">U heeft nu %d keer geprobeerd de telefoon op een onjuiste manier te ontgrendelen. Na nog eens %d mislukte pogingen worden de fabrieksinstellingen hersteld op de telefoon en gaan alle gebruikersgegevens verloren.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">U heeft %d keer geprobeerd de telefoon op een onjuiste manier te ontgrendelen. De fabrieksinstellingen worden nu hersteld op de telefoon.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">Probeer het over %d seconden opnieuw.</string>
+    <string name="lockscreen_forgot_pattern_button_text">Patroon vergeten?</string>
+    <string name="lockscreen_glogin_forgot_pattern">Account ontgrendelen</string>
+    <string name="lockscreen_glogin_too_many_attempts">Te veel patroonpogingen</string>
+    <string name="lockscreen_glogin_instructions">Meld u aan met uw account om te ontgrendelen.</string>
+    <string name="lockscreen_glogin_username_hint">Gebruikersnaam (e-mail)</string>
+    <string name="lockscreen_glogin_password_hint">Wachtwoord</string>
+    <string name="lockscreen_glogin_submit_button">Inloggen</string>
+    <string name="lockscreen_glogin_invalid_input">Gebruikersnaam of wachtwoord ongeldig.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Uw gebruikersnaam of wachtwoord vergeten?</string>
+    <string name="lockscreen_glogin_checking_password">Controleren…</string>
+    <string name="lockscreen_unlock_label">Ontgrendelen</string>
+    <string name="lockscreen_sound_on_label">Geluid aan</string>
+    <string name="lockscreen_sound_off_label">Geluid uit</string>
+    <string name="lockscreen_access_pattern_start">Patroon gestart</string>
+    <string name="lockscreen_access_pattern_cleared">Patroon gewist</string>
+    <string name="lockscreen_access_pattern_cell_added">Cel toegevoegd</string>
+    <string name="lockscreen_access_pattern_detected">Patroon voltooid</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. Widget %2$d van %3$d.</string>
+    <string name="keyguard_accessibility_add_widget">Voeg widget toe.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Leeg</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">Ontgrendelingsgebied uitgevouwen.</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">Ontgrendelingsgebied samengevouwen.</string>
+    <string name="keyguard_accessibility_widget">%1$s-widget</string>
+    <string name="keyguard_accessibility_user_selector">Gebruikersselectiewidget</string>
+    <string name="keyguard_accessibility_status">Status</string>
+    <string name="keyguard_accessibility_camera">Camera</string>
+    <string name="keygaurd_accessibility_media_controls">Mediabediening</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Opnieuw ordenen widgets gestart.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Widgets weer geordend</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s widget verwijderd</string>
+    <string name="keyguard_accessibility_expand_lock_area">Ontgrendelingsgebied uitvouwen.</string>
+    <string name="keyguard_accessibility_slide_unlock">Veeg om te ontgrendelen</string>
+    <string name="keyguard_accessibility_pattern_unlock">Ontgrendeling via patroon.</string>
+    <string name="keyguard_accessibility_face_unlock">Ontgrendelen via gezichtsherkenning</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN-ontgrend.</string>
+    <string name="keyguard_accessibility_password_unlock">Wachtwoordontgrend.</string>
+    <string name="keyguard_accessibility_pattern_area">Tekengebied voor patroon.</string>
+    <string name="keyguard_accessibility_slide_area">Schuifgebied.</string>
+    <string name="keyguard_accessibility_show_bouncer">Ontgrendel om door te gaan</string>
+    <string name="keyguard_accessibility_hide_bouncer">Starten geannuleerd</string>
+    <string name="description_direction_down">Veeg omlaag voor %s.</string>
+    <string name="kg_emergency_call_label">Noodoproep</string>
+    <string name="kg_forgot_pattern_button_text">Patroon vergeten</string>
+    <string name="kg_wrong_pattern">Onjuist patroon</string>
+    <string name="kg_wrong_password">Verkeerde beveiligingscode</string>
+    <string name="kg_wrong_pin">Onjuiste pincode</string>
+    <string name="kg_too_many_failed_attempts_countdown">Probeer opn. na %d sec.</string>
+    <string name="kg_pattern_instructions">Teken uw patroon</string>
+    <string name="kg_sim_pin_instructions">Geef de pincode van de simkaart op</string>
+    <string name="kg_pin_instructions">Beveiligingscode invoeren</string>
+    <string name="kg_password_instructions">Beveiligingscode invoeren</string>
+    <string name="kg_puk_enter_puk_hint">De simkaart is nu uitgeschakeld. Geef de PUK-code op om door te gaan. Neem contact op met de provider voor informatie.</string>
+    <string name="kg_puk_enter_pin_hint">Nwe SIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">Nwe PIN bevstgn</string>
+    <string name="kg_sim_unlock_progress_dialog_message">SIM ontgrendelen</string>
+    <string name="kg_password_wrong_pin_code">Foute PIN</string>
+    <string name="kg_invalid_sim_pin_hint">Een PIN van 4 - 8 cijfers invoeren</string>
+    <string name="kg_invalid_sim_puk_hint">De PUK-code moet 8 cijfers of meer zijn</string>
+    <string name="kg_invalid_puk">Foute PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">"PIN's niet hetzelfde"</string>
+    <string name="kg_login_too_many_attempts">Te veel patroonpogingen</string>
+    <string name="kg_login_instructions">Meld u aan met uw account om te ontgrendelen.</string>
+    <string name="kg_login_username_hint">Gebruikersnaam (e-mail)</string>
+    <string name="kg_login_password_hint">Beveiligingscode</string>
+    <string name="kg_login_submit_button">Aanmelden</string>
+    <string name="kg_login_invalid_input">Gebruikersnaam of wachtwoord fout</string>
+    <string name="kg_login_account_recovery_hint">Uw gebruikersnaam of wachtwoord vergeten?</string>
+    <string name="kg_login_checking_password">Account controleren</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"U hebt %d keer de foute PIN ingevoerd.
+
+Probeer het over %d seconden opnieuw."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"U hebt %d keer de foute PIN ingevoerd.
+
+Probeer het over %d seconden opnieuw."</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"U heeft uw ontgrendelingspatroon %d keer onjuist getekend. 
+
+Probeer het over %d seconden opnieuw."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">U hebt %d keer geprobeerd uw telefoon te ontgrendelen. Na nog %d pogingen worden de fabrieksinstellingen van de telefoon hersteld en gaan alle gebruikersgegevens verloren.</string>
+    <string name="kg_failed_attempts_now_wiping">U hebt %d keer de foute beveiligingscode ingevoerd. De fabrieksinstellingen van de telefoon worden nu hersteld.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"U hebt uw ontgrendelingspatroon %d keer verkeerd getekend. Na nog %d mislukte pogingen wordt u gevraagd uw telefoon met uw account te ontgrendelen.
+
+Probeer het na %d seconden nogmaals."</string>
+    <string name="kg_text_message_separator">" — "</string>
+    <string name="kg_reordering_delete_drop_target_text">Verwijderen</string>
+    <string name="keyboardview_keycode_delete">Verwijderen</string>
+    <string name="keyboardview_keycode_enter">Enter</string>
+    <string name="keyboardview_keycode_cancel">Annuleren</string>
+    <string name="pinpuk_attempts">pogingen over</string>
+    <string name="description_direction_up">Veeg omhoog voor %s.</string>
+    <string name="description_direction_left">Veeg naar links voor %s.</string>
+    <string name="description_direction_right">Veeg naar rechts voor %s.</string>
+    <string name="description_target_unlock">Ontgrendelen</string>
+    <string name="description_target_camera">Camera</string>
+    <string name="description_target_silent">Stil</string>
+    <string name="description_target_soundon">Geluid aan</string>
+    <string name="description_target_search">Zoeken</string>
+    <string name="keyboard_headset_required_to_hear_password">Steek er een hoofdtelefoon in om de toetsen bij het indrukken luid te horen</string>
+    <string name="keyboard_password_character_no_headset">Punt</string>
+    <string name="user_switched">Huidige gebruiker is %1$s</string>
+    <string name="accessibility_battery_level">De batterij staat op %d procent.</string>
+    <string name="cancel_msg">Annuleren</string>
+    <string name="keyguard_password_enter_default">Beveiligingscode invoeren</string>
+    <string name="keyguard_password_upuk_failed">Kan UPUK niet ontgrendelen</string>
+    <string name="keyguard_perso_lock_enter_default">Voer ontgrendelingscode in</string>
+    <string name="keyguard_perso_lock_message">U moet controleren of u de juiste SIM als SIM1 gebruikt of deze met de SIM-ontgrendelingscode ontgrendelen om uw telefoon te kunnen gebruiken. U kunt deze code van uw operator krijgen. Uw telefoon start opnieuw op.</string>
+    <string name="keyguard_perso_lock_wrong_code">Verkeerde code</string>
+    <string name="keyguard_pin_enter_default">SIM PIN invoeren</string>
+    <string name="keyguard_puk_enter_default">PUK-code invoeren</string>
+    <string name="keyguard_sim_locked">SIM is vergrendeld</string>
+    <string name="keyguard_upin_enter_default">SIM UPIN invoeren</string>
+    <string name="keyguard_upuk_enter_default">UPUK-code invoeren</string>
+    <string name="keyguard_wrong_pin_code">Foute PIN</string>
+    <string name="keyguard_wrong_security_code">Verkeerde beveiligingscode</string>
+    <string name="keyguard_wrong_upin_code">Foute UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">Bevestig nieuwe UPIN</string>
+    <string name="kg_invalid_confirm_upin_hint">"UPIN's niet hetzelfde"</string>
+    <string name="kg_invalid_sim_upin_hint">Een UPIN van 4 - 8 cijfers invoeren</string>
+    <string name="kg_invalid_sim_upuk_hint">De UPUK-code moet 8 cijfers of meer zijn</string>
+    <string name="kg_invalid_upuk">Foute UPUK</string>
+    <string name="kg_puk_enter_upin_hint">Nieuwe SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">Als u deze keer de verkeerde beveiligingscode invoert, wordt alle persoonlijke inhoud op uw telefoon verwijderd.</string>
+    <string name="lockscreen_general_warning_title">Ontgrendelen mislukt</string>
+    <string name="lockscreen_wipe_warning_text">U hebt meerdere keren de verkeerde beveiligingscode ingevoerd. Als u nog één poging wilt, voert u deze tekst in: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Verkeerd wachtwoord</string>
+    <string name="no_network_access">Geen netwerktoegang</string>
+    <string name="ok_msg">OK</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="left" android:orientation="horizontal" android:paddingTop="@dimen/keyguard_status_top_padding" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:androidprv="http://schemas.android.com/apk/res/com.android.keyguard">
+    <TextClock android:textSize="@dimen/keyguard_status_small_text" android:textColor="@color/keyguard_status_text" android:gravity="left" android:id="@id/date_view" android:layout_width="wrap_content" android:layout_height="@dimen/keyguard_status_height" />
+</LinearLayout>

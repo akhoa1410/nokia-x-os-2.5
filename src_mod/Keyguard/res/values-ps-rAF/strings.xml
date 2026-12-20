@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">په SIM کې ستونزه ده</string>
+    <string name="keyguard_password_puk_failed">‏PUK نه خلاصیږي</string>
+    <string name="lockscreen_carrier_default">خدمت نشته</string>
+    <string name="lockscreen_transport_prev_description">د تیرشوي درک بټن</string>
+    <string name="lockscreen_transport_next_description">د راتلونکي ټریک بټن</string>
+    <string name="lockscreen_transport_pause_description">د وقفې بټن</string>
+    <string name="lockscreen_transport_play_description">بټن وچلوﺉ</string>
+    <string name="lockscreen_transport_stop_description">بټن دروﺉ</string>
+    <string name="emergency_calls_only">یواځې ایمرجنسي کالونه</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">‏SIM ان بلاک کیږي</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"تاسو په غلطه توګه د خپل پرانستلو نمونه %d ځله راکښلې ده. د %d نورو ناکامیابه هڅو وروستو به ستاسو څخه وغوښتل شي چې د خپل اکاونټ په کارولو خپل فون پرانزﺉ.
+
+په %d ثانیو کې بیا هڅه وکړﺉ."</string>
+    <string name="lockscreen_glogin_instructions">د پرانستلو لپاره، په خپل اکاونټ ساين ان شئ.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">خپل کارن نوم یا پاس ورډ مو هیر کړی؟</string>
+    <string name="keyguard_accessibility_add_widget">ویجټ شامل کړﺉ.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">خالي</string>
+    <string name="keyguard_accessibility_widget">%1$s ویجټ</string>
+    <string name="keyguard_accessibility_user_selector">د کارن منتخب کوونکي ویجټ</string>
+    <string name="keyguard_accessibility_status">وضعیت</string>
+    <string name="keyguard_accessibility_camera">کیمره</string>
+    <string name="keyguard_accessibility_widget_reorder_start">ویجټ ریکارډنګ پیل شو.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">ویجټس ریکارډ شو</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s ویجټ ډیلیټ شو</string>
+    <string name="keyguard_accessibility_slide_unlock">د پرانستلو لپاره سوايپ کړﺉ</string>
+    <string name="keyguard_accessibility_pin_unlock">‏PIN پرانستلی</string>
+    <string name="keyguard_accessibility_password_unlock">پاس ورډ پرانستلی</string>
+    <string name="keyguard_accessibility_show_bouncer">د جاري ساتلو لپاره پرانزﺉ</string>
+    <string name="keyguard_accessibility_hide_bouncer">پیل کیدل فسخ شو</string>
+    <string name="kg_wrong_password">غلط امنیتي کوډ</string>
+    <string name="kg_too_many_failed_attempts_countdown">په %d ثانیو کې بیا هڅه وکئ</string>
+    <string name="kg_pin_instructions">امنیتي کوډ داخل کئ</string>
+    <string name="kg_password_instructions">امنیتي کوډ داخل کئ</string>
+    <string name="kg_puk_enter_pin_hint">نوی SIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">نی PIN تائید کړ</string>
+    <string name="kg_sim_unlock_progress_dialog_message">‏SIM ان بلاک کیږي</string>
+    <string name="kg_password_wrong_pin_code">غلط PIN</string>
+    <string name="kg_invalid_sim_pin_hint">داسې PIN داخل کئ چې د 4 څخه 8 نمبرې لري</string>
+    <string name="kg_invalid_sim_puk_hint">د PUK کوډ باید 8 یا زیاتې نمبرې وي</string>
+    <string name="kg_invalid_puk">غلط PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">‏PINs نه سیال کیږي</string>
+    <string name="kg_login_instructions">د پرانستلو لپاره، په خپل اکاونټ ساين ان شئ.</string>
+    <string name="kg_login_username_hint">کارن نوم (بريښنالیک)</string>
+    <string name="kg_login_password_hint">امنیتي کوډ</string>
+    <string name="kg_login_submit_button">ساین ان</string>
+    <string name="kg_login_invalid_input">غلط کارن نوم یا پاس ورډ</string>
+    <string name="kg_login_account_recovery_hint">خپل کارن نوم یا پاس ورډ مو هیر کړی؟</string>
+    <string name="kg_login_checking_password">اکاونټ کتل کیږي</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"تاسو غلط امنیتي کوډ %d ځله داخل کړو.
+
+په %d ثانیو کې بیا هڅه وکړﺉ."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"تاسو غلط امنیتي کوډ %d ځله داخل کړو.
+
+په %d ثانیو کې بیا هڅه وکړﺉ."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">تاسو %d ځله د خپل فون د پرانستلو هڅه کړې. د %d نورو هڅو وروستو به د فیکټرۍ سیټنګونه بحال شي او د کارن ټوله ډیټا به ضایع شي.</string>
+    <string name="kg_failed_attempts_now_wiping">تاسو %d ځله غلط امنیتي کوډ داخل کړی دی. د فون د فیکټرۍ سیټنګونه به اوس په ځای شي.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"تاسو په غلطه توګه د خپل پرانستلو نمونه %d ځله راکښلې ده. د %d نورو ناکامیابه هڅو وروستو به ستاسو څخه وغوښتل شي چې د خپل اکاونټ په کارولو خپل فون پرانزﺉ.
+
+په %d ثانیو کې بیا هڅه وکړﺉ."</string>
+    <string name="keyboardview_keycode_delete">حذفول</string>
+    <string name="pinpuk_attempts">هڅې پاتې شوې</string>
+    <string name="keyboard_headset_required_to_hear_password">ځینې هیډفونز واچوﺉ څو د هغه کليګانې اوازونه واورﺉ کوم چې تاسو زوروﺉ</string>
+    <string name="keyboard_password_character_no_headset">ډاټ</string>
+    <string name="user_switched">اوسن کار %1$s دی</string>
+    <string name="accessibility_battery_level">بیټري %d فیصد ده.</string>
+    <string name="cancel_msg">کینسل</string>
+    <string name="keyguard_password_enter_default">امنیتي کوډ داخل کئ</string>
+    <string name="keyguard_password_upuk_failed">‏UPUK نه کولپ کیږي</string>
+    <string name="keyguard_perso_lock_enter_default">د پرانستلو کوډ داخل کړﺉ</string>
+    <string name="keyguard_perso_lock_message">د خپل فون د استعمالولو لپاره، وګورﺉ چې د SIM1 په توګه صحیح SIM کاروﺉ، یا یې د SIM د پرانستلو د کوډ سره پرانزﺉ. تاسو دا د خپل آپریټر څخه ترلاسه کولی شئ. ستاسو فون به بیاپيل کیږي.</string>
+    <string name="keyguard_perso_lock_wrong_code">غلط کوډ</string>
+    <string name="keyguard_pin_enter_default">‏SIM PIN داخل کئ</string>
+    <string name="keyguard_puk_enter_default">د PUK کوډ داخل کئ</string>
+    <string name="keyguard_sim_locked">‏SIM کولپ دی</string>
+    <string name="keyguard_upin_enter_default">‏SIM UPI داخل کړﺉ</string>
+    <string name="keyguard_upuk_enter_default">د UPUK کوډ داخل کړﺉ</string>
+    <string name="keyguard_wrong_pin_code">غلط PIN</string>
+    <string name="keyguard_wrong_security_code">غلط امنیتي کوډ</string>
+    <string name="keyguard_wrong_upin_code">غلط UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">نوی UPIN تائید کړﺉ</string>
+    <string name="kg_invalid_confirm_upin_hint">‏UPINs نه سیال کیږي</string>
+    <string name="kg_invalid_sim_upin_hint">هغه UPIN داخل کړﺉ کوم چې د 4 څخه تر 8 نمبرو پورې دی</string>
+    <string name="kg_invalid_sim_upuk_hint">د UPUK کوډ باید 8 نمبرې یا زیاتې وي</string>
+    <string name="kg_invalid_upuk">غلط UPUK</string>
+    <string name="kg_puk_enter_upin_hint">نوی SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">که دا ځل مو غلط امنیتي کوډ داخل کړو، ستاسو د فون ټول شخصي مواد به ډیلیټ کړی شي.</string>
+    <string name="lockscreen_general_warning_title">نه پرانستل کیږي</string>
+    <string name="lockscreen_wipe_warning_text">تاسو څو ځله غلط امنیتي کوډ داخل کړو. که تاسو یو بل کوشش کول غواړﺉ، نو لطفاً دا متن داخل کړﺉ: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">غلط پاس ورډ</string>
+    <string name="no_network_access">نیټورک رسایي نشته</string>
+    <string name="ok_msg">ښه</string>
+</resources>

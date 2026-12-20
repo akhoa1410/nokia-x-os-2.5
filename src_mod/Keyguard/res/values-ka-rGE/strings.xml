@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">SIM-ის პრობლემაა</string>
+    <string name="keyguard_password_puk_failed">PUK არ განიბლოკა</string>
+    <string name="lockscreen_carrier_default">არ მუშაობს</string>
+    <string name="lockscreen_transport_prev_description">წინა ბილიკის ღილაკი</string>
+    <string name="lockscreen_transport_next_description">შემდეგი ბილიკის ღილაკი</string>
+    <string name="lockscreen_transport_pause_description">პაუზის ღილაკი</string>
+    <string name="lockscreen_transport_play_description">დაკვრა</string>
+    <string name="lockscreen_transport_stop_description">გაჩერება</string>
+    <string name="emergency_calls_only">მხ.საგ.ზარ.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">SIM განბლოკვა</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"განბლოკვის ნიმუში არასწორად შემოხაზეთ %d-ჯერ. კიდევ %d წარუმატებელი მცდელობის შემდეგ, სისტემა მოგთხოვთ განბლოკოთ ტელეფონი თქვენი ანგარიშით.
+
+ისევ სცადეთ %d წამში."</string>
+    <string name="lockscreen_glogin_instructions">თუ გსურთ განბლოკოთ, შედით თქვენი ანგარიშით.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">დაგავიწყდათ მომხმარებლის სახელი ან პაროლი?</string>
+    <string name="keyguard_accessibility_add_widget">დაამატეთ ვიჯეტი.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">დაცლა</string>
+    <string name="keyguard_accessibility_widget">%1$s ვიჯეტი</string>
+    <string name="keyguard_accessibility_user_selector">მომხმარებლის სექტორის ვიჯეტი</string>
+    <string name="keyguard_accessibility_status">სტატუსი</string>
+    <string name="keyguard_accessibility_camera">კამერა</string>
+    <string name="keyguard_accessibility_widget_reorder_start">ვიჯეტების გადანაცვლება დაიწყო.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">ვიჯეტები გადანაცვლებულია</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s ვიჯეტი წაიშალა</string>
+    <string name="keyguard_accessibility_slide_unlock">გადაუსვით და განბლოკეთ</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN-ით განბლოკვა</string>
+    <string name="keyguard_accessibility_password_unlock">პაროლით განბლოკვა</string>
+    <string name="keyguard_accessibility_show_bouncer">განბლოკეთ და განაგრძეთ</string>
+    <string name="keyguard_accessibility_hide_bouncer">ჩართვა გაუქმდა</string>
+    <string name="kg_wrong_password">კოდი არასწორია</string>
+    <string name="kg_too_many_failed_attempts_countdown">ისევ სცადეთ %d წამში</string>
+    <string name="kg_pin_instructions">დამცავი კოდი</string>
+    <string name="kg_password_instructions">დამცავი კოდი</string>
+    <string name="kg_puk_enter_pin_hint">ახალი SIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">დაამოწმე ახალი PIN</string>
+    <string name="kg_sim_unlock_progress_dialog_message">SIM განბლოკვა</string>
+    <string name="kg_password_wrong_pin_code">PIN არასწორია</string>
+    <string name="kg_invalid_sim_pin_hint">შეიყვანე 4-8 ციფრიანი PIN</string>
+    <string name="kg_invalid_sim_puk_hint">PUK უნდა შეიცავდეს 8 ან მეტ ციფრს</string>
+    <string name="kg_invalid_puk">PUK არასწორია</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN-ები არ ემთხვევა</string>
+    <string name="kg_login_instructions">თუ გსურთ განბლოკოთ, შედით თქვენი ანგარიშით.</string>
+    <string name="kg_login_username_hint">მომხმარებლის სახელი (ელფოსტა)</string>
+    <string name="kg_login_password_hint">დამცავი კოდი</string>
+    <string name="kg_login_submit_button">შესვლა</string>
+    <string name="kg_login_invalid_input">სახელი ან პაროლი არასწორია</string>
+    <string name="kg_login_account_recovery_hint">დაგავიწყდათ მომხმარებლის სახელი ან პაროლი?</string>
+    <string name="kg_login_checking_password">მოწმდება ანგარიში</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"დამცავი კოდი არასწორად შეიყვანეთ %d-ჯერ.
+
+ისევ სცადეთ %d წამში."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"დამცავი კოდი არასწორად შეიყვანეთ %d-ჯერ.
+
+ისევ სცადეთ %d წამში."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">თქვენ %d-ჯერ სცადეთ ტელეფონის განბლოკვა. კიდევ %d მცდელობის შემდეგ აღდგება ტელეფონის ქარხნული პარამეტრები და დაიკარგება მომხმარებლის მონაცემები.</string>
+    <string name="kg_failed_attempts_now_wiping">დამცავი კოდი არასწორად შეიყვანე %d-ჯერ. აღდგება ტელეფონის ქარხნული პარამეტრები.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"განბლოკვის ნიმუში არასწორად შემოხაზეთ %d-ჯერ. კიდევ %d წარუმატებელი მცდელობის შემდეგ, სისტემა მოგთხოვთ განბლოკოთ ტელეფონი თქვენი ანგარიშით.
+
+ისევ სცადეთ %d წამში."</string>
+    <string name="keyboardview_keycode_delete">წაშლა</string>
+    <string name="pinpuk_attempts">ცდა დარჩა</string>
+    <string name="keyboard_headset_required_to_hear_password">კლავიშების ხმის ხმამაღლა მოსასმენად მიუერთეთ ყურთსასმენი</string>
+    <string name="keyboard_password_character_no_headset">წერტილი</string>
+    <string name="user_switched">მიმდინარე მომხმარებელია %1$s</string>
+    <string name="accessibility_battery_level">კვების ელემენტის შევსების დონეა %d პროცენტი.</string>
+    <string name="cancel_msg">გაუქმ.</string>
+    <string name="keyguard_password_enter_default">დამცავი კოდი</string>
+    <string name="keyguard_password_upuk_failed">UPUK არ განიბლოკა</string>
+    <string name="keyguard_perso_lock_enter_default">შეიყვანეთ განბლოკვის კოდი</string>
+    <string name="keyguard_perso_lock_message">ტელეფონის გამოსაყენებლად, დარწმუნდით, რომ იყენებთ სწორ SIM-ს, როგორც SIM1-ს, ან განბლოკეთ იგი SIM-ის განბლოკვის კოდით. მისი მიღება შეგიძლიათ ოპერატორისგან. ტელეფონი გადაიტვირთება.</string>
+    <string name="keyguard_perso_lock_wrong_code">კოდი არასწორია</string>
+    <string name="keyguard_pin_enter_default">SIM PIN</string>
+    <string name="keyguard_puk_enter_default">შეიყვანე PUK</string>
+    <string name="keyguard_sim_locked">SIM დაბლოკილია</string>
+    <string name="keyguard_upin_enter_default">SIM UPIN</string>
+    <string name="keyguard_upuk_enter_default">შეიყვანე UPUK</string>
+    <string name="keyguard_wrong_pin_code">PIN არასწორია</string>
+    <string name="keyguard_wrong_security_code">კოდი არასწორია</string>
+    <string name="keyguard_wrong_upin_code">UPIN არასწორია</string>
+    <string name="kg_enter_confirm_upin_hint">დაამოწმეთ ახალი UPIN</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN-ები არ ემთხვევა</string>
+    <string name="kg_invalid_sim_upin_hint">შეიყვანე 4-8 ციფრიანი UPIN</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK უნდა შეიცავდეს 8 ან მეტ ციფრს</string>
+    <string name="kg_invalid_upuk">UPUK არასწორია</string>
+    <string name="kg_puk_enter_upin_hint">ახალი SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">თუ დამცავ კოდს არასწორად შეიყვანთ ამჯერად, ტელეფონში წაიშლება მთელი პერსონალური ინფორმაცია.</string>
+    <string name="lockscreen_general_warning_title">ვერ განიბლოკა</string>
+    <string name="lockscreen_wipe_warning_text">თქვენ რამდენჯერმე არასწორად შეიყვანეთ დამცავი კოდი. თუ გსურთ კიდევ ერთხელ სცადოთ, შეიყვანეთ ეს ტექსტი: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">პაროლი არასწორია</string>
+    <string name="no_network_access">ქსელი მიუწვდომელ.</string>
+    <string name="ok_msg">OK</string>
+</resources>

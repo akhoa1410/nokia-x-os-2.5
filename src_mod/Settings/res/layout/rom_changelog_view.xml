@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:fillViewport="true" android:scrollbars="vertical" android:background="?android:attr/colorBackground" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="13.0sp" android:textStyle="bold" android:textColor="#ff29a7cc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" android:text="@string/rom_changelog_cat_build" android:singleLine="false" />
+        <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="?android:attr/textColorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/rom_changelog_build_title" android:singleLine="false" />
+        <TextView android:textSize="14.0sp" android:textColor="?android:attr/textColorSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="@string/rom_changelog_build_summary" android:singleLine="false" />
+
+        <View android:background="#33888888" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" />
+
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ff29a7cc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="@string/rom_changelog_cat_u2" android:singleLine="false" />
+
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?android:attr/textColorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/rom_changelog_u2_status_title" android:singleLine="false" />
+        <TextView android:textSize="14.0sp" android:textColor="?android:attr/textColorSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginBottom="10.0dip" android:lineSpacingExtra="2.0dip" android:text="@string/rom_changelog_u2_status_summary" android:singleLine="false" />
+
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?android:attr/textColorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/rom_changelog_u2_batt_title" android:singleLine="false" />
+        <TextView android:textSize="14.0sp" android:textColor="?android:attr/textColorSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginBottom="10.0dip" android:lineSpacingExtra="2.0dip" android:text="@string/rom_changelog_u2_batt_summary" android:singleLine="false" />
+
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?android:attr/textColorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/rom_changelog_u2_folder_title" android:singleLine="false" />
+        <TextView android:textSize="14.0sp" android:textColor="?android:attr/textColorSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginBottom="10.0dip" android:lineSpacingExtra="2.0dip" android:text="@string/rom_changelog_u2_folder_summary" android:singleLine="false" />
+
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?android:attr/textColorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/rom_changelog_u2_home_btns_title" android:singleLine="false" />
+        <TextView android:textSize="14.0sp" android:textColor="?android:attr/textColorSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginBottom="10.0dip" android:lineSpacingExtra="2.0dip" android:text="@string/rom_changelog_u2_home_btns_summary" android:singleLine="false" />
+
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?android:attr/textColorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/rom_changelog_u2_changelog_title" android:singleLine="false" />
+        <TextView android:textSize="14.0sp" android:textColor="?android:attr/textColorSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:lineSpacingExtra="2.0dip" android:text="@string/rom_changelog_u2_changelog_summary" android:singleLine="false" />
+
+        <View android:background="#33888888" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" />
+
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ff29a7cc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="@string/rom_changelog_cat_u1" android:singleLine="false" />
+
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?android:attr/textColorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/rom_changelog_fonts_title" android:singleLine="false" />
+        <TextView android:textSize="14.0sp" android:textColor="?android:attr/textColorSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginBottom="10.0dip" android:lineSpacingExtra="2.0dip" android:text="@string/rom_changelog_fonts_summary" android:singleLine="false" />
+
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?android:attr/textColorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/rom_changelog_icons_title" android:singleLine="false" />
+        <TextView android:textSize="14.0sp" android:textColor="?android:attr/textColorSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginBottom="10.0dip" android:lineSpacingExtra="2.0dip" android:text="@string/rom_changelog_icons_summary" android:singleLine="false" />
+
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?android:attr/textColorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/rom_changelog_tiles_title" android:singleLine="false" />
+        <TextView android:textSize="14.0sp" android:textColor="?android:attr/textColorSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginBottom="10.0dip" android:lineSpacingExtra="2.0dip" android:text="@string/rom_changelog_tiles_summary" android:singleLine="false" />
+
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?android:attr/textColorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/rom_changelog_home_btn_title" android:singleLine="false" />
+        <TextView android:textSize="14.0sp" android:textColor="?android:attr/textColorSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:lineSpacingExtra="2.0dip" android:text="@string/rom_changelog_home_btn_summary" android:singleLine="false" />
+
+        <View android:background="#33888888" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="14.0dip" android:layout_marginBottom="14.0dip" />
+
+        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ff29a7cc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="@string/rom_changelog_cat_rc1" android:singleLine="false" />
+
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?android:attr/textColorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/rom_changelog_recents_title" android:singleLine="false" />
+        <TextView android:textSize="14.0sp" android:textColor="?android:attr/textColorSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginBottom="10.0dip" android:lineSpacingExtra="2.0dip" android:text="@string/rom_changelog_recents_summary" android:singleLine="false" />
+
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?android:attr/textColorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/rom_changelog_perf_title" android:singleLine="false" />
+        <TextView android:textSize="14.0sp" android:textColor="?android:attr/textColorSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:layout_marginBottom="10.0dip" android:lineSpacingExtra="2.0dip" android:text="@string/rom_changelog_perf_summary" android:singleLine="false" />
+
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="?android:attr/textColorPrimary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/rom_changelog_settings_title" android:singleLine="false" />
+        <TextView android:textSize="14.0sp" android:textColor="?android:attr/textColorSecondary" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:paddingBottom="16.0dip" android:lineSpacingExtra="2.0dip" android:text="@string/rom_changelog_settings_summary" android:singleLine="false" />
+    </LinearLayout>
+</ScrollView>

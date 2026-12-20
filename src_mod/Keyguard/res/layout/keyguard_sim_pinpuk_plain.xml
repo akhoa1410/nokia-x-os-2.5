@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/keypad_back" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:androidprv="http://schemas.android.com/apk/res/com.android.keyguard">
+    <RelativeLayout android:id="@id/pinpuk_sim_view" android:background="@color/keypad_key_pressed" android:layout_width="fill_parent" android:layout_height="177.0dip">
+        <ImageView android:id="@id/simpin_icon" android:layout_width="71.0dip" android:layout_height="57.0dip" android:src="@drawable/pin_query_sim" android:layout_centerInParent="true" />
+        <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_below="@id/simpin_icon" layout="@layout/keyguard_message_area" />
+        <TextView android:textSize="@dimen/lockscreen_pin_hint_text_size" android:textColor="#ffffffff" android:gravity="center" android:id="@id/keyguard_message_area2" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip" android:layout_alignParentBottom="true" android:fontFamily="nokia pure" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/keyguard_bouncer_frame" android:background="@color/keypad_back" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:background="@color/keypad_back" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.android.keyguard.KeyguardTextView android:textSize="@dimen/lockscreen_pin_hint_text_size" android:textColor="#ffffffff" android:textColorHint="#ffffffff" android:ellipsize="none" android:gravity="bottom|center" android:layout_gravity="center_horizontal" android:id="@id/pinEntry" android:background="@color/keypad_back" android:paddingBottom="@dimen/keyguard_pin_entry_bottom_padding_hint" android:focusable="false" android:fadingEdgeLength="20.0dip" android:layout_width="0.0dip" android:layout_height="60.0dip" android:cursorVisible="false" android:singleLine="true" android:layout_weight="1.0" android:layout_centerHorizontal="true" android:imeOptions="actionDone|flagForceAscii" android:requiresFadingEdge="horizontal" android:fontFamily="nokia pure" />
+            <ImageButton android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/delete_button" android:background="@color/keypad_back" android:clickable="true" android:layout_width="@dimen/keyguard_delete_button_width" android:layout_height="60.0dip" android:src="@drawable/ic_delete_button" android:layout_centerVertical="true" android:contentDescription="@string/keyboardview_keycode_delete" />
+        </LinearLayout>
+        <include android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/keyguard_number_grid" />
+        <LinearLayout android:orientation="horizontal" android:background="@color/keypad_back" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:background="@color/keypad_back" android:layout_width="@dimen/lockscreen_key_width" android:layout_height="@dimen/lockscreen_key_height">
+                <com.android.keyguard.EmergencyButton android:id="@id/call_sos_button" android:background="@drawable/ic_generic_button" android:clickable="true" android:layout_width="wrap_content" android:layout_height="35.0dip" android:src="@drawable/ic_call_sos" android:layout_centerInParent="true" style="?android:attr/borderlessButtonStyle" />
+            </RelativeLayout>
+            <view android:id="@id/key0" android:layout_width="@dimen/lockscreen_key_width" android:layout_height="@dimen/lockscreen_key_height" androidprv:digit="0" androidprv:textView="@id/pinEntry" class="com.android.keyguard.NumPadKey" style="@style/NumPadKey" />
+            <RelativeLayout android:background="@color/keypad_back" android:layout_width="@dimen/lockscreen_key_width" android:layout_height="@dimen/lockscreen_key_height">
+                <Button android:id="@id/key_enter" android:layout_width="wrap_content" android:layout_height="35.0dip" android:text="@string/ok_msg" android:layout_centerInParent="true" style="@style/NumPadButton" />
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

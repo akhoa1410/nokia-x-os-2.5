@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">Arazoren bat dago SIM txartelarekin</string>
+    <string name="keyguard_password_puk_failed">Ezin da PUKa desblokeatu</string>
+    <string name="lockscreen_carrier_default">Ez dago zerbitzurik</string>
+    <string name="lockscreen_transport_prev_description">Aurreko pistara joateko botoia</string>
+    <string name="lockscreen_transport_next_description">Hurrengo pistara joateko botoia</string>
+    <string name="lockscreen_transport_pause_description">Pausatzeko botoia</string>
+    <string name="lockscreen_transport_play_description">Erreproduzitu</string>
+    <string name="lockscreen_transport_stop_description">Gelditu</string>
+    <string name="emergency_calls_only">Larrialdi deiak bakarrik</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Desblokeatzen</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Desblokeatzeko eredua oker idatzi duzu %d aldiz. Beste %d saiakera oker egiten badituzu, telefonoa kontuaren bidez desblokeatzeko eskatuko zaizu.
+
+Saiatu berriro %d segundo barru."</string>
+    <string name="lockscreen_glogin_instructions">Desblokeatzeko, hasi saioa zure kontuarekin.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Erabiltzaile-izena edo pasahitza ahaztu zaizu?</string>
+    <string name="keyguard_accessibility_add_widget">Gehitu widgeta.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Hutsik</string>
+    <string name="keyguard_accessibility_widget">%1$s widgeta</string>
+    <string name="keyguard_accessibility_user_selector">Erabiltzailea hautatzeko widget-a</string>
+    <string name="keyguard_accessibility_status">Egoera</string>
+    <string name="keyguard_accessibility_camera">Kamera</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Widget-ak ordenatzen hasi da.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Widgeten ordena aldatu da</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s widget ezabatu dira</string>
+    <string name="keyguard_accessibility_slide_unlock">Irristatu desblokeatzeko</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN bidez desblokeatzea</string>
+    <string name="keyguard_accessibility_password_unlock">Pasahitz bidez desblokeatzea</string>
+    <string name="keyguard_accessibility_show_bouncer">Desblokeatu jarraitzeko</string>
+    <string name="keyguard_accessibility_hide_bouncer">Abiatzeari utzi zaio</string>
+    <string name="kg_wrong_password">Segurtasun kode okerra</string>
+    <string name="kg_too_many_failed_attempts_countdown">Saiatu berriz %d seg. barru</string>
+    <string name="kg_pin_instructions">Idatzi segurtasun kodea</string>
+    <string name="kg_password_instructions">Idatzi segurtasun kodea</string>
+    <string name="kg_puk_enter_pin_hint">SIMaren PIN kodea</string>
+    <string name="kg_enter_confirm_pin_hint">Berretsi PINa</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Desblokeatzen</string>
+    <string name="kg_password_wrong_pin_code">PIN okerra</string>
+    <string name="kg_invalid_sim_pin_hint">Sartu 4-8 zenbaki dituen PINa</string>
+    <string name="kg_invalid_sim_puk_hint">PUK kodeak 8 zk. edo gehiago ditu</string>
+    <string name="kg_invalid_puk">PUK oker.</string>
+    <string name="kg_invalid_confirm_pin_hint">PINak ez datoz bat</string>
+    <string name="kg_login_instructions">Desblokeatzeko, hasi saioa zure kontuarekin.</string>
+    <string name="kg_login_username_hint">Erabiltzaile-izena (helbide elektronikoa)</string>
+    <string name="kg_login_password_hint">Segurtasun-kodea</string>
+    <string name="kg_login_submit_button">Hasi saioa</string>
+    <string name="kg_login_invalid_input">Erabiltzaile-izen edo pasahitz okerra</string>
+    <string name="kg_login_account_recovery_hint">Erabiltzaile-izena edo pasahitza ahaztu zaizu?</string>
+    <string name="kg_login_checking_password">Kontua egiaztatzen</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"PINa %d aldiz oker idatzi duzu.
+
+Saiatu berriro %d segundo barru.
+"</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"PINa %d aldiz oker idatzi duzu.
+
+Saiatu berriro %d segundo barru.
+"</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Telefonoa desblokeatzen saiatu zara %d aldiz. Beste %d saiakeraren ondoren, fabrikako ezarpenak leheneratuko dira telefonoan eta erabiltzailearen datu guztiak galduko dira.</string>
+    <string name="kg_failed_attempts_now_wiping">Segurtasun kodea %d aldiz oker idatzi duzu. Telefonoaren fabrikako ezarpenak leheneratuko dira.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Desblokeatzeko eredua oker idatzi duzu %d aldiz. Beste %d saiakera oker egiten badituzu, telefonoa kontuaren bidez desblokeatzeko eskatuko zaizu.
+
+Saiatu berriro %d segundo barru."</string>
+    <string name="keyboardview_keycode_delete">Ezabatu</string>
+    <string name="pinpuk_attempts">saiakera gelditzen dira</string>
+    <string name="keyboard_headset_required_to_hear_password">Sakatzean teklak entzuteko, jarri entzungailua</string>
+    <string name="keyboard_password_character_no_headset">Puntua</string>
+    <string name="user_switched">Uneko erabiltzailea %1$s da</string>
+    <string name="accessibility_battery_level">Bateriari %d geratzen zaio.</string>
+    <string name="cancel_msg">Utzi</string>
+    <string name="keyguard_password_enter_default">Idatzi segurtasun kodea</string>
+    <string name="keyguard_password_upuk_failed">Ezin da UPUK kodea desblokeatu</string>
+    <string name="keyguard_perso_lock_enter_default">Idatzi desblokeatzeko kodea</string>
+    <string name="keyguard_perso_lock_message">Telefonoa erabili ahal izateko, egiaztatu SIM egokia darabilzula SIM1 gisa, edo desblokeatu telefonoa SIMa desblokeatzeko kodearekin. Zure operadoreari eska diezaiokezu kodea. Telefonoa berrabiarazi egingo da.</string>
+    <string name="keyguard_perso_lock_wrong_code">Okerreko kodea</string>
+    <string name="keyguard_pin_enter_default">Idatzi PINa</string>
+    <string name="keyguard_puk_enter_default">Sartu PUKa</string>
+    <string name="keyguard_sim_locked">SIMa blokeatuta</string>
+    <string name="keyguard_upin_enter_default">Idatzi SIMaren UPIN kodea</string>
+    <string name="keyguard_upuk_enter_default">Idatzi UPUK kodea</string>
+    <string name="keyguard_wrong_pin_code">PIN okerra</string>
+    <string name="keyguard_wrong_security_code">Segurtasun kode okerra</string>
+    <string name="keyguard_wrong_upin_code">UPIN okerra</string>
+    <string name="kg_enter_confirm_upin_hint">Berretsi UPIN berria</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN kodeak ez datoz bat</string>
+    <string name="kg_invalid_sim_upin_hint">Sartu 4-8 zenbaki dituen UPIN kodea</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK kodeak 8 zenbaki edo gehiago ditu</string>
+    <string name="kg_invalid_upuk">UPUK okerra</string>
+    <string name="kg_puk_enter_upin_hint">SIMaren UPIN kode berria</string>
+    <string name="lockscreen_final_wipe_warning_text">Oraingoaren ere segurtasun-kodea oker idazten baduzu, telefonoko eduki pertsonal guztia ezabatuko da.</string>
+    <string name="lockscreen_general_warning_title">Ezin izan da desblokeatu</string>
+    <string name="lockscreen_wipe_warning_text">Segurtasun-kodea oker idatzi duzu behin baino gehiagotan. Beste behin saiatu nahi baduzu, idatzi hau: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Pasahitz oker.</string>
+    <string name="no_network_access">Ez dago sare-sarbiderik</string>
+    <string name="ok_msg">Ados</string>
+</resources>

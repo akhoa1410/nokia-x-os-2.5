@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">បញ្ហាជា​មួយ​ស៊ីម</string>
+    <string name="keyguard_password_puk_failed">មិនអាច​បើកសោ PUK</string>
+    <string name="lockscreen_carrier_default">គ្មានសេវា</string>
+    <string name="lockscreen_transport_prev_description">ប៊ូតុង​ខ្សែ​មុខ</string>
+    <string name="lockscreen_transport_next_description">ប៊ូតុង​ខ្សែសំឡេង​បន្ទាប់</string>
+    <string name="lockscreen_transport_pause_description">ប៊ូតុង​ផ្អាក</string>
+    <string name="lockscreen_transport_play_description">ប៊ូតុង​ចាក់</string>
+    <string name="lockscreen_transport_stop_description">បញ្ឈប់ប៊ូតុង</string>
+    <string name="emergency_calls_only">ការហៅបន្ទាន់ប៉ុណ្ណោះ</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">កំពុង​ដោះសោ​ស៊ីម</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"អ្នកបាន​យកគំរូ​បើកសោ​មិន​ត្រឹមត្រូវ %d ដង។ បន្ទាប់​ពី​ការ​ព្យាយាម %d ដង​ទៀតមិន​ជោគជ័យ អ្នក​នឹង​ត្រូវ​សួរ​ឲ្យ​បើក​សោ​ទូរស័ព្ទ​ដោយ​ប្រើ​គណនី​របស់អ្នក។
+
+ព្យាយាម​ម្ដង​ទៀត​ក្នុង %d វិនាទី។"</string>
+    <string name="lockscreen_glogin_instructions">ដើម្បី​បើក​សោ ចុះឈ្មោះចូល​ជាមួយ​គណនីអ្នក។</string>
+    <string name="lockscreen_glogin_account_recovery_hint">ភ្លេចឈ្មោះ ឬ​ពាក្យសម្ងាត់?</string>
+    <string name="keyguard_accessibility_add_widget">បន្ថែម​ធាតុ​ក្រាហ្វិក។</string>
+    <string name="keyguard_accessibility_widget_empty_slot">ទទេ</string>
+    <string name="keyguard_accessibility_widget">%1$s វីជិត</string>
+    <string name="keyguard_accessibility_user_selector">ធាតុ​ក្រាហ្វិក​អង្គជ្រើសអ្នក​ប្រើ</string>
+    <string name="keyguard_accessibility_status">ស្ថានភាព</string>
+    <string name="keyguard_accessibility_camera">ម៉ាស៊ីនថត</string>
+    <string name="keyguard_accessibility_widget_reorder_start">បាន​ចាប់ផ្ដើម​ការ​តម្រៀប​លំដាប់​ជាថ្មី​នៃ​ធាតុ​ក្រាហ្វិក។</string>
+    <string name="keyguard_accessibility_widget_reorder_end">បានថត​វិជីត​ឡើងវិញ</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s បានលុប​វិជីត</string>
+    <string name="keyguard_accessibility_slide_unlock">អូស​ដើម្បី​ដោះសោ</string>
+    <string name="keyguard_accessibility_pin_unlock">ដោះសោ PIN</string>
+    <string name="keyguard_accessibility_password_unlock">ដោះ​សោ​ពាក្យ​សម្ងាត់</string>
+    <string name="keyguard_accessibility_show_bouncer">បើកសោ​ដើម្បី​បន្ត</string>
+    <string name="keyguard_accessibility_hide_bouncer">បាន​បោះបង់​ការចាប់ផ្ដើម</string>
+    <string name="kg_wrong_password">កូដ​សុវត្ថិភាព​ខុស</string>
+    <string name="kg_too_many_failed_attempts_countdown">ព្យាយាម​ម្ដងទៀតក្នុង %d វិនាទី</string>
+    <string name="kg_pin_instructions">បញ្ចូល​កូដ​សុវត្ថិភាព</string>
+    <string name="kg_password_instructions">បញ្ចូល​កូដ​សុវត្ថិភាព</string>
+    <string name="kg_puk_enter_pin_hint">PIN ស៊ីមថ្មី</string>
+    <string name="kg_enter_confirm_pin_hint">បញ្ជាក់ PIN ថ្មី</string>
+    <string name="kg_sim_unlock_progress_dialog_message">កំពុង​ដោះសោ​ស៊ីម</string>
+    <string name="kg_password_wrong_pin_code">PIN ខុស</string>
+    <string name="kg_invalid_sim_pin_hint">បញ្ចូល PIN ដែលមាន 4 ទៅ 8 លេខ</string>
+    <string name="kg_invalid_sim_puk_hint">កូដ PUK គួរតែមាន​យ៉ាងតិច 8 ខ្ទង់</string>
+    <string name="kg_invalid_puk">ខុស PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">PINs មិន​ត្រូវគ្នា</string>
+    <string name="kg_login_instructions">ដើម្បី​បើក​សោ ចុះឈ្មោះចូល​ជាមួយ​គណនីអ្នក។</string>
+    <string name="kg_login_username_hint">ឈ្មោះអ្នកប្រើ (អ៊ីមែល)</string>
+    <string name="kg_login_password_hint">កូដ​សុវត្ថិភាព</string>
+    <string name="kg_login_submit_button">ចុះឈ្មោះ</string>
+    <string name="kg_login_invalid_input">ខុសនាមអ្នកប្រើ​ឬពាក្យសម្ងាត់</string>
+    <string name="kg_login_account_recovery_hint">ភ្លេចឈ្មោះ ឬ​ពាក្យសម្ងាត់?</string>
+    <string name="kg_login_checking_password">កំពុង​ពិនិត្យ​គណនី</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"អ្នក​បាន​បញ្ចូល​កូដ​សុវត្ថិភាព​ខុស %d ដង។
+
+ព្យាយាម​ម្ដង​ទៀតក្នុង %d វិនាទី។"</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"អ្នក​បាន​បញ្ចូល​កូដ​សុវត្ថិភាព​ខុស %d ដង។
+
+ព្យាយាម​ម្ដង​ទៀតក្នុង %d វិនាទី។"</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">អ្នក​បាន​ព្យាយាម​ដោះ​សោ​ទូរស័ព្ទ​អ្នក %d ដង។ បន្ទាប់ពី %d ព្យាយាម​ច្រើន​ដង ការកំណត់​រោងចក្រ​នឹង​ត្រូវ​បាន​ស្តារ​ឡើងវិញ ហើយ​ទិន្នន័យ​អ្នក​ប្រើ​ទាំងអស់​នឹងបាត់។</string>
+    <string name="kg_failed_attempts_now_wiping">អ្នកបាន​បញ្ចូលកូដ​សុវត្ថិភាពខុស %d ដង។ ឥឡូវនេះ ការកំណត់​រោងចក្រ​នឹងត្រូវបានស្តារ​ឡើងវិញ។</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"អ្នកបាន​យកគំរូ​បើកសោ​មិន​ត្រឹមត្រូវ %d ដង។ បន្ទាប់​ពី​ការ​ព្យាយាម %d ដង​ទៀតមិន​ជោគជ័យ អ្នក​នឹង​ត្រូវ​សួរ​ឲ្យ​បើក​សោ​ទូរស័ព្ទ​ដោយ​ប្រើ​គណនី​របស់អ្នក។
+
+ព្យាយាម​ម្ដង​ទៀត​ក្នុង %d វិនាទី។"</string>
+    <string name="keyboardview_keycode_delete">លុប</string>
+    <string name="pinpuk_attempts">ចំនួនដង​នៅសល់</string>
+    <string name="keyboard_headset_required_to_hear_password">ដាក់កាសខ្លះ​ដើម្បីលឺ​គ្រាប់ចុចលឺៗ​នៅពេល​អ្នកប៉ះវា</string>
+    <string name="keyboard_password_character_no_headset">ខណ្ឌ</string>
+    <string name="user_switched">អ្នកប្រើ​បច្ចុប្បន្នគឺ %1$s</string>
+    <string name="accessibility_battery_level">ថ្ម​គឺ​នៅ %d ភាគរយ។</string>
+    <string name="cancel_msg">បោះបង់</string>
+    <string name="keyguard_password_enter_default">បញ្ចូល​កូដ​សុវត្ថិភាព</string>
+    <string name="keyguard_password_upuk_failed">មិនអាច​បើកសោ UPUK</string>
+    <string name="keyguard_perso_lock_enter_default">បញ្ចូល​កូដ​បើកសោ</string>
+    <string name="keyguard_perso_lock_message">ដើម្បី​ប្រើ​ទូរស័ព្ទ​របស់​អ្នក សូម​ពិនិត្យ​ថា​អ្នក​កំពុង​ប្រើស៊ីមត្រឹមត្រូវ​ជា SIM1 ឬ​បើកសោ​វាជាមួយ​កូដ​បើកសោ​ស៊ីម។ អ្នក​អាច​ទទួល​វា​បាន​ពី​ប្រតិបត្តិករ​របស់​អ្នក។ ទូរស័ព្ទ​របស់​អ្នក​នឹង​ចាប់ផ្ដើម​ជាថ្មី។</string>
+    <string name="keyguard_perso_lock_wrong_code">ខុស​កូដ</string>
+    <string name="keyguard_pin_enter_default">បញ្ចូល SIM PIN</string>
+    <string name="keyguard_puk_enter_default">បញ្ចូល​កូដ PUK</string>
+    <string name="keyguard_sim_locked">ស៊ីម​ត្រូវបាន​ចាក់សោ</string>
+    <string name="keyguard_upin_enter_default">បញ្ចូល SIM UPIN</string>
+    <string name="keyguard_upuk_enter_default">បញ្ចូល​កូដ UPUK</string>
+    <string name="keyguard_wrong_pin_code">PIN ខុស</string>
+    <string name="keyguard_wrong_security_code">កូដ​សុវត្ថិភាព​ខុស</string>
+    <string name="keyguard_wrong_upin_code">ខុស UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">បញ្ជាក់ UPIN ថ្មី</string>
+    <string name="kg_invalid_confirm_upin_hint">UPINs មិន​ត្រូវគ្នា</string>
+    <string name="kg_invalid_sim_upin_hint">បញ្ចូល UPIN ដែល​មាន 4 ទៅ 8 លេខ</string>
+    <string name="kg_invalid_sim_upuk_hint">កូដ UPUK គួរតែមាន​យ៉ាងតិច 8 ខ្ទង់</string>
+    <string name="kg_invalid_upuk">ខុស UPUK</string>
+    <string name="kg_puk_enter_upin_hint">UPIN ស៊ីម​ថ្មី</string>
+    <string name="lockscreen_final_wipe_warning_text">បើអ្នក​បញ្ចូល​កូដសន្តិសុខ​ខុស​នៅ​ពេលនេះ នោះរាល់​មាតិកា​ផ្ទាល់ខ្លួន​នៅលើ​ទូរស័ព្ទ​នឹង​ត្រូវ​លុប។</string>
+    <string name="lockscreen_general_warning_title">មិនអាច​ដោះសោ</string>
+    <string name="lockscreen_wipe_warning_text">អ្នកបាន​បញ្ចូល​កូដ​សន្តិសុខខុស​ច្រើន​ដង។ បើអ្នក​ចង់​សាកល្បង​ម្ដង​ទៀត សូម​បញ្ចូលអត្ថបទ​នេះ៖ %1$s</string>
+    <string name="lockscreen_wipe_warning_title">ខុសពាក្យសម្ងាត់</string>
+    <string name="no_network_access">មិនមានបណ្ដាញប្រើ</string>
+    <string name="ok_msg">យល់ព្រម</string>
+</resources>

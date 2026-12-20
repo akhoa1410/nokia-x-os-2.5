@@ -28,6 +28,8 @@
 
 .field private mNotificationPulse:Landroid/preference/CheckBoxPreference;
 
+.field private mShowBatteryPercent:Landroid/preference/CheckBoxPreference;
+
 .field private final mReceiver:Landroid/content/BroadcastReceiver;
 
 .field private final mRotationPolicyListener:Lcom/android/internal/view/RotationPolicy$RotationPolicyListener;
@@ -487,6 +489,39 @@
     invoke-direct {p0}, Lcom/android/settings/DisplaySettings;->updateWifiDisplaySummary()V
 
     .line 353
+    invoke-direct {p0}, Lcom/android/settings/DisplaySettings;->updateBatteryPercentCheckbox()V
+
+    return-void
+.end method
+
+.method private updateBatteryPercentCheckbox()V
+    .locals 4
+
+    .prologue
+    iget-object v0, p0, Lcom/android/settings/DisplaySettings;->mShowBatteryPercent:Landroid/preference/CheckBoxPreference;
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {p0}, Lcom/android/settings/SettingsPreferenceFragment;->getContentResolver()Landroid/content/ContentResolver;
+
+    move-result-object v1
+
+    const-string v2, "nokia_show_battery_percent"
+
+    const/4 v3, 0x0
+
+    invoke-static {v1, v2, v3}, Landroid/provider/Settings$System;->getInt(Landroid/content/ContentResolver;Ljava/lang/String;I)I
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    const/4 v3, 0x1
+
+    :cond_0
+    invoke-virtual {v0, v3}, Landroid/preference/TwoStatePreference;->setChecked(Z)V
+
+    :cond_1
     return-void
 .end method
 
@@ -1093,6 +1128,18 @@
 
     iput-object v5, p0, Lcom/android/settings/DisplaySettings;->mNotificationPulse:Landroid/preference/CheckBoxPreference;
 
+    const-string v5, "show_battery_percent"
+
+    invoke-virtual {p0, v5}, Landroid/preference/PreferenceFragment;->findPreference(Ljava/lang/CharSequence;)Landroid/preference/Preference;
+
+    move-result-object v5
+
+    check-cast v5, Landroid/preference/CheckBoxPreference;
+
+    iput-object v5, p0, Lcom/android/settings/DisplaySettings;->mShowBatteryPercent:Landroid/preference/CheckBoxPreference;
+
+    invoke-direct {p0}, Lcom/android/settings/DisplaySettings;->updateBatteryPercentCheckbox()V
+
     .line 174
     iget-object v5, p0, Lcom/android/settings/DisplaySettings;->mNotificationPulse:Landroid/preference/CheckBoxPreference;
 
@@ -1676,6 +1723,37 @@
     .line 402
     .end local v0    # "value":Z
     :cond_1
+    iget-object v1, p0, Lcom/android/settings/DisplaySettings;->mShowBatteryPercent:Landroid/preference/CheckBoxPreference;
+
+    if-eqz v1, :cond_3
+
+    if-ne p2, v1, :cond_3
+
+    invoke-virtual {v1}, Landroid/preference/TwoStatePreference;->isChecked()Z
+
+    move-result v0
+
+    invoke-virtual {p0}, Lcom/android/settings/SettingsPreferenceFragment;->getContentResolver()Landroid/content/ContentResolver;
+
+    move-result-object v3
+
+    const-string v4, "nokia_show_battery_percent"
+
+    if-eqz v0, :cond_2
+
+    move v1, v2
+
+    :goto_2
+    invoke-static {v3, v4, v1}, Landroid/provider/Settings$System;->putInt(Landroid/content/ContentResolver;Ljava/lang/String;I)Z
+
+    goto :goto_1
+
+    :cond_2
+    const/4 v1, 0x0
+
+    goto :goto_2
+
+    :cond_3
     invoke-super {p0, p1, p2}, Landroid/preference/PreferenceFragment;->onPreferenceTreeClick(Landroid/preference/PreferenceScreen;Landroid/preference/Preference;)Z
 
     move-result v2

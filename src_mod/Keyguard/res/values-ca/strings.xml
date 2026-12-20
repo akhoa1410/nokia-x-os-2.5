@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">Introdueix el codi PIN</string>
+    <string name="keyguard_password_enter_puk_code">Introdueix el codi PUK i el codi PIN nou</string>
+    <string name="keyguard_password_enter_puk_prompt">Codi PUK</string>
+    <string name="keyguard_password_enter_pin_prompt">Codi PIN nou</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">Toca per introduir contrasenya</font></string>
+    <string name="keyguard_password_enter_password_code">Introdueix la contrasenya per desbloquejar</string>
+    <string name="keyguard_password_enter_pin_password_code">Introdueix la contrasenya per desbloquejar</string>
+    <string name="keyguard_password_wrong_pin_code">Codi PIN incorrecte.</string>
+    <string name="keyguard_label_text">Per desbloquejar-lo, premeu Menú i després 0.</string>
+    <string name="lockscreen_carrier_default">Sense servei.</string>
+    <string name="lockscreen_screen_locked">Pantalla bloquejada.</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">"Premeu Menú per desbloquejar-lo o per fer una trucada d'emergència."</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">Premeu Menú per desbloquejar.</string>
+    <string name="lockscreen_pattern_instructions">Dibuixeu el patró de desbloqueig</string>
+    <string name="lockscreen_emergency_call">"Trucada d'emergència"</string>
+    <string name="lockscreen_return_to_call">Torna a la trucada</string>
+    <string name="lockscreen_pattern_correct">Correcte!</string>
+    <string name="lockscreen_pattern_wrong">Torna-ho a provar</string>
+    <string name="lockscreen_password_wrong">Torna-ho a provar</string>
+    <string name="faceunlock_multiple_failures">"S'ha superat el nombre màxim d'intents de desbloqueig facial"</string>
+    <string name="lockscreen_plugged_in">"S'està carregant, %d%%"</string>
+    <string name="lockscreen_charged">Carregada</string>
+    <string name="lockscreen_battery_short">%d %%</string>
+    <string name="lockscreen_low_battery">Connecteu el carregador.</string>
+    <string name="lockscreen_missing_sim_message_short">No hi ha cap targeta SIM.</string>
+    <string name="lockscreen_missing_sim_message">No hi ha cap targeta SIM al telèfon.</string>
+    <string name="lockscreen_missing_sim_instructions">Insereix una targeta SIM.</string>
+    <string name="lockscreen_missing_sim_instructions_long">Falta la targeta SIM o no es pot llegir. Insereix-ne una.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">Targeta SIM no utilitzable.</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"La targeta SIM està desactivada permanentment.
+ Contacta amb el teu proveïdor de serveis sense fil per obtenir-ne una altra."</string>
+    <string name="lockscreen_transport_prev_description">Botó de pista anterior</string>
+    <string name="lockscreen_transport_next_description">Botó de pista següent</string>
+    <string name="lockscreen_transport_pause_description">Botó de pausa</string>
+    <string name="lockscreen_transport_play_description">Botó de reproducció</string>
+    <string name="lockscreen_transport_stop_description">Botó de parada</string>
+    <string name="emergency_calls_only">"Només trucades d'emergència"</string>
+    <string name="lockscreen_network_locked_message">Xarxa bloquejada</string>
+    <string name="lockscreen_sim_puk_locked_message">La targeta SIM està bloquejada pel PUK.</string>
+    <string name="lockscreen_sim_puk_locked_instructions">"Consulta la guia de l'usuari o posa't en contacte amb el servei d'atenció al client."</string>
+    <string name="lockscreen_sim_locked_message">La targeta SIM està bloquejada.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">"S'està desbloquejant la targeta SIM..."</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"Has dibuixat el patró de desbloqueig de manera incorrecta %d vegades. 
+
+Torna-ho a provar d'aquí a %d segons."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"Has escrit malament la contrasenya %d vegades. 
+
+Torna-ho a provar d'aquí a %d segons."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"Has escrit malament la contrasenya %d vegades. 
+
+Torna-ho a provar d'aquí a %d segons."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Has dibuixat el patró de desbloqueig %d vegades de manera incorrecta. Després de %d intents incorrectes més, se't demanarà que desbloquegis el telèfon amb l'inici de sessió de Google.
+
+ Torna-ho a provar d'aquí a %d segons."</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">"Has provat de desbloquejar la tauleta %d vegades incorrectament. D'aquí a %d intents incorrectes més, la tauleta es restablirà a la configuració predeterminada de fàbrica i es perdran totes les dades dels usuaris."</string>
+    <string name="lockscreen_failed_attempts_now_wiping">Has provat de desbloquejar el telèfon %d vegades incorrectament. Ara el telèfon es restablirà a la configuració predeterminada de fàbrica.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">"Torneu-ho a provar d'aquí a %d segons."</string>
+    <string name="lockscreen_forgot_pattern_button_text">Heu oblidat el patró?</string>
+    <string name="lockscreen_glogin_forgot_pattern">Desbloqueig del compte</string>
+    <string name="lockscreen_glogin_too_many_attempts">Massa intents de patró</string>
+    <string name="lockscreen_glogin_instructions">Per desbloquejar el telèfon, inicia la sessió amb el compte de Google.</string>
+    <string name="lockscreen_glogin_username_hint">"Nom d'usuari (correu electrònic)"</string>
+    <string name="lockscreen_glogin_password_hint">Contrasenya</string>
+    <string name="lockscreen_glogin_submit_button">Inicia la sessió</string>
+    <string name="lockscreen_glogin_invalid_input">"Nom d'usuari o contrasenya no vàlids."</string>
+    <string name="lockscreen_glogin_account_recovery_hint">"Has oblidat el teu nom d'usuari o la contrasenya?
+Visita "<b>google.com/accounts/recovery</b>.</string>
+    <string name="lockscreen_glogin_checking_password">"S'està comprovant..."</string>
+    <string name="lockscreen_unlock_label">Desbloqueja</string>
+    <string name="lockscreen_sound_on_label">So activat</string>
+    <string name="lockscreen_sound_off_label">So desactivat</string>
+    <string name="lockscreen_access_pattern_start">Patró iniciat</string>
+    <string name="lockscreen_access_pattern_cleared">Patró esborrat</string>
+    <string name="lockscreen_access_pattern_cell_added">"S'ha afegit una cel·la"</string>
+    <string name="lockscreen_access_pattern_detected">Patró completat</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. Widget %2$d de %3$d.</string>
+    <string name="keyguard_accessibility_add_widget">Afegeix un widget</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Buit</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">"S'ha ampliat l'àrea de desbloqueig."</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">"L'àrea de desbloqueig està replegada."</string>
+    <string name="keyguard_accessibility_widget">Widget de %1$s.</string>
+    <string name="keyguard_accessibility_user_selector">"Selector d'usuaris"</string>
+    <string name="keyguard_accessibility_status">Estat</string>
+    <string name="keyguard_accessibility_camera">Càmera</string>
+    <string name="keygaurd_accessibility_media_controls">Controls multimèdia</string>
+    <string name="keyguard_accessibility_widget_reorder_start">"S'ha iniciat la reorganització del widget."</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Ha finalitzat la reorganització del widget.</string>
+    <string name="keyguard_accessibility_widget_deleted">"S'ha suprimit el widget de %1$s."</string>
+    <string name="keyguard_accessibility_expand_lock_area">"Amplia l'àrea de desbloqueig."</string>
+    <string name="keyguard_accessibility_slide_unlock">Desbloqueig lliscant el dit</string>
+    <string name="keyguard_accessibility_pattern_unlock">Desbloqueig mitjançant patró</string>
+    <string name="keyguard_accessibility_face_unlock">Desbloqueig facial</string>
+    <string name="keyguard_accessibility_pin_unlock">Desbloqueig mitjançant PIN</string>
+    <string name="keyguard_accessibility_password_unlock">Desbloqueig mitjançant contrasenya</string>
+    <string name="keyguard_accessibility_pattern_area">Àrea de patró</string>
+    <string name="keyguard_accessibility_slide_area">Àrea per lliscar el dit</string>
+    <string name="description_direction_down">Fes lliscar el dit cap avall per %s.</string>
+    <string name="kg_emergency_call_label">"Trucada d'emergència"</string>
+    <string name="kg_forgot_pattern_button_text">Patró oblidat</string>
+    <string name="kg_wrong_pattern">Patró incorrecte</string>
+    <string name="kg_wrong_password">Contrasenya incorrecta</string>
+    <string name="kg_wrong_pin">PIN incorrecte</string>
+    <string name="kg_too_many_failed_attempts_countdown">"Torna-ho a provar d'aquí a %d segons."</string>
+    <string name="kg_pattern_instructions">Dibuixa el patró</string>
+    <string name="kg_sim_pin_instructions">Introdueix el PIN de la SIM</string>
+    <string name="kg_pin_instructions">Introdueix el PIN</string>
+    <string name="kg_password_instructions">Introdueix la contrasenya</string>
+    <string name="kg_puk_enter_puk_hint">"La SIM està desactivada. Introdueix el codi PUK per continuar. Contacta amb l'operador de telefonia mòbil per obtenir detalls."</string>
+    <string name="kg_puk_enter_pin_hint">Introdueix el codi PIN</string>
+    <string name="kg_enter_confirm_pin_hint">Confirma el codi PIN</string>
+    <string name="kg_sim_unlock_progress_dialog_message">"S'està desbloquejant la targeta SIM..."</string>
+    <string name="kg_password_wrong_pin_code">Codi PIN incorrecte.</string>
+    <string name="kg_invalid_sim_pin_hint">Escriu un PIN que tingui de 4 a 8 números.</string>
+    <string name="kg_invalid_sim_puk_hint">El codi PUK ha de tenir 8 números o més.</string>
+    <string name="kg_invalid_puk">Torna a introduir el codi PUK correcte. Els intents repetits faran que es desactivi la SIM de manera permanent.</string>
+    <string name="kg_invalid_confirm_pin_hint">Els codis PIN no coincideixen</string>
+    <string name="kg_login_too_many_attempts">Massa intents incorrectes</string>
+    <string name="kg_login_instructions">Per desbloquejar el telèfon, inicia la sessió amb el compte de Google.</string>
+    <string name="kg_login_username_hint">"Nom d'usuari (correu electrònic)"</string>
+    <string name="kg_login_password_hint">Contrasenya</string>
+    <string name="kg_login_submit_button">Inicia la sessió</string>
+    <string name="kg_login_invalid_input">"Nom d'usuari o contrasenya no vàlids."</string>
+    <string name="kg_login_account_recovery_hint">"Has oblidat el teu nom d'usuari o la contrasenya?
+Visita "<b>google.com/accounts/recovery</b>.</string>
+    <string name="kg_login_checking_password">"S'està comprovant el compte…"</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Has escrit malament el PIN %d vegades. 
+
+Torna-ho a provar d'aquí a %d segons."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Has escrit malament la contrasenya %d vegades. 
+
+Torna-ho a provar d'aquí a %d segons."</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"Has dibuixat el patró de desbloqueig de manera incorrecta %d vegades. 
+
+Torna-ho a provar d'aquí a %d segons."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">"Has provat de desbloquejar el telèfon %d vegades de manera incorrecta. D'aquí a %d intents incorrectes més, el telèfon es restablirà a la configuració predeterminada de fàbrica i es perdran totes les dades dels usuaris."</string>
+    <string name="kg_failed_attempts_now_wiping">Has provat de desbloquejar el telèfon %d vegades de manera incorrecta. Ara el telèfon es restablirà a la configuració predeterminada de fàbrica.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Has dibuixat el patró de desbloqueig %d vegades de manera incorrecta. Després de %d intents incorrectes més, se't demanarà que desbloquegis el telèfon amb un compte de correu electrònic.
+
+ Torna-ho a provar d'aquí a %d segons."</string>
+    <string name="kg_text_message_separator">" — "</string>
+    <string name="kg_reordering_delete_drop_target_text">Elimina</string>
+    <string name="keyboardview_keycode_delete">Suprimeix</string>
+    <string name="keyboardview_keycode_enter">Retorn</string>
+    <string name="keyboardview_keycode_cancel">Cancel·la</string>
+    <string name="description_direction_up">Fes lliscar el dit cap amunt per %s.</string>
+    <string name="description_direction_left">"Fes lliscar el dit cap a l'esquerra per %s."</string>
+    <string name="description_direction_right">Fes lliscar el dit cap a la dreta per %s.</string>
+    <string name="description_target_unlock">Desbloqueja</string>
+    <string name="description_target_camera">Càmera</string>
+    <string name="description_target_silent">Silenci</string>
+    <string name="description_target_soundon">Activa el so</string>
+    <string name="description_target_search">Cerca</string>
+    <string name="keyboard_headset_required_to_hear_password">Connecta un auricular per escoltar les claus de la contrasenya en veu alta.</string>
+    <string name="keyboard_password_character_no_headset">Punt.</string>
+    <string name="user_switched">Usuari actual: %1$s.</string>
+</resources>

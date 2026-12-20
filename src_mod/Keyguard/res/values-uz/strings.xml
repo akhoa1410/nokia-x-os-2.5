@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">SIM билан боғлиқ муаммо</string>
+    <string name="keyguard_password_puk_failed">PUK қул. оч. бўлм.</string>
+    <string name="lockscreen_carrier_default">Хизмат йўқ</string>
+    <string name="lockscreen_transport_prev_description">Аввалги трек тугмаси</string>
+    <string name="lockscreen_transport_next_description">Кейинги трек тугмачаси</string>
+    <string name="lockscreen_transport_pause_description">Тўхтатиш тугмачаси</string>
+    <string name="lockscreen_transport_play_description">Ижро тугмачаси</string>
+    <string name="lockscreen_transport_stop_description">Тўхтатиш тугмачаси</string>
+    <string name="emergency_calls_only">Фақат фавқулодда вазият қўнғироқлари</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">SIM қулфи очилмоқда</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Қулфни очиш расмини %d марта нотўғри чиздингиз. %d та муваффақиятсиз уринишдан кейин телефонингизни қайд ёзувингиз билан очиш сўралади.
+
+%d сониядан кейин такрорланг."</string>
+    <string name="lockscreen_glogin_instructions">Қулфни очиш учун қайд ёзувингиз билан киринг.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Фойдаланувчи исмингиз ёки паролингизни унутдингизми?</string>
+    <string name="keyguard_accessibility_add_widget">Вижетни қўшинг.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Бўш</string>
+    <string name="keyguard_accessibility_widget">%1$s вижет</string>
+    <string name="keyguard_accessibility_user_selector">Фойдаланувчи танлови вижети</string>
+    <string name="keyguard_accessibility_status">Ҳолат</string>
+    <string name="keyguard_accessibility_camera">Камера</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Вижетларни қайта тартиблаш бошланди.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Вижетлар тартиби ўзгартирилди</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s вижет ўчирилди</string>
+    <string name="keyguard_accessibility_slide_unlock">Қулфни очиш учун суринг</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN-ни очиш</string>
+    <string name="keyguard_accessibility_password_unlock">Паролни очиш</string>
+    <string name="keyguard_accessibility_show_bouncer">Давом эттириш учун қулфни очинг</string>
+    <string name="keyguard_accessibility_hide_bouncer">Ёқиш бекор қилинди</string>
+    <string name="kg_wrong_password">Нотўғри хавфсизлик коди</string>
+    <string name="kg_too_many_failed_attempts_countdown">%d сонияда такрорланг</string>
+    <string name="kg_pin_instructions">Хавфсизлик кодини киритиш</string>
+    <string name="kg_password_instructions">Хавфсизлик кодини киритиш</string>
+    <string name="kg_puk_enter_pin_hint">Янги SIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">Янги PIN тасдиқлаш</string>
+    <string name="kg_sim_unlock_progress_dialog_message">SIM қулфи очилмоқда</string>
+    <string name="kg_password_wrong_pin_code">Нотўғри PIN</string>
+    <string name="kg_invalid_sim_pin_hint">4-8 рақамдан иборат PIN киритинг</string>
+    <string name="kg_invalid_sim_puk_hint">PUK код 8 ё кўпроқ рақам бўлиши керак</string>
+    <string name="kg_invalid_puk">Нотўғри PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN-лар мос келмади</string>
+    <string name="kg_login_instructions">Қулфни очиш учун қайд ёзувингиз билан киринг.</string>
+    <string name="kg_login_username_hint">Фойдаланувчи исми (электрон почта)</string>
+    <string name="kg_login_password_hint">Хавфсизлик коди</string>
+    <string name="kg_login_submit_button">Кириш</string>
+    <string name="kg_login_invalid_input">Нотўғри фойд. исми ё парол</string>
+    <string name="kg_login_account_recovery_hint">Фойдаланувчи исмингиз ёки паролингизни унутдингизми?</string>
+    <string name="kg_login_checking_password">Қайд ёзуви текш.</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Нотўғри хавфсизлик кодини %d марта киритдингиз.
+
+%d сониядан кейин такрорланг."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Нотўғри хавфсизлик кодини %d марта киритдингиз.
+
+%d сониядан кейин такрорланг."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Телефонингиз қулфини очишга %d марта уриндингиз. %d та уринишдан кейин стандарт созламлар қайта тикланади ва барча фойдаланувчи маълумотлари йўқотилади.</string>
+    <string name="kg_failed_attempts_now_wiping">Нотўғри хавфсизлик кодини %d марта киритдингиз. Ҳозир телефоннинг стандарт созлаши қайта тикланади.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Қулфни очиш расмини %d марта нотўғри чиздингиз. %d та муваффақиятсиз уринишдан кейин телефонингизни қайд ёзувингиз билан очиш сўралади.
+
+%d сониядан кейин такрорланг."</string>
+    <string name="keyboardview_keycode_delete">Ўчириш</string>
+    <string name="pinpuk_attempts">уриниш қолди</string>
+    <string name="keyboard_headset_required_to_hear_password">Тугмачаларни босганда, уларни баланд овозда эшитиш учун наушникларни кийинг</string>
+    <string name="keyboard_password_character_no_headset">Нуқта</string>
+    <string name="user_switched">Жорий фойдаланувчи %1$s</string>
+    <string name="accessibility_battery_level">Батарея заряди %d фоиз.</string>
+    <string name="cancel_msg">Бекор қилиш</string>
+    <string name="keyguard_password_enter_default">Хавфсизлик кодини киритиш</string>
+    <string name="keyguard_password_upuk_failed">UPUK қулфини очиб бўлмайди</string>
+    <string name="keyguard_perso_lock_enter_default">Қулфни очиш кодини киритинг</string>
+    <string name="keyguard_perso_lock_message">Телефондан фойдаланиш учун SIM1 сифатида тўғри SIM дан фойдаланаётганлигингизни текширинг ёки SIM ни блокировкадан чиқариш коди билан уни блокировкадан чиқаринг. Сиз буни операторингиздан олишингиз мумкин. Телефонингиз қайтадан ишга тушади.</string>
+    <string name="keyguard_perso_lock_wrong_code">Нотўғри код</string>
+    <string name="keyguard_pin_enter_default">SIM PIN киритиш</string>
+    <string name="keyguard_puk_enter_default">PUK кодини кирит</string>
+    <string name="keyguard_sim_locked">SIM қулфланган</string>
+    <string name="keyguard_upin_enter_default">SIM UPIN киритиш</string>
+    <string name="keyguard_upuk_enter_default">UPUK кодини кирит</string>
+    <string name="keyguard_wrong_pin_code">Нотўғри PIN</string>
+    <string name="keyguard_wrong_security_code">Нотўғри хавфсизлик коди</string>
+    <string name="keyguard_wrong_upin_code">Нотўғри UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">Янги UPIN кодни тасдиқлаш</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN-лар мос келмади</string>
+    <string name="kg_invalid_sim_upin_hint">4-8 рақамдан иборат UPIN киритинг</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK код 8 ёки кўпроқ рақам бўлиши керак</string>
+    <string name="kg_invalid_upuk">Нотўғри UPUK</string>
+    <string name="kg_puk_enter_upin_hint">Янги SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">Агар бу сафар нотўғри хавфсизлик кодини киритсангиз, телефонингиздаги барча шахсий таркибингиз ўчирилади.</string>
+    <string name="lockscreen_general_warning_title">Қулфни очиб бўлмади</string>
+    <string name="lockscreen_wipe_warning_text">Нотўғри хавфсизлик кодини бир неча марта киритдингиз. Агар яна битта уриниш керак бўлса, илтимос, ушбу матнни киритинг: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Нотўғри пароль</string>
+    <string name="no_network_access">Улан. рухсат йўқ</string>
+    <string name="ok_msg">OK</string>
+</resources>

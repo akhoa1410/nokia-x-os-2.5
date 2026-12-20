@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">Matata na SIM</string>
+    <string name="keyguard_password_puk_failed">Ekk. débl PUK te</string>
+    <string name="lockscreen_carrier_default">Service eza te</string>
+    <string name="lockscreen_transport_prev_description">Bouton ya nzembo eleki</string>
+    <string name="lockscreen_transport_next_description">Bouton ya nzembo elandi</string>
+    <string name="lockscreen_transport_pause_description">Bouton ya Pause</string>
+    <string name="lockscreen_transport_play_description">Bouton ya kobeta</string>
+    <string name="lockscreen_transport_stop_description">Bouton ya stop</string>
+    <string name="emergency_calls_only">"B'apl urgence kaka"</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Ezo débloqué SIM</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"O dessiné pattern na yo ya ko débloqué mabe ba mbala %d. Sima ya ba mbala %d ya essayage, okosengama ko débloqué fone na yo kasalela compte na yo.
+
+Meka lisusu na %d seconde."</string>
+    <string name="lockscreen_glogin_instructions">Na ko débloqué, logué na compte na yo.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Obosani kombo mosaleli to mot de passe na yo?</string>
+    <string name="keyguard_accessibility_add_widget">Bakisa widget.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Vide</string>
+    <string name="keyguard_accessibility_widget">%1$s widget</string>
+    <string name="keyguard_accessibility_user_selector">Widget ya kopona mosaleli</string>
+    <string name="keyguard_accessibility_status">Statut</string>
+    <string name="keyguard_accessibility_camera">Appareil foto</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Libongisi ya ba widget enbandi.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Ba widgets etindami lisusu</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s widget effacé</string>
+    <string name="keyguard_accessibility_slide_unlock">Kombola na ko débloqué</string>
+    <string name="keyguard_accessibility_pin_unlock">Débloqué PIN</string>
+    <string name="keyguard_accessibility_password_unlock">Débloqué mot de passe</string>
+    <string name="keyguard_accessibility_show_bouncer">Débloqué na ko continué</string>
+    <string name="keyguard_accessibility_hide_bouncer">Lacement e annulé</string>
+    <string name="kg_wrong_password">Code sécurité mabe</string>
+    <string name="kg_too_many_failed_attempts_countdown">Meka lisusu na %d seconde</string>
+    <string name="kg_pin_instructions">Kotisa code sécurité</string>
+    <string name="kg_password_instructions">Kotisa code sécurité</string>
+    <string name="kg_puk_enter_pin_hint">SIM PIN sik</string>
+    <string name="kg_enter_confirm_pin_hint">Confirmé PIN ya sika</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Ezo débloqué SIM</string>
+    <string name="kg_password_wrong_pin_code">PIN mabe</string>
+    <string name="kg_invalid_sim_pin_hint">Kotisa PIN ya 4 ti 8 chiffre</string>
+    <string name="kg_invalid_sim_puk_hint">PUK esengeli ezala ba charactère 8 to koleka</string>
+    <string name="kg_invalid_puk">PUK mabe</string>
+    <string name="kg_invalid_confirm_pin_hint">Ba PIN eza ndenge moko te</string>
+    <string name="kg_login_instructions">Na ko débloqué, logué na compte na yo.</string>
+    <string name="kg_login_username_hint">Kombo mosusu (email)</string>
+    <string name="kg_login_password_hint">Code ya sécurité</string>
+    <string name="kg_login_submit_button">Logué</string>
+    <string name="kg_login_invalid_input">Kombo to mot de passe mabe</string>
+    <string name="kg_login_account_recovery_hint">Obosani kombo mosaleli to mot de passe na yo?</string>
+    <string name="kg_login_checking_password">Ezo vérifié compte</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Okotisi code ya sécurité ba mbala %d mabe.
+
+Meka lisusu na %d seconde."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Okotisi code ya sécurité ba mbala %d mabe.
+
+Meka lisusu na %d seconde."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Omeki ko débloqué fone na yo ba mbala %d. Sima ya ba tentative %d, ba paramètre ya usine ekozonga pe donnée nioso ya mosaleli ekobunga.</string>
+    <string name="kg_failed_attempts_now_wiping">Okotisi code ya sécurité ba mbala %d. Ba paramètre ya fone ya usine ekozongisama.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"O dessiné pattern na yo ya ko débloqué mabe ba mbala %d. Sima ya ba mbala %d ya essayage, okosengama ko débloqué fone na yo kasalela compte na yo.
+
+Meka lisusu na %d seconde."</string>
+    <string name="keyboardview_keycode_delete">Effacé</string>
+    <string name="pinpuk_attempts">essayage etikali</string>
+    <string name="keyboard_headset_required_to_hear_password">Tiya ba ecouteur na yo na koyoka ba touche tango ofini yango</string>
+    <string name="keyboard_password_character_no_headset">Dot</string>
+    <string name="user_switched">Mosaleli aza %1$s</string>
+    <string name="abbrev_wday_month_day_no_year">EEEEMMMd</string>
+    <string name="accessibility_battery_level">Pile eza na %d pourcent.</string>
+    <string name="cancel_msg">Annulé</string>
+    <string name="keyguard_password_enter_default">Kotisa code sécurité</string>
+    <string name="keyguard_password_upuk_failed">Ekoki ko débloqué UPUK te</string>
+    <string name="keyguard_perso_lock_enter_default">Kotisa code ya ko débloqué</string>
+    <string name="keyguard_perso_lock_message">Na kosalela fone na yo, vérifié ete ozo salela SIM malongo Po na SIM1, to débloqué yango na code ya ko débloqué SIM. Okoki kozua yango na opérateur na yo. Fone na yo ekobandela.</string>
+    <string name="keyguard_perso_lock_wrong_code">Code mabe</string>
+    <string name="keyguard_pin_enter_default">Kotisa PIN SIM</string>
+    <string name="keyguard_puk_enter_default">Kotisa code ya PUK</string>
+    <string name="keyguard_sim_locked">SIM eza bloqué</string>
+    <string name="keyguard_upin_enter_default">Kotisa UPIN SIM</string>
+    <string name="keyguard_upuk_enter_default">Kotisa code ya UPUK</string>
+    <string name="keyguard_wrong_pin_code">PIN mabe</string>
+    <string name="keyguard_wrong_security_code">Code sécurité mabe</string>
+    <string name="keyguard_wrong_upin_code">UPIN mabe</string>
+    <string name="kg_enter_confirm_upin_hint">Confirmé UPIN ya sika</string>
+    <string name="kg_invalid_confirm_upin_hint">Ba UPIN eza ndenge moko te</string>
+    <string name="kg_invalid_sim_upin_hint">Kotisa UPIN eza na ba chiffre 4 to 8</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK esengeli ezala na ba charactère 8 to koleka</string>
+    <string name="kg_invalid_upuk">UPUK mabe</string>
+    <string name="kg_puk_enter_upin_hint">SIM UPIN ya sika</string>
+    <string name="lockscreen_final_wipe_warning_text">"Soki okotisi code sécurité mabe mbal'oyo, contenu na yo nioso na kati ya fone na yo ekozala effacé."</string>
+    <string name="lockscreen_general_warning_title">Ekokaki ko débloqué te</string>
+    <string name="lockscreen_wipe_warning_text">Okotisi code sécurité mabe ba mbala ebele. Soki olingi komeka mbala moko lisusu, kotisa texte oyo: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Mot de passe mabe</string>
+    <string name="no_network_access">Nzela te na rés.</string>
+    <string name="ok_msg">OK</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.keyguard.KeyguardPINView android:orientation="vertical" android:id="@id/keyguard_pin_view" android:background="@color/keypad_back" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:contentDescription="@string/keyguard_accessibility_pin_unlock" android:requiresFadingEdge="horizontal" androidprv:layout_maxHeight="@dimen/keyguard_security_height" androidprv:layout_maxWidth="@dimen/keyguard_security_width"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:androidprv="http://schemas.android.com/apk/res/com.android.keyguard">
+    <LinearLayout android:orientation="vertical" android:id="@id/keyguard_bouncer_frame" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:background="@color/keypad_back" android:layout_width="fill_parent" android:layout_height="wrap_content" android:requiresFadingEdge="horizontal">
+            <com.android.keyguard.KeyguardTextView android:textSize="@dimen/lockscreen_pin_hint_text_size" android:textColor="#ffffffff" android:textColorHint="#ffffffff" android:gravity="bottom|center" android:layout_gravity="center_horizontal" android:id="@id/pinEntry" android:background="@color/keypad_back" android:paddingBottom="@dimen/keyguard_pin_entry_bottom_padding_hint" android:focusable="false" android:layout_width="0.0dip" android:layout_height="60.0dip" android:hint="@string/keyguard_password_enter_default" android:cursorVisible="false" android:singleLine="true" android:layout_weight="1.0" android:layout_centerHorizontal="true" android:imeOptions="actionDone|flagForceAscii" android:fontFamily="nokia pure" />
+            <ImageButton android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/delete_button" android:background="@color/keypad_back" android:clickable="true" android:layout_width="@dimen/keyguard_delete_button_width" android:layout_height="60.0dip" android:src="@drawable/ic_delete_button" android:layout_centerVertical="true" android:contentDescription="@string/keyboardview_keycode_delete" />
+        </LinearLayout>
+        <include android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/keyguard_number_grid" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:background="@color/keypad_back" android:layout_width="@dimen/lockscreen_key_width" android:layout_height="@dimen/lockscreen_key_height">
+                <com.android.keyguard.EmergencyButton android:id="@id/call_sos_button" android:background="@drawable/ic_generic_button" android:clickable="true" android:layout_width="wrap_content" android:layout_height="35.0dip" android:src="@drawable/ic_call_sos" android:layout_centerInParent="true" style="?android:attr/borderlessButtonStyle" />
+            </RelativeLayout>
+            <view android:layout_gravity="center" android:id="@id/key0" android:layout_width="@dimen/lockscreen_key_width" android:layout_height="@dimen/lockscreen_key_height" androidprv:digit="0" androidprv:textView="@id/pinEntry" class="com.android.keyguard.NumPadKey" style="@style/NumPadKey" />
+            <LinearLayout android:background="@color/keypad_back" android:layout_width="@dimen/lockscreen_key_width" android:layout_height="@dimen/lockscreen_key_height" />
+        </LinearLayout>
+    </LinearLayout>
+</com.android.keyguard.KeyguardPINView>

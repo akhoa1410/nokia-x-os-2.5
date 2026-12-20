@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">Saisissez le code PIN.</string>
+    <string name="keyguard_password_enter_puk_code">Saisissez la clé PUK et le nouveau code PIN.</string>
+    <string name="keyguard_password_enter_puk_prompt">Code PUK</string>
+    <string name="keyguard_password_enter_pin_prompt">Nouveau code PIN</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">Appuyez pour saisir mot passe</font></string>
+    <string name="keyguard_password_enter_password_code">Saisissez le mot de passe pour déverrouiller le clavier.</string>
+    <string name="keyguard_password_enter_pin_password_code">Saisissez le code PIN pour déverrouiller le clavier.</string>
+    <string name="keyguard_password_wrong_pin_code">Le code PIN est erroné.</string>
+    <string name="keyguard_password_pin_failed">Problème avec la carte SIM</string>
+    <string name="keyguard_password_puk_failed">Déver PUK imposs</string>
+    <string name="keyguard_label_text">Pour déverrouiller le clavier, appuyez sur \"Menu\" puis sur 0.</string>
+    <string name="lockscreen_carrier_default">Pas de service</string>
+    <string name="lockscreen_screen_locked">Écran verrouillé</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">"Appuyez sur \"Menu\" pour déverrouiller le téléphone ou appeler un numéro d'urgence"</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">Appuyez sur \"Menu\" pour déverrouiller le téléphone.</string>
+    <string name="lockscreen_pattern_instructions">Dessinez un schéma pour déverrouiller le téléphone</string>
+    <string name="lockscreen_emergency_call">"Appel d'urgence"</string>
+    <string name="lockscreen_return_to_call">"Retour à l'appel"</string>
+    <string name="lockscreen_pattern_correct">Combinaison correcte !</string>
+    <string name="lockscreen_pattern_wrong">Veuillez réessayer.</string>
+    <string name="lockscreen_password_wrong">Veuillez réessayer.</string>
+    <string name="faceunlock_multiple_failures">Nombre maximal autorisé de tentatives Face Unlock atteint.</string>
+    <string name="lockscreen_plugged_in">En charge (%d%%)</string>
+    <string name="lockscreen_charged">Chargé</string>
+    <string name="lockscreen_battery_short">%d %%</string>
+    <string name="lockscreen_low_battery">Branchez votre chargeur.</string>
+    <string name="lockscreen_missing_sim_message_short">Aucune carte SIM</string>
+    <string name="lockscreen_missing_sim_message">"Aucune carte SIM n'est insérée dans le téléphone."</string>
+    <string name="lockscreen_missing_sim_instructions">Insérez une carte SIM.</string>
+    <string name="lockscreen_missing_sim_instructions_long">Carte SIM absente ou illisible. Insérez une carte SIM.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">Carte SIM inutilisable.</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"Votre carte SIM a été définitivement désactivée.
+ Veuillez contacter votre opérateur de téléphonie mobile pour en obtenir une autre."</string>
+    <string name="lockscreen_transport_prev_description">Bouton morceau précédent</string>
+    <string name="lockscreen_transport_next_description">Bouton Morceau suivant</string>
+    <string name="lockscreen_transport_pause_description">Bouton Pause</string>
+    <string name="lockscreen_transport_play_description">Lire</string>
+    <string name="lockscreen_transport_stop_description">Arrêter</string>
+    <string name="emergency_calls_only">"Appels d'urgence"</string>
+    <string name="lockscreen_network_locked_message">Réseau verrouillé</string>
+    <string name="lockscreen_sim_puk_locked_message">La carte SIM est verrouillée par clé PUK.</string>
+    <string name="lockscreen_sim_puk_locked_instructions">Veuillez consulter le guide utilisateur ou contacter le service client.</string>
+    <string name="lockscreen_sim_locked_message">La carte SIM est verrouillée.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Déverrouillage de la carte SIM</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"Vous avez dessiné un schéma de déverrouillage incorrect à %d reprises.
+
+Veuillez réessayer dans %d secondes."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"Vous avez saisi un mot de passe incorrect %d fois. 
+
+Veuillez réessayer dans %d secondes."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"Vous avez saisi un code PIN incorrect %d fois. 
+
+Veuillez réessayer dans %d secondes."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Vous avez dessiné un motif de déverrouillage erroné %d fois. Après %d tentatives infructueuses, vous devrez déverrouiller votre téléphone avec votre compte.
+
+Réessayez dans %d secondes."</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">"Vous avez tenté de déverrouiller le téléphone de façon incorrecte à %d reprises. Si vous échouez encore %d fois, sa configuration d'usine sera rétablie, et toutes les données utilisateur seront perdues."</string>
+    <string name="lockscreen_failed_attempts_now_wiping">"Vous avez tenté de déverrouiller le téléphone de façon incorrecte à %d reprises. Sa configuration d'usine va être rétablie."</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">Réessayez dans %d secondes.</string>
+    <string name="lockscreen_forgot_pattern_button_text">Schéma oublié ?</string>
+    <string name="lockscreen_glogin_forgot_pattern">Déverrouillage du compte</string>
+    <string name="lockscreen_glogin_too_many_attempts">Trop de tentatives</string>
+    <string name="lockscreen_glogin_instructions">Pour déverrouiller, connectez-vous avec votre compte.</string>
+    <string name="lockscreen_glogin_username_hint">"Nom d'utilisateur (e-mail)"</string>
+    <string name="lockscreen_glogin_password_hint">Mot de passe</string>
+    <string name="lockscreen_glogin_submit_button">Se connecter</string>
+    <string name="lockscreen_glogin_invalid_input">"Nom d'utilisateur ou mot de passe incorrect."</string>
+    <string name="lockscreen_glogin_account_recovery_hint">"Nom d'utilisateur ou mot de passe oublié ?"</string>
+    <string name="lockscreen_glogin_checking_password">Vérification en cours…</string>
+    <string name="lockscreen_unlock_label">Déverrouiller</string>
+    <string name="lockscreen_sound_on_label">Son activé</string>
+    <string name="lockscreen_sound_off_label">Son désactivé</string>
+    <string name="lockscreen_access_pattern_start">Schéma commencé.</string>
+    <string name="lockscreen_access_pattern_cleared">Schéma effacé.</string>
+    <string name="lockscreen_access_pattern_cell_added">Cellule ajoutée.</string>
+    <string name="lockscreen_access_pattern_detected">Schéma terminé.</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. Widget %2$d sur %3$d.</string>
+    <string name="keyguard_accessibility_add_widget">Ajoutez un widget.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Vide</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">Zone de déverrouillage développée.</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">Zone de déverrouillage réduite.</string>
+    <string name="keyguard_accessibility_widget">%1$s widget</string>
+    <string name="keyguard_accessibility_user_selector">"Widget de sélection d'utilisateur"</string>
+    <string name="keyguard_accessibility_status">État</string>
+    <string name="keyguard_accessibility_camera">Caméra</string>
+    <string name="keygaurd_accessibility_media_controls">Commandes multimédias</string>
+    <string name="keyguard_accessibility_widget_reorder_start">La réorganisation des widgets a commencé.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Widgets réorganisés</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s widget supprimé</string>
+    <string name="keyguard_accessibility_expand_lock_area">Développer la zone de déverrouillage</string>
+    <string name="keyguard_accessibility_slide_unlock">Balayez pour déverrouiller</string>
+    <string name="keyguard_accessibility_pattern_unlock">Déverrouillage par schéma</string>
+    <string name="keyguard_accessibility_face_unlock">Déverrouillage par reconnaissance faciale</string>
+    <string name="keyguard_accessibility_pin_unlock">Déverrouillage du code PIN</string>
+    <string name="keyguard_accessibility_password_unlock">Déverrouillage mot de passe</string>
+    <string name="keyguard_accessibility_pattern_area">Zone du schéma</string>
+    <string name="keyguard_accessibility_slide_area">"Zone où faire glisser votre doigt sur l'écran"</string>
+    <string name="keyguard_accessibility_show_bouncer">Déverrouillez pour continuer</string>
+    <string name="keyguard_accessibility_hide_bouncer">Lancement annulé</string>
+    <string name="description_direction_down">Faites glisser vers le bas pour %s.</string>
+    <string name="kg_emergency_call_label">"Appel d'urgence"</string>
+    <string name="kg_forgot_pattern_button_text">"J'ai oublié le schéma"</string>
+    <string name="kg_wrong_pattern">Schéma incorrect.</string>
+    <string name="kg_wrong_password">Code verrou erroné</string>
+    <string name="kg_wrong_pin">Code PIN incorrect.</string>
+    <string name="kg_too_many_failed_attempts_countdown">Réessayez dans %d secondes</string>
+    <string name="kg_pattern_instructions">Dessinez votre schéma.</string>
+    <string name="kg_sim_pin_instructions">Saisissez le code PIN de la carte SIM.</string>
+    <string name="kg_pin_instructions">Entrez le code verrou</string>
+    <string name="kg_password_instructions">Entrez le code verrou</string>
+    <string name="kg_puk_enter_puk_hint">La carte SIM est maintenant désactivée. Saisissez le code PUK pour continuer. Contactez votre opérateur pour en savoir plus.</string>
+    <string name="kg_puk_enter_pin_hint">Nouveau PIN SIM</string>
+    <string name="kg_enter_confirm_pin_hint">Confirmer le nouveau code PIN</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Déverrouillage de la carte SIM</string>
+    <string name="kg_password_wrong_pin_code">Code PIN erroné</string>
+    <string name="kg_invalid_sim_pin_hint">Entrez un PIN de 4 à 8 chiffres</string>
+    <string name="kg_invalid_sim_puk_hint">Le code PUK doit compter au moins 8 chiffres</string>
+    <string name="kg_invalid_puk">Code PUK erroné</string>
+    <string name="kg_invalid_confirm_pin_hint">Les PIN ne correspondent pas</string>
+    <string name="kg_login_too_many_attempts">Trop de tentatives.</string>
+    <string name="kg_login_instructions">Pour déverrouiller, connectez-vous avec votre compte.</string>
+    <string name="kg_login_username_hint">Nom util(e-mail)</string>
+    <string name="kg_login_password_hint">Code verrou</string>
+    <string name="kg_login_submit_button">Connex.</string>
+    <string name="kg_login_invalid_input">Nom util ou M passe erroné</string>
+    <string name="kg_login_account_recovery_hint">"Nom d'utilisateur ou mot de passe oublié ?"</string>
+    <string name="kg_login_checking_password">Vérification du compte</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"PIN erroné saisi %d fois.
+
+Réessayez dans %d secondes.
+"</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"PIN erroné saisi %d fois.
+
+Réessayez dans %d secondes.
+"</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"Vous avez dessiné un schéma de déverrouillage incorrect à %d reprises.
+
+Veuillez réessayer dans %d secondes."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">"Vous avez essayé de déverrouiller votre téléphone %d fois. Encore %d essais et les paramètres d'origine seront restaurés et toutes les données utilisateur seront perdues."</string>
+    <string name="kg_failed_attempts_now_wiping">"Vous avez saisi %d fois un code verrou erroné. La configuration d'origine du téléphone va être rétablie."</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Vous avez dessiné un motif de déverrouillage erroné %d fois. Après %d tentatives infructueuses, vous devrez déverrouiller votre téléphone avec votre compte.
+
+Réessayez dans %d secondes."</string>
+    <string name="kg_text_message_separator">" — "</string>
+    <string name="kg_reordering_delete_drop_target_text">Supprimer</string>
+    <string name="keyboardview_keycode_delete">Supprimer</string>
+    <string name="keyboardview_keycode_enter">Entrée</string>
+    <string name="keyboardview_keycode_cancel">Annuler</string>
+    <string name="pinpuk_attempts">essais restants</string>
+    <string name="description_direction_up">Faites glisser vers le haut pour %s.</string>
+    <string name="description_direction_left">Faites glisser vers la gauche pour %s.</string>
+    <string name="description_direction_right">Faites glisser vers la droite pour %s.</string>
+    <string name="description_target_unlock">Déverrouiller</string>
+    <string name="description_target_camera">Appareil photo</string>
+    <string name="description_target_silent">Mode silencieux</string>
+    <string name="description_target_soundon">Son activé</string>
+    <string name="description_target_search">Rechercher</string>
+    <string name="keyboard_headset_required_to_hear_password">"Branchez des écouteurs pour entendre l'appui des touches"</string>
+    <string name="keyboard_password_character_no_headset">Point</string>
+    <string name="user_switched">"L'utilisateur actuel est %1$s"</string>
+    <string name="accessibility_battery_level">Niveau de la batterie à %d pour cent.</string>
+    <string name="cancel_msg">Annuler</string>
+    <string name="keyguard_password_enter_default">Entrez le code verrou</string>
+    <string name="keyguard_password_upuk_failed">Impossible de déverrouiller le code UPUK</string>
+    <string name="keyguard_perso_lock_enter_default">Entrez le code de déverrouillage</string>
+    <string name="keyguard_perso_lock_message">"Pour utiliser votre téléphone, vérifiez si vous utilisez la carte SIM correcte comme carte SIM1, ou déverrouillez-la à l'aide de son code de déverrouillage. Vous pouvez l'obtenir auprès de votre opérateur. Votre téléphone redémarrera."</string>
+    <string name="keyguard_perso_lock_wrong_code">Code erroné</string>
+    <string name="keyguard_pin_enter_default">Entrez code PIN carte SIM</string>
+    <string name="keyguard_puk_enter_default">Entrez le PUK</string>
+    <string name="keyguard_sim_locked">La SIM est verrouillée</string>
+    <string name="keyguard_upin_enter_default">Entrez le code UPIN de la carte SIM</string>
+    <string name="keyguard_upuk_enter_default">Entrez le code UPUK</string>
+    <string name="keyguard_wrong_pin_code">Code PIN erroné</string>
+    <string name="keyguard_wrong_security_code">Code verrou erroné</string>
+    <string name="keyguard_wrong_upin_code">Code UPIN erroné</string>
+    <string name="kg_enter_confirm_upin_hint">Confirmer le nouveau code UPIN</string>
+    <string name="kg_invalid_confirm_upin_hint">Les UPIN ne concordent pas</string>
+    <string name="kg_invalid_sim_upin_hint">Entrez un code UPIN de 4 à 8 chiffres</string>
+    <string name="kg_invalid_sim_upuk_hint">Le code UPUK doit compter au moins 8 chiffres</string>
+    <string name="kg_invalid_upuk">Code UPUK erroné</string>
+    <string name="kg_puk_enter_upin_hint">Nouveau code UPIN de la carte SIM</string>
+    <string name="lockscreen_final_wipe_warning_text">Cette fois, si vous saisissez un code verrou erroné, tout le contenu personnel de votre téléphone sera supprimé.</string>
+    <string name="lockscreen_general_warning_title">Déverrouillage impossible</string>
+    <string name="lockscreen_wipe_warning_text">Vous avez saisi à plusieurs reprises un code verrou erroné. Pour une tentative supplémentaire, saisissez le texte suivant : %1$s</string>
+    <string name="lockscreen_wipe_warning_title">M passe erroné</string>
+    <string name="no_network_access">Pas accès réseau</string>
+    <string name="ok_msg">OK</string>
+</resources>

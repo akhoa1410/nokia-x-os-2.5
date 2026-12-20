@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">O na le bothata ka SIM</string>
+    <string name="keyguard_password_puk_failed">Ha e notlolle PUK</string>
+    <string name="lockscreen_carrier_default">Ha ho tshebeletso</string>
+    <string name="lockscreen_transport_prev_description">Konopo ya pina e fetileng</string>
+    <string name="lockscreen_transport_next_description">Konopo ya pina e latelang</string>
+    <string name="lockscreen_transport_pause_description">Konopo ya kgefutso</string>
+    <string name="lockscreen_transport_play_description">Konopo ya ho bapala</string>
+    <string name="lockscreen_transport_stop_description">Konopo ya ho emisa</string>
+    <string name="emergency_calls_only">Di-call tsa tshohanyetso feela</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">E notlolla SIM</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"O takile sebopeho sa notllo ya hao ka ho fosahala makgetlo a %d. Ka mora diteko tse %d tse sa atlehang, o tla kotjwa ho notlolla fono ya hao ka ho sebedisa akhaonto ya hao.
+
+Leka hape nakong ya metsotswana e %d."</string>
+    <string name="lockscreen_glogin_instructions">Ho notllolla, saenela ho kena akhaontong ya hao</string>
+    <string name="lockscreen_glogin_account_recovery_hint">O lebetse lebitso la mosebedisi kapa phasewete ya hao?</string>
+    <string name="keyguard_accessibility_add_widget">Eketsa wijete.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Ha ho letho</string>
+    <string name="keyguard_accessibility_widget">Wijete ya %1$s</string>
+    <string name="keyguard_accessibility_user_selector">Wijete ya sekgethi sa mosebedisi</string>
+    <string name="keyguard_accessibility_status">Boemo</string>
+    <string name="keyguard_accessibility_camera">Khamera</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Ho hlophisa botjha diwijete ho qadile.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Diwijete di hlophilwe botjha</string>
+    <string name="keyguard_accessibility_widget_deleted">Wijete e %1$s e phumutswe</string>
+    <string name="keyguard_accessibility_slide_unlock">Swaepa ho notlolla</string>
+    <string name="keyguard_accessibility_pin_unlock">Notlolla PIN</string>
+    <string name="keyguard_accessibility_password_unlock">Notlolla phasewete</string>
+    <string name="keyguard_accessibility_show_bouncer">Notlolla ho tswelapele</string>
+    <string name="keyguard_accessibility_hide_bouncer">Thakgolo e hlakotswe</string>
+    <string name="kg_wrong_password">Code ya tshireletso e fos.</string>
+    <string name="kg_too_many_failed_attempts_countdown">Leka hape mets. e %d</string>
+    <string name="kg_pin_instructions">Kenya code ya tshireletso</string>
+    <string name="kg_password_instructions">Kenya code ya tshireletso</string>
+    <string name="kg_puk_enter_pin_hint">SIM PIN e ntjha</string>
+    <string name="kg_enter_confirm_pin_hint">Netefatsa PIN e ntjha</string>
+    <string name="kg_sim_unlock_progress_dialog_message">E notlolla SIM</string>
+    <string name="kg_password_wrong_pin_code">PIN e fosahetse</string>
+    <string name="kg_invalid_sim_pin_hint">Kenya PIN ya dinomoro tse 4 ho ya ho 8</string>
+    <string name="kg_invalid_sim_puk_hint">PUK e tlameha ho ba dipalo tse 8 kapa ho feta</string>
+    <string name="kg_invalid_puk">PUK e fosahetse</string>
+    <string name="kg_invalid_confirm_pin_hint">Di-PIN ha di tshwane</string>
+    <string name="kg_login_instructions">Ho notllolla, saenela ho kena akhaontong ya hao</string>
+    <string name="kg_login_username_hint">Lebitso la mosebedisi (imeile)</string>
+    <string name="kg_login_password_hint">Khoutu ya tshireletso</string>
+    <string name="kg_login_submit_button">Saena</string>
+    <string name="kg_login_invalid_input">Lebit.la mosb.kapa phaswt.di fos.</string>
+    <string name="kg_login_account_recovery_hint">O lebetse lebitso la mosebedisi kapa phasewete ya hao?</string>
+    <string name="kg_login_checking_password">E hlahloba akhaonto</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"O kentse khoutu ya tshireletso e fosahetseng makgetlo a %d.
+
+Leka hape metsotswaneng e %d."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"O kentse khoutu ya tshireletso e fosahetseng makgetlo a %d.
+
+Leka hape metsotswaneng e %d."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">O lekile ho notlolla fono ya hao makgetlo a %d. Ka mora diteko tse ding tse %d, di-setting tsa femeng di tla busetswa mme datha yohle ya mosebedisi e tla lahleha.</string>
+    <string name="kg_failed_attempts_now_wiping">O kentse khoutu ya tshireletso e fosahetseng ha %d. Di-setting tsa femeng tsa fono jwale di tla busetswa.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"O takile sebopeho sa notllo ya hao ka ho fosahala makgetlo a %d. Ka mora diteko tse %d tse sa atlehang, o tla kotjwa ho notlolla fono ya hao ka ho sebedisa akhaonto ya hao.
+
+Leka hape nakong ya metsotswana e %d."</string>
+    <string name="keyboardview_keycode_delete">Phumula</string>
+    <string name="pinpuk_attempts">ho setse teko tse</string>
+    <string name="keyboard_headset_required_to_hear_password">Kenya dimamedi tse ding tsa hao ho utlwa modumo wa dikonopo ha o di tlanya</string>
+    <string name="keyboard_password_character_no_headset">Kgutlo</string>
+    <string name="user_switched">Mosbedisi wa hajwale ke %1$s</string>
+    <string name="accessibility_battery_level">Beteri e ho diphesente tse %d.</string>
+    <string name="cancel_msg">Khansela</string>
+    <string name="keyguard_password_enter_default">Kenya code ya tshireletso</string>
+    <string name="keyguard_password_upuk_failed">Ha e notlolle UPUK</string>
+    <string name="keyguard_perso_lock_enter_default">Kenya khoutu e notlollang</string>
+    <string name="keyguard_perso_lock_message">Ho sebedisa fono ya hao, hlahloba hore o sebedisa SIM e nepahetseng jwalo ka SIM1, kapa e notlolle ka khoutu ya ho notlolla SIM. O ka e fumana ho tswa ho opareitara ya hao. Fono ya hao e tla qala botjha.</string>
+    <string name="keyguard_perso_lock_wrong_code">Khoutu e fosahetse</string>
+    <string name="keyguard_pin_enter_default">Kenya SIM PIN</string>
+    <string name="keyguard_puk_enter_default">Kenya PUK</string>
+    <string name="keyguard_sim_locked">SIM e notletswe</string>
+    <string name="keyguard_upin_enter_default">Kenya SIM UPIN</string>
+    <string name="keyguard_upuk_enter_default">Kenya UPUK</string>
+    <string name="keyguard_wrong_pin_code">PIN e fosahetse</string>
+    <string name="keyguard_wrong_security_code">Code ya tshireletso e fos.</string>
+    <string name="keyguard_wrong_upin_code">UPIN e fosahetse</string>
+    <string name="kg_enter_confirm_upin_hint">Netefatsa UPIN e ntjha</string>
+    <string name="kg_invalid_confirm_upin_hint">Di-UPIN ha di tshwane</string>
+    <string name="kg_invalid_sim_upin_hint">Kenya UPIN ya dinomoro tse 4 ho ya ho 8</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK e tlameha ho ba dipalo tse 8 kapa ho feta</string>
+    <string name="kg_invalid_upuk">UPUK e fosahetse</string>
+    <string name="kg_puk_enter_upin_hint">SIM UPIN e ntjha</string>
+    <string name="lockscreen_final_wipe_warning_text">Haeba o kentse khoutu e fosahetseng ya tshireletso lekgetlong lena, dikateng tsohle tsa hao fonong ya hao di tla phumulwa.</string>
+    <string name="lockscreen_general_warning_title">Ha e a notlolla</string>
+    <string name="lockscreen_wipe_warning_text">O kentse khoutu ya tshireletso e fosahetseng makgetlo a mmalwa. Haeba o batla e nngwe hape, ka kopo kenya mongolo ona: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Phasewete e fosahetse</string>
+    <string name="no_network_access">Haho phihl. netwek.</string>
+    <string name="ok_msg">OK</string>
+</resources>

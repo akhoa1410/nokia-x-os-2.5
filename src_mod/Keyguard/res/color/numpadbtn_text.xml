@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true" android:state_enabled="true" android:color="@color/keypad_key" />
+    <item android:state_focused="false" android:state_enabled="true" android:color="@color/keypad_key" />
+    <item android:color="@color/keypad_pn_button_dis_text" />
+</selector>

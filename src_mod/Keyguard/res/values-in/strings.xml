@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">Ketik kode PIN</string>
+    <string name="keyguard_password_enter_puk_code">Ketik kode PUK dan PIN baru</string>
+    <string name="keyguard_password_enter_puk_prompt">Kode PUK</string>
+    <string name="keyguard_password_enter_pin_prompt">Kode Pin baru</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">Sentuh untuk mengetikkan sandi</font></string>
+    <string name="keyguard_password_enter_password_code">Ketik sandi untuk membuka kunci</string>
+    <string name="keyguard_password_enter_pin_password_code">Ketik PIN untuk membuka kunci</string>
+    <string name="keyguard_password_wrong_pin_code">Kode PIN salah.</string>
+    <string name="keyguard_password_pin_failed">Masalah dengan SIM</string>
+    <string name="keyguard_password_puk_failed">Gagal buka kunci PUK</string>
+    <string name="keyguard_label_text">Untuk membuka, tekan Menu lalu 0.</string>
+    <string name="lockscreen_carrier_default">Tidak ada layanan</string>
+    <string name="lockscreen_screen_locked">Layar terkunci.</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">Tekan Menu untuk membuka atau melakukan panggilan darurat.</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">Tekan Menu untuk membuka.</string>
+    <string name="lockscreen_pattern_instructions">Buat pola untuk membuka</string>
+    <string name="lockscreen_emergency_call">Panggilan darurat</string>
+    <string name="lockscreen_return_to_call">Kembali ke panggilan</string>
+    <string name="lockscreen_pattern_correct">Perbaiki!</string>
+    <string name="lockscreen_pattern_wrong">Coba lagi</string>
+    <string name="lockscreen_password_wrong">Coba lagi</string>
+    <string name="faceunlock_multiple_failures">Percobaan Face Unlock melebihi batas maksimum</string>
+    <string name="lockscreen_plugged_in">Mengisi daya, %d%%</string>
+    <string name="lockscreen_charged">Terisi</string>
+    <string name="lockscreen_battery_short">%d%%</string>
+    <string name="lockscreen_low_battery">Hubungkan pengisi daya.</string>
+    <string name="lockscreen_missing_sim_message_short">Tidak ada kartu SIM</string>
+    <string name="lockscreen_missing_sim_message">Tidak ada Kartu SIM di dalam ponsel.</string>
+    <string name="lockscreen_missing_sim_instructions">Masukkan kartu SIM.</string>
+    <string name="lockscreen_missing_sim_instructions_long">Kartu SIM tidak ada atau tidak dapat dibaca. Masukkan kartu SIM.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">Kartu SIM tidak dapat digunakan.</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"Kartu SIM Anda telah dinonaktifkan secara permanen.
+ Hubungi penyedia layanan nirkabel Anda untuk kartu SIM lain."</string>
+    <string name="lockscreen_transport_prev_description">Tombol trek sebelumnya</string>
+    <string name="lockscreen_transport_next_description">Tombol trek berikutnya</string>
+    <string name="lockscreen_transport_pause_description">Tombol jeda</string>
+    <string name="lockscreen_transport_play_description">Tombol putar</string>
+    <string name="lockscreen_transport_stop_description">Tombol berhenti</string>
+    <string name="emergency_calls_only">Hanya pgln darurat</string>
+    <string name="lockscreen_network_locked_message">Jaringan terkunci</string>
+    <string name="lockscreen_sim_puk_locked_message">Kartu SIM terkunci PUK.</string>
+    <string name="lockscreen_sim_puk_locked_instructions">Lihatlah Panduan Pengguna atau hubungi Layanan Pelanggan.</string>
+    <string name="lockscreen_sim_locked_message">Kartu SIM terkunci.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Membuka kunci SIM</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"Anda telah %d kali salah menggambar pola pembuka kunci. 
+
+Coba lagi dalam %d detik."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"Anda telah %d kali salah mengetik sandi. 
+
+Coba lagi dalam %d detik."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"Anda telah %d kali salah mengetik PIN. 
+
+Coba lagi dalam %d detik."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Anda menggambar pola buka kunci yang salah %d kali. Setelah %d kali lagi gagal, Anda akan diminta membuka kunci ponsel menggunakan akun.
+
+Coba lagi dalam %d detik."</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">Anda telah gagal mencoba membuka gembok ponsel sebanyak %d kali. Setelah %d upaya gagal lagi, ponsel akan disetel ulang ke setelan default pabrik dan semua data pengguna hilang.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">Anda telah gagal mencoba membuka gembok ponsel sebanyak %d kali. Kini ponsel akan disetel ulang ke setelan default pabrik.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">Coba lagi dalam %d detik.</string>
+    <string name="lockscreen_forgot_pattern_button_text">Lupa pola?</string>
+    <string name="lockscreen_glogin_forgot_pattern">Pembuka kunci akun</string>
+    <string name="lockscreen_glogin_too_many_attempts">Terlalu banyak upaya pola</string>
+    <string name="lockscreen_glogin_instructions">Untuk membuka kunci, sign in dengan akun Anda.</string>
+    <string name="lockscreen_glogin_username_hint">Nama pengguna (email)</string>
+    <string name="lockscreen_glogin_password_hint">Sandi</string>
+    <string name="lockscreen_glogin_submit_button">Masuk</string>
+    <string name="lockscreen_glogin_invalid_input">Nama pengguna atau sandi tidak valid.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Lupa nama pengguna atau sandi?</string>
+    <string name="lockscreen_glogin_checking_password">Memeriksa...</string>
+    <string name="lockscreen_unlock_label">Buka kunci</string>
+    <string name="lockscreen_sound_on_label">Suara hidup</string>
+    <string name="lockscreen_sound_off_label">Suara mati</string>
+    <string name="lockscreen_access_pattern_start">Pola dimulai</string>
+    <string name="lockscreen_access_pattern_cleared">Pola dihapus</string>
+    <string name="lockscreen_access_pattern_cell_added">Sel ditambahkan</string>
+    <string name="lockscreen_access_pattern_detected">Pola selesai</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. Widget %2$d dari %3$d.</string>
+    <string name="keyguard_accessibility_add_widget">Tambah widget.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Kosong</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">Area buka kunci diluaskan.</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">Area buka kunci diciutkan.</string>
+    <string name="keyguard_accessibility_widget">%1$s widget</string>
+    <string name="keyguard_accessibility_user_selector">Widget pilihan pengguna</string>
+    <string name="keyguard_accessibility_status">Status</string>
+    <string name="keyguard_accessibility_camera">Kamera</string>
+    <string name="keygaurd_accessibility_media_controls">Kontrol media</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Penyusunan ulang widget dimulai.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Widget disusun ulang</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s widget dihapus</string>
+    <string name="keyguard_accessibility_expand_lock_area">Luaskan area buka kunci.</string>
+    <string name="keyguard_accessibility_slide_unlock">Geser untuk buka kunci</string>
+    <string name="keyguard_accessibility_pattern_unlock">Buka kunci dengan pola.</string>
+    <string name="keyguard_accessibility_face_unlock">Buka kunci dengan face unlock.</string>
+    <string name="keyguard_accessibility_pin_unlock">Buka kunci PIN</string>
+    <string name="keyguard_accessibility_password_unlock">Buka kunci sandi</string>
+    <string name="keyguard_accessibility_pattern_area">Area pola.</string>
+    <string name="keyguard_accessibility_slide_area">Area geser.</string>
+    <string name="keyguard_accessibility_show_bouncer">Buka kunci untuk melanjutkan</string>
+    <string name="keyguard_accessibility_hide_bouncer">Pengaktifan dibatalkan</string>
+    <string name="description_direction_down">Geser ke bawah untuk %s.</string>
+    <string name="kg_emergency_call_label">Panggilan darurat</string>
+    <string name="kg_forgot_pattern_button_text">Lupa Pola?</string>
+    <string name="kg_wrong_pattern">Pola Salah</string>
+    <string name="kg_wrong_password">Kode keamanan salah</string>
+    <string name="kg_wrong_pin">PIN Salah</string>
+    <string name="kg_too_many_failed_attempts_countdown">Coba lagi dalam %d detik</string>
+    <string name="kg_pattern_instructions">Gambar pola Anda</string>
+    <string name="kg_sim_pin_instructions">Masukkan PIN SIM</string>
+    <string name="kg_pin_instructions">Masukkan kode keamanan</string>
+    <string name="kg_password_instructions">Masukkan kode keamanan</string>
+    <string name="kg_puk_enter_puk_hint">SIM telah dinonaktifkan. Masukkan kode PUK untuk melanjutkan. Hubungi operator untuk keterangan selengkapnya.</string>
+    <string name="kg_puk_enter_pin_hint">PIN SIM br</string>
+    <string name="kg_enter_confirm_pin_hint">Konfirm PIN br</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Membuka kunci SIM</string>
+    <string name="kg_password_wrong_pin_code">PIN salah</string>
+    <string name="kg_invalid_sim_pin_hint">Masukkan PIN yang terdiri dari 4 hingga 8 angka</string>
+    <string name="kg_invalid_sim_puk_hint">Kode PUK harus berisi 8 angka atau lebih</string>
+    <string name="kg_invalid_puk">PUK salah</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN tidak cocok</string>
+    <string name="kg_login_too_many_attempts">Terlalu banyak upaya pola</string>
+    <string name="kg_login_instructions">Untuk membuka kunci, sign in dengan akun Anda.</string>
+    <string name="kg_login_username_hint">Nama pengguna (e-mail)</string>
+    <string name="kg_login_password_hint">Kode keamanan</string>
+    <string name="kg_login_submit_button">Masuk</string>
+    <string name="kg_login_invalid_input">Nama pengguna atau sandi salah</string>
+    <string name="kg_login_account_recovery_hint">Lupa nama pengguna atau sandi?</string>
+    <string name="kg_login_checking_password">Memeriksa akun</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Anda memasukkan PIN yang salah %d kali.
+
+Coba lagi dalam %d detik."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Anda memasukkan PIN yang salah %d kali.
+
+Coba lagi dalam %d detik."</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"Anda telah %d kali salah menggambar pola pembuka kunci. 
+
+Coba lagi dalam %d detik."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Anda mencoba membuka kunci ponsel %d kali. Setelah %d kali lagi, pengaturan pabrik akan dikembalikan dan semua data pengguna akan hilang.</string>
+    <string name="kg_failed_attempts_now_wiping">Anda telah memasukkan kode keamanan yang salah %d kali. Pengaturan pabrik ponsel akan dikembalikan.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Anda menggambar pola buka kunci yang salah %d kali. Setelah %d kali lagi gagal, Anda akan diminta membuka kunci ponsel menggunakan akun.
+
+Coba lagi dalam %d detik."</string>
+    <string name="kg_text_message_separator">" — "</string>
+    <string name="kg_reordering_delete_drop_target_text">Hapus</string>
+    <string name="keyboardview_keycode_delete">Hapus</string>
+    <string name="keyboardview_keycode_enter">Enter</string>
+    <string name="keyboardview_keycode_cancel">Batal</string>
+    <string name="pinpuk_attempts">kali lagi</string>
+    <string name="description_direction_up">Geser ke atas untuk %s.</string>
+    <string name="description_direction_left">Geser ke kiri untuk %s.</string>
+    <string name="description_direction_right">Geser ke kanan untuk %s.</string>
+    <string name="description_target_unlock">Membuka gembok</string>
+    <string name="description_target_camera">Kamera</string>
+    <string name="description_target_silent">Senyap</string>
+    <string name="description_target_soundon">Suara hidup</string>
+    <string name="description_target_search">Telusuri</string>
+    <string name="keyboard_headset_required_to_hear_password">Pasang headphone untuk mendengarkan suara tombol saat ditekan</string>
+    <string name="keyboard_password_character_no_headset">Titik</string>
+    <string name="user_switched">Pengguna aktif adalah %1$s</string>
+    <string name="accessibility_battery_level">Baterai %d persen.</string>
+    <string name="cancel_msg">Batal</string>
+    <string name="keyguard_password_enter_default">Masukkan kode keamanan</string>
+    <string name="keyguard_password_upuk_failed">Gagal membuka kunci UPUK</string>
+    <string name="keyguard_perso_lock_enter_default">Masukkan kode buka kunci</string>
+    <string name="keyguard_perso_lock_message">Untuk menggunakan ponsel, pastikan SIM yang benar telah digunakan sebagai SIM1, atau buka pengunciannya dengan kode buka kunci SIM yang dapat diperoleh dari operator. Ponsel akan diaktifkan ulang.</string>
+    <string name="keyguard_perso_lock_wrong_code">Kode salah</string>
+    <string name="keyguard_pin_enter_default">Masukkan PIN SIM</string>
+    <string name="keyguard_puk_enter_default">Masukkan kode PUK</string>
+    <string name="keyguard_sim_locked">SIM terkunci</string>
+    <string name="keyguard_upin_enter_default">Masukkan UPIN SIM</string>
+    <string name="keyguard_upuk_enter_default">Masukkan kode UPUK</string>
+    <string name="keyguard_wrong_pin_code">PIN salah</string>
+    <string name="keyguard_wrong_security_code">Kode keamanan salah</string>
+    <string name="keyguard_wrong_upin_code">UPIN Salah</string>
+    <string name="kg_enter_confirm_upin_hint">Konfirmasikan UPIN baru</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN tidak cocok</string>
+    <string name="kg_invalid_sim_upin_hint">Masukkan UPIN yang terdiri dari 4 hingga 8 angka</string>
+    <string name="kg_invalid_sim_upuk_hint">Kode UPUK harus berisi 8 angka atau lebih</string>
+    <string name="kg_invalid_upuk">UPUK salah</string>
+    <string name="kg_puk_enter_upin_hint">UPIN SIM baru</string>
+    <string name="lockscreen_final_wipe_warning_text">Jika pada tahap ini Anda memasukkan kode keamanan yang salah, maka semua konten pribadi di ponsel akan terhapus.</string>
+    <string name="lockscreen_general_warning_title">Tidak dapat membuka kunci</string>
+    <string name="lockscreen_wipe_warning_text">Kode keamanan yang salah telah dimasukkan beberapa kali. Jika ingin mencoba sekali lagi, masukkan teks ini: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Sandi salah</string>
+    <string name="no_network_access">Tidak ada akses jaringan</string>
+    <string name="ok_msg">OK</string>
+</resources>

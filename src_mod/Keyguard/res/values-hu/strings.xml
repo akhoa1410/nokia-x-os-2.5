@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">Írja be a PIN kódot</string>
+    <string name="keyguard_password_enter_puk_code">Írja be a PUK kódot, majd az új PIN kódot</string>
+    <string name="keyguard_password_enter_puk_prompt">PUK kód</string>
+    <string name="keyguard_password_enter_pin_prompt">Új PIN kód</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">Érintsen jelszó megadásához</font></string>
+    <string name="keyguard_password_enter_password_code">A feloldáshoz írja be a jelszót</string>
+    <string name="keyguard_password_enter_pin_password_code">Feloldáshoz írja be a PIN kódot</string>
+    <string name="keyguard_password_wrong_pin_code">Helytelen PIN kód.</string>
+    <string name="keyguard_password_pin_failed">Probléma van a SIM-kártyával</string>
+    <string name="keyguard_password_puk_failed">PUK nem oldható fel</string>
+    <string name="keyguard_label_text">A feloldáshoz nyomja meg a Menü, majd a 0 gombot.</string>
+    <string name="lockscreen_carrier_default">Nincs szolgáltatás</string>
+    <string name="lockscreen_screen_locked">A képernyő le van zárva.</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">A feloldáshoz vagy segélyhívás kezdeményezéséhez nyomja meg a Menü gombot.</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">A feloldáshoz nyomja meg a Menü gombot.</string>
+    <string name="lockscreen_pattern_instructions">Rajzolja le a mintát a feloldáshoz</string>
+    <string name="lockscreen_emergency_call">Segélyhívás</string>
+    <string name="lockscreen_return_to_call">Hívás folytatása</string>
+    <string name="lockscreen_pattern_correct">Helyes!</string>
+    <string name="lockscreen_pattern_wrong">Próbálja újra</string>
+    <string name="lockscreen_password_wrong">Újra</string>
+    <string name="faceunlock_multiple_failures">Elérte az arcalapú feloldási kísérletek maximális számát</string>
+    <string name="lockscreen_plugged_in">Töltés (%d%%)</string>
+    <string name="lockscreen_charged">Feltöltve</string>
+    <string name="lockscreen_battery_short">%d%%</string>
+    <string name="lockscreen_low_battery">Csatlakoztassa a töltőt.</string>
+    <string name="lockscreen_missing_sim_message_short">Nincs SIM kártya.</string>
+    <string name="lockscreen_missing_sim_message">Nincs SIM-kártya a telefonban.</string>
+    <string name="lockscreen_missing_sim_instructions">Helyezzen be egy SIM kártyát.</string>
+    <string name="lockscreen_missing_sim_instructions_long">A SIM kártya hiányzik vagy nem olvasható. Helyezzen be egy SIM kártyát.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">A SIM kártya nem használható.</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"SIM kártyája véglegesen letiltva.
+ Forduljon a vezeték nélküli szolgáltatójához másik SIM kártya beszerzése érdekében."</string>
+    <string name="lockscreen_transport_prev_description">Előző zeneszám gomb</string>
+    <string name="lockscreen_transport_next_description">Következő zeneszám gomb</string>
+    <string name="lockscreen_transport_pause_description">Szünet gomb</string>
+    <string name="lockscreen_transport_play_description">Lejátszás gomb</string>
+    <string name="lockscreen_transport_stop_description">Leállítás gomb</string>
+    <string name="emergency_calls_only">Csak segélyhívás</string>
+    <string name="lockscreen_network_locked_message">A hálózat lezárva</string>
+    <string name="lockscreen_sim_puk_locked_message">A SIM-kártya le van zárva a PUK-kóddal.</string>
+    <string name="lockscreen_sim_puk_locked_instructions">Nézze meg a felhasználói útmutatót, vagy vegye fel a kapcsolatot az ügyfélszolgálattal.</string>
+    <string name="lockscreen_sim_locked_message">A SIM-kártya le van zárva.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">SIM feloldása</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"%d alkalommal rosszul rajzolta le feloldási mintát. 
+
+Kérjük, %d másodperc múlva próbálja újra."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"Ön helytelenül adta meg a jelszót %d alkalommal. 
+ 
+ Próbálja újra %d másodperc múlva."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"Ön %d alkalommal helytelenül adta meg PIN kódját. 
+ 
+ Próbálja újra %d másodperc múlva."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Hibás feloldási mintát adott meg %d alkalommal. %d további sikertelen próbálkozás után csak az e-mail fiókjából tudja feloldani telefonját.
+
+Próbálja újra %d másodperc múlva."</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">A telefont %d alkalommal próbálta meg sikertelenül feloldani. %d további sikertelen próbálkozás után a rendszer visszaállítja a telefon gyári alapértelmezett beállításait, és minden felhasználói adat elvész.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">A telefont %d alkalommal próbálta meg sikertelenül feloldani. A rendszer visszaállítja a telefon gyári alapértelmezett beállításait.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">Próbálkozzon újra %d másodperc múlva.</string>
+    <string name="lockscreen_forgot_pattern_button_text">Elfelejtette a mintát?</string>
+    <string name="lockscreen_glogin_forgot_pattern">Fiók feloldása</string>
+    <string name="lockscreen_glogin_too_many_attempts">Túl sok mintarajzolási próbálkozás</string>
+    <string name="lockscreen_glogin_instructions">A feloldáshoz jelentkezzen be fiókadataival.</string>
+    <string name="lockscreen_glogin_username_hint">Felhasználónév (e-mail cím)</string>
+    <string name="lockscreen_glogin_password_hint">Jelszó</string>
+    <string name="lockscreen_glogin_submit_button">Bejelentkezés</string>
+    <string name="lockscreen_glogin_invalid_input">Érvénytelen felhasználónév vagy jelszó.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Elfelejtette a felhasználónevét vagy a jelszavát?</string>
+    <string name="lockscreen_glogin_checking_password">Ellenőrzés...</string>
+    <string name="lockscreen_unlock_label">Feloldás</string>
+    <string name="lockscreen_sound_on_label">Hang bekapcsolása</string>
+    <string name="lockscreen_sound_off_label">Hang kikapcsolva</string>
+    <string name="lockscreen_access_pattern_start">Minta elindítva</string>
+    <string name="lockscreen_access_pattern_cleared">Minta törölve</string>
+    <string name="lockscreen_access_pattern_cell_added">Cella hozzáadva</string>
+    <string name="lockscreen_access_pattern_detected">Minta befejezve</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. Modul %3$d/%2$d</string>
+    <string name="keyguard_accessibility_add_widget">Webeszköz hozzáadása.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Üres</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">Feloldási terület kiterjesztve.</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">Feloldási terület összecsukva.</string>
+    <string name="keyguard_accessibility_widget">%1$s webeszköz</string>
+    <string name="keyguard_accessibility_user_selector">Felhasználóválasztó webeszköz</string>
+    <string name="keyguard_accessibility_status">Állapot</string>
+    <string name="keyguard_accessibility_camera">Kamera</string>
+    <string name="keygaurd_accessibility_media_controls">Médiaelemek vezérlője</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Webeszközök átrendezése elindítva.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Webeszközök átrendezve</string>
+    <string name="keyguard_accessibility_widget_deleted">A(z) %1$s webeszköz törölve</string>
+    <string name="keyguard_accessibility_expand_lock_area">A feloldási terület kiterjesztése.</string>
+    <string name="keyguard_accessibility_slide_unlock">A feloldáshoz lapozzon az ujjával</string>
+    <string name="keyguard_accessibility_pattern_unlock">Feloldás mintával</string>
+    <string name="keyguard_accessibility_face_unlock">Arcalapú feloldás</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN-kódos feloldás</string>
+    <string name="keyguard_accessibility_password_unlock">Jelszavas feloldás</string>
+    <string name="keyguard_accessibility_pattern_area">Mintaterület</string>
+    <string name="keyguard_accessibility_slide_area">Csúsztatási terület</string>
+    <string name="keyguard_accessibility_show_bouncer">A folytatáshoz oldja fel a készüléket</string>
+    <string name="keyguard_accessibility_hide_bouncer">Indítás megszakítva</string>
+    <string name="description_direction_down">A(z) %s művelethez csúsztassa lefelé.</string>
+    <string name="kg_emergency_call_label">Segélyhívás</string>
+    <string name="kg_forgot_pattern_button_text">Elfelejtett minta</string>
+    <string name="kg_wrong_pattern">Helytelen minta</string>
+    <string name="kg_wrong_password">Hibás biztonsági kód</string>
+    <string name="kg_wrong_pin">Helytelen PIN kód</string>
+    <string name="kg_too_many_failed_attempts_countdown">Próbálja újra %d mp. múlva</string>
+    <string name="kg_pattern_instructions">Rajzolja le a mintát</string>
+    <string name="kg_sim_pin_instructions">Adja meg a SIM kártya PIN kódját</string>
+    <string name="kg_pin_instructions">Írja be biztonsági kódot</string>
+    <string name="kg_password_instructions">Írja be biztonsági kódot</string>
+    <string name="kg_puk_enter_puk_hint">A SIM kártya le van tiltva. A folytatáshoz adja meg a PUK kódot. A részletekért vegye fel a kapcsolatot szolgáltatójával.</string>
+    <string name="kg_puk_enter_pin_hint">Új SIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">Új PIN megerősítése</string>
+    <string name="kg_sim_unlock_progress_dialog_message">SIM feloldása</string>
+    <string name="kg_password_wrong_pin_code">Hibás PIN</string>
+    <string name="kg_invalid_sim_pin_hint">4–8 számjegyű PIN-t adjon meg</string>
+    <string name="kg_invalid_sim_puk_hint">A PUK-kód legalább 8 számjegyű</string>
+    <string name="kg_invalid_puk">Hibás PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">Nem egyeznek a PIN-kódok</string>
+    <string name="kg_login_too_many_attempts">Túl sok mintarajzolási próbálkozás</string>
+    <string name="kg_login_instructions">A feloldáshoz jelentkezzen be fiókadataival.</string>
+    <string name="kg_login_username_hint">Felhasználónév (e-mail)</string>
+    <string name="kg_login_password_hint">Biztonsági kód</string>
+    <string name="kg_login_submit_button">Bejelentkezés</string>
+    <string name="kg_login_invalid_input">Helytelen felhasználónév vagy jelszó</string>
+    <string name="kg_login_account_recovery_hint">Elfelejtette a felhasználónevét vagy a jelszavát?</string>
+    <string name="kg_login_checking_password">Fiók ellenőrzése</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Hibás PIN-kódot adott meg %d alkalommal.
+
+Próbálja újra %d másodperc múlva."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Hibás PIN-kódot adott meg %d alkalommal.
+
+Próbálja újra %d másodperc múlva."</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"%d alkalommal rosszul rajzolta le feloldási mintát. 
+
+Próbálja újra %d másodperc múlva."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Már %d alkalommal próbálta meg feloldani telefonja lezárását. %d további kísérlet után a telefon visszaáll a gyári alapbeállításra, és minden felhasználói adat el fog veszni.</string>
+    <string name="kg_failed_attempts_now_wiping">Hibás biztonsági kódot adott meg %d alkalommal. A telefon visszaáll a gyári alapbeállításra.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Hibás feloldási mintát adott meg %d alkalommal. %d további sikertelen próbálkozás után csak az e-mail fiókjából tudja feloldani telefonját.
+
+Próbálja újra %d másodperc múlva."</string>
+    <string name="kg_text_message_separator">" – "</string>
+    <string name="kg_reordering_delete_drop_target_text">Eltávolítás</string>
+    <string name="keyboardview_keycode_delete">Törlés</string>
+    <string name="keyboardview_keycode_enter">Enter</string>
+    <string name="keyboardview_keycode_cancel">Mégse</string>
+    <string name="pinpuk_attempts">próba maradt</string>
+    <string name="description_direction_up">A(z) %s művelethez csúsztassa felfelé.</string>
+    <string name="description_direction_left">A(z) %s művelethez csúsztassa balra.</string>
+    <string name="description_direction_right">A(z) %s művelethez csúsztassa jobbra.</string>
+    <string name="description_target_unlock">Feloldás</string>
+    <string name="description_target_camera">Kamera</string>
+    <string name="description_target_silent">Némítás</string>
+    <string name="description_target_soundon">Hang bekapcsolása</string>
+    <string name="description_target_search">Keresés</string>
+    <string name="keyboard_headset_required_to_hear_password">A billentyűhangok bekapcsolásához csatlakoztasson fejhallgatót</string>
+    <string name="keyboard_password_character_no_headset">Pont</string>
+    <string name="user_switched">Jelenlegi felhasználó: %1$s</string>
+    <string name="accessibility_battery_level">Az akku töltöttsége %d százalék.</string>
+    <string name="cancel_msg">Mégse</string>
+    <string name="keyguard_password_enter_default">Írja be biztonsági kódot</string>
+    <string name="keyguard_password_upuk_failed">UPUK nem oldható fel</string>
+    <string name="keyguard_perso_lock_enter_default">Adja meg a feloldókódot</string>
+    <string name="keyguard_perso_lock_message">Telefonja használatához ellenőrizze, hogy a megfelelő SIM-kártyát használja-e SIM1-kártyaként, vagy oldja fel a telefont a SIM-kártya feloldókódjával.</string>
+    <string name="keyguard_perso_lock_wrong_code">Hibás kód</string>
+    <string name="keyguard_pin_enter_default">Írja be a SIM PIN-kódját</string>
+    <string name="keyguard_puk_enter_default">Adja meg a PUK-kódot</string>
+    <string name="keyguard_sim_locked">A SIM zárolva van</string>
+    <string name="keyguard_upin_enter_default">Írja be a SIM UPIN-kódját</string>
+    <string name="keyguard_upuk_enter_default">Adja meg a UPUK-kódot</string>
+    <string name="keyguard_wrong_pin_code">Hibás PIN</string>
+    <string name="keyguard_wrong_security_code">Hibás biztonsági kód</string>
+    <string name="keyguard_wrong_upin_code">Hibás UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">Új UPIN-kód megerősítése</string>
+    <string name="kg_invalid_confirm_upin_hint">Nem egyeznek a UPIN-kódok</string>
+    <string name="kg_invalid_sim_upin_hint">4–8 számjegyű UPIN-t adjon meg</string>
+    <string name="kg_invalid_sim_upuk_hint">A UPUK-kód legalább 8 számjegyű</string>
+    <string name="kg_invalid_upuk">Hibás UPUK</string>
+    <string name="kg_puk_enter_upin_hint">Új SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">Ha most helytelen biztonsági kódot ad meg, a telefonján lévő összes személyes tartalom törlődni fog.</string>
+    <string name="lockscreen_general_warning_title">Nem oldható fel</string>
+    <string name="lockscreen_wipe_warning_text">Többször is helytelen biztonsági kódot adott meg. Ha még egyszer kíván próbálkozni, írja be ezt a szöveget: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Hibás jelszó</string>
+    <string name="no_network_access">Nincs hálózati hozzáférés</string>
+    <string name="ok_msg">OK</string>
+</resources>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">Problem med SIM</string>
+    <string name="keyguard_password_puk_failed">Kan ikke åpne PUK</string>
+    <string name="lockscreen_carrier_default">Ingen dekning</string>
+    <string name="lockscreen_transport_prev_description">Knapp for forrige låt</string>
+    <string name="lockscreen_transport_next_description">Knapp for neste låt</string>
+    <string name="lockscreen_transport_pause_description">Pauseknapp</string>
+    <string name="lockscreen_transport_play_description">Spill-knapp</string>
+    <string name="lockscreen_transport_stop_description">Stopp-knapp</string>
+    <string name="emergency_calls_only">Bare nødsamtaler</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Låser opp SIM</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Du har tegnet feil opplåsingsmønster %d ganger. Etter %d mislykkede forsøk til blir du bedt om å låse opp telefonen med kontoen din.
+
+Prøv på nytt om %d sekunder."</string>
+    <string name="lockscreen_glogin_instructions">Logg deg på med kontoen din for å låse opp.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Har du glemt brukernavnet eller passordet?</string>
+    <string name="keyguard_accessibility_add_widget">Legg til widget.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Tom</string>
+    <string name="keyguard_accessibility_widget">%1$s-widget</string>
+    <string name="keyguard_accessibility_user_selector">Widget for brukervalg</string>
+    <string name="keyguard_accessibility_status">Status</string>
+    <string name="keyguard_accessibility_camera">Kamera</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Widgetreorganisering er startet.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Widgetene er reorganisert</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s widget slettet</string>
+    <string name="keyguard_accessibility_slide_unlock">Sveip for å låse opp</string>
+    <string name="keyguard_accessibility_pin_unlock">Lås opp med PIN-kode</string>
+    <string name="keyguard_accessibility_password_unlock">Lås opp med passord</string>
+    <string name="keyguard_accessibility_show_bouncer">Lås opp for å fortsette</string>
+    <string name="keyguard_accessibility_hide_bouncer">Oppstart avbrutt</string>
+    <string name="kg_wrong_password">Feil sikkerhetskode</string>
+    <string name="kg_too_many_failed_attempts_countdown">Prøv på nytt om %d sekunder</string>
+    <string name="kg_pin_instructions">Tast sikkerhetskode</string>
+    <string name="kg_password_instructions">Tast sikkerhetskode</string>
+    <string name="kg_puk_enter_pin_hint">Ny SIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">Bekreft ny PIN</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Låser opp SIM</string>
+    <string name="kg_password_wrong_pin_code">Feil PIN</string>
+    <string name="kg_invalid_sim_pin_hint">Tast en PIN-kode på 4 til 8 sifre</string>
+    <string name="kg_invalid_sim_puk_hint">PUK-koden må inneholde minst 8 tegn</string>
+    <string name="kg_invalid_puk">Feil PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN-kodene er ulike</string>
+    <string name="kg_login_instructions">Logg deg på med kontoen din for å låse opp.</string>
+    <string name="kg_login_username_hint">Brukernavn (e-post)</string>
+    <string name="kg_login_password_hint">Sikkerhetskode</string>
+    <string name="kg_login_submit_button">Logg på</string>
+    <string name="kg_login_invalid_input">Feil brukernavn/passord</string>
+    <string name="kg_login_account_recovery_hint">Har du glemt brukernavnet eller passordet?</string>
+    <string name="kg_login_checking_password">Kontrollerer kontoen</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Du har tastet feil sikkerhetskode %d ganger.
+
+Prøv på nytt om %d sekunder."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Du har tastet feil sikkerhetskode %d ganger.
+
+Prøv på nytt om %d sekunder."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Du har prøvd å låse opp telefonen %d ganger. Etter %d forsøk til gjenopprettes fabrikkinnstillingene, og alle brukerdata går tapt.</string>
+    <string name="kg_failed_attempts_now_wiping">Du har tastet feil sikkerhetskode %d ganger. Telefonens fabrikkinnstillinger gjenopprettes nå.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Du har tegnet feil opplåsingsmønster %d ganger. Etter %d mislykkede forsøk til blir du bedt om å låse opp telefonen med kontoen din.
+
+Prøv på nytt om %d sekunder."</string>
+    <string name="keyboardview_keycode_delete">Slett</string>
+    <string name="pinpuk_attempts">forsøk igjen</string>
+    <string name="keyboard_headset_required_to_hear_password">Koble til hodetelefonene dine for å høre tastetonene når du trykker på dem</string>
+    <string name="keyboard_password_character_no_headset">Punktum</string>
+    <string name="user_switched">Aktiv bruker er %1$s</string>
+    <string name="accessibility_battery_level">Batterinivået er %d %%.</string>
+    <string name="cancel_msg">Avbryt</string>
+    <string name="keyguard_password_enter_default">Tast sikkerhetskode</string>
+    <string name="keyguard_password_upuk_failed">Kan ikke åpne UPUK</string>
+    <string name="keyguard_perso_lock_enter_default">Tast inn opplåsingskode</string>
+    <string name="keyguard_perso_lock_message">For å bruke telefonen din må du sjekke at du bruker riktig SIM-kort som SIM1, eller låse det opp med SIM-opplåsingskoden, som du kan få fra operatøren din. Telefonen startes på nytt.</string>
+    <string name="keyguard_perso_lock_wrong_code">Feil kode</string>
+    <string name="keyguard_pin_enter_default">Tast SIM PIN</string>
+    <string name="keyguard_puk_enter_default">Tast PUK-kode</string>
+    <string name="keyguard_sim_locked">SIM-kort låst</string>
+    <string name="keyguard_upin_enter_default">Tast SIM UPIN</string>
+    <string name="keyguard_upuk_enter_default">Tast UPUK-kode</string>
+    <string name="keyguard_wrong_pin_code">Feil PIN</string>
+    <string name="keyguard_wrong_security_code">Feil sikkerhetskode</string>
+    <string name="keyguard_wrong_upin_code">Feil UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">Bekreft ny UPIN-kode</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN-kodene samsvarer ikke</string>
+    <string name="kg_invalid_sim_upin_hint">Tast en UPIN-kode på 4 til 8 sifre</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK-koden må inneholde minst 8 tegn</string>
+    <string name="kg_invalid_upuk">Feil UPUK-kode</string>
+    <string name="kg_puk_enter_upin_hint">Ny SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">Hvis du oppgir feil sikkerhetskode denne gangen, vil alt personlig innhold på telefonen bli slettet.</string>
+    <string name="lockscreen_general_warning_title">Kunne ikke låse opp</string>
+    <string name="lockscreen_wipe_warning_text">Du har oppgitt feil sikkerhetskode flere ganger. Hvis du vil gjøre ett forsøk til, skriver du inn denne teksten: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Feil passord</string>
+    <string name="no_network_access">Ikke dekning</string>
+    <string name="ok_msg">OK</string>
+</resources>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">SIM-ը խնդիր ունի</string>
+    <string name="keyguard_password_puk_failed">Անհ. է ագբցլ PUK-ը</string>
+    <string name="lockscreen_carrier_default">Ծառայությունը հասանելի չէ</string>
+    <string name="lockscreen_transport_prev_description">Նախորդ կատարման կոճակը</string>
+    <string name="lockscreen_transport_next_description">Հաջորդ շավղի կոճակ</string>
+    <string name="lockscreen_transport_pause_description">Դադարի կոճակ</string>
+    <string name="lockscreen_transport_play_description">Նվագարկման կոճակ</string>
+    <string name="lockscreen_transport_stop_description">Կանգի կոճակ</string>
+    <string name="emergency_calls_only">Միայն ահազանգեր</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">SIM-ի բացում</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Դուք Ձեր արգելաբացման նախշը սխալ եք գծել %d անգամ: Եվս %d անհաջող փորձերից հետո կպահանջվի արգելաբացել հեռախոսը՝ օգտվելով Ձեր հաշվից:
+
+Նորից փորձեք %d վայրկյանից:"</string>
+    <string name="lockscreen_glogin_instructions">Արգելաբացելու համար մտեք Ձեր հաշվով:</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Մոռացե՞լ եք օգտագործողի անունը և նշանաբառը:</string>
+    <string name="keyguard_accessibility_add_widget">Ավելացրեք պատկերագիր:</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Դատարկ</string>
+    <string name="keyguard_accessibility_widget">%1$s պատկերագիր</string>
+    <string name="keyguard_accessibility_user_selector">Օգտագործողի ընտրիչ պատկերագիր</string>
+    <string name="keyguard_accessibility_status">Կարգավիճակ</string>
+    <string name="keyguard_accessibility_camera">Խցիկ</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Պատկերագրի վերադասավորումը սկսվել է:</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Պատկերագրերը վերադասավորվեցին</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s պատկերագիրը վերացվեց</string>
+    <string name="keyguard_accessibility_slide_unlock">Մատը սահեցրեք արգելաբացելու համար</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN-ով արգելաբացում</string>
+    <string name="keyguard_accessibility_password_unlock">Նշանաբառով արգելաբացում</string>
+    <string name="keyguard_accessibility_show_bouncer">Արգելաբացեք շարունակելու համար</string>
+    <string name="keyguard_accessibility_hide_bouncer">Գործարկումը դադարեցվեց</string>
+    <string name="kg_wrong_password">սխալ անվտնգ.կոդը</string>
+    <string name="kg_too_many_failed_attempts_countdown">Կրկին փորձել %d վրկ.</string>
+    <string name="kg_pin_instructions">մտք.անվտնգ.կոդը</string>
+    <string name="kg_password_instructions">մտք.անվտնգ.կոդը</string>
+    <string name="kg_puk_enter_pin_hint">Նոր SIM-ի PIN</string>
+    <string name="kg_enter_confirm_pin_hint">Հաստտեք նոր PIN</string>
+    <string name="kg_sim_unlock_progress_dialog_message">SIM-ի բացում</string>
+    <string name="kg_password_wrong_pin_code">Սխալ PIN</string>
+    <string name="kg_invalid_sim_pin_hint">Մուտքագրեք 4-8 նիշանի PIN</string>
+    <string name="kg_invalid_sim_puk_hint">PUK կոդը պիտի լինի 8 կամ ավելի թվով</string>
+    <string name="kg_invalid_puk">Սխալ PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN-երը չեն համընկնում</string>
+    <string name="kg_login_instructions">Արգելաբացելու համար մտեք Ձեր հաշվով:</string>
+    <string name="kg_login_username_hint">Օգտագործողի անուն (էլփոստ)</string>
+    <string name="kg_login_password_hint">Անվտանգության կոդ</string>
+    <string name="kg_login_submit_button">Մտնել</string>
+    <string name="kg_login_invalid_input">Սխալ օգտ. անուն կամ նշնբառ</string>
+    <string name="kg_login_account_recovery_hint">Մոռացե՞լ եք օգտագործողի անունը և նշանաբառը:</string>
+    <string name="kg_login_checking_password">Հաշվի ստուգում</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Դուք սխալ անվտանգության կոդ եք մուտքագրել %d անգամ:
+
+Նորից փորձեք %d վայրկյանից:"</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Դուք սխալ անվտանգության կոդ եք մուտքագրել %d անգամ:
+
+Նորից փորձեք %d վայրկյանից:"</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Դուք փորձել եք արգելաբացել ձեր հեռախոսը %d անգամ: Եվս %d փորձից հետո հեռախոսի գործարանային պարամետրերը կվերականգնվեն, և օգտագործողի բոլոր տվյալները կկորչեն:</string>
+    <string name="kg_failed_attempts_now_wiping">Դուք %d անգամ սխալ անվտանգության կոդ եք մուտքագրել: Հեռախոսի գործարանային պարամետրերը հիմա կվերականգնվեն:</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Դուք Ձեր արգելաբացման նախշը սխալ եք գծել %d անգամ: Եվս %d անհաջող փորձերից հետո կպահանջվի արգելաբացել հեռախոսը՝ օգտվելով Ձեր հաշվից:
+
+Նորից փորձեք %d վայրկյանից:"</string>
+    <string name="keyboardview_keycode_delete">Ջնջել</string>
+    <string name="pinpuk_attempts">փորձ է մնացել</string>
+    <string name="keyboard_headset_required_to_hear_password">Դրեք ականջակալներ, որպեսզի ստեղները սեղմելիս բարձր լսեք դրանց ձայնը</string>
+    <string name="keyboard_password_character_no_headset">Կետ</string>
+    <string name="user_switched">Ընթացիկ օգտագործողը՝ %1$s</string>
+    <string name="accessibility_battery_level">Մարտկոցի լիցքը %d տոկոս է:</string>
+    <string name="cancel_msg">Դադարեցնել</string>
+    <string name="keyguard_password_enter_default">մտք.անվտնգ.կոդը</string>
+    <string name="keyguard_password_upuk_failed">Անհնար է արգելաբացել UPUK-ը</string>
+    <string name="keyguard_perso_lock_enter_default">Մուտքագրել արգելաբացման կոդը</string>
+    <string name="keyguard_perso_lock_message">Հեռախոսից օգտվելու համար ստուգեք, որ ճիշտ SIM եք օգտագործում որպես SIM1, կամ այն արգելաբացեք SIM-ի արգելաբացման կոդով: Դուք կարող եք այն ձեռք բերել ձեր օպերատորից: Ձեր հեռախոսը կվերագործարկվի:</string>
+    <string name="keyguard_perso_lock_wrong_code">Սխալ կոդ</string>
+    <string name="keyguard_pin_enter_default">Մուտքագրել SIM PIN</string>
+    <string name="keyguard_puk_enter_default">Մուտքագրել PUK կոդ</string>
+    <string name="keyguard_sim_locked">SIM-ը կողպված է</string>
+    <string name="keyguard_upin_enter_default">Մուտքագրել SIM-ի UPIN</string>
+    <string name="keyguard_upuk_enter_default">Մուտքագրել UPUK կոդ</string>
+    <string name="keyguard_wrong_pin_code">Սխալ PIN</string>
+    <string name="keyguard_wrong_security_code">սխալ անվտնգ.կոդը</string>
+    <string name="keyguard_wrong_upin_code">Սխալ UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">Հաստատեք նոր UPIN-ը</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN-ները չեն համընկնում</string>
+    <string name="kg_invalid_sim_upin_hint">Մուտքագրեք 4-8 նիշանի UPIN</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK կոդը պիտի լինի 8 կամ ավելի թվով</string>
+    <string name="kg_invalid_upuk">Սխալ UPUK</string>
+    <string name="kg_puk_enter_upin_hint">Նոր SIM-ի UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">Եթե այս անգամ սխալ անվտանգության կոդ մուտքագրեք, հեռախոսում եղած ամբողջ անձնական բովանդակությունը կվերացվի:</string>
+    <string name="lockscreen_general_warning_title">Չհաջողվեց արգելաբացել</string>
+    <string name="lockscreen_wipe_warning_text">Դուք սխալ անվտանգության կոդ եք մուտքագրել մի քանի անգամ: Եթե ևս մեկ փորձ եք ուզում կատարել, մուտքագրեք այս տեքստը՝ %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Սխալ նշանաբառ</string>
+    <string name="no_network_access">Ցանցի մուտք չկա</string>
+    <string name="ok_msg">OK</string>
+</resources>

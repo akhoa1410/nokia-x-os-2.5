@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">Escreva o código PIN</string>
+    <string name="keyguard_password_enter_puk_code">Escreva o PUK e o novo código PIN</string>
+    <string name="keyguard_password_enter_puk_prompt">Código PUK</string>
+    <string name="keyguard_password_enter_pin_prompt">Novo código PIN</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">Toque para escrever a palavra-passe</font></string>
+    <string name="keyguard_password_enter_password_code">Escreva a palavra-passe para desbloquear</string>
+    <string name="keyguard_password_enter_pin_password_code">Escreva o PIN para desbloquear</string>
+    <string name="keyguard_password_wrong_pin_code">Código PIN incorreto.</string>
+    <string name="keyguard_password_pin_failed">Ocorreu um problema com o SIM</string>
+    <string name="keyguard_password_puk_failed">Imposs. desbl. PUK</string>
+    <string name="keyguard_label_text">Para desbloquear, prima Menu e, em seguida, 0.</string>
+    <string name="lockscreen_carrier_default">Sem serviço</string>
+    <string name="lockscreen_screen_locked">Ecrã bloqueado.</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">Prima Menu para desbloquear ou efectuar uma chamada de emergência.</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">Prima Menu para desbloquear.</string>
+    <string name="lockscreen_pattern_instructions">Desenhar padrão para desbloquear</string>
+    <string name="lockscreen_emergency_call">Chamada de emergência</string>
+    <string name="lockscreen_return_to_call">Regressar à chamada</string>
+    <string name="lockscreen_pattern_correct">Correcto!</string>
+    <string name="lockscreen_pattern_wrong">Tentar novamente</string>
+    <string name="lockscreen_password_wrong">Tentar novamente</string>
+    <string name="faceunlock_multiple_failures">Excedido o n.º máximo de tentativas de Desbloqueio Através do Rosto</string>
+    <string name="lockscreen_plugged_in">A carregar, %d%%</string>
+    <string name="lockscreen_charged">Carregado</string>
+    <string name="lockscreen_battery_short">%d%%</string>
+    <string name="lockscreen_low_battery">Ligue o carregador.</string>
+    <string name="lockscreen_missing_sim_message_short">Nenhum cartão SIM</string>
+    <string name="lockscreen_missing_sim_message">Nenhum cartão SIM no telefone.</string>
+    <string name="lockscreen_missing_sim_instructions">Insira um cartão SIM.</string>
+    <string name="lockscreen_missing_sim_instructions_long">O cartão SIM está em falta ou não é legível. Introduza um cartão SIM.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">Cartão SIM inutilizável.</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"O cartão SIM foi desativado definitivamente. 
+ Contacte o seu fornecedor de serviços de rede sem fios para obter outro cartão SIM."</string>
+    <string name="lockscreen_transport_prev_description">Botão de faixa anterior</string>
+    <string name="lockscreen_transport_next_description">Botão de faixa seguinte</string>
+    <string name="lockscreen_transport_pause_description">Botão de pausa</string>
+    <string name="lockscreen_transport_play_description">Botão de reprodução</string>
+    <string name="lockscreen_transport_stop_description">Botão parar</string>
+    <string name="emergency_calls_only">Só chamadas de emergência</string>
+    <string name="lockscreen_network_locked_message">Rede bloqueada</string>
+    <string name="lockscreen_sim_puk_locked_message">O cartão SIM está bloqueado por PUK</string>
+    <string name="lockscreen_sim_puk_locked_instructions">Consulte o Manual de utilizador ou contacte a Assistência a Clientes.</string>
+    <string name="lockscreen_sim_locked_message">O cartão SIM está bloqueado.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">A desbloquear SIM</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"Desenhou a sua sequência de desbloqueio incorretamente %d vezes. 
+
+Tente novamente dentro de %d segundos."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"Escreveu a sua palavra-passe incorretamente %d vezes. 
+
+ Tente novamente dentro de %d segundos."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"Escreveu o seu número PIN incorretamente %d vezes. 
+
+ Tente novamente dentro de %d segundos."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Desenhou o padrão de desbloqueio errado %d vezes. Se errar mais %d vezes, terá de desbloquear o telemóvel através da sua conta.
+
+Tente novamente em %d segundos."</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">Tentou desbloquear o telemóvel %d vezes de forma incorreta. Após mais %d tentativa(s) sem êxito, as definições de origem do telemóvel serão repostas e todos os dados de utilizador serão perdidos.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">Tentou desbloquear o telemóvel %d vezes de forma incorreta, pelo que serão repostas as respetivas definições de origem.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">Tente novamente dentro de %d segundos.</string>
+    <string name="lockscreen_forgot_pattern_button_text">Esqueceu-se do padrão?</string>
+    <string name="lockscreen_glogin_forgot_pattern">Desbloqueio da conta</string>
+    <string name="lockscreen_glogin_too_many_attempts">Demasiadas tentativas para desenhar sequência</string>
+    <string name="lockscreen_glogin_instructions">Para desbloquear, entre na sua conta.</string>
+    <string name="lockscreen_glogin_username_hint">Nome de utilizador (e-mail)</string>
+    <string name="lockscreen_glogin_password_hint">Palavra-passe</string>
+    <string name="lockscreen_glogin_submit_button">Iniciar sessão</string>
+    <string name="lockscreen_glogin_invalid_input">Nome de utilizador ou palavra-passe inválidos.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Esqueceu-se do seu nome de utilizador ou da senha?</string>
+    <string name="lockscreen_glogin_checking_password">A verificar…</string>
+    <string name="lockscreen_unlock_label">Desbloquear</string>
+    <string name="lockscreen_sound_on_label">Som ativado</string>
+    <string name="lockscreen_sound_off_label">Som desativado</string>
+    <string name="lockscreen_access_pattern_start">Sequência iniciada</string>
+    <string name="lockscreen_access_pattern_cleared">Sequência apagada</string>
+    <string name="lockscreen_access_pattern_cell_added">Célula adicionada</string>
+    <string name="lockscreen_access_pattern_detected">Sequência concluída</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. Widget %2$d de %3$d.</string>
+    <string name="keyguard_accessibility_add_widget">Adicionar widget.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Vazio</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">Área de desbloqueio expandida.</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">Área de desbloqueio minimizada.</string>
+    <string name="keyguard_accessibility_widget">%1$s widget</string>
+    <string name="keyguard_accessibility_user_selector">Widget de selecção do utilizador</string>
+    <string name="keyguard_accessibility_status">Estado</string>
+    <string name="keyguard_accessibility_camera">Câmara</string>
+    <string name="keygaurd_accessibility_media_controls">Controlos de multimédia</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Reordenação de widgets iniciada.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Widgets reordenados</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s widget apagado</string>
+    <string name="keyguard_accessibility_expand_lock_area">Expandir área de desbloqueio.</string>
+    <string name="keyguard_accessibility_slide_unlock">Deslize para desbloquear</string>
+    <string name="keyguard_accessibility_pattern_unlock">Desbloqueio através de sequência.</string>
+    <string name="keyguard_accessibility_face_unlock">Desbloqueio através do rosto.</string>
+    <string name="keyguard_accessibility_pin_unlock">Desbloqueio de PIN</string>
+    <string name="keyguard_accessibility_password_unlock">Bloqueio de senha</string>
+    <string name="keyguard_accessibility_pattern_area">Área da sequência.</string>
+    <string name="keyguard_accessibility_slide_area">Área de deslize.</string>
+    <string name="keyguard_accessibility_show_bouncer">Desbloqueie para continuar</string>
+    <string name="keyguard_accessibility_hide_bouncer">Início cancelado</string>
+    <string name="description_direction_down">Deslize para baixo para %s .</string>
+    <string name="kg_emergency_call_label">Chamada de emergência</string>
+    <string name="kg_forgot_pattern_button_text">Esqueceu-se da Sequência</string>
+    <string name="kg_wrong_pattern">Sequência Incorreta</string>
+    <string name="kg_wrong_password">Cód. de segurança errado</string>
+    <string name="kg_wrong_pin">PIN Incorreto</string>
+    <string name="kg_too_many_failed_attempts_countdown">Tente outra vez em %d seg.</string>
+    <string name="kg_pattern_instructions">Desenhe a sua sequência</string>
+    <string name="kg_sim_pin_instructions">Introduzir PIN do cartão SIM</string>
+    <string name="kg_pin_instructions">Introd. cód. de segurança</string>
+    <string name="kg_password_instructions">Introd. cód. de segurança</string>
+    <string name="kg_puk_enter_puk_hint">O SIM está agora desativado. Introduza o código PUK para continuar. Contacte o operador para obter detalhes.</string>
+    <string name="kg_puk_enter_pin_hint">PIN/SIM novo</string>
+    <string name="kg_enter_confirm_pin_hint">Confirmar novo PIN</string>
+    <string name="kg_sim_unlock_progress_dialog_message">A desbloquear SIM</string>
+    <string name="kg_password_wrong_pin_code">PIN errado</string>
+    <string name="kg_invalid_sim_pin_hint">Introduza um PIN com 4 a 8 números</string>
+    <string name="kg_invalid_sim_puk_hint">O PUK deve ter pelo menos 8 números</string>
+    <string name="kg_invalid_puk">PUK errado</string>
+    <string name="kg_invalid_confirm_pin_hint">OS PIN não correspondem</string>
+    <string name="kg_login_too_many_attempts">Demasiadas tentativas para desenhar sequência</string>
+    <string name="kg_login_instructions">Para desbloquear, entre na sua conta.</string>
+    <string name="kg_login_username_hint">Nome de utilizador (mail)</string>
+    <string name="kg_login_password_hint">Código de segurança</string>
+    <string name="kg_login_submit_button">Entrar</string>
+    <string name="kg_login_invalid_input">Nome utiliz. ou senha errados</string>
+    <string name="kg_login_account_recovery_hint">Esqueceu-se do seu nome de utilizador ou da senha?</string>
+    <string name="kg_login_checking_password">A verificar conta</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Introduziu o código de segurança errado %d vezes.
+
+Tente novamente em %d segundos."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Introduziu o código de segurança errado %d vezes.
+
+Tente novamente em %d segundos."</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"Desenhou a sua sequência de desbloqueio incorretamente %d vezes. 
+
+Tente novamente dentro de %d segundos."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Tentou desbloquear o telemóvel %d vezes. Tem mais %d tentativas e depois as definições de fábrica do telemóvel serão restauradas e todos os dados do utilizador serão perdidos.</string>
+    <string name="kg_failed_attempts_now_wiping">Introduziu o código de segurança errado %d vezes. As definições de fábrica do telemóvel serão restauradas.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Desenhou o padrão de desbloqueio errado %d vezes. Se errar mais %d vezes, terá de desbloquear o telemóvel através da sua conta.
+
+Tente novamente em %d segundos."</string>
+    <string name="kg_text_message_separator">" - "</string>
+    <string name="kg_reordering_delete_drop_target_text">Remover</string>
+    <string name="keyboardview_keycode_delete">Apagar</string>
+    <string name="keyboardview_keycode_enter">Enter</string>
+    <string name="keyboardview_keycode_cancel">Cancelar</string>
+    <string name="pinpuk_attempts">tentativas restantes</string>
+    <string name="description_direction_up">Deslize para cima para %s .</string>
+    <string name="description_direction_left">Deslize para a esquerda para %s .</string>
+    <string name="description_direction_right">Deslize para a direita para %s .</string>
+    <string name="description_target_unlock">Desbloquear</string>
+    <string name="description_target_camera">Câmara</string>
+    <string name="description_target_silent">Silencioso</string>
+    <string name="description_target_soundon">Som ativado</string>
+    <string name="description_target_search">Pesquisar</string>
+    <string name="keyboard_headset_required_to_hear_password">Coloque uns auscultadores para ouvir as teclas que prime em voz alta</string>
+    <string name="keyboard_password_character_no_headset">Ponto</string>
+    <string name="user_switched">O utilizador actual é %1$s</string>
+    <string name="accessibility_battery_level">Está com %d por cento de bateria.</string>
+    <string name="cancel_msg">Cancelar</string>
+    <string name="keyguard_password_enter_default">Introd. cód. de segurança</string>
+    <string name="keyguard_password_upuk_failed">Impossível desbloquear UPUK</string>
+    <string name="keyguard_perso_lock_enter_default">Introduza o código de desbloqueio</string>
+    <string name="keyguard_perso_lock_message">Para usar o seu telemóvel, verifique se está a usar o SIM certo como SIM1 ou desbloqueie-o com o código de desbloqueio do SIM. Pode obtê-lo a partir do operador. O telemóvel será reiniciado.</string>
+    <string name="keyguard_perso_lock_wrong_code">Código errado</string>
+    <string name="keyguard_pin_enter_default">Introduzir PIN do SIM</string>
+    <string name="keyguard_puk_enter_default">Introduzir PUK</string>
+    <string name="keyguard_sim_locked">SIM bloqueado</string>
+    <string name="keyguard_upin_enter_default">Introduzir UPIN do SIM</string>
+    <string name="keyguard_upuk_enter_default">Introduzir UPUK</string>
+    <string name="keyguard_wrong_pin_code">PIN errado</string>
+    <string name="keyguard_wrong_security_code">Cód. de segurança errado</string>
+    <string name="keyguard_wrong_upin_code">UPIN errado</string>
+    <string name="kg_enter_confirm_upin_hint">Confirmar novo UPIN</string>
+    <string name="kg_invalid_confirm_upin_hint">OS UPIN não correspondem</string>
+    <string name="kg_invalid_sim_upin_hint">Introduza um UPIN com 4 a 8 números</string>
+    <string name="kg_invalid_sim_upuk_hint">O UPUK deve ter pelo menos 8 números</string>
+    <string name="kg_invalid_upuk">UPUK errado</string>
+    <string name="kg_puk_enter_upin_hint">UPIN de SIM novo</string>
+    <string name="lockscreen_final_wipe_warning_text">Se introduzir o código de segurança errado agora, todos os conteúdos pessoais que tem no telemóvel serão apagados.</string>
+    <string name="lockscreen_general_warning_title">Impossível desbloquear</string>
+    <string name="lockscreen_wipe_warning_text">Introduziu o código de segurança errado várias vezes. Para ter mais uma tentativa, introduza o texto seguinte: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Senha errada</string>
+    <string name="no_network_access">Sem acesso a rede</string>
+    <string name="ok_msg">OK</string>
+</resources>

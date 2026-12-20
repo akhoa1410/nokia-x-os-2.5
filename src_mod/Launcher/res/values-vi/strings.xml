@@ -63,4 +63,5 @@ Nếu điều này không giúp ích, hãy thử khôi phục cài đặt gốc 
     <string name="uninstalling">Đang gỡ cài đặt</string>
     <string name="yes">Có</string>
     <string name="home_recents_button">Đa nhiệm</string>
+    <string name="home_applist_button">Tất cả ứng dụng</string>
 </resources>

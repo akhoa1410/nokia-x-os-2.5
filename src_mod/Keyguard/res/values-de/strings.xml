@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">PIN-Code eingeben</string>
+    <string name="keyguard_password_enter_puk_code">PUK und neuen PIN-Code eingeben</string>
+    <string name="keyguard_password_enter_puk_prompt">PUK-Code</string>
+    <string name="keyguard_password_enter_pin_prompt">Neuer PIN-Code</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">Zur Passworteingabe berühren</font></string>
+    <string name="keyguard_password_enter_password_code">Passwort zum Entsperren eingeben</string>
+    <string name="keyguard_password_enter_pin_password_code">PIN zum Entsperren eingeben</string>
+    <string name="keyguard_password_wrong_pin_code">Falscher PIN-Code</string>
+    <string name="keyguard_password_pin_failed">Problem mit SIM</string>
+    <string name="keyguard_password_puk_failed">PUK entsp. n. mgl.</string>
+    <string name="keyguard_label_text">Drücken Sie zum Entsperren die Menütaste und dann auf \"0\".</string>
+    <string name="lockscreen_carrier_default">Kein Dienst</string>
+    <string name="lockscreen_screen_locked">Display gesperrt</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">Drücken Sie die Menütaste, um das Telefon zu entsperren oder einen Notruf zu tätigen.</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">Zum Entsperren die Menütaste drücken</string>
+    <string name="lockscreen_pattern_instructions">Muster zum Entsperren zeichnen</string>
+    <string name="lockscreen_emergency_call">Notruf</string>
+    <string name="lockscreen_return_to_call">Zurück zum Anruf</string>
+    <string name="lockscreen_pattern_correct">Korrekt!</string>
+    <string name="lockscreen_pattern_wrong">Erneut versuchen</string>
+    <string name="lockscreen_password_wrong">Erneut versuchen</string>
+    <string name="faceunlock_multiple_failures">Die maximal zulässige Anzahl an Face Unlock-Versuchen wurde überschritten.</string>
+    <string name="lockscreen_plugged_in">Wird geladen... (%d %%)</string>
+    <string name="lockscreen_charged">Aufgeladen</string>
+    <string name="lockscreen_battery_short">%d %%</string>
+    <string name="lockscreen_low_battery">Ladegerät anschließen</string>
+    <string name="lockscreen_missing_sim_message_short">Keine SIM-Karte</string>
+    <string name="lockscreen_missing_sim_message">Keine SIM-Karte im Telefon</string>
+    <string name="lockscreen_missing_sim_instructions">Legen Sie eine SIM-Karte ein.</string>
+    <string name="lockscreen_missing_sim_instructions_long">SIM-Karte fehlt oder ist nicht lesbar. Bitte legen Sie eine SIM-Karte ein.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">SIM-Karte unbrauchbar</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"Ihre SIM-Karte wurde dauerhaft deaktiviert.
+ Wenden Sie sich an Ihren Mobilfunkanbieter, um eine andere SIM-Karte zu erhalten."</string>
+    <string name="lockscreen_transport_prev_description">Taste für vorherigen Titel</string>
+    <string name="lockscreen_transport_next_description">Taste für nächsten Titel</string>
+    <string name="lockscreen_transport_pause_description">Pausentaste</string>
+    <string name="lockscreen_transport_play_description">Wiedergabe</string>
+    <string name="lockscreen_transport_stop_description">Stopp-Taste</string>
+    <string name="emergency_calls_only">Nur Notrufe</string>
+    <string name="lockscreen_network_locked_message">Netzwerk gesperrt</string>
+    <string name="lockscreen_sim_puk_locked_message">PUK-Sperre auf SIM</string>
+    <string name="lockscreen_sim_puk_locked_instructions">Weitere Informationen erhalten Sie im Nutzerhandbuch oder beim Kundendienst.</string>
+    <string name="lockscreen_sim_locked_message">PIN eingeben</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">SIM entsperren</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"Sie haben Ihr Entsperrungsmuster %d-mal falsch gezeichnet. 
+
+Bitte versuchen Sie es in %d Sekunden noch einmal."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"Sie haben Ihr Passwort %d-mal falsch eingegeben.
+
+Bitte versuchen Sie es in %d Sekunden noch einmal."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"Sie haben Ihr Passwort %d-mal falsch eingegeben.
+
+Bitte versuchen Sie es in %d Sekunden noch einmal."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Du hast das Entsperrmuster %d Mal falsch gezeichnet. Nach %d weiteren Fehlversuchen musst du dein Telefon mit deinem Konto freischalten.
+
+In %d Sekunden erneut versuchen."</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">Sie haben %d Mal erfolglos versucht, das Telefon zu entsperren. Nach %d weiteren erfolglosen Versuchen wird das Telefon auf die Werkseinstellungen zurückgesetzt und alle Nutzerdaten gehen verloren.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">Sie haben %d-mal erfolglos versucht, das Telefon zu entsperren. Das Telefon wird nun auf die Werkseinstellungen zurückgesetzt.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">Versuchen Sie es in %d Sekunden erneut.</string>
+    <string name="lockscreen_forgot_pattern_button_text">Muster vergessen?</string>
+    <string name="lockscreen_glogin_forgot_pattern">Kontoentsperrung</string>
+    <string name="lockscreen_glogin_too_many_attempts">Zu viele Schemaversuche</string>
+    <string name="lockscreen_glogin_instructions">Melde dich bei deinem Konto an, um die Sperrung aufzuheben.</string>
+    <string name="lockscreen_glogin_username_hint">Nutzername (E-Mail)</string>
+    <string name="lockscreen_glogin_password_hint">Passwort</string>
+    <string name="lockscreen_glogin_submit_button">Anmelden</string>
+    <string name="lockscreen_glogin_invalid_input">"Ungültiger  Nutzername oder ungültiges Passwort."</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Benutzername oder Passwort vergessen?</string>
+    <string name="lockscreen_glogin_checking_password">Überprüfung...</string>
+    <string name="lockscreen_unlock_label">Entsperren</string>
+    <string name="lockscreen_sound_on_label">Ton ein</string>
+    <string name="lockscreen_sound_off_label">Ton aus</string>
+    <string name="lockscreen_access_pattern_start">Muster gestartet</string>
+    <string name="lockscreen_access_pattern_cleared">Muster gelöscht</string>
+    <string name="lockscreen_access_pattern_cell_added">Zelle hinzugefügt</string>
+    <string name="lockscreen_access_pattern_detected">Muster abgeschlossen</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. Widget %2$d von %3$d.</string>
+    <string name="keyguard_accessibility_add_widget">Widget hinzufügen.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Leer</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">Entsperr-Bereich maximiert</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">Entsperr-Bereich mminimiert</string>
+    <string name="keyguard_accessibility_widget">%1$s Widget</string>
+    <string name="keyguard_accessibility_user_selector">Benutzerselektor-Widget</string>
+    <string name="keyguard_accessibility_status">Status</string>
+    <string name="keyguard_accessibility_camera">Kamera</string>
+    <string name="keygaurd_accessibility_media_controls">Mediensteuerelemente</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Neuanordnung von Widgets gestartet.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Widgets neu angeordnet</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s-Widget gelöscht</string>
+    <string name="keyguard_accessibility_expand_lock_area">Entsperr-Bereich maximieren</string>
+    <string name="keyguard_accessibility_slide_unlock">Zur Freigabe streichen</string>
+    <string name="keyguard_accessibility_pattern_unlock">Entsperrung mit Muster</string>
+    <string name="keyguard_accessibility_face_unlock">Face Unlock</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN entsperren</string>
+    <string name="keyguard_accessibility_password_unlock">Passwort-Freigabe</string>
+    <string name="keyguard_accessibility_pattern_area">Bereich für Muster</string>
+    <string name="keyguard_accessibility_slide_area">Bereich für Fingerbewegung</string>
+    <string name="keyguard_accessibility_show_bouncer">Freigeben, um fortzufahren</string>
+    <string name="keyguard_accessibility_hide_bouncer">Start abgebrochen</string>
+    <string name="description_direction_down">Zum %s nach unten schieben</string>
+    <string name="kg_emergency_call_label">Notruf</string>
+    <string name="kg_forgot_pattern_button_text">Muster vergessen</string>
+    <string name="kg_wrong_pattern">Falsches Muster</string>
+    <string name="kg_wrong_password">Falscher Sicherheitscode</string>
+    <string name="kg_wrong_pin">Falsche PIN</string>
+    <string name="kg_too_many_failed_attempts_countdown">In %d Sekunden erneut versuchen</string>
+    <string name="kg_pattern_instructions">Muster zeichnen</string>
+    <string name="kg_sim_pin_instructions">SIM-PIN eingeben</string>
+    <string name="kg_pin_instructions">Sicherheitscode eingeben</string>
+    <string name="kg_password_instructions">Sicherheitscode eingeben</string>
+    <string name="kg_puk_enter_puk_hint">Die SIM-Karte ist jetzt deaktiviert. Geben Sie den PUK-Code ein, um fortzufahren. Weitere Informationen erhalten Sie von Ihrem Mobilfunkanbieter.</string>
+    <string name="kg_puk_enter_pin_hint">SIM-PIN neu</string>
+    <string name="kg_enter_confirm_pin_hint">Neue PIN bestät</string>
+    <string name="kg_sim_unlock_progress_dialog_message">SIM entsperren</string>
+    <string name="kg_password_wrong_pin_code">Falsche PIN</string>
+    <string name="kg_invalid_sim_pin_hint">PIN mit 4 bis 8 Ziffern eingeben</string>
+    <string name="kg_invalid_sim_puk_hint">PUK-Code muss mindestens 8 Ziffern haben</string>
+    <string name="kg_invalid_puk">Falsche PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">PINs stimmen nicht überein</string>
+    <string name="kg_login_too_many_attempts">Zu viele Musterversuche</string>
+    <string name="kg_login_instructions">Melde dich bei deinem Konto an, um die Sperrung aufzuheben.</string>
+    <string name="kg_login_username_hint">Benutzer (Email)</string>
+    <string name="kg_login_password_hint">Sicherheitscode</string>
+    <string name="kg_login_submit_button">Anmelden</string>
+    <string name="kg_login_invalid_input">Benutzername/Passwort falsch</string>
+    <string name="kg_login_account_recovery_hint">Benutzername oder Passwort vergessen?</string>
+    <string name="kg_login_checking_password">Konto prüfen</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"%d mal die falsche PIN eingegeben.
+
+In %d Sekunden noch einmal versuchen.
+"</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"%d mal die falsche PIN eingegeben.
+
+In %d Sekunden noch einmal versuchen.
+"</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"Sie haben Ihr Entsperrungsmuster %d-mal falsch gezeichnet. 
+
+Versuchen Sie es in %d Sekunden erneut."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Du hast %d Mal versucht, dein Telefon zu entsperren. Nach %d weiteren Versuchen werden die Werkseinstellungen wiederhergestellt und alle Benutzerdaten gehen verloren.</string>
+    <string name="kg_failed_attempts_now_wiping">%d mal falschen Sicherheitscode eingegeben. Werkseinstellungen des Telefons werden wiederhergestellt.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Du hast das Entsperrmuster %d Mal falsch gezeichnet. Nach %d weiteren Fehlversuchen musst du dein Telefon mit deinem Konto freischalten.
+
+In %d Sekunden erneut versuchen."</string>
+    <string name="kg_text_message_separator">" – "</string>
+    <string name="kg_reordering_delete_drop_target_text">Entfernen</string>
+    <string name="keyboardview_keycode_delete">Löschen</string>
+    <string name="keyboardview_keycode_enter">Eingabetaste</string>
+    <string name="keyboardview_keycode_cancel">Abbrechen</string>
+    <string name="pinpuk_attempts">Versuche übrig</string>
+    <string name="description_direction_up">Zum %s nach oben schieben</string>
+    <string name="description_direction_left">Zum %s nach links schieben</string>
+    <string name="description_direction_right">Zum %s nach rechts schieben</string>
+    <string name="description_target_unlock">Entsperren</string>
+    <string name="description_target_camera">Kamera</string>
+    <string name="description_target_silent">Lautlos</string>
+    <string name="description_target_soundon">Ton ein</string>
+    <string name="description_target_search">Suche</string>
+    <string name="keyboard_headset_required_to_hear_password">Deine Kopfhörer anschließen, um Tastendruck zu hören</string>
+    <string name="keyboard_password_character_no_headset">Punkt</string>
+    <string name="user_switched">Aktueller Benutzer ist %1$s</string>
+    <string name="accessibility_battery_level">Akku ist bei %d Prozent.</string>
+    <string name="cancel_msg">Abbrechen</string>
+    <string name="keyguard_password_enter_default">Sicherheitscode eingeben</string>
+    <string name="keyguard_password_upuk_failed">UPUK entsperren unmöglich</string>
+    <string name="keyguard_perso_lock_enter_default">Entsperrcode eingeben</string>
+    <string name="keyguard_perso_lock_message">Überprüfe, ob du die richtige SIM als SIM1 verwendest, damit du dein Telefon nutzen kannst. Du kannst es auch mit dem SIM-Entsperrcode entsperren. Diesen erhältst du von deinem Betreiber. Das Telefon wird neu gestartet.</string>
+    <string name="keyguard_perso_lock_wrong_code">Falscher Code</string>
+    <string name="keyguard_pin_enter_default">SIM-PIN eingeben</string>
+    <string name="keyguard_puk_enter_default">PUK-Code eingeben</string>
+    <string name="keyguard_sim_locked">SIM ist gesperrt</string>
+    <string name="keyguard_upin_enter_default">SIM-UPIN eingeben</string>
+    <string name="keyguard_upuk_enter_default">UPUK-Code eingeben</string>
+    <string name="keyguard_wrong_pin_code">Falsche PIN</string>
+    <string name="keyguard_wrong_security_code">Falscher Sicherheitscode</string>
+    <string name="keyguard_wrong_upin_code">Falsche UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">Neue UPIN bestätigen</string>
+    <string name="kg_invalid_confirm_upin_hint">UPINs stimmen nicht überein</string>
+    <string name="kg_invalid_sim_upin_hint">UPIN mit 4 bis 8 Ziffern eingeben</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK-Code muss mindestens 8 Ziffern haben</string>
+    <string name="kg_invalid_upuk">Falsche UPUK</string>
+    <string name="kg_puk_enter_upin_hint">SIM-UPIN neu</string>
+    <string name="lockscreen_final_wipe_warning_text">Wenn du dieses Mal den falschen Sicherheitscode eingibst, werden alle persönlichen Inhalte auf deinem Telefon gelöscht.</string>
+    <string name="lockscreen_general_warning_title">Freischalten nicht möglich</string>
+    <string name="lockscreen_wipe_warning_text">Du hast mehrmals den falschen Sicherheitscode eingeben. Wenn du es noch ein letztes Mal versuchen möchtest, gib folgenden Text ein: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Falsches Passwort</string>
+    <string name="no_network_access">Kein Netzzugang</string>
+    <string name="ok_msg">OK</string>
+</resources>

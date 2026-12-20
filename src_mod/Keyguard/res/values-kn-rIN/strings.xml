@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">ಸಿಮ್‌ನಲ್ಲಿ ಸಮಸ್ಯೆ</string>
+    <string name="keyguard_password_puk_failed">PUK ಅನ್‌ಲಾಕ್ ಮಾಡಲಾಗದು</string>
+    <string name="lockscreen_carrier_default">ಸೇವೆ ಇಲ್ಲ</string>
+    <string name="lockscreen_transport_prev_description">ಹಿಂದಿನ ಟ್ರ್ಯಾಕ್ ಬಟನ್</string>
+    <string name="lockscreen_transport_next_description">ಮುಂದಿನ ಟ್ರ್ಯಾಕ್ ಬಟನ್</string>
+    <string name="lockscreen_transport_pause_description">ಸ್ಥಗಿತ ಬಟನ್</string>
+    <string name="lockscreen_transport_play_description">ಪ್ಲೇ ಬಟನ್</string>
+    <string name="lockscreen_transport_stop_description">ನಿಲ್ಲಿಸುವ ಬಟನ್</string>
+    <string name="emergency_calls_only">ತುರ್ತು ಕರೆಗಳು ಮಾತ್ರ</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">ಸಿಮ್ ಅನ್‌ಲಾಕ್ ಮಾಡುತ್ತಿದೆ</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"ನೀವು ಅನ್‌ಲಾಕ್ ವಿಧಾನವನ್ನು %d ಬಾರಿ ತಪ್ಪಾಗಿ ಎಳೆದಿದ್ದೀರಿ. ಇನ್ನೂ %d ಅಯಶಸ್ವಿ ಪ್ರಯತ್ನಗಳ ಬಳಿಕ, ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಬಳಸಿ ಅನ್‌ಲಾಕ್ ಮಾಡುವಂತೆ ನಿಮ್ಮನ್ನು ಕೇಳಿಕೊಳ್ಳಲಾಗುತ್ತದೆ.
+
+%d ಸೆಕೆಂಡುಗಳಲ್ಲಿ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ."</string>
+    <string name="lockscreen_glogin_instructions">ಅನ್‌ಲಾಕ್ ಮಾಡಲು, ನಿಮ್ಮ ಖಾತೆಯೊಂದಿಗೆ ಸೈನ್ ಇನ್ ಆಗಿ.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">ನಿಮ್ಮ ಬಳಕೆದಾರ ಹೆಸರು ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್ ಮರೆತಿರಾ?</string>
+    <string name="keyguard_accessibility_add_widget">ವಿಡ್ಗೆಟ್ ಸೇರಿಸಿ.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">ಖಾಲಿ</string>
+    <string name="keyguard_accessibility_widget">%1$s ವಿಡ್ಗೆಟ್</string>
+    <string name="keyguard_accessibility_user_selector">ಬಳಕೆದಾರ ಸೆಲೆಕ್ಟರ್ ವಿಡ್ಗೆಟ್</string>
+    <string name="keyguard_accessibility_status">ಸ್ಥಿತಿ</string>
+    <string name="keyguard_accessibility_camera">ಕ್ಯಾಮೆರಾ</string>
+    <string name="keyguard_accessibility_widget_reorder_start">ವಿಡ್ಗೆಟ್ ಮರುಕ್ರಮಾಂಕನ ಪ್ರಾರಂಭವಾಗಿದೆ.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">ವಿಡ್ಗೆಟ್‌ಗಳನ್ನು ಮರುವ್ಯವಸ್ಥಿತಗೊಳಿಸಿದೆ</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s ವಿಡ್ಗೆಟ್ ಅಳಿಸಲಾಗಿದೆ</string>
+    <string name="keyguard_accessibility_slide_unlock">ಅನ್‌ಲಾಕ್ ಮಾಡಲು ಸ್ವೈಪ್ ಮಾಡಿ</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN ಅನ್‌ಲಾಕ್</string>
+    <string name="keyguard_accessibility_password_unlock">ಪಾಸ್‌ವರ್ಡ್ ಅನ್‌ಲಾಕ್</string>
+    <string name="keyguard_accessibility_show_bouncer">ಮುಂದುವರೆಯಲು ಅನ್‌ಲಾಕ್ ಮಾಡಿ</string>
+    <string name="keyguard_accessibility_hide_bouncer">ಆರಂಭಿಸುವಿಕೆ ರದ್ದಾಗಿದೆ</string>
+    <string name="kg_wrong_password">ತಪ್ಪು ಸುರಕ್ಷತಾ ಕೋಡ್</string>
+    <string name="kg_too_many_failed_attempts_countdown">%d ಸೆಕೆಂಡುಗಳಲ್ಲಿ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="kg_pin_instructions">ಸುರಕ್ಷತಾ ಕೋಡ್ ನಮೂದಿಸಿ</string>
+    <string name="kg_password_instructions">ಸುರಕ್ಷತಾ ಕೋಡ್ ನಮೂದಿಸಿ</string>
+    <string name="kg_puk_enter_pin_hint">ಹೊಸ ಸಿಮ್ PIN</string>
+    <string name="kg_enter_confirm_pin_hint">ಹೊಸ PIN ದೃಢೀಕರಿಸಿ</string>
+    <string name="kg_sim_unlock_progress_dialog_message">ಸಿಮ್ ಅನ್‌ಲಾಕ್ ಮಾಡುತ್ತಿದೆ</string>
+    <string name="kg_password_wrong_pin_code">ತಪ್ಪು PIN</string>
+    <string name="kg_invalid_sim_pin_hint">4 ರಿಂದ 8 ಸಂಖ್ಯೆಗಳುಳ್ಳ PIN ನಮೂದಿಸಿ</string>
+    <string name="kg_invalid_sim_puk_hint">PUK ಕೋಡ್ 8 ಅಥವಾ ಹೆಚ್ಚು ಅಕ್ಷರ ಹೊಂದಿರಬೇಕು</string>
+    <string name="kg_invalid_puk">ತಪ್ಪು PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN ಗಳು ಹೋಲಿಕೆಯಾಗುತ್ತಿಲ್ಲ</string>
+    <string name="kg_login_instructions">ಅನ್‌ಲಾಕ್ ಮಾಡಲು, ನಿಮ್ಮ ಖಾತೆಯೊಂದಿಗೆ ಸೈನ್ ಇನ್ ಆಗಿ.</string>
+    <string name="kg_login_username_hint">ಬಳಕೆ. ಹೆಸರು (ಇಮೇಲ್)</string>
+    <string name="kg_login_password_hint">ಸುರಕ್ಷತಾ ಕೋಡ್</string>
+    <string name="kg_login_submit_button">ಸೈನ್ ಇನ್ ಆಗಿ</string>
+    <string name="kg_login_invalid_input">ಬಳಕೆದಾರ ಹೆಸರು ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್ ತಪ್ಪು</string>
+    <string name="kg_login_account_recovery_hint">ನಿಮ್ಮ ಬಳಕೆದಾರ ಹೆಸರು ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್ ಮರೆತಿರಾ?</string>
+    <string name="kg_login_checking_password">ಖಾತೆ ಪರಿಶೀಲಿಸುತ್ತಿದೆ</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"ನೀವು %d ಬಾರಿ ತಪ್ಪು ಸುರಕ್ಷತಾ ಕೋಡ್ ನಮೂದಿಸಿದ್ದೀರಿ.
+
+%d ಸೆಕೆಂಡುಗಳಲ್ಲಿ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"ನೀವು %d ಬಾರಿ ತಪ್ಪು ಸುರಕ್ಷತಾ ಕೋಡ್ ನಮೂದಿಸಿದ್ದೀರಿ.
+
+%d ಸೆಕೆಂಡುಗಳಲ್ಲಿ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">ನಿಮ್ಮ ಫೋನ್ ಅನ್ನು ಅನ್‌ಲಾಕ್ ಮಾಡಲು ನೀವು %d ಬಾರಿ ಪ್ರಯತ್ನಿಸಿದ್ದೀರಿ. ಇನ್ನೂ %d ಪ್ರಯತ್ನಗಳ ಬಳಿಕ, ಫ್ಯಾಕ್ಟರಿ ಸಂಯೋಜನೆಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಲಾಗುತ್ತದೆ ಮತ್ತು ನಿಮ್ಮ ಎಲ್ಲ ಬಳಕೆದಾರ ದತ್ತಾಂಶವು ನಾಶವಾಗುತ್ತದೆ.</string>
+    <string name="kg_failed_attempts_now_wiping">ನೀವು %d ಬಾರಿ ಸುರಕ್ಷತಾ ಕೋಡ್ ತಪ್ಪು ನಮೂದಿಸಿದ್ದೀರಿ. ಈಗ ಫೋನ್‌ನ ಫ್ಯಾಕ್ಟರಿ ಸಂಯೋಜನೆಗಳು ಮರುಸ್ಥಾಪನೆಯಾಗುತ್ತವೆ.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"ನೀವು ಅನ್‌ಲಾಕ್ ವಿಧಾನವನ್ನು %d ಬಾರಿ ತಪ್ಪಾಗಿ ಎಳೆದಿದ್ದೀರಿ. ಇನ್ನೂ %d ಅಯಶಸ್ವಿ ಪ್ರಯತ್ನಗಳ ಬಳಿಕ, ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಬಳಸಿ ಅನ್‌ಲಾಕ್ ಮಾಡುವಂತೆ ನಿಮ್ಮನ್ನು ಕೇಳಿಕೊಳ್ಳಲಾಗುತ್ತದೆ.
+
+%d ಸೆಕೆಂಡುಗಳಲ್ಲಿ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ."</string>
+    <string name="keyboardview_keycode_delete">ಅಳಿಸಿ</string>
+    <string name="pinpuk_attempts">ಪ್ರಯತ್ನಗಳು ಬಾಕಿ</string>
+    <string name="keyboard_headset_required_to_hear_password">ಕೀಲಿಗಳನ್ನು ಒತ್ತುವಾಗ ಅವುಗಳನ್ನು ಆಲಿಸಲು ಯಾವುದಾದರೂ ಹೆಡ್‌ಫೋನ್‌ಗಳನ್ನು ಹಾಕಿಕೊಳ್ಳಿ</string>
+    <string name="keyboard_password_character_no_headset">ಡಾಟ್</string>
+    <string name="user_switched">ಪ್ರಸ್ತುತ ಬಳಕೆದಾರರು %1$s</string>
+    <string name="accessibility_battery_level">ಬ್ಯಾಟರಿಯು ಶೇಕಡಾ %d ಇದೆ.</string>
+    <string name="cancel_msg">ರದ್ದುಮಾಡಿ</string>
+    <string name="keyguard_password_enter_default">ಸುರಕ್ಷತಾ ಕೋಡ್ ನಮೂದಿಸಿ</string>
+    <string name="keyguard_password_upuk_failed">UPUK ಅನ್‌ಲಾಕ್ ಮಾಡಲಾಗದು</string>
+    <string name="keyguard_perso_lock_enter_default">ಅನ್‌ಲಾಕ್ ಕೋಡ್ ನಮೂದಿಸಿ</string>
+    <string name="keyguard_perso_lock_message">ನಿಮ್ಮ ಫೋನ್ ಬಳಸಲು, ನೀವು SIM1 ಆಗಿ ಸರಿಯಾದ ಸಿಮ್ ಬಳಸುತ್ತಿದ್ದೀರೇ ಎಂದು ಪರೀಕ್ಷಿಸಿಕೊಳ್ಳಿ, ಅಥವಾ ಅದನ್ನು ಸಿಮ್ ಅನ್‌ಲಾಕ್ ಕೋಡ್ ಮೂಲಕ ಅನ್‌ಲಾಕ್ ಮಾಡಿ. ಇದನ್ನು ನೀವು ನಿಮ್ಮ ಆಪರೇಟರ್‌ರಿಂದ ಪಡೆಯಬಹುದು. ನಿಮ್ಮ ಫೋನ್ ಮರುಪ್ರಾರಂಭಗೊಳ್ಳುತ್ತದೆ.</string>
+    <string name="keyguard_perso_lock_wrong_code">ತಪ್ಪು ಕೋಡ್</string>
+    <string name="keyguard_pin_enter_default">ಸಿಮ್ PIN ನಮೂದಿಸಿ</string>
+    <string name="keyguard_puk_enter_default">PUK ಕೋಡ್ ನಮೂದಿಸಿ</string>
+    <string name="keyguard_sim_locked">ಸಿಮ್ ಲಾಕ್ ಆಗಿದೆ</string>
+    <string name="keyguard_upin_enter_default">ಸಿಮ್ UPIN ನಮೂದಿಸಿ</string>
+    <string name="keyguard_upuk_enter_default">UPUK ಕೋಡ್ ನಮೂದಿಸಿ</string>
+    <string name="keyguard_wrong_pin_code">ತಪ್ಪು PIN</string>
+    <string name="keyguard_wrong_security_code">ತಪ್ಪು ಸುರಕ್ಷತಾ ಕೋಡ್</string>
+    <string name="keyguard_wrong_upin_code">ತಪ್ಪು UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">ಹೊಸ UPIN ದೃಢೀಕರಿಸಿ</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN ಗಳು ಹೋಲಿಕೆಯಾಗುತ್ತಿಲ್ಲ</string>
+    <string name="kg_invalid_sim_upin_hint">4 ರಿಂದ 8 ಸಂಖ್ಯೆಗಳುಳ್ಳ UPIN ನಮೂದಿಸಿ</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK ಕೋಡ್ 8 ಅಥವಾ ಹೆಚ್ಚು ಅಕ್ಷರ ಹೊಂದಿರಬೇಕು</string>
+    <string name="kg_invalid_upuk">ತಪ್ಪು UPUK</string>
+    <string name="kg_puk_enter_upin_hint">ಹೊಸ ಸಿಮ್ UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">ನೀವು ಈ ಬಾರಿ ತಪ್ಪು ಸುರಕ್ಷತಾ ಕೋಡ್ ನಮೂದಿಸಿದರೆ, ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿರುವ ಎಲ್ಲ ವೈಯಕ್ತಿಕ ವಿಷಯವನ್ನು ಅಳಿಸಲಾಗುತ್ತದೆ.</string>
+    <string name="lockscreen_general_warning_title">ಅನ್‌ಲಾಕ್ ಮಾಡಲಾಗಲಿಲ್ಲ</string>
+    <string name="lockscreen_wipe_warning_text">ನೀವು ಸುರಕ್ಷತಾ ಕೋಡ್ ಅನ್ನು ಹಲವಾರು ಬಾರಿ ತಪ್ಪಾಗಿ ನಮೂದಿಸಿದ್ದೀರಿ. ನೀವು ಇನ್ನೂ ಒಂದು ಪ್ರಯತ್ನ ಮಾಡಬೇಕೆಂದಿದ್ದರೆ, ದಯವಿಟ್ಟು ಈ ಪಠ್ಯವನ್ನು ನಮೂದಿಸಿ: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">ತಪ್ಪು ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="no_network_access">ನೆಟ್‌ವರ್ಕ್ ಪ್ರವೇಶ ಇಲ್ಲ</string>
+    <string name="ok_msg">ಸರಿ</string>
+</resources>

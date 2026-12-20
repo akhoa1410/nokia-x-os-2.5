@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">SIM ସହିତ ସମସ୍ୟା ରହିଛି</string>
+    <string name="keyguard_password_puk_failed">PUK ଅନାବରୋଧ କରି ପାରିବେ ନାହିଁ</string>
+    <string name="lockscreen_carrier_default">କୌଣସି ସେବା ନାହିଁ</string>
+    <string name="lockscreen_transport_prev_description">ପୂର୍ବବର୍ତ୍ତି ଟ୍ରାକ୍ ବଟନ୍</string>
+    <string name="lockscreen_transport_next_description">ପରବର୍ତ୍ତୀ ଟ୍ରାକ୍ ବଟନ୍</string>
+    <string name="lockscreen_transport_pause_description">ବିରତି ବଟନ୍‌</string>
+    <string name="lockscreen_transport_play_description">ପ୍ଲେ ବଟନ୍‌</string>
+    <string name="lockscreen_transport_stop_description">ବଟନ୍‌ ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="emergency_calls_only">ଜରୁରୀକାଳୀନ କଲ୍ କେବଳ</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">SIM ଅଣଲକ୍ କରୁଛି</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"ଆପଣ ଆପଣଙ୍କର ଅନ୍‌ଲକ୍‌ ପ୍ୟାଟନ୍‌ %d ଥର ଭୂଲ ତିଆରି କରିଛନ୍ତି. %d ଥର ଭୂଳ ଚେଷ୍ଟା ପରେ, ଆପଣଙ୍କୁ ଆପଣଙ୍କର ଫୋନ୍ ଅନ୍‌ଲକ୍‌ କରିବା ପାଇଁ ପଚରା ଯିବ.
+
+ଏହା %d ସେକେଣ୍ଡ ପରେ ପୂନଃବାର ଚେଷ୍ଟା କରନ୍ତୁ."</string>
+    <string name="lockscreen_glogin_instructions">ଆପଣଙ୍କର ଆକାଉଣ୍ଟକୁ ସହିତ ସାଇନ୍ ଇନ୍ କରି ଅନ୍‌ଲକ କରନ୍ତୁ.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">ଆପଣଙ୍କର ଉପଯୋଗକର୍ତ୍ତା ନାମ କିମ୍ୱା ପାସୱାର୍ଡ ଭୂଲିଯାଇଛନ୍ତି?</string>
+    <string name="keyguard_accessibility_add_widget">ୱିଜାଟ୍ ଯୋଡନ୍ତୁ.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">ଶୂନ୍ୟ</string>
+    <string name="keyguard_accessibility_widget">%1$s ୱିଜାଟ୍</string>
+    <string name="keyguard_accessibility_user_selector">ୱିଜାଟ୍ ଚୟନ ବ୍ୟବହାର କରନ୍ତୁ</string>
+    <string name="keyguard_accessibility_status">ସ୍ଥିତି</string>
+    <string name="keyguard_accessibility_camera">କ୍ୟାମେରା</string>
+    <string name="keyguard_accessibility_widget_reorder_start">ୱିଜାଟ୍ ରେକର୍ଡିଂ ଆରମ୍ଭ ହୋଇଛି.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">ୱିଜାଟ୍ ରେକର୍ଡ୍ ହୋଇଛି</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s ୱିଜାଟ୍ ବିଲୋପ ହୋଇଛି</string>
+    <string name="keyguard_accessibility_slide_unlock">ଅନ୍‌ଲକ୍ କରିବାକୁ ସ୍ଵାଇପ୍ କରନ୍ତୁ</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN ଅନ୍​ଲକ୍ କରନ୍ତୁ</string>
+    <string name="keyguard_accessibility_password_unlock">ପାସୱାର୍ଡ ଅନ୍​ଲକ୍ କରନ୍ତୁ</string>
+    <string name="keyguard_accessibility_show_bouncer">ଜାରି ରଖିବାକୁ ଅନ୍​ଲକ୍ କରନ୍ତୁ</string>
+    <string name="keyguard_accessibility_hide_bouncer">ଉନ୍ମୋଚନ ବାତିଲ୍ ହେଲା</string>
+    <string name="kg_wrong_password">ଭୁଲ ସୁରକ୍ଷା କୋଡ୍</string>
+    <string name="kg_too_many_failed_attempts_countdown">%d ସେକେଣ୍ଡ ପରେ ପୁନର୍ବାର ଚେଷ୍ଟା କର</string>
+    <string name="kg_pin_instructions">ସୁରକ୍ଷା କୋଡ୍ ପ୍ରବେଶ କରାଅ</string>
+    <string name="kg_password_instructions">ସୁରକ୍ଷା କୋଡ୍ ପ୍ରବେଶ କରାଅ</string>
+    <string name="kg_puk_enter_pin_hint">ନୂତନ SIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">ନୁତନ PIN ପାଇଁ ସୁନିଶ୍ଚିତ</string>
+    <string name="kg_sim_unlock_progress_dialog_message">SIM ଅଣଲକ୍ କରୁଛି</string>
+    <string name="kg_password_wrong_pin_code">ଭୂଲ୍ PIN</string>
+    <string name="kg_invalid_sim_pin_hint">4 ରୁ 8 ନମ୍ୱରଗୁଡିକ ମଧ୍ୟରେ ଏକ PIN ପ୍ରବେଶ କରାନ୍ତୁ</string>
+    <string name="kg_invalid_sim_puk_hint">PUK କୋର୍ଡ 8 ନମ୍ୱର ବିଶିଷ୍ଟ କିମ୍ୱା ଅଧିକ ହେବା ଉଚିତ</string>
+    <string name="kg_invalid_puk">ଭୂଲ୍ PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">PINs ମେଳକ ହେଉନାହିଁ</string>
+    <string name="kg_login_instructions">ଆପଣଙ୍କର ଆକାଉଣ୍ଟକୁ ସହିତ ସାଇନ୍ ଇନ୍ କରି ଅନ୍‌ଲକ କରନ୍ତୁ.</string>
+    <string name="kg_login_username_hint">ଉପଯୋଗକର୍ତ୍ତା ନାମ (ଇମେଲ)</string>
+    <string name="kg_login_password_hint">ସୁରକ୍ଷା କୋଡ୍</string>
+    <string name="kg_login_submit_button">ସାଇନ ଇନ</string>
+    <string name="kg_login_invalid_input">ଉପଯୋଗକର୍ତ୍ତା ନାମ କିମ୍ୱା ପାସୱାର୍ଡ ଭୂଲ୍</string>
+    <string name="kg_login_account_recovery_hint">ଆପଣଙ୍କର ଉପଯୋଗକର୍ତ୍ତା ନାମ କିମ୍ୱା ପାସୱାର୍ଡ ଭୂଲିଯାଇଛନ୍ତି?</string>
+    <string name="kg_login_checking_password">ଆକାଉଣ୍ଟ ଚେକ୍ କରନ୍ତୁ</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"ଆପଣ %d ଥର ଭୂଲ ସୁରକ୍ଷା କୋଡ୍ ପ୍ରବେଶ କରାଇଛନ୍ତି.
+
+ଏହା %d ସେକେଣ୍ଡ ପରେ ପୂନଃବାର ଚେଷ୍ଟା କରନ୍ତୁ."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"ଆପଣ %d ଥର ଭୂଲ ସୁରକ୍ଷା କୋଡ୍ ପ୍ରବେଶ କରାଇଛନ୍ତି.
+
+ଏହା %d ସେକେଣ୍ଡ ପରେ ପୂନଃବାର ଚେଷ୍ଟା କରନ୍ତୁ."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">ଆପଣ %d ଥର ଆପଣ ଫୋନ୍‌ ଅନ୍‌ଲକ୍‌ କରିବାର ଚେଷ୍ଟା କରିଛନ୍ତି. ଆଉରି %d ଥର ଚେଷ୍ଟା ପରେ, କାରଖାନା ସେଟିଂ ପୁନଃସ୍ଥାପନ ହୋଇଛି ଏବଂ ସମସ୍ତ ବ୍ୟବହୃତ ଡାଟା ନଷ୍ଟ ହୋଇଛି.</string>
+    <string name="kg_failed_attempts_now_wiping">ଆପଣ %d ଥର ଭୂଲ ସୁରକ୍ଷା କୋଡ୍ ପ୍ରବେଶ କରାଇଛନ୍ତି. ବର୍ତ୍ତମାନ ଆପଣଙ୍କର ଫୋନ୍‌ର କାରଖାନା ସେଟିଂ ପୁନଃସ୍ଥାପନ ହୋଇଛି.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"ଆପଣ ଆପଣଙ୍କର ଅନ୍‌ଲକ୍‌ ପ୍ୟାଟନ୍‌ %d ଥର ଭୂଲ ତିଆରି କରିଛନ୍ତି. %d ଥର ଭୂଳ ଚେଷ୍ଟା ପରେ, ଆପଣଙ୍କୁ ଆପଣଙ୍କର ଫୋନ୍ ଅନ୍‌ଲକ୍‌ କରିବା ପାଇଁ ପଚରା ଯିବ.
+
+ଏହା %d ସେକେଣ୍ଡ ପରେ ପୂନଃବାର ଚେଷ୍ଟା କରନ୍ତୁ."</string>
+    <string name="keyboardview_keycode_delete">ବିଲୋପ କରନ୍ତୁ</string>
+    <string name="pinpuk_attempts">ଚେଷ୍ଟା ଅବଶିଷ୍ଟ</string>
+    <string name="keyboard_headset_required_to_hear_password">ଆପଣ କୀଗୁଡିକୁ ଦବାଇଲେ ଯେଉଁ ଶବ୍ଦ ହେବ ତାହା ଶୁଣିବା ପାଇଁ ହେଡ୍‌ଫୋନ୍ ଲଗାନ୍ତୁ</string>
+    <string name="keyboard_password_character_no_headset">ଡଟ୍</string>
+    <string name="user_switched">%1$s ବର୍ତ୍ତମାନର ବ୍ୟବହାର କାରି.</string>
+    <string name="accessibility_battery_level">ବ୍ୟାଟେରୀ %d ଶତକଡ଼ା ଅଛି.</string>
+    <string name="cancel_msg">ବାତିଲ୍ କରନ୍ତୁ</string>
+    <string name="keyguard_password_enter_default">ସୁରକ୍ଷା କୋଡ୍ ପ୍ରବେଶ କରାଅ</string>
+    <string name="keyguard_password_upuk_failed">UPUK ଅନାବରୋଧ କରି ପାରିବେ ନାହିଁ</string>
+    <string name="keyguard_perso_lock_enter_default">ଅନଲକ୍ କୋଡ୍ ଏଣ୍ଟର କରନ୍ତୁ</string>
+    <string name="keyguard_perso_lock_message">ଆପଣଙ୍କର ଫୋନ୍ ବ୍ୟବହାର କରିବାକୁ, ଆପଣଙ୍କୁ SIM1 ରେ ସଠିକ୍‌ SIM ବ୍ୟବହାର କରିଛନ୍ତି କି ନାହିଁ ତାହା ଯାଞ୍ଚ କରନ୍ତୁ, କିମ୍ଵା SIM ଅଣଲକ୍ କୋଡ୍ ସହିତ ଏହାକୁ ଅନ୍‍ଲକ୍ କରନ୍ତୁ. ଆପଣ ଆପଣଙ୍କର ଅପରେଟର୍ ଠାରୁ ଏହାକୁ ପ୍ରାପ୍ତ କରିପାରିବେ. ଆପଣଙ୍କ ଫୋନ୍ ପୁଣି ଷ୍ଟାର୍ଟ ହେବ.</string>
+    <string name="keyguard_perso_lock_wrong_code">ଭୁଲ କୋଡ୍</string>
+    <string name="keyguard_pin_enter_default">SIM PIN ପ୍ରବେଶ କରନ୍ତୁ</string>
+    <string name="keyguard_puk_enter_default">PUK କୋଡ୍ ପ୍ରବେଶ କରନ୍ତୁ</string>
+    <string name="keyguard_sim_locked">SIM ଲକ୍ ହୋଇଛି</string>
+    <string name="keyguard_upin_enter_default">SIM UPIN ପ୍ରବେଶ କରନ୍ତୁ</string>
+    <string name="keyguard_upuk_enter_default">UPUK କୋଡ୍ ପ୍ରବେଶ କରନ୍ତୁ</string>
+    <string name="keyguard_wrong_pin_code">ଭୂଲ୍ PIN</string>
+    <string name="keyguard_wrong_security_code">ଭୁଲ ସୁରକ୍ଷା କୋଡ୍</string>
+    <string name="keyguard_wrong_upin_code">ଭୂଲ୍ UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">ନୂତନ UPIN ପାଇଁ ସୁନିଶ୍ଚିତ କରନ୍ତୁ</string>
+    <string name="kg_invalid_confirm_upin_hint">UPINs ମେଳକ ହେଉନାହିଁ</string>
+    <string name="kg_invalid_sim_upin_hint">4 ରୁ 8 ନମ୍ୱରଗୁଡିକ ମଧ୍ୟରେ ଏକ UPIN ପ୍ରବେଶ କରାନ୍ତୁ</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK କୋର୍ଡ 8 ନମ୍ୱର ବିଶିଷ୍ଟ କିମ୍ୱା ଅଧିକ ହେବା ଉଚିତ</string>
+    <string name="kg_invalid_upuk">ଭୂଲ୍ UPUK</string>
+    <string name="kg_puk_enter_upin_hint">ନୂତନ SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">ଯଦି ଆପଣ ଏହି ସମୟରେ ଏହି ଭୁଲ ସୁରକ୍ଷା କୋର୍ଡ ପ୍ରବେଶ କରେଇ ଥାଆନ୍ତି, ତେବେ ଆପଣଙ୍କର ଫୋନ୍‌ର ସମସ୍ତ ବ୍ୟକ୍ତିଗତ ସମ୍ପର୍କ ସମୂହ ବିଲୋପ କରି ଦିଆଯିବ.</string>
+    <string name="lockscreen_general_warning_title">ଅଣଲକ୍ କରିପାରିବ ନାହିଁ</string>
+    <string name="lockscreen_wipe_warning_text">ଆପଣ ଏକାଧିକ ଥର ଭୁଲ କୋର୍ଡ ସୁରକ୍ଷା କୋର୍ଡ ପ୍ରବେଶ କରାନ୍ତି. ଯଦି ଆପଣ ଆଉଥରେ ଚେଷ୍ଟା କରିବାକୁ ଚାହାନ୍ତି, ତେବେ ଦୟାକରି ଏହି %1$s କୋର୍ଡ ଟିକୁ ପ୍ରବେଶ କରାନ୍ତୁ.</string>
+    <string name="lockscreen_wipe_warning_title">ଭୁଲ ପାସୱାର୍ଡ</string>
+    <string name="no_network_access">କୌଣସି ନେଟୱାର୍କ ଆକସେସ୍ ନାହିଁ</string>
+    <string name="ok_msg">ଠିକ୍</string>
+</resources>

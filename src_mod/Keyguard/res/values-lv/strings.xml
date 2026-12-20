@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">Ievadiet PIN kodu.</string>
+    <string name="keyguard_password_enter_puk_code">Ievadiet PUK kodu un jaunu PIN kodu.</string>
+    <string name="keyguard_password_enter_puk_prompt">PUK kods</string>
+    <string name="keyguard_password_enter_pin_prompt">Jauns PIN kods</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">Pieskarieties, lai ievadītu paroli</font>.</string>
+    <string name="keyguard_password_enter_password_code">Ievadiet paroli, lai atbloķētu.</string>
+    <string name="keyguard_password_enter_pin_password_code">Lai atbloķētu, ievadiet PIN.</string>
+    <string name="keyguard_password_wrong_pin_code">PIN kods nav pareizs.</string>
+    <string name="keyguard_password_pin_failed">Problēma ar SIM</string>
+    <string name="keyguard_password_puk_failed">Nevar atbl. PUK</string>
+    <string name="keyguard_label_text">Lai atbloķētu, nospiediet Izvēlne, pēc tam 0.</string>
+    <string name="lockscreen_carrier_default">Pakalpojuma nav</string>
+    <string name="lockscreen_screen_locked">Ekrāns ir bloķēts.</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">Nospiediet Izvēlne, lai atbloķētu, vai veiciet ārkārtas zvanu.</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">Lai atbloķētu, nospiediet vienumu Izvēlne.</string>
+    <string name="lockscreen_pattern_instructions">Zīmējiet kombināciju, lai atbloķētu.</string>
+    <string name="lockscreen_emergency_call">Ārkārtas zvans</string>
+    <string name="lockscreen_return_to_call">Atpakaļ pie zvana</string>
+    <string name="lockscreen_pattern_correct">Pareizi!</string>
+    <string name="lockscreen_pattern_wrong">Mēģināt vēlreiz</string>
+    <string name="lockscreen_password_wrong">Mēģināt vēlreiz</string>
+    <string name="faceunlock_multiple_failures">Ir pārsniegts maksimālais Autorizācijas pēc sejas mēģinājumu skaits.</string>
+    <string name="lockscreen_plugged_in">Notiek uzlāde (%d%%)</string>
+    <string name="lockscreen_charged">Uzlādēts</string>
+    <string name="lockscreen_battery_short">%d%%</string>
+    <string name="lockscreen_low_battery">Pievienojiet uzlādes ierīci.</string>
+    <string name="lockscreen_missing_sim_message_short">Nav SIM kartes</string>
+    <string name="lockscreen_missing_sim_message">Tālrunī nav SIM kartes.</string>
+    <string name="lockscreen_missing_sim_instructions">Ievietojiet SIM karti.</string>
+    <string name="lockscreen_missing_sim_instructions_long">Nav SIM kartes, vai arī to nevar nolasīt. Ievietojiet SIM karti.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">Nelietojama SIM karte.</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"Jūsu SIM karte ir neatgriezeniski atspējota.
+Sazinieties ar savu bezvadu pakalpojumu sniedzēju, lai iegūtu citu SIM karti."</string>
+    <string name="lockscreen_transport_prev_description">Iepriekšējās dziesmas poga</string>
+    <string name="lockscreen_transport_next_description">Nākamās dziesmas poga</string>
+    <string name="lockscreen_transport_pause_description">Poga Pauze</string>
+    <string name="lockscreen_transport_play_description">Poga Atskaņot</string>
+    <string name="lockscreen_transport_stop_description">Poga Apturēt</string>
+    <string name="emergency_calls_only">Tikai ārkārtas zvani</string>
+    <string name="lockscreen_network_locked_message">Tīkls ir bloķēts.</string>
+    <string name="lockscreen_sim_puk_locked_message">SIM karte ir bloķēta ar PUK kodu.</string>
+    <string name="lockscreen_sim_puk_locked_instructions">Skatiet lietotāja rokasgrāmatu vai sazinieties ar klientu apkalpošanas dienestu.</string>
+    <string name="lockscreen_sim_locked_message">SIM karte ir bloķēta.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Atbloķē SIM</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"Atbloķēšanas kombinācija tika nepareizi uzzīmēta %d reizes.
+
+Mēģiniet vēlreiz pēc %d sekundēm."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"Jūs esat ievadījis nepareizu paroli %d reizes.
+
+Mēģiniet vēlreiz pēc %d sekundēm."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"Jūs esat ievadījis nepareizu PIN %d reizes.
+
+Mēģiniet vēlreiz pēc %d sekundēm."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Esat uzzīmējis nepareizu atslēgšanas shēmu %d reizes. Pēc %d mēģinājumiem tiks prasīts atslēgt tālruni, izmantojot kontu.
+
+Mēģiniet vēl pēc %d sekundēm."</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">Jūs nepareizi veicāt tālruņa atbloķēšanu %d reizes. Pēc vēl %d neveiksmīga(-iem) mēģinājuma(-iem) tālrunī tiks atiestatīti rūpnīcas noklusējuma iestatījumi, un lietotāja dati tiks zaudēti.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">Jūs nepareizi veicāt tālruņa atbloķēšanu %d reizes. Tālrunī tiks atiestatīti rūpnīcas noklusējuma iestatījumi.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">Mēģiniet vēlreiz pēc %d sekundes(-ēm).</string>
+    <string name="lockscreen_forgot_pattern_button_text">Vai aizmirsāt kombināciju?</string>
+    <string name="lockscreen_glogin_forgot_pattern">Konta atbloķēšana</string>
+    <string name="lockscreen_glogin_too_many_attempts">Veikts pārāk daudz kombinācijas mēģinājumu!</string>
+    <string name="lockscreen_glogin_instructions">Lai atbloķētu, pierakstieties ar savu kontu.</string>
+    <string name="lockscreen_glogin_username_hint">Lietotājvārds (e-pasts)</string>
+    <string name="lockscreen_glogin_password_hint">Parole</string>
+    <string name="lockscreen_glogin_submit_button">Pierakstīties</string>
+    <string name="lockscreen_glogin_invalid_input">Lietotājvārds vai parole nav derīga.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Vai aizmirsāt savu lietotājvārdu vai paroli?</string>
+    <string name="lockscreen_glogin_checking_password">Notiek pārbaude...</string>
+    <string name="lockscreen_unlock_label">Atbloķēt</string>
+    <string name="lockscreen_sound_on_label">Skaņa ir ieslēgta</string>
+    <string name="lockscreen_sound_off_label">Skaņa ir izslēgta.</string>
+    <string name="lockscreen_access_pattern_start">Kombinācija uzsākta</string>
+    <string name="lockscreen_access_pattern_cleared">Kombinācija notīrīta</string>
+    <string name="lockscreen_access_pattern_cell_added">Šūna pievienota</string>
+    <string name="lockscreen_access_pattern_detected">Kombinācija pabeigta</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. %2$d. logrīks no %3$d.</string>
+    <string name="keyguard_accessibility_add_widget">Pievien. logrīku.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Tukšs</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">Atbloķēšanas apgabals ir izvērsts.</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">Atbloķēšanas apgabals ir sakļauts.</string>
+    <string name="keyguard_accessibility_widget">%1$s logrīks</string>
+    <string name="keyguard_accessibility_user_selector">Lietotāja atlases logrīks</string>
+    <string name="keyguard_accessibility_status">Statuss</string>
+    <string name="keyguard_accessibility_camera">Kamera</string>
+    <string name="keygaurd_accessibility_media_controls">Multivides vadīklas</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Sākta logrīku pārkārtošana.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Mainīta logrīku kārtība</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s logrīks izdzēsts</string>
+    <string name="keyguard_accessibility_expand_lock_area">Izvērst atbloķēšanas apgabalu.</string>
+    <string name="keyguard_accessibility_slide_unlock">Pārvelciet, lai atbloķētu</string>
+    <string name="keyguard_accessibility_pattern_unlock">Autorizācija ar kombināciju.</string>
+    <string name="keyguard_accessibility_face_unlock">Autorizācija pēc sejas.</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN atbloķēšana</string>
+    <string name="keyguard_accessibility_password_unlock">Paroles atbloķēšana</string>
+    <string name="keyguard_accessibility_pattern_area">Kombinācijas ievades apgabals.</string>
+    <string name="keyguard_accessibility_slide_area">Apgabals, kur vilkt ar pirkstu.</string>
+    <string name="keyguard_accessibility_show_bouncer">Atbloķējiet, lai turpinātu</string>
+    <string name="keyguard_accessibility_hide_bouncer">Palaišana atcelta</string>
+    <string name="description_direction_down">Velciet uz leju, lai veiktu šādu darbību: %s.</string>
+    <string name="kg_emergency_call_label">Ārkārtas izsaukums</string>
+    <string name="kg_forgot_pattern_button_text">Aizmirsu kombināciju</string>
+    <string name="kg_wrong_pattern">Nepareiza kombinācija</string>
+    <string name="kg_wrong_password">Nepareizs drošības kods</string>
+    <string name="kg_wrong_pin">Nepareizs PIN</string>
+    <string name="kg_too_many_failed_attempts_countdown">Mēģināt pēc %d sekundēm</string>
+    <string name="kg_pattern_instructions">Norādiet savu kombināciju</string>
+    <string name="kg_sim_pin_instructions">Ievadiet SIM kartes PIN</string>
+    <string name="kg_pin_instructions">Ievadīt drošības kodu</string>
+    <string name="kg_password_instructions">Ievadīt drošības kodu</string>
+    <string name="kg_puk_enter_puk_hint">SIM karte ir atspējota. Lai turpinātu, ievadiet PUK kodu. Lai iegūtu detalizētu informāciju, sazinieties ar mobilo sakaru operatoru.</string>
+    <string name="kg_puk_enter_pin_hint">Jauns SIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">Apstiprināt jauno PIN</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Atbloķē SIM</string>
+    <string name="kg_password_wrong_pin_code">Nepareizs PIN</string>
+    <string name="kg_invalid_sim_pin_hint">Ievadiet PIN (4–8 cipari)</string>
+    <string name="kg_invalid_sim_puk_hint">PUK kodā jābūt vismaz 8 cipariem</string>
+    <string name="kg_invalid_puk">Nepareizs PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN kodi nesakrīt</string>
+    <string name="kg_login_too_many_attempts">Pārāk daudz kombinācijas mēģinājumu</string>
+    <string name="kg_login_instructions">Lai atbloķētu, pierakstieties ar savu kontu.</string>
+    <string name="kg_login_username_hint">Lietotājvārds (e-pasts)</string>
+    <string name="kg_login_password_hint">Drošības kods</string>
+    <string name="kg_login_submit_button">Pierakst.</string>
+    <string name="kg_login_invalid_input">Nepar. lietotājv. vai par.</string>
+    <string name="kg_login_account_recovery_hint">Vai aizmirsāt savu lietotājvārdu vai paroli?</string>
+    <string name="kg_login_checking_password">Pārbauda kontu</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"%d reizes ievadīts nepareizs PIN.
+
+Mēģiniet vēlreiz pēc %d sekundēm.
+"</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"%d reizes ievadīts nepareizs PIN.
+
+Mēģiniet vēlreiz pēc %d sekundēm.
+"</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"Jūs nepareizi norādījāt atbloķēšanas kombināciju %d reizes.
+
+Mēģiniet vēlreiz pēc %d sekundēm."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Jūs mēģinājāt atbloķēt savu tālruni %d reizes. Vēl pēc %d mēģinājumiem tiks atjaunoti rūpnīcas uzstādījumi un tiks pazaudēti visi lietotāja dati.</string>
+    <string name="kg_failed_attempts_now_wiping">%d reizes ievadīts nepareizs drošības kods. Tagad tiks atjaunoti tālruņa rūpnīcas uzstādījumi.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Esat uzzīmējis nepareizu atslēgšanas shēmu %d reizes. Pēc %d mēģinājumiem tiks prasīts atslēgt tālruni, izmantojot kontu.
+
+Mēģiniet vēl pēc %d sekundēm."</string>
+    <string name="kg_text_message_separator">"  — "</string>
+    <string name="kg_reordering_delete_drop_target_text">Noņemt</string>
+    <string name="keyboardview_keycode_delete">Dzēst</string>
+    <string name="keyboardview_keycode_enter">Ievadīšanas taustiņš</string>
+    <string name="keyboardview_keycode_cancel">Atcelt</string>
+    <string name="pinpuk_attempts">mēģinājumi palikuši</string>
+    <string name="description_direction_up">Velciet uz augšu, lai veiktu šādu darbību: %s.</string>
+    <string name="description_direction_left">Velciet pa kreisi, lai veiktu šādu darbību: %s.</string>
+    <string name="description_direction_right">Velciet pa labi, lai veiktu šādu darbību: %s.</string>
+    <string name="description_target_unlock">Atbloķēt</string>
+    <string name="description_target_camera">Kamera</string>
+    <string name="description_target_silent">Klusums</string>
+    <string name="description_target_soundon">Skaņa ieslēgta</string>
+    <string name="description_target_search">Meklēt</string>
+    <string name="keyboard_headset_required_to_hear_password">Ievietojiet austiņas, lai dzirdētu taustiņu nospiešanas skaņu</string>
+    <string name="keyboard_password_character_no_headset">Punkts</string>
+    <string name="user_switched">Pašreizējais lietotājs ir %1$s</string>
+    <string name="accessibility_battery_level">Akumulators uzlādes līmenis ir %dprocenti.</string>
+    <string name="cancel_msg">Atcelt</string>
+    <string name="keyguard_password_enter_default">Ievadīt drošības kodu</string>
+    <string name="keyguard_password_upuk_failed">Nevar atbloķēt UPUK</string>
+    <string name="keyguard_perso_lock_enter_default">Ievadīt atbloķēšanas kodu</string>
+    <string name="keyguard_perso_lock_message">Lai izmantotu tālruni, pārbaudiet, vai kā SIM1 izmantojat pareizo SIM karti, vai atbloķējiet to ar SIM atbloķēšanas kodu. To varat iegūt no sava operatora. Tālrunis tiks restartēts.</string>
+    <string name="keyguard_perso_lock_wrong_code">Nepareizs kods</string>
+    <string name="keyguard_pin_enter_default">Ievadīt SIM PIN</string>
+    <string name="keyguard_puk_enter_default">Ievadīt PUK kodu</string>
+    <string name="keyguard_sim_locked">SIM ir bloķēta</string>
+    <string name="keyguard_upin_enter_default">Ievadīt SIM UPIN</string>
+    <string name="keyguard_upuk_enter_default">Ievadīt UPUK kodu</string>
+    <string name="keyguard_wrong_pin_code">Nepareizs PIN</string>
+    <string name="keyguard_wrong_security_code">Nepareizs drošības kods</string>
+    <string name="keyguard_wrong_upin_code">Nepareizs UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">Apstiprināt jauno UPIN kodu</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN kodi nesakrīt</string>
+    <string name="kg_invalid_sim_upin_hint">Ievadiet UPIN (4–8 cipari)</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK kodā jābūt vismaz 8 cipariem</string>
+    <string name="kg_invalid_upuk">Nepareizs UPUK</string>
+    <string name="kg_puk_enter_upin_hint">Jauns SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">Ja šoreiz ievadīsit nepareizu drošības kodu, viss tālrunī saglabātais personiskais saturs tiks izdzēsts.</string>
+    <string name="lockscreen_general_warning_title">Nevarēja atbloķēt</string>
+    <string name="lockscreen_wipe_warning_text">Jūs vairākas reizes esat ievadījis nepareizu drošības kodu. Ja nepieciešams vēl viens mēģinājums, lūdzu, ievadiet šo tekstu: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Nepareiza parole</string>
+    <string name="no_network_access">Nav piekļ. tīklam</string>
+    <string name="ok_msg">Labi</string>
+</resources>

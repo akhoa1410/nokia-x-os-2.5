@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">Nsogbu na SIM</string>
+    <string name="keyguard_password_puk_failed">Enweghị ike ịkpọghe PUK</string>
+    <string name="lockscreen_carrier_default">Ọrụ adịghị</string>
+    <string name="lockscreen_transport_prev_description">Bọtịnụ nsochi gara aga</string>
+    <string name="lockscreen_transport_next_description">Bọtịnụ egwu na-esote</string>
+    <string name="lockscreen_transport_pause_description">Bọtịnụ nkwụsịtụ</string>
+    <string name="lockscreen_transport_play_description">Btn ọkpụkpọ</string>
+    <string name="lockscreen_transport_stop_description">Btnụ nkwụsị</string>
+    <string name="emergency_calls_only">Naanị oku ihe mberede</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Na-akpghe SIM</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Ị seela usoro mkpọghe gị na ezighi ezi ugboro %d. Ka ọnwụnwa %d gachara na agaghị nke ọma, a ga-ajụ ka ịkpọghee ekwentị gị site na iji akaụntụ gị.
+
+Nwaa ọzọ na ntakịrị nkeji %d."</string>
+    <string name="lockscreen_glogin_instructions">Iji kpọghee, jiri akaụntụ gị wee banye.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Ichefuru aha njirimara ma ọ bụ paswọọdụ gị?</string>
+    <string name="keyguard_accessibility_add_widget">Tinye wijetị.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Ghe oghe</string>
+    <string name="keyguard_accessibility_widget">%1$s wijetị</string>
+    <string name="keyguard_accessibility_user_selector">Wijetị ihe nhọrọ nke onye ọrụ</string>
+    <string name="keyguard_accessibility_status">Ọkwa</string>
+    <string name="keyguard_accessibility_camera">Igweft</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Nhazigharị wijetị bidoro.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Ahazigharịrị wijetị</string>
+    <string name="keyguard_accessibility_widget_deleted">Ehichapụrụ wijetị %1$s</string>
+    <string name="keyguard_accessibility_slide_unlock">Mịa iji kpọghee</string>
+    <string name="keyguard_accessibility_pin_unlock">Mkpọghe PIN</string>
+    <string name="keyguard_accessibility_password_unlock">Mkpọghe paswọọdụ</string>
+    <string name="keyguard_accessibility_show_bouncer">"Kpọghee iji gaa n'ihu"</string>
+    <string name="keyguard_accessibility_hide_bouncer">Akagburu mbido</string>
+    <string name="kg_wrong_password">Kd nch n ezighi ezi</string>
+    <string name="kg_too_many_failed_attempts_countdown">Nwaa ọzọ na ntakịrị nkeji %d</string>
+    <string name="kg_pin_instructions">Tinye koodu nche</string>
+    <string name="kg_password_instructions">Tinye koodu nche</string>
+    <string name="kg_puk_enter_pin_hint">SIM PIN ọhr</string>
+    <string name="kg_enter_confirm_pin_hint">Kwenye na PIN ọhụrụ</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Na-akpghe SIM</string>
+    <string name="kg_password_wrong_pin_code">PIN n e z</string>
+    <string name="kg_invalid_sim_pin_hint">Tinye PIN bụ ọnụọgụ 4 ruo 8</string>
+    <string name="kg_invalid_sim_puk_hint">Kd PUK kwesr ịbụ ọnụọgụ 8 maọbụ kara</string>
+    <string name="kg_invalid_puk">PUK n z z</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN amakọghị</string>
+    <string name="kg_login_instructions">Iji kpọghee, jiri akaụntụ gị wee banye.</string>
+    <string name="kg_login_username_hint">Aha njmr (email)</string>
+    <string name="kg_login_password_hint">Koodu mkpọchi</string>
+    <string name="kg_login_submit_button">Banye</string>
+    <string name="kg_login_invalid_input">Aha njirimara ma ọ bụ paswọọdụ na ezighi ezi</string>
+    <string name="kg_login_account_recovery_hint">Ichefuru aha njirimara ma ọ bụ paswọọdụ gị?</string>
+    <string name="kg_login_checking_password">Na-elele akaụntụ</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"I tinyela koodu nche na ezighi ezi ugboro %d.
+
+Nwaa ọzọ na ntakịrị nkeji %d."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"I tinyela koodu nche na ezighi ezi ugboro %d.
+
+Nwaa ọzọ na ntakịrị nkeji %d."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Ị nwara ịkpọghe ekwentị gị ugboro %d. Ị mechaa ọnwụnwa %d ọzọ, a ga-eweghachite ntọala ụlọ ọrụ, data onye ọrụ niile ga-efu.</string>
+    <string name="kg_failed_attempts_now_wiping">I tinyela koodu mkpọchi na ezighi ezi ugboro %d. A ga-eweghachite ntọala ụlọ nrụpụta ekwentị ahụ.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Ị seela usoro mkpọghe gị na ezighi ezi ugboro %d. Ka ọnwụnwa %d gachara na agaghị nke ọma, a ga-ajụ ka ịkpọghee ekwentị gị site na iji akaụntụ gị.
+
+Nwaa ọzọ na ntakịrị nkeji %d."</string>
+    <string name="keyboardview_keycode_delete">Hichapụ</string>
+    <string name="pinpuk_attempts">nnwale fọdụrụ</string>
+    <string name="keyboard_headset_required_to_hear_password">Tinye ekweisi iji nụ igodo ndị ahụ ka ị na-apị ha</string>
+    <string name="keyboard_password_character_no_headset">Ntụpọ</string>
+    <string name="user_switched">Onye ọrụ dị ugbu a bụ %1$s</string>
+    <string name="accessibility_battery_level">Batrị nọ na pasentị %d.</string>
+    <string name="cancel_msg">Kagbuo</string>
+    <string name="keyguard_password_enter_default">Tinye koodu nche</string>
+    <string name="keyguard_password_upuk_failed">Enweghị ike ịkpọghe UPUK</string>
+    <string name="keyguard_perso_lock_enter_default">Tinye koodu mkpọghe</string>
+    <string name="keyguard_perso_lock_message">Iji ekwentị gị, lelee na ị na-eji SIM ziri ezi dị ka SIM1, ma ọ bụ jiri koodu mkpọghe SIM wee kpọghee ya. Ị nwere ike ịnweta nke a site na onye na-ahụ maka ọrụ gị. Ekwentị gị ga-ebidogharị.</string>
+    <string name="keyguard_perso_lock_wrong_code">Koodu na ezighi ezi</string>
+    <string name="keyguard_pin_enter_default">Tinye SIM PIN</string>
+    <string name="keyguard_puk_enter_default">Tnye koodu PUK</string>
+    <string name="keyguard_sim_locked">Akpọchiri SIM</string>
+    <string name="keyguard_upin_enter_default">Tinye SIM UPIN</string>
+    <string name="keyguard_upuk_enter_default">Tinye koodu UPUK</string>
+    <string name="keyguard_wrong_pin_code">PIN n e z</string>
+    <string name="keyguard_wrong_security_code">Kd nch n ezighi ezi</string>
+    <string name="keyguard_wrong_upin_code">UPIN n e z</string>
+    <string name="kg_enter_confirm_upin_hint">Kwenye n UPIN ọhụrụ</string>
+    <string name="kg_invalid_confirm_upin_hint">UPINs amakọghị</string>
+    <string name="kg_invalid_sim_upin_hint">Tinye UPIN bụ ọnụọgụ 4 ruo 8</string>
+    <string name="kg_invalid_sim_upuk_hint">Koodu UPUK kwesịrị ịbụ ọnụọgụ 8 ma ọ bụ karịa</string>
+    <string name="kg_invalid_upuk">UPUK na ezighi ezi</string>
+    <string name="kg_puk_enter_upin_hint">SIM UPIN ọhụrụ</string>
+    <string name="lockscreen_final_wipe_warning_text">"Ọ bụrụ na i tinye koodu mkpọchi na ezighi ezi n'oge a, a ga-ehichapụ ọdịnaya nkeonwe niile dị na ekwentị gị."</string>
+    <string name="lockscreen_general_warning_title">Enwenwughi ike ịkpọghe</string>
+    <string name="lockscreen_wipe_warning_text">I tinyela koodu mkpọchi koodu na ezighi ezi ọtụtụ oge. Ọ bụrụ na ị chọkwuru otu nnwale, biko tinye ederede a: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Pw na ezgh z</string>
+    <string name="no_network_access">Ṅweta netwọk adịghị</string>
+    <string name="ok_msg">ỌDỊMMA</string>
+</resources>

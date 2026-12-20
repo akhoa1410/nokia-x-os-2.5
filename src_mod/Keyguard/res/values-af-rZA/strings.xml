@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">Probleem met SIM</string>
+    <string name="keyguard_password_puk_failed">Kn nie PUK ontsl</string>
+    <string name="lockscreen_carrier_default">Geen diens nie</string>
+    <string name="lockscreen_transport_prev_description">Knoppie vir vorige snit</string>
+    <string name="lockscreen_transport_next_description">Knoppie vir volgende snit</string>
+    <string name="lockscreen_transport_pause_description">Pouseringsknoppie</string>
+    <string name="lockscreen_transport_play_description">Speelknop</string>
+    <string name="lockscreen_transport_stop_description">Stopknoppie</string>
+    <string name="emergency_calls_only">Slegs noodoproepe</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Ontsluit SIM</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Jy het die ontsluitpatroon %d keer verkeerd geteken. Ná %d verdere onsuksesvolle probeerslae sal jy gevra word om jou foon deur jou rekening te ontsluit.
+
+Probeer weer oor %d sekondes."</string>
+    <string name="lockscreen_glogin_instructions">Teken aan met jou rekening om te ontsluit.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Jou gebruikernaam of wagwoord vergeet?</string>
+    <string name="keyguard_accessibility_add_widget">Voeg hulptuig by.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Leeg</string>
+    <string name="keyguard_accessibility_widget">%1$s hulptuig</string>
+    <string name="keyguard_accessibility_user_selector">Gebruik kieshulptuig</string>
+    <string name="keyguard_accessibility_status">Status</string>
+    <string name="keyguard_accessibility_camera">Kamera</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Herordering van hulptuie het begin.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Hulptuie herbestel</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s hulptuig is geskrap</string>
+    <string name="keyguard_accessibility_slide_unlock">Vee om te ontsluit</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN ontsluit</string>
+    <string name="keyguard_accessibility_password_unlock">Wagwoord ontsluit</string>
+    <string name="keyguard_accessibility_show_bouncer">Ontsluit om voort te gaan</string>
+    <string name="keyguard_accessibility_hide_bouncer">Begin gekanselleer</string>
+    <string name="kg_wrong_password">Verkeerde veiligheidskode</string>
+    <string name="kg_too_many_failed_attempts_countdown">Probeer weer in %d sekondes</string>
+    <string name="kg_pin_instructions">Voer sekuriteitskode in</string>
+    <string name="kg_password_instructions">Voer sekuriteitskode in</string>
+    <string name="kg_puk_enter_pin_hint">Nwe SIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">Bvestg nuwe PIN</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Ontsluit SIM</string>
+    <string name="kg_password_wrong_pin_code">Vrkrd PIN</string>
+    <string name="kg_invalid_sim_pin_hint">"Vr 'n PIN in wat 4 to 8 syfers is"</string>
+    <string name="kg_invalid_sim_puk_hint">PUK-kode moet 8 syfers of meer wees</string>
+    <string name="kg_invalid_puk">Vrkrd PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">"PIN's stem nie ooreen nie"</string>
+    <string name="kg_login_instructions">Teken aan met jou rekening om te ontsluit.</string>
+    <string name="kg_login_username_hint">Gebrkrsnm(e-pos)</string>
+    <string name="kg_login_password_hint">Veiligheidskode</string>
+    <string name="kg_login_submit_button">Teken aan</string>
+    <string name="kg_login_invalid_input">Verkrde gebruikrsnm/wagwrd</string>
+    <string name="kg_login_account_recovery_hint">Jou gebruikernaam of wagwoord vergeet?</string>
+    <string name="kg_login_checking_password">Kontroleer rekening</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Jy het die verkeerde veiligheidskode %d keer ingevoer.
+
+Probeer weer oor %d sekondes."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Jy het die verkeerde veiligheidskode %d keer ingevoer.
+
+Probeer weer oor %d sekondes."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Jy het %d keer probeer om jou foon te ontsluit. Ná nog %d pogings, sal fabrieksinstellings herstel word en sal alle gebruikerdata verlore wees.</string>
+    <string name="kg_failed_attempts_now_wiping">Jy het die verkeerde sekuriteitskode %d keer ingevoer. Die foon se fabriekinstellings sal nou herstel word.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Jy het die ontsluitpatroon %d keer verkeerd geteken. Ná %d verdere onsuksesvolle probeerslae sal jy gevra word om jou foon deur jou rekening te ontsluit.
+
+Probeer weer oor %d sekondes."</string>
+    <string name="keyboardview_keycode_delete">Skrap</string>
+    <string name="pinpuk_attempts">pogings oor</string>
+    <string name="keyboard_headset_required_to_hear_password">Sit oorfone in om die toetse hardop te hoor soos jy hulle druk</string>
+    <string name="keyboard_password_character_no_headset">Kol</string>
+    <string name="user_switched">Huidige gebruiker is %1$s</string>
+    <string name="accessibility_battery_level">Battery is op %d persent.</string>
+    <string name="cancel_msg">Kanselleer</string>
+    <string name="keyguard_password_enter_default">Voer sekuriteitskode in</string>
+    <string name="keyguard_password_upuk_failed">Kan nie UPUK ontsluit nie</string>
+    <string name="keyguard_perso_lock_enter_default">Voer ontsluitkode in</string>
+    <string name="keyguard_perso_lock_message">Om jou foon te gebruik, kontroleer dat jy die regte SIM as SIM1 gebruik, of ontsluit dit met die SIM-ontsluitkode. Jy kan dit vanaf jou operateur kry. Jou foon sal herbegin.</string>
+    <string name="keyguard_perso_lock_wrong_code">Verkeerde kode</string>
+    <string name="keyguard_pin_enter_default">Vr SIM-PIN in</string>
+    <string name="keyguard_puk_enter_default">Vr PUK-kode in</string>
+    <string name="keyguard_sim_locked">SIM is gesluit</string>
+    <string name="keyguard_upin_enter_default">Voer SIM-UPIN in</string>
+    <string name="keyguard_upuk_enter_default">Voer UPUK-kode in</string>
+    <string name="keyguard_wrong_pin_code">Vrkrd PIN</string>
+    <string name="keyguard_wrong_security_code">Verkeerde veiligheidskode</string>
+    <string name="keyguard_wrong_upin_code">Verkeerde UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">Bevestig nuwe UPIN</string>
+    <string name="kg_invalid_confirm_upin_hint">"UPIN's stem nie ooreen nie"</string>
+    <string name="kg_invalid_sim_upin_hint">"Voer 'n UPIN in wat 4 to 8 syfers is"</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK-kode moet 8 syfers of meer wees</string>
+    <string name="kg_invalid_upuk">Verkeerde UPUK</string>
+    <string name="kg_puk_enter_upin_hint">Nuwe SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">As jy dié keer die verkeerde sekuriteitskode invoer, sal alle persoonlike inhoud op jou selfoon uitgewis word.</string>
+    <string name="lockscreen_general_warning_title">Kon nie ontsluit nie</string>
+    <string name="lockscreen_wipe_warning_text">Jy het herhaaldelik die verkeerde sekuriteitskode ingevoer. As jy nog een keer wil probeer, voer hierdie teks in: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Verkrde wagwrd</string>
+    <string name="no_network_access">Geen netwrktoegng</string>
+    <string name="ok_msg">Goed</string>
+</resources>

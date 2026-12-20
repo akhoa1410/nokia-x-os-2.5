@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">اكتب رمز رقم التعريف الشخصي</string>
+    <string name="keyguard_password_enter_puk_code">اكتب رمز PUK ورمز رقم التعريف الشخصي الجديد</string>
+    <string name="keyguard_password_enter_puk_prompt">رمز PUK</string>
+    <string name="keyguard_password_enter_pin_prompt">رمز رقم التعريف الشخصي الجديد</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">المس لكتابة كلمة المرور</font></string>
+    <string name="keyguard_password_enter_password_code">اكتب كلمة المرور لإلغاء التأمين</string>
+    <string name="keyguard_password_enter_pin_password_code">اكتب رقم التعريف الشخصي لإلغاء التأمين</string>
+    <string name="keyguard_password_wrong_pin_code">رقم التعريف الشخصي غير صحيح.</string>
+    <string name="keyguard_password_pin_failed">مشكلة في بطاقة SIM</string>
+    <string name="keyguard_password_puk_failed">يتعذر إلغاء قفل PUK</string>
+    <string name="keyguard_label_text">لإلغاء التأمين، اضغط على \"القائمة\" ثم على 0.</string>
+    <string name="lockscreen_carrier_default">لا توجد خدمة</string>
+    <string name="lockscreen_screen_locked">الشاشة مؤمّنة.</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">اضغط على \"القائمة\" لإلغاء التأمين أو إجراء اتصال بالطوارئ.</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">اضغط على \"القائمة\" لإلغاء التأمين.</string>
+    <string name="lockscreen_pattern_instructions">رسم نقش لإلغاء التأمين</string>
+    <string name="lockscreen_emergency_call">الاتصال بالطوارئ</string>
+    <string name="lockscreen_return_to_call">العودة إلى الاتصال</string>
+    <string name="lockscreen_pattern_correct">صحيح!</string>
+    <string name="lockscreen_pattern_wrong">أعد المحاولة</string>
+    <string name="lockscreen_password_wrong">أعد المحاولة</string>
+    <string name="faceunlock_multiple_failures">تم تجاوز الحد الأقصى لعدد محاولات تأمين الجهاز بالوجه</string>
+    <string name="lockscreen_plugged_in">جارٍ الشحن، %d%%</string>
+    <string name="lockscreen_charged">تم الشحن</string>
+    <string name="lockscreen_battery_short">%d%%</string>
+    <string name="lockscreen_low_battery">توصيل جهاز الشحن.</string>
+    <string name="lockscreen_missing_sim_message_short">ليست هناك بطاقة SIM</string>
+    <string name="lockscreen_missing_sim_message">ليس هناك بطاقة SIM في الهاتف.</string>
+    <string name="lockscreen_missing_sim_instructions">أدخل بطاقة SIM.</string>
+    <string name="lockscreen_missing_sim_instructions_long">بطاقة SIM مفقودة أو غير قابلة للقراءة. أدخل بطاقة SIM.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">بطاقة SIM غير قابلة للاستخدام.</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"تم تعطيل بطاقة SIM بشكل دائم.
+ اتصل بمقدم خدمة اللاسلكي للحصول على بطاقة SIM أخرى."</string>
+    <string name="lockscreen_transport_prev_description">زر المسار السابق</string>
+    <string name="lockscreen_transport_next_description">زر التعقب التالي</string>
+    <string name="lockscreen_transport_pause_description">زر الإيقاف المؤقت</string>
+    <string name="lockscreen_transport_play_description">زر التشغيل</string>
+    <string name="lockscreen_transport_stop_description">زر الإيقاف</string>
+    <string name="emergency_calls_only">مكالمات الطوارئ فقط</string>
+    <string name="lockscreen_network_locked_message">الشبكة مؤمّنة</string>
+    <string name="lockscreen_sim_puk_locked_message">بطاقة SIM مؤمّنة بكود PUK.</string>
+    <string name="lockscreen_sim_puk_locked_instructions">راجع دليل المستخدم أو اتصل بخدمة العملاء.</string>
+    <string name="lockscreen_sim_locked_message">بطاقة SIM مؤمّنة.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">إلغاء قفل SIM</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"لقد رسمت نقش إلغاء التأمين بطريقة غير صحيحة %d مرة.
+
+الرجاء إعادة المحاولة خلال %d ثانية."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"لقد كتبت كلمة المرور %d مرة بشكل غير صحيح. 
+
+أعد المحاولة خلال %d ثانية."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"لقد كتبت رقم التعريف الشخصي %d مرة بشكل غير صحيح. 
+
+أعد المحاولة خلال %d ثانية."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"لقد رسمت نقش إلغاء قفل غير صحيح %d مرات. بعد %d محاولات أخرى، ستتم مطالبتك بإلغاء قفل الهاتف باستخدام حسابك.
+
+حاول مرة أخرى خلا %d ثوانٍ."</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">لقد حاولت إلغاء تأمين الهاتف %d من المرات. بعد %d من المحاولات غير الناجحة، ستتم إعادة تعيين الهاتف إلى الإعدادات الافتراضية للمصنع وسيتم فقد جميع بيانات المستخدم.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">لقد حاولت إلغاء تأمين الهاتف %d من المرات بشكل غير صحيح. سيتم الآن إعادة تعيين الهاتف إلى الإعدادات الافتراضية للمصنع.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">حاول مرة أخرى خلال %d ثانية.</string>
+    <string name="lockscreen_forgot_pattern_button_text">هل نسيت النمط؟</string>
+    <string name="lockscreen_glogin_forgot_pattern">إلغاء تأمين الحساب</string>
+    <string name="lockscreen_glogin_too_many_attempts">محاولات النقش كثيرة جدًا</string>
+    <string name="lockscreen_glogin_instructions">لإلغاء القفل، سجّل الدخول بحسابك.</string>
+    <string name="lockscreen_glogin_username_hint">اسم المستخدم (البريد إلكتروني)</string>
+    <string name="lockscreen_glogin_password_hint">كلمة المرور</string>
+    <string name="lockscreen_glogin_submit_button">تسجيل الدخول</string>
+    <string name="lockscreen_glogin_invalid_input">اسم المستخدم غير صحيح أو كلمة المرور غير صحيحة.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">هل نسيت اسم المستخدم أو كلمة المرور؟</string>
+    <string name="lockscreen_glogin_checking_password">جارٍ التحقق...</string>
+    <string name="lockscreen_unlock_label">إلغاء تأمين</string>
+    <string name="lockscreen_sound_on_label">تشغيل الصوت</string>
+    <string name="lockscreen_sound_off_label">الصوت متوقف</string>
+    <string name="lockscreen_access_pattern_start">بدأ النمط</string>
+    <string name="lockscreen_access_pattern_cleared">تم محو النمط</string>
+    <string name="lockscreen_access_pattern_cell_added">تمت إضافة الخلية</string>
+    <string name="lockscreen_access_pattern_detected">اكتمل النمط</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. الأداة %2$d من %3$d.</string>
+    <string name="keyguard_accessibility_add_widget">إضافة واجهة.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">فارغ</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">تم توسيع منطقة إلغاء القفل.</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">تم تصغير منطقة إلغاء القفل.</string>
+    <string name="keyguard_accessibility_widget">%1$s عنصر واجهة</string>
+    <string name="keyguard_accessibility_user_selector">واجهة المحدِد للمستخدم</string>
+    <string name="keyguard_accessibility_status">الحالة</string>
+    <string name="keyguard_accessibility_camera">كاميرا</string>
+    <string name="keygaurd_accessibility_media_controls">أدوات التحكم في الوسائط</string>
+    <string name="keyguard_accessibility_widget_reorder_start">بدأ تسجيل عنصر الواجهة.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">تمت إعادة ترتيب عناصر الواجهة</string>
+    <string name="keyguard_accessibility_widget_deleted">تم حذف واجهة %1$s</string>
+    <string name="keyguard_accessibility_expand_lock_area">توسيع منطقة إلغاء القفل.</string>
+    <string name="keyguard_accessibility_slide_unlock">اسحب لإلغاء القفل</string>
+    <string name="keyguard_accessibility_pattern_unlock">إلغاء القفل باستخدام النقش.</string>
+    <string name="keyguard_accessibility_face_unlock">تأمين الجهاز بالوجه.</string>
+    <string name="keyguard_accessibility_pin_unlock">إلغاء قفل PIN</string>
+    <string name="keyguard_accessibility_password_unlock">إلغاء قفل كلمة المرور</string>
+    <string name="keyguard_accessibility_pattern_area">منطقة النقش.</string>
+    <string name="keyguard_accessibility_slide_area">منطقة التمرير.</string>
+    <string name="keyguard_accessibility_show_bouncer">إلغاء القفل للمتابعة</string>
+    <string name="keyguard_accessibility_hide_bouncer">تم إلغاء التشغيل</string>
+    <string name="description_direction_down">تمرير لأسفل لـ %s.</string>
+    <string name="kg_emergency_call_label">الاتصال بالطوارئ</string>
+    <string name="kg_forgot_pattern_button_text">نسيت النقش</string>
+    <string name="kg_wrong_pattern">نقش خاطئ</string>
+    <string name="kg_wrong_password">رمز حماية خاطئ</string>
+    <string name="kg_wrong_pin">رقم تعريف شخصي خاطئ</string>
+    <string name="kg_too_many_failed_attempts_countdown">أعد المحاولة في %d ثوانٍ</string>
+    <string name="kg_pattern_instructions">ارسم نقشك</string>
+    <string name="kg_sim_pin_instructions">أدخل رقم التعريف الشخصي لبطاقة SIM</string>
+    <string name="kg_pin_instructions">أدخل رمز حماية</string>
+    <string name="kg_password_instructions">أدخل رمز حماية</string>
+    <string name="kg_puk_enter_puk_hint">بطاقة SIM معطلة الآن. أدخل رمز PUK للمتابعة. اتصل بمشغل شبكة الجوال للاطلاع على التفاصيل.</string>
+    <string name="kg_puk_enter_pin_hint">‏‫PIN لـ SIM الجديد</string>
+    <string name="kg_enter_confirm_pin_hint">تأكيد رمز PIN الجديد</string>
+    <string name="kg_sim_unlock_progress_dialog_message">إلغاء قفل SIM</string>
+    <string name="kg_password_wrong_pin_code">رمز PIN خطأ</string>
+    <string name="kg_invalid_sim_pin_hint">أدخل PIN مكونًا من 4 إلى 8 أرقام</string>
+    <string name="kg_invalid_sim_puk_hint">يجب أن يشمل رمز PUK 8 أرقام أو أكثر</string>
+    <string name="kg_invalid_puk">رمز PUK خطأ</string>
+    <string name="kg_invalid_confirm_pin_hint">رموز PIN غير متطابقة</string>
+    <string name="kg_login_too_many_attempts">محاولات النقش كثيرة جدًا</string>
+    <string name="kg_login_instructions">لإلغاء القفل، سجّل الدخول بحسابك.</string>
+    <string name="kg_login_username_hint">اسم مستخدم(بريد)</string>
+    <string name="kg_login_password_hint">رمز الحماية</string>
+    <string name="kg_login_submit_button">تسجيل الدخول</string>
+    <string name="kg_login_invalid_input">كلمة مرور أو اسم مستخدم خطأ</string>
+    <string name="kg_login_account_recovery_hint">هل نسيت اسم المستخدم أو كلمة المرور؟</string>
+    <string name="kg_login_checking_password">التحقق من الحساب</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"لقد أدخلت رمز حماية غير صحيح %d مرات.
+
+حاول مرة أخرى خلال %d ثوانٍ."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"لقد أدخلت رمز حماية غير صحيح %d مرات.
+
+حاول مرة أخرى خلال %d ثوانٍ."</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"لقد رسمت نقش إلغاء التأمين بطريقة غير صحيحة %d مرة. 
+
+أعد المحاولة خلال %d ثانية."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">لقد حاولت إلغاء قفل هاتفك %d مرات. وبعد %d محاولات أخرى، ستتم استعادة ضبط المصنع وحينها ستُفقد جميع بيانات المستخدم.</string>
+    <string name="kg_failed_attempts_now_wiping">لقد أدخلت رمز حماية خاطئًا %d مرات. ستتم استعادة ضبط المصنع للهاتف الآن.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"لقد رسمت نقش إلغاء قفل غير صحيح %d مرات. بعد %d محاولات أخرى، ستتم مطالبتك بإلغاء قفل الهاتف باستخدام حسابك.
+
+حاول مرة أخرى خلا %d ثوانٍ."</string>
+    <string name="kg_text_message_separator">" — "</string>
+    <string name="kg_reordering_delete_drop_target_text">إزالة</string>
+    <string name="keyboardview_keycode_delete">حذف</string>
+    <string name="keyboardview_keycode_enter">Enter</string>
+    <string name="keyboardview_keycode_cancel">إلغاء</string>
+    <string name="pinpuk_attempts">المحاولات المتبقية</string>
+    <string name="description_direction_up">تمرير لأعلى لـ %s.</string>
+    <string name="description_direction_left">تمرير لليسار لـ %s.</string>
+    <string name="description_direction_right">تمرير لليمين لـ %s.</string>
+    <string name="description_target_unlock">إلغاء تأمين</string>
+    <string name="description_target_camera">الكاميرا</string>
+    <string name="description_target_silent">صامت</string>
+    <string name="description_target_soundon">تشغيل الصوت</string>
+    <string name="description_target_search">بحث</string>
+    <string name="keyboard_headset_required_to_hear_password">استخدم سماعات لتسمع صوت المفاتيح عاليًا عندما تضغط عليها</string>
+    <string name="keyboard_password_character_no_headset">نقطة</string>
+    <string name="user_switched">المستخدم الحالي هو %1$s</string>
+    <string name="accessibility_battery_level">تقدر طاقة البطارية بـ %d.</string>
+    <string name="cancel_msg">إلغاء</string>
+    <string name="keyguard_password_enter_default">أدخل رمز حماية</string>
+    <string name="keyguard_password_upuk_failed">يتعذر إلغاء قفل UPUK</string>
+    <string name="keyguard_perso_lock_enter_default">أدخل رمز إلغاء القفل</string>
+    <string name="keyguard_perso_lock_message">لاستخدام هاتفك، تحقق من أنك تستخدم SIM الصحيحة كـ SIM1 أو قم بإلغاء قفلها باستخدام رمز إلغاء قفل بطاقة‬ SIM. ويمكنك الحصول على هذا من المشغل. وحينئذٍ سيُعاد تشغيل هاتفك.</string>
+    <string name="keyguard_perso_lock_wrong_code">رمز غير صحيح</string>
+    <string name="keyguard_pin_enter_default">‏PIN لـ SIMأدخل</string>
+    <string name="keyguard_puk_enter_default">أدخل رمز PUK</string>
+    <string name="keyguard_sim_locked">تم قفل SIM</string>
+    <string name="keyguard_upin_enter_default">أدخل UPIN لـ SIM</string>
+    <string name="keyguard_upuk_enter_default">أدخل رمز UPUK</string>
+    <string name="keyguard_wrong_pin_code">رمز PIN خطأ</string>
+    <string name="keyguard_wrong_security_code">رمز حماية خاطئ</string>
+    <string name="keyguard_wrong_upin_code">رمز UPIN خطأ</string>
+    <string name="kg_enter_confirm_upin_hint">تأكيد رمز UPIN الجديد</string>
+    <string name="kg_invalid_confirm_upin_hint">رموز UPIN غير متطابقة</string>
+    <string name="kg_invalid_sim_upin_hint">أدخل UPIN مكونًا من 4 إلى 8 أرقام</string>
+    <string name="kg_invalid_sim_upuk_hint">يجب أن يشمل رمز UPUK ‏8 أرقام أو أكثر</string>
+    <string name="kg_invalid_upuk">رمز UPUK خطأ</string>
+    <string name="kg_puk_enter_upin_hint">‏UPIN لـ SIM الجديد</string>
+    <string name="lockscreen_final_wipe_warning_text">إذا أدخلت رمز حماية غير صحيح هذه المرة، فسيتم حذف جميع المحتويات الشخصية من على هاتفك.</string>
+    <string name="lockscreen_general_warning_title">تعذر إلغاء القفل</string>
+    <string name="lockscreen_wipe_warning_text">لقد أدخلت رمز حماية غير صحيح عدة مرات. إذا كنت تريد المحاولة مرة أخرى، يرجى إدخال هذا النص: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">كلمة سر خاطئة</string>
+    <string name="no_network_access">لا يوجد وصول للشبكة</string>
+    <string name="ok_msg">موافق</string>
+</resources>

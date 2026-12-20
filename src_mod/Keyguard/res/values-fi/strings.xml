@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">Anna PIN-koodi</string>
+    <string name="keyguard_password_enter_puk_code">Anna PUK-koodi ja uusi PIN-koodi</string>
+    <string name="keyguard_password_enter_puk_prompt">PUK-koodi</string>
+    <string name="keyguard_password_enter_pin_prompt">Uusi PIN-koodi</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">Kosketa ja anna salasana</font></string>
+    <string name="keyguard_password_enter_password_code">Poista lukitus antamalla salasana</string>
+    <string name="keyguard_password_enter_pin_password_code">Poista lukitus antamalla PIN-koodi</string>
+    <string name="keyguard_password_wrong_pin_code">PIN-koodi väärin.</string>
+    <string name="keyguard_password_pin_failed">SIM-korttiongelma</string>
+    <string name="keyguard_password_puk_failed">Ei voi avata: PUK</string>
+    <string name="keyguard_label_text">Poista lukitus painamalla Valikko-painiketta ja 0-näppäintä.</string>
+    <string name="lockscreen_carrier_default">Ei palvelua</string>
+    <string name="lockscreen_screen_locked">Näyttö lukittu.</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">Poista lukitus tai soita hätäpuhelu painamalla Valikko-painiketta.</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">Poista lukitus painamalla Valikko-painiketta.</string>
+    <string name="lockscreen_pattern_instructions">Poista lukitus piirtämällä kuvio</string>
+    <string name="lockscreen_emergency_call">Hätäpuhelu</string>
+    <string name="lockscreen_return_to_call">Palaa puheluun</string>
+    <string name="lockscreen_pattern_correct">Oikein!</string>
+    <string name="lockscreen_pattern_wrong">Yritä uudelleen</string>
+    <string name="lockscreen_password_wrong">Yritä uudelleen</string>
+    <string name="faceunlock_multiple_failures">Face Unlock -yrityksiä tehty suurin sallittu määrä.</string>
+    <string name="lockscreen_plugged_in">Ladataan (%d %%)</string>
+    <string name="lockscreen_charged">Täynnä</string>
+    <string name="lockscreen_battery_short">%d %%</string>
+    <string name="lockscreen_low_battery">Kytke laturi.</string>
+    <string name="lockscreen_missing_sim_message_short">Ei SIM-korttia</string>
+    <string name="lockscreen_missing_sim_message">Puhelimessa ei ole SIM-korttia.</string>
+    <string name="lockscreen_missing_sim_instructions">Aseta SIM-kortti.</string>
+    <string name="lockscreen_missing_sim_instructions_long">SIM-korttia ei löydy tai ei voi lukea. Kytke SIM-kortti.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">SIM-kortti ei kelpaa.</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"SIM-kortti on poistettu pysyvästi käytöstä.
+ Ota yhteyttä operaattoriisi ja hanki uusi SIM-kortti."</string>
+    <string name="lockscreen_transport_prev_description">Edellinen kappale -painike</string>
+    <string name="lockscreen_transport_next_description">Seuraava kappale -painike</string>
+    <string name="lockscreen_transport_pause_description">Taukopainike</string>
+    <string name="lockscreen_transport_play_description">Toista</string>
+    <string name="lockscreen_transport_stop_description">Lopeta</string>
+    <string name="emergency_calls_only">Vain hätäpuhelut</string>
+    <string name="lockscreen_network_locked_message">Verkko lukittu</string>
+    <string name="lockscreen_sim_puk_locked_message">SIM-kortti on PUK-lukittu.</string>
+    <string name="lockscreen_sim_puk_locked_instructions">Katso ohjeita käyttöoppaasta tai ota yhteyttä asiakaspalveluun.</string>
+    <string name="lockscreen_sim_locked_message">SIM-kortti on lukittu.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Avataan SIM</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"Olet piirtänyt lukituksenpoistokuvion väärin %d kertaa. 
+
+Yritä uudelleen %d sekunnin kuluttua."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"Olet kirjoittanut salasanan väärin %d kertaa. 
+
+Yritä uudelleen %d sekunnin kuluttua."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"Olet kirjoittanut PIN-koodin väärin %d kertaa. 
+
+Yritä uudelleen %d sekunnin kuluttua."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Olet piirtänyt väärän avauskuvion %d kertaa. %d uuden epäonnistuneen yrityksen jälkeen saat pyynnön avata puhelimen lukituksen tiliäsi käyttäen.
+
+Yritä uudelleen %d sekunnin kuluttua."</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">Puhelimen lukituksen poisto epäonnistui %d kertaa. Jos teet vielä %d epäonnistunutta yritystä, puhelimeen palautetaan tehdasasetukset ja kaikki käyttäjätiedot häviävät.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">Puhelimen lukituksen poisto epäonnistui %d kertaa. Puhelimeen palautetaan nyt tehdasasetukset.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">Yritä uudelleen %d sekunnin kuluttua.</string>
+    <string name="lockscreen_forgot_pattern_button_text">Unohditko mallin?</string>
+    <string name="lockscreen_glogin_forgot_pattern">Tilin lukituksen poisto</string>
+    <string name="lockscreen_glogin_too_many_attempts">Liikaa kuvionpiirtoyrityksiä</string>
+    <string name="lockscreen_glogin_instructions">Avaa lukitus kirjautumalla tilillesi.</string>
+    <string name="lockscreen_glogin_username_hint">Käyttäjänimi (sähköposti)</string>
+    <string name="lockscreen_glogin_password_hint">Salasana</string>
+    <string name="lockscreen_glogin_submit_button">Kirjaudu sisään</string>
+    <string name="lockscreen_glogin_invalid_input">Virheellinen käyttäjänimi tai salasana.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Oletko unohtanut käyttäjänimen tai salasanan?</string>
+    <string name="lockscreen_glogin_checking_password">Tarkistetaan...</string>
+    <string name="lockscreen_unlock_label">Poista lukitus</string>
+    <string name="lockscreen_sound_on_label">Ääni käytössä</string>
+    <string name="lockscreen_sound_off_label">Poista äänet käytöstä</string>
+    <string name="lockscreen_access_pattern_start">Kuvio aloitettu</string>
+    <string name="lockscreen_access_pattern_cleared">Kuvio tyhjennetty</string>
+    <string name="lockscreen_access_pattern_cell_added">Solu lisätty</string>
+    <string name="lockscreen_access_pattern_detected">Kuvio valmis</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. Widget %2$d/%3$d.</string>
+    <string name="keyguard_accessibility_add_widget">Lisää widget.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Tyhjä</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">Lukituksen poiston alue laajennettu.</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">Lukituksen poiston alue tiivistetty.</string>
+    <string name="keyguard_accessibility_widget">%1$s widget</string>
+    <string name="keyguard_accessibility_user_selector">Käyttäjän valinta -widget</string>
+    <string name="keyguard_accessibility_status">Tila</string>
+    <string name="keyguard_accessibility_camera">Kamera</string>
+    <string name="keygaurd_accessibility_media_controls">Mediaohjaimet</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Widgetien uudelleenjärjestely aloitettu.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Widgetit järjestetty</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s widget poistettu</string>
+    <string name="keyguard_accessibility_expand_lock_area">Laajenna lukituksen poiston aluetta.</string>
+    <string name="keyguard_accessibility_slide_unlock">Avaa lukitus pyyhkäisemällä</string>
+    <string name="keyguard_accessibility_pattern_unlock">Lukituksen poisto salasanalla.</string>
+    <string name="keyguard_accessibility_face_unlock">Face Unlock</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN-lukituksen avaus</string>
+    <string name="keyguard_accessibility_password_unlock">Salasanalukituksen avaus</string>
+    <string name="keyguard_accessibility_pattern_area">Kuvioalue.</string>
+    <string name="keyguard_accessibility_slide_area">"Liu'utusalue."</string>
+    <string name="keyguard_accessibility_show_bouncer">Jatka avaamalla lukitus</string>
+    <string name="keyguard_accessibility_hide_bouncer">Käynnistys peruutettu</string>
+    <string name="description_direction_down">"Liu'uta alas ja %s."</string>
+    <string name="kg_emergency_call_label">Hätäpuhelu</string>
+    <string name="kg_forgot_pattern_button_text">Unohtunut kuvio</string>
+    <string name="kg_wrong_pattern">Väärä kuvio</string>
+    <string name="kg_wrong_password">Väärä suojakoodi</string>
+    <string name="kg_wrong_pin">Väärä PIN-koodi</string>
+    <string name="kg_too_many_failed_attempts_countdown">Yritä uudelleen %d sekunnin kuluttua</string>
+    <string name="kg_pattern_instructions">Piirrä kuvio</string>
+    <string name="kg_sim_pin_instructions">Anna SIM-kortin PIN-koodi</string>
+    <string name="kg_pin_instructions">Anna suojakoodi</string>
+    <string name="kg_password_instructions">Anna suojakoodi</string>
+    <string name="kg_puk_enter_puk_hint">SIM-kortti on nyt poistettu käytöstä. Jatka antamalla PUK-koodi. Saat lisätietoja ottamalla yhteyttä operaattoriin.</string>
+    <string name="kg_puk_enter_pin_hint">Uusi SIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">Vahv. uusi PIN</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Avataan SIM</string>
+    <string name="kg_password_wrong_pin_code">Väärä PIN</string>
+    <string name="kg_invalid_sim_pin_hint">Anna PIN, jossa on 4–8 numeroa</string>
+    <string name="kg_invalid_sim_puk_hint">PUK-koodissa on vähintään 8 numeroa</string>
+    <string name="kg_invalid_puk">Väärä PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN-koodit eivät täsmää</string>
+    <string name="kg_login_too_many_attempts">Liikaa kuvionpiirtoyrityksiä</string>
+    <string name="kg_login_instructions">Avaa lukitus kirjautumalla tilillesi.</string>
+    <string name="kg_login_username_hint">K.nimi (sähköp.)</string>
+    <string name="kg_login_password_hint">Suojakoodi</string>
+    <string name="kg_login_submit_button">Sisään</string>
+    <string name="kg_login_invalid_input">Väärä käyttäjänimi tai salasana</string>
+    <string name="kg_login_account_recovery_hint">Oletko unohtanut käyttäjänimen tai salasanan?</string>
+    <string name="kg_login_checking_password">Tarkistetaan tiliä</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Olet antanut väärän suojakoodin %d kertaa.
+
+Yritä uudelleen %d sekunnin kuluttua."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Olet antanut väärän suojakoodin %d kertaa.
+
+Yritä uudelleen %d sekunnin kuluttua."</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"Olet piirtänyt lukituksenpoistokuvion väärin %d kertaa. 
+
+Yritä uudelleen %d sekunnin kuluttua."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Olet yrittänyt avata puhelimen lukituksen %d kertaa. %d uuden yrityksen jälkeen puhelimen tehdasasetukset palautuvat ja kaikki käyttäjätiedot häviävät.</string>
+    <string name="kg_failed_attempts_now_wiping">Olet antanut väärän suojakoodin %d kertaa. Puhelimen tehdasasetukset palautetaan nyt.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Olet piirtänyt väärän avauskuvion %d kertaa. %d uuden epäonnistuneen yrityksen jälkeen saat pyynnön avata puhelimen lukituksen tiliäsi käyttäen.
+
+Yritä uudelleen %d sekunnin kuluttua."</string>
+    <string name="kg_text_message_separator">" – "</string>
+    <string name="kg_reordering_delete_drop_target_text">Poista</string>
+    <string name="keyboardview_keycode_delete">Poista</string>
+    <string name="keyboardview_keycode_enter">Enter</string>
+    <string name="keyboardview_keycode_cancel">Peruuta</string>
+    <string name="pinpuk_attempts">yritystä jäljellä</string>
+    <string name="description_direction_up">"Liu'uta ylös ja %s."</string>
+    <string name="description_direction_left">"Liu'uta vasemmalle ja %s."</string>
+    <string name="description_direction_right">"Liu'uta oikealle ja %s."</string>
+    <string name="description_target_unlock">Poista lukitus</string>
+    <string name="description_target_camera">Kamera</string>
+    <string name="description_target_silent">Äänetön</string>
+    <string name="description_target_soundon">Ääni käytössä</string>
+    <string name="description_target_search">Haku</string>
+    <string name="keyboard_headset_required_to_hear_password">Liitä kuulokkeet näppäinpainallusten kuulemista varten</string>
+    <string name="keyboard_password_character_no_headset">Piste</string>
+    <string name="user_switched">Nykyinen käyttäjä on %1$s</string>
+    <string name="accessibility_battery_level">Akun varausta on jäljellä %d prosenttia.</string>
+    <string name="cancel_msg">Peruuta</string>
+    <string name="keyguard_password_enter_default">Anna suojakoodi</string>
+    <string name="keyguard_password_upuk_failed">Ei voi avata: UPUK</string>
+    <string name="keyguard_perso_lock_enter_default">Anna avauskoodi</string>
+    <string name="keyguard_perso_lock_message">Jos haluat käyttää puhelinta, tarkista, että käytät oikeaa SIM-korttia SIM1:nä, tai avaa SIM-kortin lukitus avauskoodilla. Saat avauskoodin operaattoriltasi. Puhelin käynnistyy uudelleen.</string>
+    <string name="keyguard_perso_lock_wrong_code">Väärä koodi</string>
+    <string name="keyguard_pin_enter_default">Anna SIM-PIN</string>
+    <string name="keyguard_puk_enter_default">Anna PUK-koodi</string>
+    <string name="keyguard_sim_locked">SIM on lukittu</string>
+    <string name="keyguard_upin_enter_default">Anna SIM-UPIN</string>
+    <string name="keyguard_upuk_enter_default">Anna UPUK-koodi</string>
+    <string name="keyguard_wrong_pin_code">Väärä PIN</string>
+    <string name="keyguard_wrong_security_code">Väärä suojakoodi</string>
+    <string name="keyguard_wrong_upin_code">Väärä UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">Vahvista uusi UPIN</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN-koodit eivät täsmää</string>
+    <string name="kg_invalid_sim_upin_hint">Anna UPIN, jossa on 4–8 numeroa</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK-koodissa täytyy olla vähintään 8 numeroa</string>
+    <string name="kg_invalid_upuk">Väärä UPUK</string>
+    <string name="kg_puk_enter_upin_hint">Uusi SIM-UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">Jos annat väärän suojakoodin tällä kertaa, puhelimesta poistetaan kaikki henkilökohtaiset tiedot.</string>
+    <string name="lockscreen_general_warning_title">Lukitusta ei voinut avata</string>
+    <string name="lockscreen_wipe_warning_text">Olet antanut väärän suojakoodin useita kertoja. Jos haluat vielä yhden yrityksen, kirjoita tämä teksti: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Väärä salasana</string>
+    <string name="no_network_access">Ei verkon käyttöä</string>
+    <string name="ok_msg">OK</string>
+</resources>

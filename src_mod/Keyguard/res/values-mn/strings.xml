@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">SIM асуудалтай</string>
+    <string name="keyguard_password_puk_failed">PUK тайлсангүй</string>
+    <string name="lockscreen_carrier_default">Үйлчилгээ алга</string>
+    <string name="lockscreen_transport_prev_description">Өмнөх замын товч</string>
+    <string name="lockscreen_transport_next_description">Дараагийн замын товч</string>
+    <string name="lockscreen_transport_pause_description">Түр зогсоох товч</string>
+    <string name="lockscreen_transport_play_description">Тоглуулах товч</string>
+    <string name="lockscreen_transport_stop_description">Зогсоох товч</string>
+    <string name="emergency_calls_only">Шуурхай дуудлага л</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">SIM тайллаа</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Та нээх үйлдлийг %d удаа буруу хийлээ. %d амжилтгүй оролдлогын дараа дансаараа утсаа нээхийг танд сануулна.
+
+%d секундын дараа дахин оролд."</string>
+    <string name="lockscreen_glogin_instructions">Нээхийн тулд дансаараа нэвтэр.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Хэрэглэгчийн нэр, нууц үгээ мартсан уу?</string>
+    <string name="keyguard_accessibility_add_widget">Хэрэгсэл нэм.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Хоосон</string>
+    <string name="keyguard_accessibility_widget">%1$s хэрэгсэл</string>
+    <string name="keyguard_accessibility_user_selector">Хэрэглэгч сонгох хэрэгсэл</string>
+    <string name="keyguard_accessibility_status">Төлөв</string>
+    <string name="keyguard_accessibility_camera">Камер</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Хэрэгслийг дахин эрэмбэлж эхэллээ.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Хэрэгслүүдийг дахин эрэмбэллээ</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s хэрэгсэл устлаа</string>
+    <string name="keyguard_accessibility_slide_unlock">Нээхийн тулд чир</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN нээх</string>
+    <string name="keyguard_accessibility_password_unlock">Нууц үг нээх</string>
+    <string name="keyguard_accessibility_show_bouncer">Үргэлжлүүлэхийн тулд нээ</string>
+    <string name="keyguard_accessibility_hide_bouncer">Эхлэхийг цуцаллаа</string>
+    <string name="kg_wrong_password">Аюулгүйн код буруу</string>
+    <string name="kg_too_many_failed_attempts_countdown">%d секундэд дахин үз</string>
+    <string name="kg_pin_instructions">Аюулгүйн код оруул</string>
+    <string name="kg_password_instructions">Аюулгүйн код оруул</string>
+    <string name="kg_puk_enter_pin_hint">Шинэ SIMPIN</string>
+    <string name="kg_enter_confirm_pin_hint">Шинэ PIN батал</string>
+    <string name="kg_sim_unlock_progress_dialog_message">SIM тайллаа</string>
+    <string name="kg_password_wrong_pin_code">Буруу PIN</string>
+    <string name="kg_invalid_sim_pin_hint">4-8 тоотой PIN оруул</string>
+    <string name="kg_invalid_sim_puk_hint">PUK код 8 эсвэл дээш тоо байна</string>
+    <string name="kg_invalid_puk">Буруу PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN-үүд тохирсонгүй</string>
+    <string name="kg_login_instructions">Нээхийн тулд дансаараа нэвтэр.</string>
+    <string name="kg_login_username_hint">Нэр (имэйл)</string>
+    <string name="kg_login_password_hint">Аюулгүйн код</string>
+    <string name="kg_login_submit_button">Нэвтрэх</string>
+    <string name="kg_login_invalid_input">Хэрэглэгч.нэр, нууц үг буруу</string>
+    <string name="kg_login_account_recovery_hint">Хэрэглэгчийн нэр, нууц үгээ мартсан уу?</string>
+    <string name="kg_login_checking_password">Данс шалгав</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Та буруу аюулг.код %d удаа орууллаа.
+
+%d секундын дараа дахин оролд."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Та буруу аюулг.код %d удаа орууллаа.
+
+%d секундын дараа дахин оролд."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Та утсаа нээх гэж %d удаа үзлээ. Дахиж %d үзсэний дараа үйлдвэрийн тохиргоо сэргэж, хэрэглэгчийн бүх дата устана.</string>
+    <string name="kg_failed_attempts_now_wiping">Та буруу аюулгүйн код %d удаа орууллаа. Утасны үйлдвэрийн тохиргоо одоо буцаж сэргэнэ.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Та нээх үйлдлийг %d удаа буруу хийлээ. %d амжилтгүй оролдлогын дараа дансаараа утсаа нээхийг танд сануулна.
+
+%d секундын дараа дахин оролд."</string>
+    <string name="keyboardview_keycode_delete">Устгах</string>
+    <string name="pinpuk_attempts">оролдлого үлдлээ</string>
+    <string name="keyboard_headset_required_to_hear_password">Товчийг дарангаа чанга сонсохын тулд чихэвч зүү</string>
+    <string name="keyboard_password_character_no_headset">Цэг</string>
+    <string name="user_switched">Одоогийн хэрэглэгч %1$s</string>
+    <string name="accessibility_battery_level">Баттерей %d хувьтай байна.</string>
+    <string name="cancel_msg">Болих</string>
+    <string name="keyguard_password_enter_default">Аюулгүйн код оруул</string>
+    <string name="keyguard_password_upuk_failed">UPUK тайлсангүй</string>
+    <string name="keyguard_perso_lock_enter_default">Нээх код оруул</string>
+    <string name="keyguard_perso_lock_message">Утсаа ашиглахын тулд та зөв SIM-ээ SIM1 болгож ашиглаж буй эсэхээ шалга эсвэл утсаа SIM нээх кодоор нээ. Үүнийг та оператороосоо авч болно. Утас унтарч асна.</string>
+    <string name="keyguard_perso_lock_wrong_code">Буруу код</string>
+    <string name="keyguard_pin_enter_default">SIM PIN хий</string>
+    <string name="keyguard_puk_enter_default">PUK код оруул</string>
+    <string name="keyguard_sim_locked">SIM түгжлээ</string>
+    <string name="keyguard_upin_enter_default">SIM UPIN оруул</string>
+    <string name="keyguard_upuk_enter_default">UPUK код оруул</string>
+    <string name="keyguard_wrong_pin_code">Буруу PIN</string>
+    <string name="keyguard_wrong_security_code">Аюулгүйн код буруу</string>
+    <string name="keyguard_wrong_upin_code">UPIN буруу</string>
+    <string name="kg_enter_confirm_upin_hint">Шинэ UPIN батал</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN-үүд тохирсонгүй</string>
+    <string name="kg_invalid_sim_upin_hint">4-8 тоотой UPIN оруул</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK код 8 эсвэл дээш тоо байна</string>
+    <string name="kg_invalid_upuk">Буруу UPUK</string>
+    <string name="kg_puk_enter_upin_hint">Шинэ SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">Хэрэв та энэ удаад буруу аюулгүйн код оруулвал утсан дээрх бүх хувийн агуулга тань устана.</string>
+    <string name="lockscreen_general_warning_title">Нээж чадсангүй</string>
+    <string name="lockscreen_wipe_warning_text">Та буруу аюулгүйн кодыг хэд хэдэн удаа орууллаа. Хэрэв дахиад нэг оролдож үзэхийг хүсвэл энэ текстийг оруулна уу: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Нууц үг буруу</string>
+    <string name="no_network_access">Сүлжээнд нэвтрэх эрхгүй</string>
+    <string name="ok_msg">OK</string>
+</resources>

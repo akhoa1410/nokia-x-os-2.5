@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.keyguard.KeyguardSimPukView android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/keyguard_sim_puk_view" android:background="@color/keypad_back" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:requiresFadingEdge="horizontal" androidprv:layout_maxHeight="@dimen/keyguard_security_height" androidprv:layout_maxWidth="@dimen/keyguard_security_width"
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:androidprv="http://schemas.android.com/apk/res/com.android.keyguard">
+    <include android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/keyguard_sim_pinpuk_plain" />
+</com.android.keyguard.KeyguardSimPukView>

@@ -132,260 +132,27 @@
 
     if-lez v2, :cond_8
 
-    .line 176
-    const v2, 0x7f080040
-
     move-object/from16 v0, p0
 
-    invoke-virtual {v0, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v10
-
-    check-cast v10, Landroid/widget/ImageView;
-
-    .line 178
-    .local v10, "container":Landroid/widget/ImageView;
-    new-instance v17, Landroid/graphics/Paint;
-
-    invoke-direct/range {v17 .. v17}, Landroid/graphics/Paint;-><init>()V
-
-    .line 179
-    .local v17, "paint":Landroid/graphics/Paint;
-    move-object/from16 v0, p0
-
-    iget v2, v0, Lcom/nokia/homescreen/apps_menu/items/AppsMenuFolder;->mCellWanted:I
-
-    move-object/from16 v0, p0
-
-    iget v3, v0, Lcom/nokia/homescreen/apps_menu/items/AppsMenuFolder;->mCellWanted:I
-
-    sget-object v4, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
-
-    invoke-static {v2, v3, v4}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
-
-    move-result-object v15
-
-    .line 180
-    .local v15, "icons":Landroid/graphics/Bitmap;
-    new-instance v1, Landroid/graphics/Canvas;
-
-    invoke-direct {v1, v15}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
-
-    .line 182
-    .local v1, "canvas":Landroid/graphics/Canvas;
-    const/16 v16, 0x0
-
-    .local v16, "n":I
-    :goto_1
-    move-object/from16 v0, p0
-
-    iget v2, v0, Lcom/nokia/homescreen/apps_menu/items/AppsMenuFolder;->mThumbnailsWanted:I
-
-    move/from16 v0, v16
-
-    if-ge v0, v2, :cond_7
-
-    .line 183
-    const/4 v8, 0x0
-
-    .line 184
-    .local v8, "bmp":Landroid/graphics/Bitmap;
-    const/16 v18, 0x0
-
-    .line 185
-    .local v18, "path":Ljava/lang/String;
-    const/4 v7, 0x0
-
-    .line 186
-    .local v7, "activity":Ljava/lang/String;
-    const/16 v20, 0x0
-
-    .line 188
-    .local v20, "slotFilled":Z
-    move/from16 v0, v16
-
-    invoke-interface {v11, v0}, Landroid/database/Cursor;->moveToPosition(I)Z
-
-    .line 189
-    const-string v2, "source"
-
-    invoke-static {v11, v2}, Lcom/nokia/homescreen/utils/CursorHelper;->getString(Landroid/database/Cursor;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v18
-
-    .line 190
-    const-string v2, "activity"
-
-    invoke-static {v11, v2}, Lcom/nokia/homescreen/utils/CursorHelper;->getString(Landroid/database/Cursor;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v7
-
-    .line 191
-    const-string v2, "color"
-
-    invoke-static {v11, v2}, Lcom/nokia/homescreen/utils/CursorHelper;->getInt(Landroid/database/Cursor;Ljava/lang/String;)I
-
-    move-result v14
-
-    .line 194
-    .local v14, "iconBgColor":I
-    if-eqz v7, :cond_5
-
-    invoke-virtual {v7}, Ljava/lang/String;->length()I
-
-    move-result v2
-
-    if-eqz v2, :cond_5
-
-    .line 195
-    move-object/from16 v0, p0
-
-    iget-object v2, v0, Landroid/view/View;->mContext:Landroid/content/Context;
-
-    move-object/from16 v0, v18
-
-    invoke-static {v2, v0, v7}, Lcom/nokia/homescreen/apps_menu/AppsMenuContent;->getAppIconBitmap(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Landroid/graphics/drawable/BitmapDrawable;
-
-    move-result-object v13
-
-    .line 196
-    .local v13, "icon":Landroid/graphics/drawable/BitmapDrawable;
-    if-eqz v13, :cond_1
-
-    .line 197
-    invoke-virtual {v13}, Landroid/graphics/drawable/BitmapDrawable;->getBitmap()Landroid/graphics/Bitmap;
-
-    move-result-object v2
-
-    const/16 v3, 0x24
-
-    const/16 v4, 0x24
-
-    const/4 v5, 0x0
-
-    invoke-static {v2, v3, v4, v5}, Landroid/graphics/Bitmap;->createScaledBitmap(Landroid/graphics/Bitmap;IIZ)Landroid/graphics/Bitmap;
-
-    move-result-object v8
-
-    .line 198
-    const/16 v20, 0x1
-
-    .line 207
-    .end local v13    # "icon":Landroid/graphics/drawable/BitmapDrawable;
-    :cond_1
-    :goto_2
-    if-eqz v8, :cond_3
-
-    .line 208
-    move-object/from16 v0, p0
-
-    iget v2, v0, Lcom/nokia/homescreen/apps_menu/items/AppsMenuFolder;->mColsWanted:I
-
-    rem-int v2, v16, v2
-
-    mul-int/lit8 v2, v2, 0x30
-
-    move-object/from16 v0, p0
-
-    iget v3, v0, Lcom/nokia/homescreen/apps_menu/items/AppsMenuFolder;->mMarginWanted:I
-
-    add-int v22, v2, v3
-
-    .line 209
-    .local v22, "x":I
-    move-object/from16 v0, p0
-
-    iget v2, v0, Lcom/nokia/homescreen/apps_menu/items/AppsMenuFolder;->mColsWanted:I
-
-    div-int v2, v16, v2
-
-    mul-int/lit8 v2, v2, 0x30
-
-    move-object/from16 v0, p0
-
-    iget v3, v0, Lcom/nokia/homescreen/apps_menu/items/AppsMenuFolder;->mMarginWanted:I
-
-    add-int v23, v2, v3
-
-    .line 210
-    .local v23, "y":I
-    if-eqz v18, :cond_2
-
-    if-eqz v7, :cond_2
-
-    const/4 v2, 0x1
-
-    move/from16 v0, v20
-
-    if-ne v2, v0, :cond_2
-
-    .line 211
-    new-instance v6, Landroid/graphics/Paint;
-
-    invoke-direct {v6}, Landroid/graphics/Paint;-><init>()V
-
-    .line 213
-    .local v6, "backPaint":Landroid/graphics/Paint;
-    invoke-virtual {v6, v14}, Landroid/graphics/Paint;->setColor(I)V
-
-    .line 214
-    move/from16 v0, v22
-
-    int-to-float v2, v0
-
-    move/from16 v0, v23
-
-    int-to-float v3, v0
-
-    add-int/lit8 v4, v22, 0x24
-
-    int-to-float v4, v4
-
-    add-int/lit8 v5, v23, 0x24
-
-    int-to-float v5, v5
-
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    .line 216
-    .end local v6    # "backPaint":Landroid/graphics/Paint;
-    :cond_2
-    move/from16 v0, v22
-
-    int-to-float v2, v0
-
-    move/from16 v0, v23
-
-    int-to-float v3, v0
-
-    move-object/from16 v0, v17
-
-    invoke-virtual {v1, v8, v2, v3, v0}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;FFLandroid/graphics/Paint;)V
+    invoke-direct {v0, v11}, Lcom/nokia/homescreen/apps_menu/items/AppsMenuFolder;->drawFolderThumbnails(Landroid/database/Cursor;)V
+
+    .line 221
+    :cond_8
+    invoke-virtual/range {p0 .. p0}, Lcom/nokia/homescreen/apps_menu/items/AppsMenuItem;->adjustLayoutInEditMode()V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 182
-    .end local v22    # "x":I
-    .end local v23    # "y":I
-    :cond_3
-    add-int/lit8 v16, v16, 0x1
+    .line 228
+    :cond_9
+    if-eqz v11, :cond_6
 
-    goto/16 :goto_1
+    .line 229
+    invoke-interface {v11}, Landroid/database/Cursor;->close()V
+
+    goto :goto_3
 
     .line 159
-    .end local v1    # "canvas":Landroid/graphics/Canvas;
-    .end local v7    # "activity":Ljava/lang/String;
-    .end local v8    # "bmp":Landroid/graphics/Bitmap;
-    .end local v10    # "container":Landroid/widget/ImageView;
-    .end local v11    # "content":Landroid/database/Cursor;
-    .end local v14    # "iconBgColor":I
-    .end local v15    # "icons":Landroid/graphics/Bitmap;
-    .end local v16    # "n":I
-    .end local v17    # "paint":Landroid/graphics/Paint;
-    .end local v18    # "path":Ljava/lang/String;
-    .end local v20    # "slotFilled":Z
-    .end local v21    # "storage":Lcom/nokia/homescreen/apps_menu/AppsMenuContent;
     :cond_4
     const v2, 0x7f020048
 
@@ -395,71 +162,7 @@
 
     goto/16 :goto_0
 
-    .line 202
-    .restart local v1    # "canvas":Landroid/graphics/Canvas;
-    .restart local v7    # "activity":Ljava/lang/String;
-    .restart local v8    # "bmp":Landroid/graphics/Bitmap;
-    .restart local v10    # "container":Landroid/widget/ImageView;
-    .restart local v11    # "content":Landroid/database/Cursor;
-    .restart local v14    # "iconBgColor":I
-    .restart local v15    # "icons":Landroid/graphics/Bitmap;
-    .restart local v16    # "n":I
-    .restart local v17    # "paint":Landroid/graphics/Paint;
-    .restart local v18    # "path":Ljava/lang/String;
-    .restart local v20    # "slotFilled":Z
-    .restart local v21    # "storage":Lcom/nokia/homescreen/apps_menu/AppsMenuContent;
-    :cond_5
-    const/16 v2, 0x24
-
-    const/16 v3, 0x24
-
-    :try_start_1
-    sget-object v4, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
-
-    invoke-static {v2, v3, v4}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
-
-    move-result-object v8
-
-    .line 203
-    new-instance v9, Landroid/graphics/Canvas;
-
-    invoke-direct {v9, v8}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
-
-    .line 204
-    .local v9, "cnv":Landroid/graphics/Canvas;
-    move-object/from16 v0, p0
-
-    iget-object v2, v0, Landroid/view/View;->mContext:Landroid/content/Context;
-
-    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v2
-
-    const v3, 0x7f050018
-
-    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getColor(I)I
-
-    move-result v2
-
-    invoke-virtual {v9, v2}, Landroid/graphics/Canvas;->drawColor(I)V
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    goto :goto_2
-
     .line 223
-    .end local v1    # "canvas":Landroid/graphics/Canvas;
-    .end local v7    # "activity":Ljava/lang/String;
-    .end local v8    # "bmp":Landroid/graphics/Bitmap;
-    .end local v9    # "cnv":Landroid/graphics/Canvas;
-    .end local v10    # "container":Landroid/widget/ImageView;
-    .end local v14    # "iconBgColor":I
-    .end local v15    # "icons":Landroid/graphics/Bitmap;
-    .end local v16    # "n":I
-    .end local v17    # "paint":Landroid/graphics/Paint;
-    .end local v18    # "path":Ljava/lang/String;
-    .end local v20    # "slotFilled":Z
     :catch_0
     move-exception v12
 
@@ -482,37 +185,6 @@
     :goto_3
     return-void
 
-    .line 219
-    .restart local v1    # "canvas":Landroid/graphics/Canvas;
-    .restart local v10    # "container":Landroid/widget/ImageView;
-    .restart local v15    # "icons":Landroid/graphics/Bitmap;
-    .restart local v16    # "n":I
-    .restart local v17    # "paint":Landroid/graphics/Paint;
-    :cond_7
-    :try_start_3
-    invoke-virtual {v10, v15}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
-
-    .line 221
-    .end local v1    # "canvas":Landroid/graphics/Canvas;
-    .end local v10    # "container":Landroid/widget/ImageView;
-    .end local v15    # "icons":Landroid/graphics/Bitmap;
-    .end local v16    # "n":I
-    .end local v17    # "paint":Landroid/graphics/Paint;
-    :cond_8
-    invoke-virtual/range {p0 .. p0}, Lcom/nokia/homescreen/apps_menu/items/AppsMenuItem;->adjustLayoutInEditMode()V
-    :try_end_3
-    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_0
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
-
-    .line 228
-    :cond_9
-    if-eqz v11, :cond_6
-
-    .line 229
-    invoke-interface {v11}, Landroid/database/Cursor;->close()V
-
-    goto :goto_3
-
     .line 228
     :catchall_0
     move-exception v2
@@ -524,6 +196,271 @@
 
     :cond_a
     throw v2
+.end method
+
+.method private drawFolderThumbnails(Landroid/database/Cursor;)V
+    .locals 15
+    .param p1, "cursor"    # Landroid/database/Cursor;
+
+    .prologue
+    if-nez p1, :cond_cur_ok
+
+    return-void
+
+    :cond_cur_ok
+    const v0, 0x7f080040
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/widget/ImageView;
+
+    if-nez v0, :cond_iv_ok
+
+    return-void
+
+    :cond_iv_ok
+    iget v1, p0, Lcom/nokia/homescreen/apps_menu/items/AppsMenuFolder;->mCellWanted:I
+
+    if-gtz v1, :cond_cell_ok
+
+    return-void
+
+    :cond_cell_ok
+    sget-object v2, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
+
+    invoke-static {v1, v1, v2}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
+
+    move-result-object v2
+
+    if-nez v2, :cond_bmp_ok
+
+    return-void
+
+    :cond_bmp_ok
+    new-instance v3, Landroid/graphics/Canvas;
+
+    invoke-direct {v3, v2}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
+
+    new-instance v4, Landroid/graphics/Paint;
+
+    const/4 v5, 0x3
+
+    invoke-direct {v4, v5}, Landroid/graphics/Paint;-><init>(I)V
+
+    iget v5, p0, Lcom/nokia/homescreen/apps_menu/items/AppsMenuFolder;->mColsWanted:I
+
+    if-gtz v5, :cond_cols_ok
+
+    const/4 v5, 0x2
+
+    :cond_cols_ok
+    iget v6, p0, Lcom/nokia/homescreen/apps_menu/items/AppsMenuFolder;->mThumbnailsWanted:I
+
+    if-gtz v6, :cond_want_ok
+
+    const/4 v6, 0x4
+
+    :cond_want_ok
+    # Save bitmap/container in high locals? Keep all inside v0..v14!
+    # v0=container, v1=cell, v2=bitmap, v3=canvas, v4=paint, v5=cols, v6=wanted
+    # Loop n in v7
+    const/4 v7, 0x0
+
+    :goto_slot
+    if-ge v7, v6, :cond_draw_done
+
+    move-object/from16 v8, p1
+
+    invoke-interface {v8, v7}, Landroid/database/Cursor;->moveToPosition(I)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_draw_done
+
+    # Compute rows = (wanted + cols - 1) / cols, gap = 3px (crisp WP 8.1 thin divider)
+    add-int v9, v6, v5
+
+    add-int/lit8 v9, v9, -0x1
+
+    div-int/2addr v9, v5
+
+    if-gtz v9, :cond_rows_ok
+
+    const/4 v9, 0x2
+
+    :cond_rows_ok
+    # slotBaseW = (cell - (cols - 1) * 3) / cols -> store in v10
+    add-int/lit8 v10, v5, -0x1
+
+    mul-int/lit8 v10, v10, 0x3
+
+    sub-int v10, v1, v10
+
+    div-int/2addr v10, v5
+
+    # slotBaseH = (cell - (rows - 1) * 3) / rows -> store in v11
+    add-int/lit8 v11, v9, -0x1
+
+    mul-int/lit8 v11, v11, 0x3
+
+    sub-int v11, v1, v11
+
+    div-int/2addr v11, v9
+
+    # col = n % cols -> v12, row = n / cols -> v13
+    rem-int v12, v7, v5
+
+    div-int v13, v7, v5
+
+    # x = col * (slotBaseW + 3), w = (col == cols - 1) ? (cell - x) : slotBaseW
+    add-int/lit8 v14, v10, 0x3
+
+    mul-int/2addr v14, v12
+
+    # Save rect in android.graphics.RectF? Better compute using Paint/drawRect directly with floats!
+    # Check if last column -> store actual width in v10
+    add-int/lit8 v8, v5, -0x1
+
+    if-ne v12, v8, :cond_w_ok
+
+    sub-int v10, v1, v14
+
+    :cond_w_ok
+    # y = row * (slotBaseH + 3) -> store in v12
+    add-int/lit8 v8, v11, 0x3
+
+    mul-int/2addr v8, v13
+
+    move v12, v8
+
+    # Check if last row -> store actual height in v11
+    add-int/lit8 v8, v9, -0x1
+
+    if-ne v13, v8, :cond_h_ok
+
+    sub-int v11, v1, v12
+
+    :cond_h_ok
+    # Now: v14=x, v12=y, v10=w, v11=h; v13/v9/v8 are free!
+    # Build RectF for tile background fill
+    new-instance v8, Landroid/graphics/Rect;
+
+    add-int v9, v14, v10
+
+    add-int v13, v12, v11
+
+    invoke-direct {v8, v14, v12, v9, v13}, Landroid/graphics/Rect;-><init>(IIII)V
+
+    # Read tile color from cursor
+    move-object/from16 v9, p1
+
+    const-string v13, "color"
+
+    invoke-static {v9, v13}, Lcom/nokia/homescreen/utils/CursorHelper;->getInt(Landroid/database/Cursor;Ljava/lang/String;)I
+
+    move-result v13
+
+    invoke-virtual {v4, v13}, Landroid/graphics/Paint;->setColor(I)V
+
+    invoke-virtual {v3, v8, v4}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/Rect;Landroid/graphics/Paint;)V
+
+    # Read source & activity to draw crisp centered app icon
+    move-object/from16 v9, p1
+
+    const-string v13, "source"
+
+    invoke-static {v9, v13}, Lcom/nokia/homescreen/utils/CursorHelper;->getString(Landroid/database/Cursor;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v9
+
+    move-object/from16 v13, p1
+
+    const-string v8, "activity"
+
+    invoke-static {v13, v8}, Lcom/nokia/homescreen/utils/CursorHelper;->getString(Landroid/database/Cursor;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v13
+
+    if-eqz v13, :cond_slot_next
+
+    invoke-virtual {v13}, Ljava/lang/String;->length()I
+
+    move-result v8
+
+    if-lez v8, :cond_slot_next
+
+    iget-object v8, p0, Landroid/view/View;->mContext:Landroid/content/Context;
+
+    invoke-static {v8, v9, v13}, Lcom/nokia/homescreen/apps_menu/AppsMenuContent;->getAppIconBitmap(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Landroid/graphics/drawable/BitmapDrawable;
+
+    move-result-object v8
+
+    if-eqz v8, :cond_slot_next
+
+    invoke-virtual {v8}, Landroid/graphics/drawable/BitmapDrawable;->getBitmap()Landroid/graphics/Bitmap;
+
+    move-result-object v8
+
+    if-eqz v8, :cond_slot_next
+
+    # Compute crisp centered icon size = 60% of min(w, h)
+    if-ge v10, v11, :cond_use_h
+
+    move v9, v10
+
+    goto :goto_sz
+
+    :cond_use_h
+    move v9, v11
+
+    :goto_sz
+    mul-int/lit8 v9, v9, 0x3
+
+    div-int/lit8 v9, v9, 0x5
+
+    const/16 v13, 0x8
+
+    if-ge v9, v13, :cond_min_ok
+
+    const/16 v9, 0x8
+
+    :cond_min_ok
+    # ix = x + (w - iconSize) / 2 -> v14, iy = y + (h - iconSize) / 2 -> v12
+    sub-int v10, v10, v9
+
+    div-int/lit8 v10, v10, 0x2
+
+    add-int/2addr v14, v10
+
+    sub-int v11, v11, v9
+
+    div-int/lit8 v11, v11, 0x2
+
+    add-int/2addr v12, v11
+
+    new-instance v10, Landroid/graphics/Rect;
+
+    add-int v11, v14, v9
+
+    add-int v13, v12, v9
+
+    invoke-direct {v10, v14, v12, v11, v13}, Landroid/graphics/Rect;-><init>(IIII)V
+
+    const/4 v9, 0x0
+
+    invoke-virtual {v3, v8, v9, v10, v4}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/Rect;Landroid/graphics/Paint;)V
+
+    :cond_slot_next
+    add-int/lit8 v7, v7, 0x1
+
+    goto/16 :goto_slot
+
+    :cond_draw_done
+    invoke-virtual {v0, v2}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
+
+    return-void
 .end method
 
 
@@ -737,7 +674,7 @@
     iput v5, p0, Lcom/nokia/homescreen/apps_menu/items/AppsMenuFolder;->mThumbnailsWanted:I
 
     .line 93
-    const/16 v5, 0x33
+    const/4 v5, 0x0
 
     iput v5, p0, Lcom/nokia/homescreen/apps_menu/items/AppsMenuFolder;->mMarginWanted:I
 
@@ -864,7 +801,7 @@
     iput v5, p0, Lcom/nokia/homescreen/apps_menu/items/AppsMenuFolder;->mThumbnailsWanted:I
 
     .line 108
-    const/16 v5, 0xf
+    const/4 v5, 0x0
 
     iput v5, p0, Lcom/nokia/homescreen/apps_menu/items/AppsMenuFolder;->mMarginWanted:I
 

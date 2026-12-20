@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">Ingxaki neSIM</string>
+    <string name="keyguard_password_puk_failed">Aykwz kuvl. iPUK</string>
+    <string name="lockscreen_carrier_default">Akk nknz</string>
+    <string name="lockscreen_transport_prev_description">Iqh lngm yngphmbl</string>
+    <string name="lockscreen_transport_next_description">Iqhs lngm elndly</string>
+    <string name="lockscreen_transport_pause_description">Iqhs lknqmm</string>
+    <string name="lockscreen_transport_play_description">Iqhosha lokukhalisa</string>
+    <string name="lockscreen_transport_stop_description">Iqhosha lokumisa</string>
+    <string name="emergency_calls_only">Iminxeba kaxakeka kuphela</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Ivula iSIM</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Uzobe ngokungachanekanga ipateni yokuvula ka %d. Emva kwamalinge a %d amaninzi angaphmlelng, uza kucelwa uvule ifown yakho usbnzs i-akhwnt yakho.
+
+Zama kwkhn kwimizuzwana e %d."</string>
+    <string name="lockscreen_glogin_instructions">Ukuvula, ngena nge-akhawnt yakho.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Ulilibele igm lmsbn okny ipsw ykh?</string>
+    <string name="keyguard_accessibility_add_widget">Yng widdgt.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Akhnt</string>
+    <string name="keyguard_accessibility_widget">%1$s i-widget</string>
+    <string name="keyguard_accessibility_user_selector">I-widget mkht msbnz</string>
+    <string name="keyguard_accessibility_status">Imeko</string>
+    <string name="keyguard_accessibility_camera">Ikhamera</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Ulndll ngkts lw-wdgt lqlsl.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Ii-widgt zlnglln kts</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s i-widget icnyw</string>
+    <string name="keyguard_accessibility_slide_unlock">Swyip ukuz uvul</string>
+    <string name="keyguard_accessibility_pin_unlock">Ukvlw PIN</string>
+    <string name="keyguard_accessibility_password_unlock">Ipaswedi ivuliwe</string>
+    <string name="keyguard_accessibility_show_bouncer">Vula ukuze uvule</string>
+    <string name="keyguard_accessibility_hide_bouncer">Ukusungl khltyw</string>
+    <string name="kg_wrong_password">Ikhowudi yokhuseleko engachanekanga</string>
+    <string name="kg_too_many_failed_attempts_countdown">Zma kwk emv kwzn ey %d</string>
+    <string name="kg_pin_instructions">Faka ikhowudi yokhuseleko</string>
+    <string name="kg_password_instructions">Faka ikhowudi yokhuseleko</string>
+    <string name="kg_puk_enter_pin_hint">SIM PIN tsh</string>
+    <string name="kg_enter_confirm_pin_hint">Qnsks PIN entsh</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Ivula iSIM</string>
+    <string name="kg_password_wrong_pin_code">PIN ngchn</string>
+    <string name="kg_invalid_sim_pin_hint">Faka iPIN enamanani ama-4 ukuya kwa-8</string>
+    <string name="kg_invalid_sim_puk_hint">Ikhowudi yePUK kufanele ibe zinombolo ezi-8 okanye ezingaphezulu</string>
+    <string name="kg_invalid_puk">PUK ngchn</string>
+    <string name="kg_invalid_confirm_pin_hint">IiPIN azifani</string>
+    <string name="kg_login_instructions">Ukuvula, ngena nge-akhawnt yakho.</string>
+    <string name="kg_login_username_hint">Igama lomsebenzisi (iposi)</string>
+    <string name="kg_login_password_hint">Ikhwd ykhslk.</string>
+    <string name="kg_login_submit_button">Ngena</string>
+    <string name="kg_login_invalid_input">Igm. msbn okny ipsw engchn</string>
+    <string name="kg_login_account_recovery_hint">Ulilibele igm lmsbn okny ipsw ykh?</string>
+    <string name="kg_login_checking_password">Ikhangela i-akhawunti</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Ufk ikhwd ykhslk engchkng ka %d .
+
+Zama kwakhona kwimizuzwana e %d."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Ufk ikhwd ykhslk engchkng ka %d .
+
+Zama kwakhona kwimizuzwana e %d."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Uzame ukuvula ifowuni yakho amaxesha a %d. Emva kwenzame ezi %d ngaphezulu, useto lwasefektri luza kubuyiselwa nayo yonke idatha yomsebenzisi izakulahleka.</string>
+    <string name="kg_failed_attempts_now_wiping">Ufake ikhowudi yokhuseleko engachanekanga ka %d. Useto lwasefektri lwefowuni luza kubuyiselwa ngoku.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Uzobe ngokungachanekanga ipateni yokuvula ka %d. Emva kwamalinge a %d amaninzi angaphmlelng, uza kucelwa uvule ifown yakho usbnzs i-akhwnt yakho.
+
+Zama kwkhn kwimizuzwana e %d."</string>
+    <string name="keyboardview_keycode_delete">Cima</string>
+    <string name="pinpuk_attempts">iinz zsh</string>
+    <string name="keyboard_headset_required_to_hear_password">Faka ii-headphone ukuz uve amqhsh ngokuphandle njngk. uwacf.</string>
+    <string name="keyboard_password_character_no_headset">Ich</string>
+    <string name="user_switched">Umsb wng ng %1$s</string>
+    <string name="accessibility_battery_level">Ibhetri ikwipersenti e %d.</string>
+    <string name="cancel_msg">Hlaba</string>
+    <string name="keyguard_password_enter_default">Faka ikhowudi yokhuseleko</string>
+    <string name="keyguard_password_upuk_failed">"Aykwz'kvul i-UPUK"</string>
+    <string name="keyguard_perso_lock_enter_default">Fak. ikhwd. ykvul.</string>
+    <string name="keyguard_perso_lock_message">Ukuze usebenzise ifowuni yakho, khangela ukuba usebenzisa iSIM eyiyo njengeSIM1, okanye uyivule ngekhowudi yokuvula iSIM. Ifowuni iza kuqalisa kwakhona.</string>
+    <string name="keyguard_perso_lock_wrong_code">Ikhowudi engachanekanga</string>
+    <string name="keyguard_pin_enter_default">Faka iPin ySIM</string>
+    <string name="keyguard_puk_enter_default">Faka ikhowudi yePUK</string>
+    <string name="keyguard_sim_locked">I-SIM itshixw</string>
+    <string name="keyguard_upin_enter_default">Fak i-UPIN ySIM</string>
+    <string name="keyguard_upuk_enter_default">Fak ikhwd UPUK</string>
+    <string name="keyguard_wrong_pin_code">PIN ngchn</string>
+    <string name="keyguard_wrong_security_code">Ikhowudi yokhuseleko engachanekanga</string>
+    <string name="keyguard_wrong_upin_code">UPIN ngchn</string>
+    <string name="kg_enter_confirm_upin_hint">Qnsks UPIN entsh</string>
+    <string name="kg_invalid_confirm_upin_hint">Ii-UPIN azifani</string>
+    <string name="kg_invalid_sim_upin_hint">Fk i-UPIN enmnni ama-4 uky kwa-8</string>
+    <string name="kg_invalid_sim_upuk_hint">Ikhw UPUK kfnl ibe znmb e8 okny. ngp.</string>
+    <string name="kg_invalid_upuk">UPUK ngchn</string>
+    <string name="kg_puk_enter_upin_hint">SIM UPIN ntsh</string>
+    <string name="lockscreen_final_wipe_warning_text">Ukuba ufaka ukhwd ykhslk engchnkng ngalo mzuzu, sonk isqlt esiseskh kwifwn yakho siza kucinywa.</string>
+    <string name="lockscreen_general_warning_title">"Khng'ikwz ukvul"</string>
+    <string name="lockscreen_wipe_warning_text">Ufake ikhowudi yokhuseleko engachanekanga amaxesha amaninzi. Ukuba ufuna elinye ilinge, nceda ubhale lo mbhalo: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Ipaswedi engachanekanga</string>
+    <string name="no_network_access">Akk fikll. lwntw.</string>
+    <string name="ok_msg">Kulungile</string>
+</resources>

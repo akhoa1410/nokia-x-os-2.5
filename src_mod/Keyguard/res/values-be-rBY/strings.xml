@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">Праблема з SIM-карткай</string>
+    <string name="keyguard_password_puk_failed">Немагч. разблак. PUK</string>
+    <string name="lockscreen_carrier_default">Няма абслугоўвання</string>
+    <string name="lockscreen_transport_prev_description">Папяр. кнопка адсочвання</string>
+    <string name="lockscreen_transport_next_description">Наступ. кнопка адсочвання</string>
+    <string name="lockscreen_transport_pause_description">Кнопка паўзы</string>
+    <string name="lockscreen_transport_play_description">Кнопка прайгравання</string>
+    <string name="lockscreen_transport_stop_description">Кнопка стоп</string>
+    <string name="emergency_calls_only">Толькі экстраныя выклікі</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Разблакіраванне SIM-карткі</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Вы неправільна намалявалі шаблон разблакіроўкі %d разы(оў). Пасля яшчэ %d няўдалай(ых) спробы(аў) вас запытаюць аб разблакіраванні вашага тэлефона праз ваш уліковы запіс.
+
+Паўтарыце спробу праз %d секунд(ы)."</string>
+    <string name="lockscreen_glogin_instructions">Увайдзіце ў свой уліковы запіс, каб разблакіраваць.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Забыліся на імя карыст. ці пароль?</string>
+    <string name="keyguard_accessibility_add_widget">Дадаць віджэт</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Пусты</string>
+    <string name="keyguard_accessibility_widget">%1$s віджэт</string>
+    <string name="keyguard_accessibility_user_selector">Віджэт выбару карыстальніка</string>
+    <string name="keyguard_accessibility_status">Статус</string>
+    <string name="keyguard_accessibility_camera">Камера</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Пачаты паўторны заказ віджэту.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Зменены парадак віджэтаў</string>
+    <string name="keyguard_accessibility_widget_deleted">Віджэт %1$s выдалены</string>
+    <string name="keyguard_accessibility_slide_unlock">Перацягніце, каб разблакаваць</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN-код разблак.</string>
+    <string name="keyguard_accessibility_password_unlock">Разблакіраванне пароля</string>
+    <string name="keyguard_accessibility_show_bouncer">Разблакіруйце, каб працягваць</string>
+    <string name="keyguard_accessibility_hide_bouncer">Запуск адменены</string>
+    <string name="kg_wrong_password">Няправільны код блакіроўкі</string>
+    <string name="kg_too_many_failed_attempts_countdown">Паўтарыце спробу праз %d с.</string>
+    <string name="kg_pin_instructions">Увядзіце код бяспекі</string>
+    <string name="kg_password_instructions">Увядзіце код бяспекі</string>
+    <string name="kg_puk_enter_pin_hint">Новы PIN-код SIM-карты</string>
+    <string name="kg_enter_confirm_pin_hint">Пацвердзіць новы PIN-код</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Разблакіраванне SIM-карткі</string>
+    <string name="kg_password_wrong_pin_code">Няправільны PIN-код</string>
+    <string name="kg_invalid_sim_pin_hint">Увядзіце PIN ад 4 да 8 лічбаў</string>
+    <string name="kg_invalid_sim_puk_hint">PUK-код павінен змяшчаць не менш 8 лічбаў</string>
+    <string name="kg_invalid_puk">Няправільны PUK-код</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN-коды не супадаюць</string>
+    <string name="kg_login_instructions">Увайдзіце ў свой уліковы запіс, каб разблакіраваць.</string>
+    <string name="kg_login_username_hint">Імя карыстальніка (электронная пошта)</string>
+    <string name="kg_login_password_hint">Код блакіравання</string>
+    <string name="kg_login_submit_button">Увайсці</string>
+    <string name="kg_login_invalid_input">Няправ. імя кар. ці пароль</string>
+    <string name="kg_login_account_recovery_hint">Забыліся на імя карыст. ці пароль?</string>
+    <string name="kg_login_checking_password">Праверка ўліковага запісу</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Вы ўвялі няправільны PIN-код %d разоў.
+
+Паспрабуйце яшчэ раз праз %d секунд.
+"</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Вы ўвялі няправільны PIN-код %d разоў.
+
+Паспрабуйце яшчэ раз праз %d секунд.
+"</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Вы спрабавалі разблакіраваць свой тэлефон наступную колькасць разоў: %d. Пасля яшчэ некалькіх спроб (%d) будуць адноўлены завадскія настройкі, а ўсе карыстальніцкія дадзеныя будуць згублены.</string>
+    <string name="kg_failed_attempts_now_wiping">Код блакіравання ўведзены няправільна %d разоў. Будуць адноўлены завадскія настройкі тэлефона.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Вы неправільна намалявалі шаблон разблакіроўкі %d разы(оў). Пасля яшчэ %d няўдалай(ых) спробы(аў) вас запытаюць аб разблакіраванні вашага тэлефона праз ваш уліковы запіс.
+
+Паўтарыце спробу праз %d секунд(ы)."</string>
+    <string name="keyboardview_keycode_delete">Выдаліць</string>
+    <string name="pinpuk_attempts">засталося спроб</string>
+    <string name="keyboard_headset_required_to_hear_password">Каб слухаць кнопкі, якія вы націск., устаўце навушнікі</string>
+    <string name="keyboard_password_character_no_headset">Кропка</string>
+    <string name="user_switched">Бягучы карыстальнік: %1$s</string>
+    <string name="accessibility_battery_level">Зарад акумулятара складацае %d %%.</string>
+    <string name="cancel_msg">Адмяніць</string>
+    <string name="keyguard_password_enter_default">Увядзіце код бяспекі</string>
+    <string name="keyguard_password_upuk_failed">Немагчыма разблакіраваць UPUK</string>
+    <string name="keyguard_perso_lock_enter_default">Увесці код разблакіравання</string>
+    <string name="keyguard_perso_lock_message">Каб выкарыстоўваць тэлефон, пераканайцеся, што вы выкарыстоўваеце патрэбную SIM-картку у якасці SIM1 ці разблакіруйце яе з дапамогай коду. Гэту форму можна атрымаць у аператара. Ваш тэлефон перазапусціцца.</string>
+    <string name="keyguard_perso_lock_wrong_code">Няправільны код</string>
+    <string name="keyguard_pin_enter_default">Увесці PIN-код SIM-карткі</string>
+    <string name="keyguard_puk_enter_default">Увядзіце PUK-код</string>
+    <string name="keyguard_sim_locked">SIM заблакіравана</string>
+    <string name="keyguard_upin_enter_default">Увесці UPIN-код SIM-карткі</string>
+    <string name="keyguard_upuk_enter_default">Новы UPUK-код</string>
+    <string name="keyguard_wrong_pin_code">Няправільны PIN-код</string>
+    <string name="keyguard_wrong_security_code">Няправільны код блакіроўкі</string>
+    <string name="keyguard_wrong_upin_code">Няправільны UPIN-код</string>
+    <string name="kg_enter_confirm_upin_hint">Пацвердзіце новы UPIN</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN-коды не супадаюць</string>
+    <string name="kg_invalid_sim_upin_hint">Увядзіце UPIN ад 4 да 8 лічбаў</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK-код павінен змяшчаць не менш 8 лічбаў</string>
+    <string name="kg_invalid_upuk">Няправільны UPUK-код</string>
+    <string name="kg_puk_enter_upin_hint">Новы UPIN-код SIM-карткі</string>
+    <string name="lockscreen_final_wipe_warning_text">Калі вы зараз увядзеце няправільны код блакіравання, увесь персанальны змест тэлефона будзе выдалены.</string>
+    <string name="lockscreen_general_warning_title">Немагч. разбл.</string>
+    <string name="lockscreen_wipe_warning_text">Вы ўвялі няправільны код блакіравання некалькі разоў. Калі вам патрэбна яшчэ адна спроба, увядзіце гэты тэкст: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Няправільны пароль</string>
+    <string name="no_network_access">Няма дост. да сеткі</string>
+    <string name="ok_msg">ОК</string>
+</resources>

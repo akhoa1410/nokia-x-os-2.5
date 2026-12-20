@@ -13,6 +13,14 @@
 
 .field private mContext:Landroid/content/Context;
 
+.field private mDragDownX:I
+
+.field private mDragDownY:I
+
+.field private mDragOutItem:Lcom/nokia/homescreen/apps_menu/items/ItemStructure;
+
+.field private mDragOutTriggered:Z
+
 .field private mEditbox:Lcom/nokia/homescreen/apps_menu/FolderTitle;
 
 .field private mFolderId:I
@@ -262,50 +270,321 @@
 
 
 # virtual methods
-.method public dispatchTouchEvent(Landroid/view/MotionEvent;)Z
-    .locals 3
-    .param p1, "event"    # Landroid/view/MotionEvent;
+.method private findDragOutItem(II)Lcom/nokia/homescreen/apps_menu/items/ItemStructure;
+    .locals 5
+    .param p1, "rawX"    # I
+    .param p2, "rawY"    # I
 
     .prologue
-    .line 119
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
+    const/4 v4, 0x0
+
+    iget-object v0, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mMenuGrid:Landroid/widget/GridView;
+
+    if-nez v0, :cond_grid_ok
+
+    return-object v4
+
+    :cond_grid_ok
+    const/4 v1, 0x2
+
+    new-array v1, v1, [I
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->getLocationOnScreen([I)V
+
+    const/4 v2, 0x0
+
+    aget v2, v1, v2
+
+    sub-int v2, p1, v2
+
+    const/4 v3, 0x1
+
+    aget v3, v1, v3
+
+    sub-int v3, p2, v3
+
+    invoke-virtual {v0, v2, v3}, Landroid/widget/AbsListView;->pointToPosition(II)I
 
     move-result v1
 
-    if-nez v1, :cond_0
+    if-ltz v1, :cond_ret_null
 
-    .line 120
+    invoke-virtual {v0}, Landroid/widget/AdapterView;->getFirstVisiblePosition()I
+
+    move-result v2
+
+    sub-int/2addr v1, v2
+
+    if-ltz v1, :cond_ret_null
+
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    move-result v2
+
+    if-ge v1, v2, :cond_ret_null
+
+    invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_ret_null
+
+    invoke-virtual {v0}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    move-result-object v0
+
+    instance-of v1, v0, Lcom/nokia/homescreen/apps_menu/items/ItemStructure;
+
+    if-eqz v1, :cond_ret_null
+
+    check-cast v0, Lcom/nokia/homescreen/apps_menu/items/ItemStructure;
+
+    return-object v0
+
+    :cond_ret_null
+    return-object v4
+.end method
+
+.method private isOutsideFolderCard(II)Z
+    .locals 5
+    .param p1, "rawX"    # I
+    .param p2, "rawY"    # I
+
+    .prologue
+    const/4 v4, 0x0
+
+    iget-object v0, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mHeader:Landroid/view/View;
+
+    if-nez v0, :cond_hdr_ok
+
+    return v4
+
+    :cond_hdr_ok
+    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v0
+
+    instance-of v1, v0, Landroid/view/View;
+
+    if-nez v1, :cond_card_ok
+
+    return v4
+
+    :cond_card_ok
+    check-cast v0, Landroid/view/View;
+
+    const/4 v1, 0x2
+
+    new-array v1, v1, [I
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->getLocationOnScreen([I)V
+
+    aget v2, v1, v4
+
+    const/4 v3, 0x1
+
+    aget v1, v1, v3
+
+    if-lt p1, v2, :cond_outside
+
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
+
+    move-result v4
+
+    add-int/2addr v2, v4
+
+    if-gt p1, v2, :cond_outside
+
+    if-lt p2, v1, :cond_outside
+
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
+
+    move-result v0
+
+    add-int/2addr v1, v0
+
+    if-le p2, v1, :cond_inside
+
+    :cond_outside
+    return v3
+
+    :cond_inside
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public dispatchTouchEvent(Landroid/view/MotionEvent;)Z
+    .locals 7
+    .param p1, "event"    # Landroid/view/MotionEvent;
+
+    .prologue
+    const/4 v6, 0x1
+
+    const/4 v5, 0x0
+
+    if-nez p1, :cond_ev_ok
+
+    return v5
+
+    :cond_ev_ok
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionMasked()I
+
+    move-result v1
+
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getRawX()F
+
+    move-result v2
+
+    float-to-int v2, v2
+
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getRawY()F
+
+    move-result v3
+
+    float-to-int v3, v3
+
+    if-nez v1, :cond_not_down
+
+    iput-boolean v5, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mDragOutTriggered:Z
+
+    iput v2, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mDragDownX:I
+
+    iput v3, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mDragDownY:I
+
+    invoke-direct {p0, v2, v3}, Lcom/nokia/homescreen/apps_menu/FolderPopup;->findDragOutItem(II)Lcom/nokia/homescreen/apps_menu/items/ItemStructure;
+
+    move-result-object v4
+
+    iput-object v4, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mDragOutItem:Lcom/nokia/homescreen/apps_menu/items/ItemStructure;
+
+    iget-object v4, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mHeader:Landroid/view/View;
+
+    if-eqz v4, :cond_0
+
     new-instance v0, Landroid/graphics/Rect;
 
     invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
 
-    .line 121
-    .local v0, "outRect":Landroid/graphics/Rect;
-    iget-object v1, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mHeader:Landroid/view/View;
+    invoke-virtual {v4, v0}, Landroid/view/View;->getGlobalVisibleRect(Landroid/graphics/Rect;)Z
 
-    invoke-virtual {v1, v0}, Landroid/view/View;->getGlobalVisibleRect(Landroid/graphics/Rect;)Z
+    iget-boolean v4, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mActionBarVisible:Z
 
-    .line 122
-    iget-boolean v1, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mActionBarVisible:Z
+    if-eqz v4, :cond_1
 
-    if-eqz v1, :cond_1
+    iget v4, v0, Landroid/graphics/Rect;->bottom:I
 
-    .line 123
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getRawY()F
+    if-le v3, v4, :cond_0
 
-    move-result v1
-
-    float-to-int v1, v1
-
-    iget v2, v0, Landroid/graphics/Rect;->bottom:I
-
-    if-le v1, v2, :cond_0
-
-    .line 125
     invoke-direct {p0}, Lcom/nokia/homescreen/apps_menu/FolderPopup;->closeEditor()V
 
-    .line 132
-    .end local v0    # "outRect":Landroid/graphics/Rect;
+    goto :goto_0
+
+    :cond_1
+    invoke-virtual {v0, v2, v3}, Landroid/graphics/Rect;->contains(II)Z
+
+    move-result v4
+
+    if-nez v4, :cond_0
+
+    invoke-direct {p0}, Lcom/nokia/homescreen/apps_menu/FolderPopup;->closeEditor()V
+
+    goto :goto_0
+
+    :cond_not_down
+    const/4 v4, 0x2
+
+    if-ne v1, v4, :cond_check_up
+
+    iget-object v4, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mDragOutItem:Lcom/nokia/homescreen/apps_menu/items/ItemStructure;
+
+    if-eqz v4, :cond_0
+
+    iget-boolean v4, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mDragOutTriggered:Z
+
+    if-nez v4, :cond_0
+
+    iget v4, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mDragDownX:I
+
+    sub-int v4, v2, v4
+
+    invoke-static {v4}, Ljava/lang/Math;->abs(I)I
+
+    move-result v4
+
+    const/16 v0, 0x18
+
+    if-gt v4, v0, :cond_moved
+
+    iget v4, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mDragDownY:I
+
+    sub-int v4, v3, v4
+
+    invoke-static {v4}, Ljava/lang/Math;->abs(I)I
+
+    move-result v4
+
+    if-le v4, v0, :cond_0
+
+    :cond_moved
+    invoke-direct {p0, v2, v3}, Lcom/nokia/homescreen/apps_menu/FolderPopup;->isOutsideFolderCard(II)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_0
+
+    iput-boolean v6, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mDragOutTriggered:Z
+
+    invoke-static {p1}, Landroid/view/MotionEvent;->obtain(Landroid/view/MotionEvent;)Landroid/view/MotionEvent;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_skip_cancel
+
+    const/4 v4, 0x3
+
+    invoke-virtual {v0, v4}, Landroid/view/MotionEvent;->setAction(I)V
+
+    invoke-super {p0, v0}, Landroid/app/Activity;->dispatchTouchEvent(Landroid/view/MotionEvent;)Z
+
+    invoke-virtual {v0}, Landroid/view/MotionEvent;->recycle()V
+
+    :cond_skip_cancel
+    iget-object v0, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mStorage:Lcom/nokia/homescreen/apps_menu/AppsMenuContent;
+
+    if-eqz v0, :cond_skip_extract
+
+    iget-object v4, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mDragOutItem:Lcom/nokia/homescreen/apps_menu/items/ItemStructure;
+
+    iget v2, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mFolderId:I
+
+    invoke-virtual {v0, v4, v2}, Lcom/nokia/homescreen/apps_menu/AppsMenuContent;->extractFromFolderToHome(Lcom/nokia/homescreen/apps_menu/items/ItemStructure;I)Z
+
+    :cond_skip_extract
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mDragOutItem:Lcom/nokia/homescreen/apps_menu/items/ItemStructure;
+
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+
+    invoke-virtual {p0, v5, v5}, Landroid/app/Activity;->overridePendingTransition(II)V
+
+    return v6
+
+    :cond_check_up
+    if-eq v1, v6, :cond_reset_drag
+
+    const/4 v4, 0x3
+
+    if-ne v1, v4, :cond_0
+
+    :cond_reset_drag
+    const/4 v4, 0x0
+
+    iput-object v4, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mDragOutItem:Lcom/nokia/homescreen/apps_menu/items/ItemStructure;
+
+    iput-boolean v5, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mDragOutTriggered:Z
+
     :cond_0
     :goto_0
     invoke-super {p0, p1}, Landroid/app/Activity;->dispatchTouchEvent(Landroid/view/MotionEvent;)Z
@@ -313,32 +592,6 @@
     move-result v1
 
     return v1
-
-    .line 127
-    .restart local v0    # "outRect":Landroid/graphics/Rect;
-    :cond_1
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getRawX()F
-
-    move-result v1
-
-    float-to-int v1, v1
-
-    invoke-virtual {p1}, Landroid/view/MotionEvent;->getRawY()F
-
-    move-result v2
-
-    float-to-int v2, v2
-
-    invoke-virtual {v0, v1, v2}, Landroid/graphics/Rect;->contains(II)Z
-
-    move-result v1
-
-    if-nez v1, :cond_0
-
-    .line 129
-    invoke-direct {p0}, Lcom/nokia/homescreen/apps_menu/FolderPopup;->closeEditor()V
-
-    goto :goto_0
 .end method
 
 .method public onAction(Landroid/view/View;I)V
@@ -653,13 +906,25 @@
     :pswitch_3
     iget-object v9, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mStorage:Lcom/nokia/homescreen/apps_menu/AppsMenuContent;
 
-    iget v10, v2, Lcom/nokia/homescreen/apps_menu/items/ItemStructure;->id:I
+    if-eqz v9, :cond_rem_done
 
-    invoke-virtual {v9, v10}, Lcom/nokia/homescreen/apps_menu/AppsMenuContent;->removeFromFolder(I)V
+    iget v10, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mFolderId:I
 
-    .line 258
-    iget-object v9, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mStorage:Lcom/nokia/homescreen/apps_menu/AppsMenuContent;
+    invoke-virtual {v9, v2, v10}, Lcom/nokia/homescreen/apps_menu/AppsMenuContent;->extractFromFolderToHome(Lcom/nokia/homescreen/apps_menu/items/ItemStructure;I)Z
 
+    iget v10, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mFolderId:I
+
+    invoke-virtual {v9, v10}, Lcom/nokia/homescreen/apps_menu/AppsMenuContent;->countFolderItems(I)I
+
+    move-result v10
+
+    if-gtz v10, :cond_rem_refresh
+
+    invoke-virtual {p0}, Landroid/app/Activity;->finish()V
+
+    goto :goto_0
+
+    :cond_rem_refresh
     iget v10, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mFolderId:I
 
     const/16 v11, 0x9
@@ -668,16 +933,15 @@
 
     move-result-object v1
 
-    .line 259
-    .local v1, "cursor":Landroid/database/Cursor;
     iget-object v9, p0, Lcom/nokia/homescreen/apps_menu/FolderPopup;->mAdapter:Lcom/nokia/homescreen/apps_menu/AppsMenuAdapter;
+
+    if-eqz v9, :cond_rem_done
 
     invoke-virtual {v9, v1}, Lcom/nokia/homescreen/apps_menu/AppsMenuAdapter;->changeCursor(Landroid/database/Cursor;)V
 
-    .line 260
+    :cond_rem_done
     const/4 v3, 0x1
 
-    .line 261
     goto :goto_0
 
     .line 270

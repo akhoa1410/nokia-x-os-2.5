@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">சிம்மில் பிரச்சனை</string>
+    <string name="keyguard_password_puk_failed">PUK திறக்க முடியாது</string>
+    <string name="lockscreen_carrier_default">சேவை இல்லை</string>
+    <string name="lockscreen_transport_prev_description">முந்தைய ட்ராக் பட்டன்</string>
+    <string name="lockscreen_transport_next_description">அடுத்த ட்ராக் பட்டன்</string>
+    <string name="lockscreen_transport_pause_description">இடைநில் பொத்தான்</string>
+    <string name="lockscreen_transport_play_description">இயக்கு பொத்தான்</string>
+    <string name="lockscreen_transport_stop_description">நிறுத்து பொத்தான்</string>
+    <string name="emergency_calls_only">அவசர அழைப்பு மட்டும்</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">சிம் திறப்பி</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"நீங்கள் %d முறைகள் தவறாக உங்களின் அமை முறையை வரைந்துள்ளீர்கள். கூடுதல் தவறான %d முயற்சிகளுக்குப் பின், உங்கள் கணக்கைப் பயன்படுத்தி திறக்குமாறு கேட்கப்படுவீர்கள்.
+
+%d வினாடிகளில் மீண்டும் முயற்சிக்கவும்."</string>
+    <string name="lockscreen_glogin_instructions">திறக்க, உங்கள் கணக்கில் உள்நுழைய வேண்டும்.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">பயனர்பெயர் அல்லது பாஸ்வேர்டை மறந்து விட்டீர்களா?</string>
+    <string name="keyguard_accessibility_add_widget">விட்ஜெட் சேர்.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">காலியாக்கு</string>
+    <string name="keyguard_accessibility_widget">%1$s விட்ஜெட்</string>
+    <string name="keyguard_accessibility_user_selector">பயனர் தேர்வு விட்ஜெட்</string>
+    <string name="keyguard_accessibility_status">நிலை</string>
+    <string name="keyguard_accessibility_camera">கேமரா</string>
+    <string name="keyguard_accessibility_widget_reorder_start">விட்ஜெட் மறுஒழுங்குபடுத்தல் தொடங்கியது.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">விட்ஜெட்களை மாற்றியமைக்கப்பட்டன</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s விட்ஜெட் நீக்கப்பட்டது</string>
+    <string name="keyguard_accessibility_slide_unlock">பூட்டுநீக்க தேய்க்கவும்</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN பூட்டுநீக்கு</string>
+    <string name="keyguard_accessibility_password_unlock">பாஸ்வேர்டு திறப்பு</string>
+    <string name="keyguard_accessibility_show_bouncer">தொடர திறக்கவும்</string>
+    <string name="keyguard_accessibility_hide_bouncer">திறத்தல் ரத்தானது</string>
+    <string name="kg_wrong_password">தவறான பாதுகாப்பு குறியீடு</string>
+    <string name="kg_too_many_failed_attempts_countdown">%d வினாடிகளில் மீண்டும் முயற்சிக்கவும்</string>
+    <string name="kg_pin_instructions">பாதுகாப்பு குறியீட்டை உள்ளிடு</string>
+    <string name="kg_password_instructions">பாதுகாப்பு குறியீட்டை உள்ளிடு</string>
+    <string name="kg_puk_enter_pin_hint">புது சிம் PIN</string>
+    <string name="kg_enter_confirm_pin_hint">புதிய PIN -ஐ உறுதிப்படுத்து</string>
+    <string name="kg_sim_unlock_progress_dialog_message">சிம் திறப்பி</string>
+    <string name="kg_password_wrong_pin_code">தவறான PIN</string>
+    <string name="kg_invalid_sim_pin_hint">4 - 8 எண்கள் உள்ள PIN-ஐ உள்ளிடுக</string>
+    <string name="kg_invalid_sim_puk_hint">PUK குறியீட்டில் 8 எண்கள் அல்லது அதற்கு மேல் இருக்க வேண்டும்</string>
+    <string name="kg_invalid_puk">தவறான PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">PINகள் பொருந்தவில்லை</string>
+    <string name="kg_login_instructions">திறக்க, உங்கள் கணக்கில் உள்நுழைய வேண்டும்.</string>
+    <string name="kg_login_username_hint">பயனர்பெயர் (மின்னஞ்சல்)</string>
+    <string name="kg_login_password_hint">பாதுகாப்பு குறியீடு</string>
+    <string name="kg_login_submit_button">உள்நுழை</string>
+    <string name="kg_login_invalid_input">தவறான பயனர்பெயர் அல்லது பாஸ்வேர்டு</string>
+    <string name="kg_login_account_recovery_hint">பயனர்பெயர் அல்லது பாஸ்வேர்டை மறந்து விட்டீர்களா?</string>
+    <string name="kg_login_checking_password">கணக்கை சரிபார்க்கிறது</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"நீங்கள் %d முறை தவறாக PIN-ஐ உள்ளிட்டுள்ளீர்கள்.
+
+%d வினாடிகளில் மீண்டும் முயற்சிக்கவும்.
+"</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"நீங்கள் %d முறை தவறாக PIN-ஐ உள்ளிட்டுள்ளீர்கள்.
+
+%d வினாடிகளில் மீண்டும் முயற்சிக்கவும்.
+"</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">நீங்கள் %d முறை ஃபோனை திறக்க முயற்சித்துள்ளீர்கள். மேலும் %d முயற்சிகளுக்குப் பின், ஃபோனின் தொழிற்சாலை அமைப்புகள் மீட்டெடுக்கப்படுவதுடன், அனைத்து பயனர் தரவுகளும் இழக்கப்படும்.</string>
+    <string name="kg_failed_attempts_now_wiping">நீங்கள் %d முறை தவறாக பாதுகாப்பு குறியீட்டை உள்ளிட்டுள்ளீர்கள். ஃபோனின் தொழிற்சாலை அமைப்புகளை இப்போது மீட்டெடுக்கப்படும்.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"நீங்கள் %d முறைகள் தவறாக உங்களின் அமை முறையை வரைந்துள்ளீர்கள். கூடுதல் தவறான %d முயற்சிகளுக்குப் பின், உங்கள் கணக்கைப் பயன்படுத்தி திறக்குமாறு கேட்கப்படுவீர்கள்.
+
+%d வினாடிகளில் மீண்டும் முயற்சிக்கவும்."</string>
+    <string name="keyboardview_keycode_delete">நீக்கு</string>
+    <string name="pinpuk_attempts">முயற்சிகள் உள்ளன</string>
+    <string name="keyboard_headset_required_to_hear_password">நீங்கள் அழுத்தும் விசைகளை சத்தமாகக் கேட்க சில ஹெட்ஃபோன்கள் இடவும்</string>
+    <string name="keyboard_password_character_no_headset">டாட்</string>
+    <string name="user_switched">நடப்பு பயனர் %1$s ஆவார்</string>
+    <string name="accessibility_battery_level">பேட்டரி %d சதவீதம் உள்ளது.</string>
+    <string name="cancel_msg">ரத்துசெய்</string>
+    <string name="keyguard_password_enter_default">பாதுகாப்பு குறியீட்டை உள்ளிடு</string>
+    <string name="keyguard_password_upuk_failed">UPUK திறக்க முடியாது</string>
+    <string name="keyguard_perso_lock_enter_default">பூட்டுநீக்க குறியீட்டை உள்ளிடுக</string>
+    <string name="keyguard_perso_lock_message">உங்கள் ஃபோனைப் பயன்படுத்த, நீங்கள் SIM1 ஆக சரியான சிம்மைப் பயன்படுத்துகிறீர்கள் அல்லது அந்த சிம்மின் பூட்டுநீக்கு குறியீட்டைக் கொண்டு அதை பூட்டுநீக்குகிறீர்கள் என்பதைச் சரிபார்க்கவும். நீங்கள் இதை உங்கள் இயக்குநரிடமிருந்து பெறலாம். உங்கள் ஃபோன் மறுதொடங்கும்.</string>
+    <string name="keyguard_perso_lock_wrong_code">தவறான குறியீடு</string>
+    <string name="keyguard_pin_enter_default">SIM PIN-ஐ உள்ளிடுக</string>
+    <string name="keyguard_puk_enter_default">PUK குறியீட்டை உள்ளிடு</string>
+    <string name="keyguard_sim_locked">சிம் பூட்டப்பட்டது</string>
+    <string name="keyguard_upin_enter_default">சிம் UPIN-ஐ உள்ளிடுக</string>
+    <string name="keyguard_upuk_enter_default">UPUK குறியீட்டை உள்ளிடுக</string>
+    <string name="keyguard_wrong_pin_code">தவறான PIN</string>
+    <string name="keyguard_wrong_security_code">தவறான பாதுகாப்பு குறியீடு</string>
+    <string name="keyguard_wrong_upin_code">தவறான UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">புதிய UPIN-ஐ உறுதிப்படுத்துக</string>
+    <string name="kg_invalid_confirm_upin_hint">UPINகள் பொருந்தவில்லை</string>
+    <string name="kg_invalid_sim_upin_hint">4 முதல் 8 வரையான எண்கள் உள்ள UPIN-ஐ உள்ளிடுக</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK குறியீட்டில் 8 எண்கள் அல்லது அதற்கு மேல் இருக்க வேண்டும்</string>
+    <string name="kg_invalid_upuk">தவறான UPUK</string>
+    <string name="kg_puk_enter_upin_hint">புது சிம் UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">இந்தத் தடவை நீங்கள் தவறான பாதுகாப்புக் குறியீட்டை உள்ளிட்டால், உங்கள் ஃபோனிலுள்ள தனிப்பட்ட உள்ளடக்கம் அனைத்தும் நீக்கப்படும்.</string>
+    <string name="lockscreen_general_warning_title">திறக்க முடியவில்லை</string>
+    <string name="lockscreen_wipe_warning_text">நீங்கள் பல தடவைகள் தவறான பாதுகாப்புக் குறியீட்டை உள்ளிட்டு விட்டீர்கள். இன்னும் ஒரு தடவை முயற்சிக்க விரும்பினால், தயவுசெய்து இதை உள்ளிடவும்: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">தவறான பாஸ்வேர்டு</string>
+    <string name="no_network_access">நெட்வொர்க் அணுகல் இல்.</string>
+    <string name="ok_msg">சரி</string>
+</resources>

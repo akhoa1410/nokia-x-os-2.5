@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_enter_pin_code">Unesite PIN kôd</string>
+    <string name="keyguard_password_enter_puk_code">Unesite PUK i novi PIN kôd</string>
+    <string name="keyguard_password_enter_puk_prompt">PUK kôd</string>
+    <string name="keyguard_password_enter_pin_prompt">Novi PIN kôd</string>
+    <string name="keyguard_password_entry_touch_hint"><font size="17">Dodirnite za tipkanje zaporke</font></string>
+    <string name="keyguard_password_enter_password_code">Unesite zaporku za otključavanje</string>
+    <string name="keyguard_password_enter_pin_password_code">Unesite PIN za otključavanje</string>
+    <string name="keyguard_password_wrong_pin_code">Netočan PIN kôd.</string>
+    <string name="keyguard_password_pin_failed">Problem sa SIM karticom</string>
+    <string name="keyguard_password_puk_failed">Nemog. otklj. PUK</string>
+    <string name="keyguard_label_text">Za otključavanje pritisnite Izbornik pa 0.</string>
+    <string name="lockscreen_carrier_default">Nema usluge</string>
+    <string name="lockscreen_screen_locked">Zaslon zaključan.</string>
+    <string name="lockscreen_instructions_when_pattern_enabled">Pritisnite Izbornik za otključavanje ili pozivanje hitnih službi.</string>
+    <string name="lockscreen_instructions_when_pattern_disabled">Pritisnite Izbornik za otključavanje.</string>
+    <string name="lockscreen_pattern_instructions">Iscrtajte uzorak za otključavanje</string>
+    <string name="lockscreen_emergency_call">Hitan poziv</string>
+    <string name="lockscreen_return_to_call">Uzvrati poziv</string>
+    <string name="lockscreen_pattern_correct">Ispravno!</string>
+    <string name="lockscreen_pattern_wrong">Pokušajte ponovo</string>
+    <string name="lockscreen_password_wrong">Pokušajte ponovo</string>
+    <string name="faceunlock_multiple_failures">Premašen je maksimalni broj Otključavanja licem</string>
+    <string name="lockscreen_plugged_in">Punjenje, %d%%</string>
+    <string name="lockscreen_charged">Napunjeno</string>
+    <string name="lockscreen_battery_short">%d%%</string>
+    <string name="lockscreen_low_battery">Priključite punjač.</string>
+    <string name="lockscreen_missing_sim_message_short">Nema SIM kartice</string>
+    <string name="lockscreen_missing_sim_message">U telefonu nema SIM kartice.</string>
+    <string name="lockscreen_missing_sim_instructions">Umetnite SIM karticu.</string>
+    <string name="lockscreen_missing_sim_instructions_long">SIM kartica nedostaje ili nije čitljiva. Umetnite SIM karticu.</string>
+    <string name="lockscreen_permanent_disabled_sim_message_short">Neupotrebljiva SIM kartica.</string>
+    <string name="lockscreen_permanent_disabled_sim_instructions">"Vaša SIM kartica trajno je onemogućena.
+ Obratite se svom pružatelju bežičnih usluga da biste dobili drugu SIM karticu."</string>
+    <string name="lockscreen_transport_prev_description">Gumb prethodnog zapisa</string>
+    <string name="lockscreen_transport_next_description">Gumb sljedećeg zapisa</string>
+    <string name="lockscreen_transport_pause_description">Gumb za pauziranje</string>
+    <string name="lockscreen_transport_play_description">Gumb za reprodukciju</string>
+    <string name="lockscreen_transport_stop_description">Zaustavi</string>
+    <string name="emergency_calls_only">Samo žurni pozivi</string>
+    <string name="lockscreen_network_locked_message">Mreža je zaključana</string>
+    <string name="lockscreen_sim_puk_locked_message">SIM kartica je zaključana PUK-om.</string>
+    <string name="lockscreen_sim_puk_locked_instructions">Pogledajte korisnički priručnik ili kontaktirajte korisničku službu.</string>
+    <string name="lockscreen_sim_locked_message">SIM kartica je zaključana.</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Otključavanje SIM-a</string>
+    <string name="lockscreen_too_many_failed_attempts_dialog_message" formatted="false">"Netočno ste iscrtali uzorak za otključavanje %d puta. 
+
+Pokušajte ponovo za %d s."</string>
+    <string name="lockscreen_too_many_failed_password_attempts_dialog_message" formatted="false">"Netočno ste napisali zaporku %d puta. 
+
+Pokušajte ponovo za %d s."</string>
+    <string name="lockscreen_too_many_failed_pin_attempts_dialog_message" formatted="false">"Netočno ste napisali PIN %d puta. 
+
+Pokušajte ponovo za %d s."</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Pogrešno ste nacrtali uzorak za otključavanje %d puta. Nakon još %d pokušaja, od vas će se tražiti da otključate telefon putem računa e-pošte.
+
+Pokušajte ponovno za %d s."</string>
+    <string name="lockscreen_failed_attempts_almost_at_wipe" formatted="false">Neispravno ste pokušali otključati telefon ovoliko puta: %d. On će se vratiti na tvorničke postavke i svi korisnički podaci bit će izgubljeni nakon još ovoliko neuspjelih pokušaja: %d.</string>
+    <string name="lockscreen_failed_attempts_now_wiping">Neispravno ste pokušali otključati telefon ovoliko puta: %d. Sada će biti vraćen na tvorničke postavke.</string>
+    <string name="lockscreen_too_many_failed_attempts_countdown">Pokušajte ponovno za %d s.</string>
+    <string name="lockscreen_forgot_pattern_button_text">Zaboravili ste uzorak?</string>
+    <string name="lockscreen_glogin_forgot_pattern">Otključaj račun</string>
+    <string name="lockscreen_glogin_too_many_attempts">Previše pokušaja iscrtavanja uzorka</string>
+    <string name="lockscreen_glogin_instructions">Da biste otključali, prijavite se s računom.</string>
+    <string name="lockscreen_glogin_username_hint">Korisničko ime (e-pošta)</string>
+    <string name="lockscreen_glogin_password_hint">Zaporka</string>
+    <string name="lockscreen_glogin_submit_button">Prijava</string>
+    <string name="lockscreen_glogin_invalid_input">Nevažeće korisničko ime ili zaporka.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Zaboravili ste svoje korisničko ime ili zaporku?</string>
+    <string name="lockscreen_glogin_checking_password">Provjeravanje...</string>
+    <string name="lockscreen_unlock_label">Otključaj</string>
+    <string name="lockscreen_sound_on_label">Zvuk je uključen</string>
+    <string name="lockscreen_sound_off_label">Zvuk isključen</string>
+    <string name="lockscreen_access_pattern_start">Uzorak se pokrenuo</string>
+    <string name="lockscreen_access_pattern_cleared">Uzorak je obrisan</string>
+    <string name="lockscreen_access_pattern_cell_added">Dodan je mobitel</string>
+    <string name="lockscreen_access_pattern_detected">Uzorak je dovršen</string>
+    <string name="keyguard_accessibility_widget_changed">%1$s. Widget %2$d od %3$d.</string>
+    <string name="keyguard_accessibility_add_widget">Dodaj widget.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Prazno</string>
+    <string name="keyguard_accessibility_unlock_area_expanded">Područje za otključavanje prošireno je.</string>
+    <string name="keyguard_accessibility_unlock_area_collapsed">Područje za otključavanje sažeto je.</string>
+    <string name="keyguard_accessibility_widget">Widget za: %1$s</string>
+    <string name="keyguard_accessibility_user_selector">Korisnički widget za odabir</string>
+    <string name="keyguard_accessibility_status">Status</string>
+    <string name="keyguard_accessibility_camera">Fotoaparat</string>
+    <string name="keygaurd_accessibility_media_controls">Nadzor medija</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Pokrenuta je preraspodjela widgeta.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Promijenjen raspored widgeta</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s widget izbrisan</string>
+    <string name="keyguard_accessibility_expand_lock_area">Proširivanje područja za otključavanje.</string>
+    <string name="keyguard_accessibility_slide_unlock">Otključajte prevlačenjem</string>
+    <string name="keyguard_accessibility_pattern_unlock">Uzorak za otključavanje.</string>
+    <string name="keyguard_accessibility_face_unlock">Otključavanje licem.</string>
+    <string name="keyguard_accessibility_pin_unlock">Otključavanje PIN-om</string>
+    <string name="keyguard_accessibility_password_unlock">Otključavanje zaporkom</string>
+    <string name="keyguard_accessibility_pattern_area">Područje uzorka.</string>
+    <string name="keyguard_accessibility_slide_area">Područje klizanja.</string>
+    <string name="keyguard_accessibility_show_bouncer">Otključajte za nastavak</string>
+    <string name="keyguard_accessibility_hide_bouncer">Pokretanje prekinuto</string>
+    <string name="description_direction_down">Kliznite prema dolje za %s.</string>
+    <string name="kg_emergency_call_label">Hitan poziv</string>
+    <string name="kg_forgot_pattern_button_text">Zaboravili ste obrazac</string>
+    <string name="kg_wrong_pattern">Pogrešan obrazac</string>
+    <string name="kg_wrong_password">Pogrešan sigurnosni kod</string>
+    <string name="kg_wrong_pin">Pogrešan PIN</string>
+    <string name="kg_too_many_failed_attempts_countdown">Pokušajte ponovno za %d s</string>
+    <string name="kg_pattern_instructions">Iscrtajte svoj obrazac</string>
+    <string name="kg_sim_pin_instructions">Unesite PIN za SIM</string>
+    <string name="kg_pin_instructions">Unesite sigurnosni kod</string>
+    <string name="kg_password_instructions">Unesite sigurnosni kod</string>
+    <string name="kg_puk_enter_puk_hint">SIM je sad onemogućen. Unesite PUK kôd da biste nastavili. Kontaktirajte operatera za pojedinosti.</string>
+    <string name="kg_puk_enter_pin_hint">Novi SIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">Potvrdi novi PIN</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Otključavanje SIM-a</string>
+    <string name="kg_password_wrong_pin_code">Pogrešan PIN</string>
+    <string name="kg_invalid_sim_pin_hint">Unesite PIN s 4 do 8 brojeva</string>
+    <string name="kg_invalid_sim_puk_hint">PUK mora imati 8 ili više brojeva</string>
+    <string name="kg_invalid_puk">Pogrešan PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN-ovi se ne podudaraju</string>
+    <string name="kg_login_too_many_attempts">Previše pokušaja iscrtavanja obrasca</string>
+    <string name="kg_login_instructions">Da biste otključali, prijavite se s računom.</string>
+    <string name="kg_login_username_hint">Korisničko ime (e-pošta)</string>
+    <string name="kg_login_password_hint">Sigurnosni kôd</string>
+    <string name="kg_login_submit_button">Prijava</string>
+    <string name="kg_login_invalid_input">Pogr. kor. ime ili zaporka</string>
+    <string name="kg_login_account_recovery_hint">Zaboravili ste svoje korisničko ime ili zaporku?</string>
+    <string name="kg_login_checking_password">Provjera računa</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Unijeli ste pogrešan PIN %d puta.
+
+Pokušajte ponovo za %d sek.
+"</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Unijeli ste pogrešan PIN %d puta.
+
+Pokušajte ponovo za %d sek.
+"</string>
+    <string name="kg_too_many_failed_pattern_attempts_dialog_message" formatted="false">"Netočno ste iscrtali obrazac za otključavanje %d puta. 
+
+Pokušajte ponovo za %d s."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Pokušali ste otključati telefon ovoliko puta: %d. Telefon će se vratiti na tvorničke postavke i svi će korisnički podaci biti izgubljeni nakon još ovoliko pokušaja: %d.</string>
+    <string name="kg_failed_attempts_now_wiping">Unijeli ste pogrešan sigurnosni kod %d puta. Telefon će se vratiti na tvorničke postavke.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Pogrešno ste nacrtali uzorak za otključavanje %d puta. Nakon još %d pokušaja, od vas će se tražiti da otključate telefon putem računa e-pošte.
+
+Pokušajte ponovno za %d s."</string>
+    <string name="kg_text_message_separator">" – "</string>
+    <string name="kg_reordering_delete_drop_target_text">Ukloni</string>
+    <string name="keyboardview_keycode_delete">Izbriši</string>
+    <string name="keyboardview_keycode_enter">Enter</string>
+    <string name="keyboardview_keycode_cancel">Odustani</string>
+    <string name="pinpuk_attempts">preostalo pokušaja</string>
+    <string name="description_direction_up">Kliznite prema gore za %s.</string>
+    <string name="description_direction_left">Kliznite lijevo za %s.</string>
+    <string name="description_direction_right">Kliznite desno za %s.</string>
+    <string name="description_target_unlock">Otključaj</string>
+    <string name="description_target_camera">Fotoaparat</string>
+    <string name="description_target_silent">Bešumno</string>
+    <string name="description_target_soundon">Zvuk je uključen</string>
+    <string name="description_target_search">Pretraživanje</string>
+    <string name="keyboard_headset_required_to_hear_password">Stavite slušalice da biste čuli kako pritišćete tipke</string>
+    <string name="keyboard_password_character_no_headset">Točka</string>
+    <string name="user_switched">Trenutni korisnik je %1$s</string>
+    <string name="accessibility_battery_level">Baterija je na %d posto.</string>
+    <string name="cancel_msg">Poništi</string>
+    <string name="keyguard_password_enter_default">Unesite sigurnosni kod</string>
+    <string name="keyguard_password_upuk_failed">Nije moguće otključati UPUK</string>
+    <string name="keyguard_perso_lock_enter_default">Unesite kod otključavanja</string>
+    <string name="keyguard_perso_lock_message">Za upotrebu telefona provjerite upotrebljavate li ispravan SIM kao SIM1 ili ga otključajte pomoću koda za otključavanje SIM-a. Može vam ga dati operater. Telefon će se ponovo pokrenuti.</string>
+    <string name="keyguard_perso_lock_wrong_code">Pogrešan kôd</string>
+    <string name="keyguard_pin_enter_default">Unesite PIN za SIM</string>
+    <string name="keyguard_puk_enter_default">Unesite PUK</string>
+    <string name="keyguard_sim_locked">SIM je zaključan</string>
+    <string name="keyguard_upin_enter_default">Unesite UPIN za SIM</string>
+    <string name="keyguard_upuk_enter_default">Unesite UPUK</string>
+    <string name="keyguard_wrong_pin_code">Pogrešan PIN</string>
+    <string name="keyguard_wrong_security_code">Pogrešan sigurnosni kod</string>
+    <string name="keyguard_wrong_upin_code">Pogrešan UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">Potvrdi novi UPIN</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN-ovi se ne podudaraju</string>
+    <string name="kg_invalid_sim_upin_hint">Unesite UPIN od 4 do 8 brojeva</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK mora imati 8 ili više brojeva</string>
+    <string name="kg_invalid_upuk">Pogrešan UPUK</string>
+    <string name="kg_puk_enter_upin_hint">Novi SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">Ako ovaj put unesete pogrešan sigurnosni kod, sav će se osobni sadržaj na telefonu izbrisati.</string>
+    <string name="lockscreen_general_warning_title">Neuspjelo otključavanje</string>
+    <string name="lockscreen_wipe_warning_text">Nekoliko ste puta unijeli pogrešan sigurnosni kod. Ako želite još jedan pokušaj, unesite sljedeći tekst: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Pogrešna zaporka</string>
+    <string name="no_network_access">Nema pristupa mreži</string>
+    <string name="ok_msg">OK</string>
+</resources>

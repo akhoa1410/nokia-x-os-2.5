@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">સિમમાં સમસ્યા</string>
+    <string name="keyguard_password_puk_failed">PUK અનલૉક અશક્ય</string>
+    <string name="lockscreen_carrier_default">કોઈ સેવા નથી</string>
+    <string name="lockscreen_transport_prev_description">પાછલું ટ્રૅક બટન</string>
+    <string name="lockscreen_transport_next_description">આગલું ટ્રૅક બટન</string>
+    <string name="lockscreen_transport_pause_description">થોભો બટન</string>
+    <string name="lockscreen_transport_play_description">ચલાવો બટન</string>
+    <string name="lockscreen_transport_stop_description">અટકાવો બટન</string>
+    <string name="emergency_calls_only">ફક્ત કટોકટી કૉલ્સ</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">સિમ અનલૉકિંગ</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"તમે %d વાર ખોટી રીતે તમારી અનલૉક શૈલી રચી છે. વધુ %d અસફળ પ્રયાસ બાદ, તમને તમારું ખાતું વાપરીને તમારો ફોન અનલૉક કરવાનું કહેવાશે.
+
+%d સેકંડમાં ફરી પ્રયાસ કરો."</string>
+    <string name="lockscreen_glogin_instructions">અનલૉક કરવા, તમારા ખાતા વડે સાઇન ઇન કરો.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">તમારું વપરાશકર્તા નામ કે પાસવર્ડ ભૂલી ગયાં?</string>
+    <string name="keyguard_accessibility_add_widget">વિજેટ ઉમેરો.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">ખાલી</string>
+    <string name="keyguard_accessibility_widget">%1$s વિજેટ</string>
+    <string name="keyguard_accessibility_user_selector">વપરાશકર્તા પસંદગીકર્તા વિજેટ</string>
+    <string name="keyguard_accessibility_status">સ્થિતિ</string>
+    <string name="keyguard_accessibility_camera">કૅમેરા</string>
+    <string name="keyguard_accessibility_widget_reorder_start">વિજેટ માટેનો પુન:આદેશ શરૂ થયો.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">વિજેટ્સ માટે પુન:આદેશ અપાયો</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s વિજેટ કાઢી નખાયું</string>
+    <string name="keyguard_accessibility_slide_unlock">અનલૉક કરવા માટે સ્વાઇપ કરો</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN અનલૉક</string>
+    <string name="keyguard_accessibility_password_unlock">પાસવર્ડ અનલૉક</string>
+    <string name="keyguard_accessibility_show_bouncer">ચાલુ રાખવા અનલૉક કરો</string>
+    <string name="keyguard_accessibility_hide_bouncer">લૉન્ચ રદ થયું</string>
+    <string name="kg_wrong_password">ખોટો સુરક્ષા કોડ</string>
+    <string name="kg_too_many_failed_attempts_countdown">ફરી %d સેકંડમાં પ્રયાસ કરો</string>
+    <string name="kg_pin_instructions">સુરક્ષા કોડ લખો</string>
+    <string name="kg_password_instructions">સુરક્ષા કોડ લખો</string>
+    <string name="kg_puk_enter_pin_hint">નવો સિમ PIN</string>
+    <string name="kg_enter_confirm_pin_hint">નવા PIN ની પુષ્ટિ કરો</string>
+    <string name="kg_sim_unlock_progress_dialog_message">સિમ અનલૉકિંગ</string>
+    <string name="kg_password_wrong_pin_code">ખોટો PIN</string>
+    <string name="kg_invalid_sim_pin_hint">4 થી 8 અંકવાળો PIN લખો</string>
+    <string name="kg_invalid_sim_puk_hint">PUK કોડમાં 8 અથવા વધુ આંકડા જોઈએ</string>
+    <string name="kg_invalid_puk">ખોટો PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN મેળ ખાતાં નથી</string>
+    <string name="kg_login_instructions">અનલૉક કરવા, તમારા ખાતા વડે સાઇન ઇન કરો.</string>
+    <string name="kg_login_username_hint">વપ. નામ (ઇમેલ)</string>
+    <string name="kg_login_password_hint">સુરક્ષા કોડ</string>
+    <string name="kg_login_submit_button">સાઇન ઇન</string>
+    <string name="kg_login_invalid_input">ખોટું વપરાશકર્તા નામ અથવા પાસવર્ડ</string>
+    <string name="kg_login_account_recovery_hint">તમારું વપરાશકર્તા નામ કે પાસવર્ડ ભૂલી ગયાં?</string>
+    <string name="kg_login_checking_password">ખાતાની તપાસ</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"તમે %d વાર ખોટો સુરક્ષા કોડ લખ્યો છે.
+
+%d સેકંડમાં ફરી પ્રયાસ કરો."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"તમે %d વાર ખોટો સુરક્ષા કોડ લખ્યો છે.
+
+%d સેકંડમાં ફરી પ્રયાસ કરો."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">તમે %d વાર તમારો ફોન અનલૉક કરવાના પ્રયાસ કર્યાં છે. વધુ %d પ્રયાસ બાદ, ફેક્ટરી સેટિંગ્સ પુન:સ્થાપિત થશે અને બધી વપરાશકર્તા માહિતીનો નાશ થશે.</string>
+    <string name="kg_failed_attempts_now_wiping">તમે %d વાર ખોટો સુરક્ષા કોડ લખ્યો છે. હવે ફોનના ફેક્ટરી સેટિંગ્સ પુન:સ્થાપિત થશે.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"તમે %d વાર ખોટી રીતે તમારી અનલૉક શૈલી રચી છે. વધુ %d અસફળ પ્રયાસ બાદ, તમને તમારું ખાતું વાપરીને તમારો ફોન અનલૉક કરવાનું કહેવાશે.
+
+%d સેકંડમાં ફરી પ્રયાસ કરો."</string>
+    <string name="keyboardview_keycode_delete">કાઢો</string>
+    <string name="pinpuk_attempts">પ્રયાસ બાકી</string>
+    <string name="keyboard_headset_required_to_hear_password">તમે કળો દબાવો ત્યારે તે મોટેથી સાંભળવા હેડફોન્સ જોડો</string>
+    <string name="keyboard_password_character_no_headset">પૂર્ણવિરામ</string>
+    <string name="user_switched">હાલના વપરાશકર્તા %1$s છે</string>
+    <string name="accessibility_battery_level">બૅટરી %d ટકા છે.</string>
+    <string name="cancel_msg">રદ કરો</string>
+    <string name="keyguard_password_enter_default">સુરક્ષા કોડ લખો</string>
+    <string name="keyguard_password_upuk_failed">UPUK અનલૉક અશક્ય</string>
+    <string name="keyguard_perso_lock_enter_default">અનલૉક કોડ દાખલ કરો</string>
+    <string name="keyguard_perso_lock_message">તમારાં ફોનનો ઉપયોગ કરવા માટે, તમે SIM1 તરીકે સાચું સિમ વાપરો છો તે તપાસો, અથવા તેને સિમ અનલૉક કોડ વડે અનલૉક કરો. તમે આ તમારાં ચાલક પાસેથી મેળવી શકો છો. તમારો ફોન ફરી શરૂ થશે.</string>
+    <string name="keyguard_perso_lock_wrong_code">ખોટો કોડ</string>
+    <string name="keyguard_pin_enter_default">સિમ PIN લખો</string>
+    <string name="keyguard_puk_enter_default">PUK કોડ ભરો</string>
+    <string name="keyguard_sim_locked">સિમ લૉક કરેલું છે</string>
+    <string name="keyguard_upin_enter_default">સિમ UPIN લખો</string>
+    <string name="keyguard_upuk_enter_default">UPUK કોડ ભરો</string>
+    <string name="keyguard_wrong_pin_code">ખોટો PIN</string>
+    <string name="keyguard_wrong_security_code">ખોટો સુરક્ષા કોડ</string>
+    <string name="keyguard_wrong_upin_code">ખોટો UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">નવા UPIN ની પુષ્ટિ કરો</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN મેળ ખાતાં નથી</string>
+    <string name="kg_invalid_sim_upin_hint">4 થી 8 અંકવાળો UPIN લખો</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK કોડમાં 8 અથવા વધુ આંકડા જોઈએ</string>
+    <string name="kg_invalid_upuk">ખોટો UPUK</string>
+    <string name="kg_puk_enter_upin_hint">નવો સિમ UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">જો તમે આ વખતે ખોટો સુરક્ષા કોડ દાખલ કરશો, તો તમારા ફોન પરની બધી અંગત વિષયવસ્તુ કાઢી નખાશે.</string>
+    <string name="lockscreen_general_warning_title">અનલૉક ન થઈ શક્યું</string>
+    <string name="lockscreen_wipe_warning_text">તમે અનેક વખત ખોટો સુરક્ષા કોડ દાખલ કર્યો છે. જો તમને એક વધુ પ્રયાસ જોઈતો હોય, તો કૃપા કરી આ પાઠ્ય દાખલ કરો: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">ખોટો પાસવર્ડ</string>
+    <string name="no_network_access">નેટવર્ક પહોંચ નથી</string>
+    <string name="ok_msg">બરાબર</string>
+</resources>

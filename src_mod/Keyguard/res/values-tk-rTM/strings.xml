@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">SIM-de problema bar</string>
+    <string name="keyguard_password_puk_failed">PUK açyp bolmýr</string>
+    <string name="lockscreen_carrier_default">Hyzmat ýok</string>
+    <string name="lockscreen_transport_prev_description">Öňky trek düwmesi</string>
+    <string name="lockscreen_transport_next_description">Indiki trek düwmesi</string>
+    <string name="lockscreen_transport_pause_description">Säginiş düwmesi</string>
+    <string name="lockscreen_transport_play_description">Goýber düwm</string>
+    <string name="lockscreen_transport_stop_description">Dur düwmesi</string>
+    <string name="emergency_calls_only">Diňe gyssagly jaňlar</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">SIM açylýar</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Gulpy açmak üçin %d gezek nädogry şablon çyzdyňyz. Ýene %d nädogry synanyşykdan soňra, telefonyňyzy öz hasabyňyz bilen açmagyňyz soralar.
+
+Ýene %d sekuntdan täzeden synanyşyň."</string>
+    <string name="lockscreen_glogin_instructions">Gulpuny açmak üçin, öz hasabyňyz bilen giriň.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Ulanyjy adyňyzy ý-da parolyňyzy ýatdan çykardyňyzmy?</string>
+    <string name="keyguard_accessibility_add_widget">Wijet goş.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Boş</string>
+    <string name="keyguard_accessibility_widget">%1$s wijet</string>
+    <string name="keyguard_accessibility_user_selector">Ulanyjy saýlaýjy wijet</string>
+    <string name="keyguard_accessibility_status">Ýagdaý</string>
+    <string name="keyguard_accessibility_camera">Kamera</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Wijet saýhallamak başlady.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Wijetler täzeden tertiplenildi</string>
+    <string name="keyguard_accessibility_widget_deleted">%1$s wijet ýoklandy</string>
+    <string name="keyguard_accessibility_slide_unlock">Açmak üçin süýşüriň</string>
+    <string name="keyguard_accessibility_pin_unlock">PIN-i açmak</string>
+    <string name="keyguard_accessibility_password_unlock">Parol açmak</string>
+    <string name="keyguard_accessibility_show_bouncer">Dowam etmek üçin gulpuny açyň</string>
+    <string name="keyguard_accessibility_hide_bouncer">Işletmek ýatyryldy</string>
+    <string name="kg_wrong_password">Bekleme kody ýalňyş</string>
+    <string name="kg_too_many_failed_attempts_countdown">%d sekuntdan ýene synanyşyň</string>
+    <string name="kg_pin_instructions">Bekleme kody giriz</string>
+    <string name="kg_password_instructions">Bekleme kody giriz</string>
+    <string name="kg_puk_enter_pin_hint">Täz SIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">Täze PIN tasskl</string>
+    <string name="kg_sim_unlock_progress_dialog_message">SIM açylýar</string>
+    <string name="kg_password_wrong_pin_code">Ýalňş PIN</string>
+    <string name="kg_invalid_sim_pin_hint">4-8 san aralygynda PIN giriziň</string>
+    <string name="kg_invalid_sim_puk_hint">PUK kod 8 ýa-da has köp san bolmaly</string>
+    <string name="kg_invalid_puk">Ýalňş PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">PIN-ler deň däl</string>
+    <string name="kg_login_instructions">Gulpuny açmak üçin, öz hasabyňyz bilen giriň.</string>
+    <string name="kg_login_username_hint">Ulan ady (e-poç)</string>
+    <string name="kg_login_password_hint">Howpsuzlyk kody</string>
+    <string name="kg_login_submit_button">Hsb gir</string>
+    <string name="kg_login_invalid_input">Ulanyjy ady ýa parol ýalňş</string>
+    <string name="kg_login_account_recovery_hint">Ulanyjy adyňyzy ý-da parolyňyzy ýatdan çykardyňyzmy?</string>
+    <string name="kg_login_checking_password">Hasap barlanylýar</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Siz howpsuzlyk koduny %d gezek ýalňyş girizdiňiz.
+
+Ýene %d sekuntdan täzeden synanyşyň."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Siz howpsuzlyk koduny %d gezek ýalňyş girizdiňiz.
+
+Ýene %d sekuntdan täzeden synanyşyň."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Telefonyňyzy %d gezek açmaga synanyşdyňyz. Ýene %d synanyşykdan soň, telefonyň asyl sazlamalary dikeldiler we ähli ulanyjy maglumaty ýiter.</string>
+    <string name="kg_failed_attempts_now_wiping">Siz bekleme koduny %d gezek ýalňyş girizdiňiz. Indi telefonyň zawod sazlaýjylary dikeldiler.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Gulpy açmak üçin %d gezek nädogry şablon çyzdyňyz. Ýene %d nädogry synanyşykdan soňra, telefonyňyzy öz hasabyňyz bilen açmagyňyz soralar.
+
+Ýene %d sekuntdan täzeden synanyşyň."</string>
+    <string name="keyboardview_keycode_delete">Aýyr</string>
+    <string name="pinpuk_attempts">synanyşyk galdy</string>
+    <string name="keyboard_headset_required_to_hear_password">Düwmelere basanyňda sesli eşider ýaly nauşnigi dakynyň</string>
+    <string name="keyboard_password_character_no_headset">Nokat</string>
+    <string name="user_switched">Häzirki ulanyjy: %1$s</string>
+    <string name="accessibility_battery_level">Batareýa %d göterimde.</string>
+    <string name="cancel_msg">Ýatyr</string>
+    <string name="keyguard_password_enter_default">Bekleme kody giriz</string>
+    <string name="keyguard_password_upuk_failed">UPUK-y açyp bolmaýar</string>
+    <string name="keyguard_perso_lock_enter_default">Açýan kody giriziň</string>
+    <string name="keyguard_perso_lock_message">Telefonyňyzy ulanmak üçin, dogry SIM-i SIM1 hökmünde ulanýandygyňyz barlaň ýa-da SIM-iň gulpuny açyjy kod bilen ony açyň. Telefonyňyz açylyp ýapylar.</string>
+    <string name="keyguard_perso_lock_wrong_code">Ýalňyş kod</string>
+    <string name="keyguard_pin_enter_default">SIM PIN giriz</string>
+    <string name="keyguard_puk_enter_default">PUK kody giriz</string>
+    <string name="keyguard_sim_locked">SIM gulply</string>
+    <string name="keyguard_upin_enter_default">SIM UPIN giriz</string>
+    <string name="keyguard_upuk_enter_default">UPUK koduny giriz</string>
+    <string name="keyguard_wrong_pin_code">Ýalňş PIN</string>
+    <string name="keyguard_wrong_security_code">Bekleme kody ýalňyş</string>
+    <string name="keyguard_wrong_upin_code">Ýalňyş UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">Täze UPIN tasskla</string>
+    <string name="kg_invalid_confirm_upin_hint">UPIN-ler deň däl</string>
+    <string name="kg_invalid_sim_upin_hint">4-8 san aralygynda UPIN giriz</string>
+    <string name="kg_invalid_sim_upuk_hint">UPUK kody 8 ýa-da has köp sanly bolmaly</string>
+    <string name="kg_invalid_upuk">Ýalňyş UPUK</string>
+    <string name="kg_puk_enter_upin_hint">Täze SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">Eger şu gezek bekleme koduny ýalňyş girizseňiz, telefondaky ähli şahsy mazmunyňyz aýrylar.</string>
+    <string name="lockscreen_general_warning_title">Gulpuny açyp bolmady</string>
+    <string name="lockscreen_wipe_warning_text">Birnäçe gezek ýalňyş bekleme koduny girizdiňiz. Ýene bir gezek synanyşmak isleýän bolsaňyz, şu teksti giriziň: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Ýalňyş parol</string>
+    <string name="no_network_access">Ulgam girişi ýok</string>
+    <string name="ok_msg">OK</string>
+</resources>

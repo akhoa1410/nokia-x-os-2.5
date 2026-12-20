@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyguard_password_pin_failed">Πρόβλημα με τη SIM</string>
+    <string name="keyguard_password_puk_failed">Ξεκλείδωμα PUK αδύνατο</string>
+    <string name="lockscreen_carrier_default">Καμία υπηρεσία</string>
+    <string name="lockscreen_transport_prev_description">Κουμπί προηγούμενου κομματιού</string>
+    <string name="lockscreen_transport_next_description">Κουμπί επόμενου κομματιού</string>
+    <string name="lockscreen_transport_pause_description">Κουμπί παύσης</string>
+    <string name="lockscreen_transport_play_description">Κουμπί αναπαραγωγής</string>
+    <string name="lockscreen_transport_stop_description">Κουμπί διακοπής</string>
+    <string name="emergency_calls_only">Μόνο επείγουσες κλήσεις</string>
+    <string name="lockscreen_sim_unlock_progress_dialog_message">Ξεκλείδωμα SIM</string>
+    <string name="lockscreen_failed_attempts_almost_glogin" formatted="false">"Σχεδιάσατε λάθος σχήμα ξεκλειδώματος %d φορές. Μετά από %d ακόμα ανεπιτυχείς προσπάθειες, θα σας ζητηθεί να ξεκλειδώσετε το τηλέφωνο χρησιμοποιώντας το λογαριασμό σας.
+
+Δοκιμάστε ξανά σε %d δευτερόλεπτα."</string>
+    <string name="lockscreen_glogin_instructions">Για ξεκλείδωμα, συνδεθείτε στο λογαριασμό σας.</string>
+    <string name="lockscreen_glogin_account_recovery_hint">Ξεχάσατε το όνομα χρήστη ή τον κωδικό πρόσβασής σας;</string>
+    <string name="keyguard_accessibility_add_widget">Προσθέστε widget.</string>
+    <string name="keyguard_accessibility_widget_empty_slot">Κενό</string>
+    <string name="keyguard_accessibility_widget">Widget για %1$s</string>
+    <string name="keyguard_accessibility_user_selector">Widget επιλογής χρήστη</string>
+    <string name="keyguard_accessibility_status">Κατάσταση</string>
+    <string name="keyguard_accessibility_camera">Κάμερα</string>
+    <string name="keyguard_accessibility_widget_reorder_start">Η αναδιάταξη widget ξεκίνησε.</string>
+    <string name="keyguard_accessibility_widget_reorder_end">Τα widget αναδιατάχθηκαν</string>
+    <string name="keyguard_accessibility_widget_deleted">Το widget %1$s διαγράφηκε</string>
+    <string name="keyguard_accessibility_slide_unlock">Σαρώστε με το δάχτυλο για ξεκλείδωμα</string>
+    <string name="keyguard_accessibility_pin_unlock">Ξεκλείδωμα PIN</string>
+    <string name="keyguard_accessibility_password_unlock">Ξεκλείδωμα κωδικού πρόσβασης</string>
+    <string name="keyguard_accessibility_show_bouncer">Ξεκλειδώστε για συνέχεια</string>
+    <string name="keyguard_accessibility_hide_bouncer">Η εκκίνηση ακυρώθηκε</string>
+    <string name="kg_wrong_password">Λάθος κωδικός ασφαλείας</string>
+    <string name="kg_too_many_failed_attempts_countdown">Δοκιμ. ξανά σε %d δευτ.</string>
+    <string name="kg_pin_instructions">Εισ/γή κωδικού ασφαλείας</string>
+    <string name="kg_password_instructions">Εισ/γή κωδικού ασφαλείας</string>
+    <string name="kg_puk_enter_pin_hint">Νέο SIM PIN</string>
+    <string name="kg_enter_confirm_pin_hint">Επιβεβαίωση νέου PIN</string>
+    <string name="kg_sim_unlock_progress_dialog_message">Ξεκλείδωμα SIM</string>
+    <string name="kg_password_wrong_pin_code">Λάθος PIN</string>
+    <string name="kg_invalid_sim_pin_hint">Εισαγάγετε ένα PIN 4 έως 8 ψηφίων</string>
+    <string name="kg_invalid_sim_puk_hint">Το PUK πρέπει να περιέχει τουλάχιστον 8 αριθμούς</string>
+    <string name="kg_invalid_puk">Λάθος PUK</string>
+    <string name="kg_invalid_confirm_pin_hint">Τα PIN δεν ταιριάζουν</string>
+    <string name="kg_login_instructions">Για ξεκλείδωμα, συνδεθείτε στο λογαριασμό σας.</string>
+    <string name="kg_login_username_hint">Όνομα χρήστη (e-mail)</string>
+    <string name="kg_login_password_hint">Κωδικός ασφαλείας</string>
+    <string name="kg_login_submit_button">Σύνδεση</string>
+    <string name="kg_login_invalid_input">Λάθος όνομα χρήστη ή κωδικός πρόσβασης</string>
+    <string name="kg_login_account_recovery_hint">Ξεχάσατε το όνομα χρήστη ή τον κωδικό πρόσβασής σας;</string>
+    <string name="kg_login_checking_password">Έλεγχος λογαριασμού...</string>
+    <string name="kg_too_many_failed_pin_attempts_dialog_message" formatted="false">"Εισαγάγατε λάθος PIN %d φορές.
+
+Δοκιμάστε ξανά σε %d δευτερόλεπτα."</string>
+    <string name="kg_too_many_failed_password_attempts_dialog_message" formatted="false">"Εισαγάγατε λάθος PIN %d φορές.
+
+Δοκιμάστε ξανά σε %d δευτερόλεπτα."</string>
+    <string name="kg_failed_attempts_almost_at_wipe" formatted="false">Προσπαθήσατε να ξεκλειδώσετε το τηλέφωνό σας %d φορές. Μετά από %d ακόμα προσπάθειες, θα γίνει επαναφορά των εργοστασιακών ρυθμίσεων και όλα τα δεδομένα χρήστη θα χαθούν.</string>
+    <string name="kg_failed_attempts_now_wiping">Εισαγάγατε λάθος κωδικό ασφαλείας %d φορές. Θα γίνει τώρα επαναφορά του τηλεφώνου στις εργοστασιακές ρυθμίσεις.</string>
+    <string name="kg_failed_attempts_almost_at_login" formatted="false">"Σχεδιάσατε λάθος σχήμα ξεκλειδώματος %d φορές. Μετά από %d ακόμα ανεπιτυχείς προσπάθειες, θα σας ζητηθεί να ξεκλειδώσετε το τηλέφωνο χρησιμοποιώντας το λογαριασμό σας.
+
+Δοκιμάστε ξανά σε %d δευτερόλεπτα."</string>
+    <string name="keyboardview_keycode_delete">Διαγραφή</string>
+    <string name="pinpuk_attempts">προσπάθειες ακόμα</string>
+    <string name="keyboard_headset_required_to_hear_password">Φορέστε ακουστικά για να ακούτε τα πλήκτρα δυνατά καθώς τα πατάτε</string>
+    <string name="keyboard_password_character_no_headset">Τελεία</string>
+    <string name="user_switched">Ο τρέχων χρήστης είναι ο/η %1$s</string>
+    <string name="accessibility_battery_level">Η μπαταρία είναι φορτισμένη σε ποσοστό %d.</string>
+    <string name="cancel_msg">Άκυρο</string>
+    <string name="keyguard_password_enter_default">Εισ/γή κωδικού ασφαλείας</string>
+    <string name="keyguard_password_upuk_failed">Ξεκλείδωμα UPUK αδύνατο</string>
+    <string name="keyguard_perso_lock_enter_default">Εισαγάγετε κωδικό ξεκλειδώματος</string>
+    <string name="keyguard_perso_lock_message">Για να χρησιμοποιήσετε το τηλέφωνό σας, ελέγξτε ότι χρησιμοποιείτε τη σωστή SIM ως SIM1 ή ξεκλειδώστε το με τον κωδικό ξεκλειδώματος SIM, τον οποίο θα σας δώσει ο φορέας δικτύου σας. Το τηλέφωνό σας θα επανεκκινηθεί.</string>
+    <string name="keyguard_perso_lock_wrong_code">Λάθος κωδικός</string>
+    <string name="keyguard_pin_enter_default">Εισαγάγετε SIM PIN</string>
+    <string name="keyguard_puk_enter_default">Εισαγάγετε PUK</string>
+    <string name="keyguard_sim_locked">SIM κλειδωμένη</string>
+    <string name="keyguard_upin_enter_default">Εισαγάγετε SIM UPIN</string>
+    <string name="keyguard_upuk_enter_default">Εισαγάγετε κωδικό UPUK</string>
+    <string name="keyguard_wrong_pin_code">Λάθος PIN</string>
+    <string name="keyguard_wrong_security_code">Λάθος κωδικός ασφαλείας</string>
+    <string name="keyguard_wrong_upin_code">Λάθος UPIN</string>
+    <string name="kg_enter_confirm_upin_hint">Επιβεβαίωση νέου UPIN</string>
+    <string name="kg_invalid_confirm_upin_hint">Τα UPIN δεν ταιριάζουν</string>
+    <string name="kg_invalid_sim_upin_hint">Εισαγάγετε ένα UPIN 4 έως 8 ψηφίων</string>
+    <string name="kg_invalid_sim_upuk_hint">Ο κωδικός UPUK πρέπει να περιέχει τουλάχιστον 8 αριθμούς</string>
+    <string name="kg_invalid_upuk">Λάθος UPUK</string>
+    <string name="kg_puk_enter_upin_hint">Νέο SIM UPIN</string>
+    <string name="lockscreen_final_wipe_warning_text">Εάν εισαγάγετε λάθος κωδικό ασφαλείας αυτήν τη φορά, όλο το προσωπικό περιεχόμενο που έχετε στο τηλέφωνό σας θα διαγραφεί.</string>
+    <string name="lockscreen_general_warning_title">Ξεκλείδωμα αδύνατο</string>
+    <string name="lockscreen_wipe_warning_text">Εισαγάγατε λάθος κωδικό ασφαλείας αρκετές φορές. Εάν θέλετε να κάνετε μία ακόμα προσπάθεια, εισαγάγετε το εξής κείμενο: %1$s</string>
+    <string name="lockscreen_wipe_warning_title">Λάθος κωδικός πρόσβασης</string>
+    <string name="no_network_access">Χωρίς πρόσβαση δικτύου</string>
+    <string name="ok_msg">OK</string>
+</resources>
